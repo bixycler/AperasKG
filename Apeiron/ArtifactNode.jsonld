@@ -759,11 +759,11 @@
       "BlockNode:00CEA5KW4G001"
     ],
     "path": "issues/aperas-skill.md",
-    "fileHash": "f650f44aa85587bc89123285281538b0ceab64531aa6f5e2615f53a86c9c4a58",
+    "fileHash": "07c87eadf2aab5a5387447b9832c024438241ad01abe8f1064c0cc33290b90e3",
     "lastTrackedAt": "2026-09-22T13:10:43.858Z",
-    "ingestedHash": "f650f44aa85587bc89123285281538b0ceab64531aa6f5e2615f53a86c9c4a58",
-    "lastIngestedAt": "2026-10-20T08:37:01.046Z",
-    "projectedHash": "f650f44aa85587bc89123285281538b0ceab64531aa6f5e2615f53a86c9c4a58"
+    "ingestedHash": "07c87eadf2aab5a5387447b9832c024438241ad01abe8f1064c0cc33290b90e3",
+    "lastIngestedAt": "2026-10-22T16:37:47.591Z",
+    "projectedHash": "07c87eadf2aab5a5387447b9832c024438241ad01abe8f1064c0cc33290b90e3"
   },
   {
     "@id": "ArtifactNode:00CEA5M69R000",
@@ -871,11 +871,11 @@
       "BlockNode:00CQ2M3QM0001"
     ],
     "path": "issues/core.md",
-    "fileHash": "8f5427a2513d821a13622d780eeb8f01367094ff85b04786c388e1bd738171a7",
+    "fileHash": "611b3a499c30713f8221cde6cd2fe39ca5826910eb0575a2c7e5f5738ceca5de",
     "lastTrackedAt": "2026-09-22T08:07:14.204Z",
-    "ingestedHash": "8f5427a2513d821a13622d780eeb8f01367094ff85b04786c388e1bd738171a7",
-    "lastIngestedAt": "2026-10-22T13:40:04.841Z",
-    "projectedHash": "8f5427a2513d821a13622d780eeb8f01367094ff85b04786c388e1bd738171a7"
+    "ingestedHash": "611b3a499c30713f8221cde6cd2fe39ca5826910eb0575a2c7e5f5738ceca5de",
+    "lastIngestedAt": "2026-10-23T08:09:39.951Z",
+    "projectedHash": "611b3a499c30713f8221cde6cd2fe39ca5826910eb0575a2c7e5f5738ceca5de"
   },
   {
     "@id": "ArtifactNode:00CF1WZDHG000",
@@ -896,11 +896,11 @@
       "BlockNode:00CF1WZE10001"
     ],
     "path": "discussion/core.md",
-    "fileHash": "ccd571c85dfb3fe93ad3adc7558a13d59c240084230e522a5de2b5c42c7745a4",
+    "fileHash": "621287fae6b2569d9dc8c9798b67c877abc90d0341077f9ffecfc0fdafedb5c5",
     "lastTrackedAt": "2026-09-22T08:06:36.591Z",
-    "ingestedHash": "ccd571c85dfb3fe93ad3adc7558a13d59c240084230e522a5de2b5c42c7745a4",
-    "lastIngestedAt": "2026-10-22T13:40:08.018Z",
-    "projectedHash": "ccd571c85dfb3fe93ad3adc7558a13d59c240084230e522a5de2b5c42c7745a4"
+    "ingestedHash": "621287fae6b2569d9dc8c9798b67c877abc90d0341077f9ffecfc0fdafedb5c5",
+    "lastIngestedAt": "2026-10-23T08:09:43.195Z",
+    "projectedHash": "621287fae6b2569d9dc8c9798b67c877abc90d0341077f9ffecfc0fdafedb5c5"
   },
   {
     "@id": "ArtifactNode:00CF23FACG000",
@@ -921,11 +921,11 @@
       "BlockNode:00CF23FB1G001"
     ],
     "path": "planning/core.md",
-    "fileHash": "84558ae35da327d7b55795b81874ca6983b41c150ab9872d25512a2aaba24cf1",
+    "fileHash": "551e184ea12ca02436789402940ed0e382197119423f2e0dfdc3c0b5da3c99ab",
     "lastTrackedAt": "2026-09-22T08:07:51.361Z",
-    "ingestedHash": "84558ae35da327d7b55795b81874ca6983b41c150ab9872d25512a2aaba24cf1",
-    "lastIngestedAt": "2026-10-22T13:40:01.465Z",
-    "projectedHash": "84558ae35da327d7b55795b81874ca6983b41c150ab9872d25512a2aaba24cf1"
+    "ingestedHash": "551e184ea12ca02436789402940ed0e382197119423f2e0dfdc3c0b5da3c99ab",
+    "lastIngestedAt": "2026-10-23T08:09:36.518Z",
+    "projectedHash": "551e184ea12ca02436789402940ed0e382197119423f2e0dfdc3c0b5da3c99ab"
   },
   {
     "@id": "ArtifactNode:00CF2AEA78000",
@@ -1312,11 +1312,11 @@
       "BlockNode:00D1D5F63R001"
     ],
     "path": "design/testing.md",
-    "fileHash": "27e107ee11a78991c889737dadd51b3f38858f7c22f37d18666fc391cca55a79",
+    "fileHash": "bb87d8f0da13c30dc6f768dbbeb169f27649bb0574f70d739ac0a7f0c17c6b40",
     "lastTrackedAt": "2026-10-11T10:13:55.688Z",
-    "ingestedHash": "27e107ee11a78991c889737dadd51b3f38858f7c22f37d18666fc391cca55a79",
-    "lastIngestedAt": "2026-10-21T16:38:58.855Z",
-    "projectedHash": "27e107ee11a78991c889737dadd51b3f38858f7c22f37d18666fc391cca55a79"
+    "ingestedHash": "bb87d8f0da13c30dc6f768dbbeb169f27649bb0574f70d739ac0a7f0c17c6b40",
+    "lastIngestedAt": "2026-10-23T08:09:46.157Z",
+    "projectedHash": "bb87d8f0da13c30dc6f768dbbeb169f27649bb0574f70d739ac0a7f0c17c6b40"
   },
   {
     "@id": "ArtifactNode:00D21FP1XR000",
