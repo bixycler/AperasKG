@@ -103,3 +103,4 @@ Each workflow in this section carries its own mark.
 ## Open points <a name='id/BlockNode:00D1D5F64800P' class='aperas-anchor aperas-id'></a>
 
 - The pause for the service, and whether the service needs it beyond the release of the quads that landed, are not part of this design; the bare-engine pause experiment that would inform them has not been run.
+- **The margin of the `differential` suite (a watch item)**: <a name='id/BlockNode:00D9W84BS0001' class='aperas-anchor aperas-id'></a> [the suite](#id/BlockNode:00D92HTDZG001) took 32.0 s of its 40 s budget on a quiet machine (a load average of 2.5, the orchestrator, 2026-10-24), 32 cases; it took 26 s to 29 s and 27.8 s when it had 31 cases, so the margin is shrinking as the suite grows and the machine is loaded. Nothing is decided: if a run goes past 40 s on a quiet machine, the suite is split or its budget raised, as `tools` was split to make `cutover`.

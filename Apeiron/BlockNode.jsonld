@@ -15522,7 +15522,6 @@
       "BlockNode:00D8KY7M30001",
       "BlockNode:00D9BYHP6G001",
       "BlockNode:00D98H2M98001",
-      "BlockNode:00D9R319TR001",
       "BlockNode:00D9S4Y1H001B",
       "BlockNode:00D9S4Y1H001F",
       "BlockNode:00D9TY7T6G001",
@@ -15829,7 +15828,8 @@
       "BlockNode:00D9S4Y1H0001",
       "BlockNode:00D9S4Y1H0007",
       "BlockNode:00D9S4Y1H000C",
-      "BlockNode:00D9S4Y1H0016"
+      "BlockNode:00D9S4Y1H0016",
+      "BlockNode:00D9R319TR001"
     ]
   },
   {
@@ -16424,7 +16424,8 @@
       "BlockNode:00CRCGZDT0001",
       "BlockNode:00CRCH1DBR001",
       "BlockNode:00CVMP9N58001",
-      "BlockNode:00CVMP9N5G000"
+      "BlockNode:00CVMP9N5G000",
+      "BlockNode:00D9W7Y758001"
     ]
   },
   {
@@ -73771,7 +73772,8 @@
     "parent": "BlockNode:00D1D5F63R001",
     "type": "heading",
     "children": [
-      "BlockNode:00D1D5F64800Q"
+      "BlockNode:00D1D5F64800Q",
+      "BlockNode:00D9W84BS0001"
     ]
   },
   {
@@ -78718,7 +78720,8 @@
       "BlockNode:00D80M96P8001",
       "BlockNode:00D8JM0DK0001",
       "BlockNode:00D9QYFFDR001",
-      "BlockNode:00D9R5S9MG001"
+      "BlockNode:00D9R5S9MG001",
+      "BlockNode:00D9W6TJKR001"
     ]
   },
   {
@@ -102637,23 +102640,10 @@
         "target": "BlockNode:00D3XQQ2W0010",
         "props": [
           {
-            "@id": "BlockNode:00D3Y41ARR002:links:Link:00D80N16T8007:props:StringProp:00D9R691GR002",
+            "@id": "BlockNode:00D3Y41ARR002:links:Link:00D80N16T8007:props:StringProp:00D9W8CEER003",
             "@type": "StringProp",
             "key": "position",
-            "value": "150"
-          }
-        ]
-      },
-      {
-        "@id": "BlockNode:00D3Y41ARR002:links:Link:00D95Y0CYR00A",
-        "@type": "Link",
-        "target": "BlockNode:00D95XDWG0000",
-        "props": [
-          {
-            "@id": "BlockNode:00D3Y41ARR002:links:Link:00D95Y0CYR00A:props:StringProp:00D9R691GR003",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "255"
+            "value": "278"
           }
         ]
       },
@@ -102663,10 +102653,10 @@
         "target": "BlockNode:00D9QVYM5R001",
         "props": [
           {
-            "@id": "BlockNode:00D3Y41ARR002:links:Link:00D9R691GR000:props:StringProp:00D9R691GR001",
+            "@id": "BlockNode:00D3Y41ARR002:links:Link:00D9R691GR000:props:StringProp:00D9W8CEER000",
             "@type": "StringProp",
             "key": "position",
-            "value": "34"
+            "value": "111"
           }
         ]
       },
@@ -102676,10 +102666,10 @@
         "target": "BlockNode:00D3XQQ2W0019",
         "props": [
           {
-            "@id": "BlockNode:00D3Y41ARR002:links:Link:00D9R691GR004:props:StringProp:00D9S5CCAG000",
+            "@id": "BlockNode:00D3Y41ARR002:links:Link:00D9R691GR004:props:StringProp:00D9W8CEER005",
             "@type": "StringProp",
             "key": "position",
-            "value": "453"
+            "value": "472"
           }
         ]
       },
@@ -102689,10 +102679,10 @@
         "target": "BlockNode:00D9R5S9MG001",
         "props": [
           {
-            "@id": "BlockNode:00D3Y41ARR002:links:Link:00D9R691GR006:props:StringProp:00D9S5CCAG001",
+            "@id": "BlockNode:00D3Y41ARR002:links:Link:00D9R691GR006:props:StringProp:00D9W8CEER006",
             "@type": "StringProp",
             "key": "position",
-            "value": "912"
+            "value": "949"
           }
         ]
       },
@@ -102702,16 +102692,29 @@
         "target": "BlockNode:00D9S53MG8001",
         "props": [
           {
-            "@id": "BlockNode:00D3Y41ARR002:links:Link:00D9S5CCA8000:props:StringProp:00D9S5CCA8001",
+            "@id": "BlockNode:00D3Y41ARR002:links:Link:00D9S5CCA8000:props:StringProp:00D9W8CEER004",
             "@type": "StringProp",
             "key": "position",
-            "value": "354"
+            "value": "365"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00D3Y41ARR002:links:Link:00D9W8CEER001",
+        "@type": "Link",
+        "target": "BlockNode:00D9W6TJKR001",
+        "props": [
+          {
+            "@id": "BlockNode:00D3Y41ARR002:links:Link:00D9W8CEER001:props:StringProp:00D9W8CEER002",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "213"
           }
         ]
       }
     ],
     "title": "**In flight**",
-    "text": "**In flight**: the present, after [the cutover](../planning/core.md#id/BlockNode:00D9QVYM5R001) of 2026-10-24: the new engine is the working service, [Batch 13](../planning/core.md#id/BlockNode:00D3XQQ2W0010) is done and in the Archive, and the chores of [After the steps](../planning/core.md#id/BlockNode:00D95XDWG0000) are done. No batch is under way; [the release of 0.3.0](../planning/core.md#id/BlockNode:00D9S53MG8001), a short task list, is, and [Batch 14](../planning/core.md#id/BlockNode:00D3XQQ2W0019), the ports, waits for the user's go. The three items below state the situation as it is: the first holds what stays as it is, what remains in order, the issues closed by the cutover and the open issues by title; the second what waits for the user; the third the release. The detail of the build of Batches 3 to 13 up to the cutover, turn by turn, with the checks and the figures of each piece, is in [History](../history/core.md#id/BlockNode:00D9R5S9MG001).",
+    "text": "**In flight**: the present, after the release of 2026-10-24: the new engine has been the working service since [the cutover](../planning/core.md#id/BlockNode:00D9QVYM5R001), and it is published as `aperas` 0.3.0 ([the milestone](../history/core.md#id/BlockNode:00D9W6TJKR001)). [Batch 13](../planning/core.md#id/BlockNode:00D3XQQ2W0010) is done and in the Archive, [the release of 0.3.0](../planning/core.md#id/BlockNode:00D9S53MG8001) is done, and no batch is under way; [Batch 14](../planning/core.md#id/BlockNode:00D3XQQ2W0019), the ports, is next in the plan's order and waits for the user's go. The three items below state the situation as it is: the first holds what stays as it is, what remains in order and the open issues by title; the second what waits for the user; the third the release and what follows it. The detail of the build of Batches 3 to 13 up to the cutover, turn by turn, with the checks and the figures of each piece, is in [History](../history/core.md#id/BlockNode:00D9R5S9MG001).",
     "parent": "BlockNode:00CF1WZE10002",
     "type": "listItem",
     "children": [
@@ -138900,7 +138903,9 @@
       "BlockNode:00D9TBKMQR001",
       "BlockNode:00D9TKAKX0001",
       "BlockNode:00D9TWVQBR001",
-      "BlockNode:00D9V67ZKG001"
+      "BlockNode:00D9V67ZKG001",
+      "BlockNode:00D9W5SJY8001",
+      "BlockNode:00D9W93AMG001"
     ]
   },
   {
@@ -143598,16 +143603,29 @@
         "target": "BlockNode:00D3XQQ2W0019",
         "props": [
           {
-            "@id": "BlockNode:00D9QY23ZG003:links:Link:00D9QY28FG00E:props:StringProp:00D9R6QRD0002",
+            "@id": "BlockNode:00D9QY23ZG003:links:Link:00D9QY28FG00E:props:StringProp:00D9W8J5R8002",
             "@type": "StringProp",
             "key": "position",
-            "value": "586"
+            "value": "596"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00D9QY23ZG003:links:Link:00D9W8J5R8000",
+        "@type": "Link",
+        "target": "BlockNode:00D9W6TJKR001",
+        "props": [
+          {
+            "@id": "BlockNode:00D9QY23ZG003:links:Link:00D9W8J5R8000:props:StringProp:00D9W8J5R8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "527"
           }
         ]
       }
     ],
     "title": "**What remains, in order**",
-    "text": "**What remains, in order**: (1) the chores of [After the steps](../planning/core.md#id/BlockNode:00D95XDWG0000) are done (2026-10-24): the six parentless blocks tombstoned, the live ones with no parent counting 42, the census of 2026-10-15 ([the issue](../issues/core.md#id/BlockNode:00D8KYSHA0001)), the nine dangling thread links of [entry 30](../planning/core.md#id/BlockNode:00D95VVYZ8001) dropped or repointed, and `aperas check-links` reads a clean pass; (2) the merge of `js-apeironngn` into `main` and the version (`0.2.4` against `0.2.6`), the user's after a quiet period; (3) [Batch 14](../planning/core.md#id/BlockNode:00D3XQQ2W0019), the ports; (4) the skills' next release, whose recipes are those of the old engine: the move recipes' `< /dev/null` note, `pkill -f`, `--start-anyway`, the lock reading `starting` until the service answers, and that a refused command leaves nothing behind; (5) the open issues below.",
+    "text": "**What remains, in order**: (1) the chores of [After the steps](../planning/core.md#id/BlockNode:00D95XDWG0000) are done (2026-10-24): the six parentless blocks tombstoned, the live ones with no parent counting 42, the census of 2026-10-15 ([the issue](../issues/core.md#id/BlockNode:00D8KYSHA0001)), the nine dangling thread links of [entry 30](../planning/core.md#id/BlockNode:00D95VVYZ8001) dropped or repointed, and `aperas check-links` reads a clean pass; (2) the version: done, `aperas` 0.3.0 was released on 2026-10-24 ([the milestone](../history/core.md#id/BlockNode:00D9W6TJKR001)); (3) [Batch 14](../planning/core.md#id/BlockNode:00D3XQQ2W0019), the ports; (4) the skills' next release, whose recipes are those of the old engine: the move recipes' `< /dev/null` note, `pkill -f`, `--start-anyway`, the lock reading `starting` until the service answers, and that a refused command leaves nothing behind; (5) the open issues below.",
     "parent": "BlockNode:00D9QY23ZG001",
     "type": "listItem",
     "children": []
@@ -143802,23 +143820,10 @@
         "target": "BlockNode:00CVMPABY8001",
         "props": [
           {
-            "@id": "BlockNode:00D9QY23ZG005:links:Link:00D9QY28FR001:props:StringProp:00D9TZYEA8000",
+            "@id": "BlockNode:00D9QY23ZG005:links:Link:00D9QY28FR001:props:StringProp:00D9W7FD48000",
             "@type": "StringProp",
             "key": "position",
-            "value": "808"
-          }
-        ]
-      },
-      {
-        "@id": "BlockNode:00D9QY23ZG005:links:Link:00D9R3J1AR000",
-        "@type": "Link",
-        "target": "BlockNode:00D9R319TR001",
-        "props": [
-          {
-            "@id": "BlockNode:00D9QY23ZG005:links:Link:00D9R3J1AR000:props:StringProp:00D9R3J1AR001",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "558"
+            "value": "562"
           }
         ]
       },
@@ -143828,16 +143833,16 @@
         "target": "BlockNode:00D9S53MG8001",
         "props": [
           {
-            "@id": "BlockNode:00D9QY23ZG005:links:Link:00D9S5GY3R000:props:StringProp:00D9TZYEA8001",
+            "@id": "BlockNode:00D9QY23ZG005:links:Link:00D9S5GY3R000:props:StringProp:00D9W7FD48001",
             "@type": "StringProp",
             "key": "position",
-            "value": "1190"
+            "value": "944"
           }
         ]
       }
     ],
     "title": "**Open issues that remain**, by title",
-    "text": "**Open issues that remain**, by title: [moving a block with `aperas insert <block> --after <ArtifactNode>` takes it out of its document](../issues/core.md#id/BlockNode:00D98H2M98001) (open for later consideration by the user); [`checkLinkIntegrity` takes 4.1 s of the new engine's 4.4 s cycle](../issues/core.md#id/BlockNode:00D9BYHP6G001) (its startup part is resolved); [the folder scan skips every name that starts with a dot](../issues/core.md#id/BlockNode:00D79JHQ40001); [one `insert` blocks the service](../issues/core.md#id/BlockNode:00D22Z1HJ8001); [`migrate-mirror.py --help` is taken as the graph root](../issues/core.md#id/BlockNode:00D9R319TR001) (the usage error is in and the changelog says it; the refusal of a directory with no `Apeiron/` is the coder's Turn 61, after which it closes); and [a command can fail with \"No ApeironNgn service running\" while the service is up](../issues/core.md#id/BlockNode:00CVMPABY8001), kept for its other causes, the quiet period being the check. The older entries of Open Issues about the old engine and its store (memory, scans, tombstones, the cost of boot) are kept open and have not been re-read against the new engine. The issues of [the release of 0.3.0](../planning/core.md#id/BlockNode:00D9S53MG8001), ten filed 2026-10-24 and eight of them resolved by Turns 56 to 58, with the audit resolved in part by Turn 59, are listed by title in the item on the release below.",
+    "text": "**Open issues that remain**, by title: [moving a block with `aperas insert <block> --after <ArtifactNode>` takes it out of its document](../issues/core.md#id/BlockNode:00D98H2M98001) (open for later consideration by the user); [`checkLinkIntegrity` takes 4.1 s of the new engine's 4.4 s cycle](../issues/core.md#id/BlockNode:00D9BYHP6G001) (its startup part is resolved); [the folder scan skips every name that starts with a dot](../issues/core.md#id/BlockNode:00D79JHQ40001); [one `insert` blocks the service](../issues/core.md#id/BlockNode:00D22Z1HJ8001); and [a command can fail with \"No ApeironNgn service running\" while the service is up](../issues/core.md#id/BlockNode:00CVMPABY8001), kept for its other causes, the quiet period being the check. The older entries of Open Issues about the old engine and its store (memory, scans, tombstones, the cost of boot) are kept open and have not been re-read against the new engine. The issues of [the release of 0.3.0](../planning/core.md#id/BlockNode:00D9S53MG8001), ten filed 2026-10-24 and eight of them resolved by Turns 56 to 58, with the audit resolved in part by Turn 59, are listed by title in the item on the release below.",
     "parent": "BlockNode:00D9QY23ZG001",
     "type": "listItem",
     "children": []
@@ -143845,8 +143850,23 @@
   {
     "@id": "BlockNode:00D9QY23ZG006",
     "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00D9QY23ZG006:links:Link:00D9W8F3N0000",
+        "@type": "Link",
+        "target": "BlockNode:00D9W6TJKR001",
+        "props": [
+          {
+            "@id": "BlockNode:00D9QY23ZG006:links:Link:00D9W8F3N0000:props:StringProp:00D9W8F3N0001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "261"
+          }
+        ]
+      }
+    ],
     "title": "**For the user, after the cutover (2026-10-24)**",
-    "text": "**For the user, after the cutover (2026-10-24)**: the 13 steps are done and no decision of the user blocks the next work. What is the user's, when the user wants it: (1) **the merge and the version**: the merge of `js-apeironngn` into `main` and the version (`0.2.4` against `0.2.6`), after a quiet period in which the message \"No ApeironNgn service running\" and any odd behaviour of the new engine are looked for; (2) **the backup**: say when `/home/will/backups/aperaskg-20261024-1540` may go; (3) **the filed points**: the move onto an artifact anchor, the folder scan that skips dot-names and the canonical place with a nested cone are filed for the user to decide later; (4) **the next batch**: the go on Batch 14 (the ports) and on the skills' next release.",
+    "text": "**For the user, after the cutover (2026-10-24)**: the 13 steps are done and no decision of the user blocks the next work. What is the user's, when the user wants it: (1) **the version**: done, `aperas` 0.3.0 was released from `main` at `cb84815` on 2026-10-24 ([the milestone](../history/core.md#id/BlockNode:00D9W6TJKR001)); the quiet period in which the message \"No ApeironNgn service running\" and any odd behaviour of the new engine are looked for goes on; (2) **the backup**: say when `/home/will/backups/aperaskg-20261024-1540` may go; (3) **the filed points**: the move onto an artifact anchor, the folder scan that skips dot-names and the canonical place with a nested cone are filed for the user to decide later; (4) **the next batch**: the go on Batch 14 (the ports) and on the skills' next release.",
     "parent": "BlockNode:00D3Y41ARR002",
     "type": "listItem",
     "children": []
@@ -144211,10 +144231,23 @@
             "value": "282"
           }
         ]
+      },
+      {
+        "@id": "BlockNode:00D9QYK1X8001:links:Link:00D9W6XJFG000",
+        "@type": "Link",
+        "target": "BlockNode:00D9W6TJKR001",
+        "props": [
+          {
+            "@id": "BlockNode:00D9QYK1X8001:links:Link:00D9W6XJFG000:props:StringProp:00D9W6XJFG001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "552"
+          }
+        ]
       }
     ],
     "title": "00D9QYK1X8001",
-    "text": "As of 2026-10-24 the plain JavaScript engine is the working service: [the cutover](../planning/core.md#id/BlockNode:00D9QVYM5R001) migrated the real mirror and switched `aperas` to `Aperas.dev` on `js-apeironngn` at 15:45, and `Aperas/` stays on branch `oxigraph` as the reference. [The milestone](#id/BlockNode:00D9QYFFDR001) records it; the entries above this bullet describe the Oxigraph store as it stood on 2026-10-12.",
+    "text": "As of 2026-10-24 the plain JavaScript engine is the working service: [the cutover](../planning/core.md#id/BlockNode:00D9QVYM5R001) migrated the real mirror and switched `aperas` to `Aperas.dev` on `js-apeironngn` at 15:45, and `Aperas/` stays on branch `oxigraph` as the reference. [The milestone](#id/BlockNode:00D9QYFFDR001) records it; the entries above this bullet describe the Oxigraph store as it stood on 2026-10-12. The engine was released the same day as `aperas` 0.3.0 on npm, with the tag `v0.3.0` and the first release note `CHANGELOG.md` ([the milestone](#id/BlockNode:00D9W6TJKR001)).",
     "parent": "BlockNode:00D21FP4Z0002",
     "type": "listItem",
     "children": []
@@ -144285,13 +144318,14 @@
     "@type": "BlockNode",
     "title": "**`migrate-mirror.py --help`, and any first argument that is not a directory, is taken as the graph root and the script then runs on it**",
     "text": "**`migrate-mirror.py --help`, and any first argument that is not a directory, is taken as the graph root and the script then runs on it**: raised in the Report of the Grapher's Turn 70 when the Cutover was filed; the orchestrator decided to file it as a small open issue, no urgency. Filed 2026-10-24.",
-    "parent": "BlockNode:00CF1WZ4JG002",
+    "parent": "BlockNode:00CF1WZ4JG00J",
     "type": "listItem",
     "children": [
       "BlockNode:00D9R319TR002",
       "BlockNode:00D9R319TR003",
       "BlockNode:00D9TFSWW0001",
-      "BlockNode:00D9TYK1SG001"
+      "BlockNode:00D9TYK1SG001",
+      "BlockNode:00D9W76558001"
     ]
   },
   {
@@ -147299,7 +147333,7 @@
       }
     ],
     "title": "**Related**",
-    "text": "**Related**: [`migrate-mirror.py --help` is taken as the graph root](../issues/core.md#id/BlockNode:00D9R319TR001), the other open point of the same scripts.",
+    "text": "**Related**: [`migrate-mirror.py --help` is taken as the graph root](../issues/core.md#id/BlockNode:00D9R319TR001), the other point of the same scripts, resolved (2026-10-24) by Turns 57 and 61.",
     "parent": "BlockNode:00D9S4Y1H000V",
     "type": "listItem",
     "children": []
@@ -147602,7 +147636,8 @@
       "BlockNode:00D9S53MG8003",
       "BlockNode:00D9TZN0HG001",
       "BlockNode:00D9S53MG800F",
-      "BlockNode:00D9S53MG800G"
+      "BlockNode:00D9S53MG800G",
+      "BlockNode:00D9W709X8001"
     ]
   },
   {
@@ -147693,10 +147728,10 @@
         "target": "BlockNode:00D9TY10H0001",
         "props": [
           {
-            "@id": "BlockNode:00D9S53MG8002:links:Link:00D9TZ748R004:props:StringProp:00D9TZ748R005",
+            "@id": "BlockNode:00D9S53MG8002:links:Link:00D9TZ748R004:props:StringProp:00D9W7EKR8000",
             "@type": "StringProp",
             "key": "position",
-            "value": "1436"
+            "value": "1490"
           }
         ]
       },
@@ -147706,10 +147741,10 @@
         "target": "BlockNode:00D9TY7T6G001",
         "props": [
           {
-            "@id": "BlockNode:00D9S53MG8002:links:Link:00D9TZ748R006:props:StringProp:00D9TZ748R007",
+            "@id": "BlockNode:00D9S53MG8002:links:Link:00D9TZ748R006:props:StringProp:00D9W7EKR8001",
             "@type": "StringProp",
             "key": "position",
-            "value": "1506"
+            "value": "1560"
           }
         ]
       },
@@ -147719,10 +147754,10 @@
         "target": "BlockNode:00D9TY7T6G006",
         "props": [
           {
-            "@id": "BlockNode:00D9S53MG8002:links:Link:00D9TZ748R008:props:StringProp:00D9TZ748R009",
+            "@id": "BlockNode:00D9S53MG8002:links:Link:00D9TZ748R008:props:StringProp:00D9W7EKR8002",
             "@type": "StringProp",
             "key": "position",
-            "value": "1581"
+            "value": "1635"
           }
         ]
       }
@@ -147742,7 +147777,7 @@
       }
     ],
     "title": "**Release 0.3.0**",
-    "text": "**Release 0.3.0**: the release of `aperas` 0.3.0 to the registry. It is a short task list, not a batch: the engine is built and the cutover is done; what is left is the commands the release needs, the fixes of the package, the READMEs and the changelog, and the user's own steps. The publish name is the unscoped `aperas` (the user's decision, 2026-10-24; the registry holds `aperas` 0.2.6, maintainer `willlei`, and `@aperas/{cli,core,web}` are free but unused: all workspace packages are `private`, and what is published is `monorepo/packages/cli/dist` only). The issues of the release are filed in [Core — Issues](../issues/core.md#id/BlockNode:00D9S4Y1H0001) (ten entries, from `service status` to the rule on scratch roots). Eight are resolved by the coder's Turns 56 to 58 (the four of the package and the scripts are in [Packaging — Issues](../issues/packaging.md#id/BlockNode:00D9S4Y1H000H) now); [the audit](../issues/core.md#id/BlockNode:00D9S4Y1H001B) is resolved in part by Turn 59 (13 findings to 3 low, which stay with their reason), and [the rule on scratch roots](../issues/core.md#id/BlockNode:00D9S4Y1H001F) stays open. [The idle stop of the working service during a `differential` run](../issues/core.md#id/BlockNode:00D9TFR3X8001), filed from Turn 58, is resolved by Turn 59. [The `--help` of the migration scripts](../issues/core.md#id/BlockNode:00D9R319TR001) waits for Turn 61. Filed as low from Turns 59 and 60: [the webapp's title](../issues/webapp.md#id/BlockNode:00D9TY10H0001), [the two `katex` copies](../issues/core.md#id/BlockNode:00D9TY7T6G001) and [the comparer's missing rules](../issues/core.md#id/BlockNode:00D9TY7T6G006).",
+    "text": "**Release 0.3.0**: the release of `aperas` 0.3.0 to the registry. It is a short task list, not a batch: the engine is built and the cutover is done; what is left is the commands the release needs, the fixes of the package, the READMEs and the changelog, and the user's own steps. The publish name is the unscoped `aperas` (the user's decision, 2026-10-24; the registry holds `aperas` 0.2.6, maintainer `willlei`, and `@aperas/{cli,core,web}` are free but unused: all workspace packages are `private`, and what is published is `monorepo/packages/cli/dist` only). The issues of the release are filed in [Core — Issues](../issues/core.md#id/BlockNode:00D9S4Y1H0001) (ten entries, from `service status` to the rule on scratch roots). Eight are resolved by the coder's Turns 56 to 58 (the four of the package and the scripts are in [Packaging — Issues](../issues/packaging.md#id/BlockNode:00D9S4Y1H000H) now); [the audit](../issues/core.md#id/BlockNode:00D9S4Y1H001B) is resolved in part by Turn 59 (13 findings to 3 low, which stay with their reason), and [the rule on scratch roots](../issues/core.md#id/BlockNode:00D9S4Y1H001F) stays open. [The idle stop of the working service during a `differential` run](../issues/core.md#id/BlockNode:00D9TFR3X8001), filed from Turn 58, is resolved by Turn 59. [The `--help` of the migration scripts](../issues/core.md#id/BlockNode:00D9R319TR001) is resolved by Turns 57 and 61 (the usage error with status 2 is final). Filed as low from Turns 59 and 60: [the webapp's title](../issues/webapp.md#id/BlockNode:00D9TY10H0001), [the two `katex` copies](../issues/core.md#id/BlockNode:00D9TY7T6G001) and [the comparer's missing rules](../issues/core.md#id/BlockNode:00D9TY7T6G006).",
     "parent": "BlockNode:00D9S53MG8001",
     "type": "listItem",
     "children": []
@@ -148049,114 +148084,10 @@
         "target": "BlockNode:00D9S53MG8001",
         "props": [
           {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E8000:props:StringProp:00D9TZZ0XG000",
+            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E8000:props:StringProp:00D9W8CT50002",
             "@type": "StringProp",
             "key": "position",
-            "value": "429"
-          }
-        ]
-      },
-      {
-        "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E8002",
-        "@type": "Link",
-        "target": "BlockNode:00D9S4Y1H0001",
-        "props": [
-          {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E8002:props:StringProp:00D9TZZ0XG001",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "1102"
-          }
-        ]
-      },
-      {
-        "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E8004",
-        "@type": "Link",
-        "target": "BlockNode:00D9S4Y1H0007",
-        "props": [
-          {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E8004:props:StringProp:00D9TZZ0XG002",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "1168"
-          }
-        ]
-      },
-      {
-        "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E8006",
-        "@type": "Link",
-        "target": "BlockNode:00D9S4Y1H000C",
-        "props": [
-          {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E8006:props:StringProp:00D9TZZ0XG003",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "1229"
-          }
-        ]
-      },
-      {
-        "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E8008",
-        "@type": "Link",
-        "target": "BlockNode:00D9S4Y1H000H",
-        "props": [
-          {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E8008:props:StringProp:00D9TZZ0XG004",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "1332"
-          }
-        ]
-      },
-      {
-        "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E800A",
-        "@type": "Link",
-        "target": "BlockNode:00D9S4Y1H000P",
-        "props": [
-          {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E800A:props:StringProp:00D9TZZ0XG005",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "1417"
-          }
-        ]
-      },
-      {
-        "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E800C",
-        "@type": "Link",
-        "target": "BlockNode:00D9S4Y1H000V",
-        "props": [
-          {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E800C:props:StringProp:00D9TZZ0XG006",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "1507"
-          }
-        ]
-      },
-      {
-        "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E800E",
-        "@type": "Link",
-        "target": "BlockNode:00D9S4Y1H0011",
-        "props": [
-          {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E800E:props:StringProp:00D9TZZ0XG007",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "1598"
-          }
-        ]
-      },
-      {
-        "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E800G",
-        "@type": "Link",
-        "target": "BlockNode:00D9S4Y1H0016",
-        "props": [
-          {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E800G:props:StringProp:00D9TZZ0XG008",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "1686"
+            "value": "258"
           }
         ]
       },
@@ -148166,10 +148097,10 @@
         "target": "BlockNode:00D9S4Y1H001B",
         "props": [
           {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E800J:props:StringProp:00D9TZZ0XG00A",
+            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E800J:props:StringProp:00D9W8CT50007",
             "@type": "StringProp",
             "key": "position",
-            "value": "1899"
+            "value": "824"
           }
         ]
       },
@@ -148179,29 +148110,10 @@
         "target": "BlockNode:00D9S4Y1H001F",
         "props": [
           {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E800M:props:StringProp:00D9TZZ0XG00D",
+            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E800M:props:StringProp:00D9W8CT50008",
             "@type": "StringProp",
             "key": "position",
-            "value": "2201"
-          },
-          {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9S5D0E800M:props:StringProp:00D9TZZ0XG00E",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "3532"
-          }
-        ]
-      },
-      {
-        "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9THS620005",
-        "@type": "Link",
-        "target": "BlockNode:00D9TFR3X8001",
-        "props": [
-          {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9THS620005:props:StringProp:00D9TZZ0XG009",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "1763"
+            "value": "947"
           }
         ]
       },
@@ -148211,23 +148123,10 @@
         "target": "BlockNode:00D9TFMYKG001",
         "props": [
           {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9THS620007:props:StringProp:00D9TZZ0XG00P",
+            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9THS620007:props:StringProp:00D9W8CT5000C",
             "@type": "StringProp",
             "key": "position",
-            "value": "2653"
-          }
-        ]
-      },
-      {
-        "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9TZZ0XG00B",
-        "@type": "Link",
-        "target": "BlockNode:00D9R319TR001",
-        "props": [
-          {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9TZZ0XG00B:props:StringProp:00D9TZZ0XG00C",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "2104"
+            "value": "1273"
           }
         ]
       },
@@ -148237,10 +148136,10 @@
         "target": "BlockNode:00D9TY10H0001",
         "props": [
           {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9TZZ0XG00F:props:StringProp:00D9TZZ0XG00G",
+            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9TZZ0XG00F:props:StringProp:00D9W8CT50009",
             "@type": "StringProp",
             "key": "position",
-            "value": "2370"
+            "value": "1046"
           }
         ]
       },
@@ -148250,16 +148149,10 @@
         "target": "BlockNode:00D9TY7T6G001",
         "props": [
           {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9TZZ0XG00H:props:StringProp:00D9TZZ0XG00J",
+            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9TZZ0XG00H:props:StringProp:00D9W8CT5000A",
             "@type": "StringProp",
             "key": "position",
-            "value": "2440"
-          },
-          {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9TZZ0XG00H:props:StringProp:00D9TZZ0XG00K",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "3642"
+            "value": "1116"
           }
         ]
       },
@@ -148269,16 +148162,81 @@
         "target": "BlockNode:00D9TY7T6G006",
         "props": [
           {
-            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9TZZ0XG00M:props:StringProp:00D9TZZ0XG00N",
+            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9TZZ0XG00M:props:StringProp:00D9W8CT5000B",
             "@type": "StringProp",
             "key": "position",
-            "value": "2512"
+            "value": "1191"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9W8CT50000",
+        "@type": "Link",
+        "target": "BlockNode:00D9W6TJKR001",
+        "props": [
+          {
+            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9W8CT50000:props:StringProp:00D9W8CT50001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "190"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9W8CT50003",
+        "@type": "Link",
+        "target": "BlockNode:00D3XQQ2W0019",
+        "props": [
+          {
+            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9W8CT50003:props:StringProp:00D9W8CT50004",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "368"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9W8CT50005",
+        "@type": "Link",
+        "target": "BlockNode:00D80JWQKR009",
+        "props": [
+          {
+            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9W8CT50005:props:StringProp:00D9W8CT50006",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "603"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9W8CT5000D",
+        "@type": "Link",
+        "target": "BlockNode:00D98H2M98001",
+        "props": [
+          {
+            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9W8CT5000D:props:StringProp:00D9W8CT5000E",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "1449"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9W8CT5000F",
+        "@type": "Link",
+        "target": "BlockNode:00D9W84BS0001",
+        "props": [
+          {
+            "@id": "BlockNode:00D9S5CVGG001:links:Link:00D9W8CT5000F:props:StringProp:00D9W8CT5000G",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "1815"
           }
         ]
       }
     ],
-    "title": "**The release of 0.3.0 (2026-10-24)**",
-    "text": "**The release of 0.3.0 (2026-10-24)**: prepared; it waits for the coder's Turn 61 and then for the user. The bump to 0.3.0 is done and staged, and the documents are up to date and staged (`CHANGELOG.md`, `README.md`, `packages/cli/README.md` and the new `scripts/differential/README.md`, whose recipe the coder ran on a worktree of `oxigraph`); the tag text is in `/home/will/scratch/v0.3.0-tag.txt`. The tasks, in order, are in [Release 0.3.0](../planning/core.md#id/BlockNode:00D9S53MG8001), marked done through the coder's Turn 60. The coder's Turns 56 to 60 are done and checked; Turn 59 updated the dependencies (`npm audit` from 13 findings to 3 low) and gave `untouched` its meaning, and Turn 60 re-ran the dry runs (`aperas@0.3.0`, 176 files, 2.6 MB packed, 7.6 MB unpacked, tag `latest`, shasum `b453d0f5…`, which changes after Turn 61's rebuild). **In flight**: Turn 61 (the refusal of a directory with no `Apeiron/` in `migrate-mirror.py`, with a test and a changelog sentence, then the rebuild). **The issues of the release**: ten were filed, one more from Turn 58, and these are resolved: [`service status`](../issues/core.md#id/BlockNode:00D9S4Y1H0001), [`--version`](../issues/core.md#id/BlockNode:00D9S4Y1H0007), [path-based wikilinks that did not persist on `insert`](../issues/core.md#id/BlockNode:00D9S4Y1H000C), [the package's files and fields](../issues/packaging.md#id/BlockNode:00D9S4Y1H000H), [an installed package with no config](../issues/packaging.md#id/BlockNode:00D9S4Y1H000P), [the migration scripts' default rules](../issues/packaging.md#id/BlockNode:00D9S4Y1H000V), [the refusal that printed every id](../issues/packaging.md#id/BlockNode:00D9S4Y1H0011), [the `differential` flake](../issues/core.md#id/BlockNode:00D9S4Y1H0016) and [the idle stop of the working service during a `differential` run](../issues/core.md#id/BlockNode:00D9TFR3X8001). **Resolved in part**: [the 13 audit findings](../issues/core.md#id/BlockNode:00D9S4Y1H001B) (the 3 low ones, `katex`, `micromark-extension-math` and `remark-math`, stay: the fix is a major step or a downgrade). **Still open**: [the `--help` of the migration scripts](../issues/core.md#id/BlockNode:00D9R319TR001) (Turn 61), [a test that can start a service on the real graph](../issues/core.md#id/BlockNode:00D9S4Y1H001F), and the low ones filed from Turns 59 and 60, not part of the release: [the webapp's title](../issues/webapp.md#id/BlockNode:00D9TY10H0001), [the two `katex` copies](../issues/core.md#id/BlockNode:00D9TY7T6G001), [the comparer's missing rules](../issues/core.md#id/BlockNode:00D9TY7T6G006) (left as it is, by decision, for a tool kept for later use) and [a relative-path link in a folder's description](../issues/linking.md#id/BlockNode:00D9TFMYKG001). **What waits for the user**, after the orchestrator's restart of the stale working service (with the user's approval) and Turn 61: add the date to `## 0.3.0` and stage it; rebuild if anything changed (`env -u LD_LIBRARY_PATH npm run build:aperas` from `monorepo/`); `git commit`; `git tag -a v0.3.0 -F /home/will/scratch/v0.3.0-tag.txt`; `cd monorepo/packages/cli/dist && npm login` (nobody is logged in; the name is the unscoped `aperas`, the user's decision), then `npm publish`; `git push origin main v0.3.0`. **Open Questions for the user that remain**: the move onto an artifact anchor, the meaning of a relative-path link in a folder's description, whether the code should refuse a service started on an isolated run directory and port without isolated roots (a question in [the last issue](../issues/core.md#id/BlockNode:00D9S4Y1H001F)), and whether the app's `katex` moves to 0.18 ([the two copies](../issues/core.md#id/BlockNode:00D9TY7T6G001)).",
+    "title": "**The release of 0.3.0 (2026-10-24): done**",
+    "text": "**The release of 0.3.0 (2026-10-24): done**: `aperas` 0.3.0 is on npm (`latest`, 176 files, shasum `89f7990e…`), and the commit `cb84815` and the tag `v0.3.0` are on `origin`; the record is [the milestone](../history/core.md#id/BlockNode:00D9W6TJKR001), and [Release 0.3.0](../planning/core.md#id/BlockNode:00D9S53MG8001) in the plan is marked done. **What remains**: [Batch 14](../planning/core.md#id/BlockNode:00D3XQQ2W0019), the ports (the user's go); and the skills' next release, which drops or changes the recipes written for the old engine: `< /dev/null` on a move, `pkill -f`, `--start-anyway` ([the note](../planning/core.md#id/BlockNode:00D80JWQKR009)), the lock reading `starting`, a refused command leaving nothing behind, and the new `service status` and `--version`. **Open issues from the release**, all low: [the 3 audit findings](../issues/core.md#id/BlockNode:00D9S4Y1H001B) (`katex`, `micromark-extension-math`, `remark-math`), [a test that can start a service on the real graph](../issues/core.md#id/BlockNode:00D9S4Y1H001F), [the webapp's title](../issues/webapp.md#id/BlockNode:00D9TY10H0001), [the two `katex` copies](../issues/core.md#id/BlockNode:00D9TY7T6G001) and [the comparer's missing rules](../issues/core.md#id/BlockNode:00D9TY7T6G006); and [a relative-path link in a folder's description](../issues/linking.md#id/BlockNode:00D9TFMYKG001). **Open Questions for the user**, by title: the move onto an artifact anchor ([the issue](../issues/core.md#id/BlockNode:00D98H2M98001)); the meaning of a relative-path link in a folder's description; whether the code should refuse a service started on an isolated run directory and port without isolated roots (the real-graph binding); and whether the app's `katex` moves to 0.18. The watch item on the `differential` suite's margin is in the [Open points of the testing design](../design/testing.md#id/BlockNode:00D9W84BS0001).",
     "parent": "BlockNode:00D3Y41ARR002",
     "type": "listItem",
     "children": []
@@ -149795,6 +149753,306 @@
     "@type": "BlockNode",
     "title": "**Ready for the release steps, 2026-10-24 19:50**",
     "text": "**Ready for the release steps, 2026-10-24 19:50**: the coder's Turn 61 and the grapher's Turn 75 are read and filed. Turn 61: `migrate-mirror.py` refuses a directory without `Apeiron/` (usage error, exit 2); the changelog's sentence; the rebuild and dry runs: `aperas@0.3.0`, 176 files, 2.6 MB packed, 7.6 MB unpacked, `latest`, shasum `9247b654525c057bc12f65fe44f7107c9237e9b5` (it changes again when the user adds the date and rebuilds); the migration commands pass on scratch copies with both rule sets. The coder ran `git stash -q` by mistake and popped it at once with `--index`: the stash list is empty and 43 files are still staged (checked). Turn 75 (the grapher): the audit issue (13 findings to 3 low), the idle-stop issue resolved, the three new low issues (the webapp title, the two `katex` copies, the comparer's 11 unexplained differences left by decision), the plan's \"The user's steps, in order\" item. Answers to the grapher's Questions: (1) the usage error with status 2 for `--help` is final (a first argument that is not a graph root is a usage error, as the verifier's); the grapher closes the `--help` issue in the next filing; (2) the `katex` 0.18 copy of `mermaid` was seen in the build by the coder (nested `katex` 0.18.10): kept as written; `aperas show <id> --text` printing nothing for a node whose stored title is its own id is filed as a low tool gap in the next filing. **My check on a quiet machine** (load 2.5): `tsc` clean for core, cli and web; `essential` 74 of 74 (3.2 s); `commit` 1121 of 1121 (43.8 s of 60); `tools` 15 of 15 (15.6 s); `cutover` 18 of 18 (23.0 s of 40); `models` 187 of 187 (14.5 s); `differential` 32 of 32 (32.0 s of 40: the margin is shrinking). **The working service restarted with the user's approval** (19:49, from pid 2171739 to 2283759): `aperas service status`: `ready`, uptime 1 s, `service code: d527a6ff832d (the code on disk now)`, exit 0; `check-links` a clean pass over 14,455 live blocks, the same as before the restart. `Aperas` on `main`: 43 files staged, nothing unstaged, nothing committed.",
+    "parent": "BlockNode:00D97W6QZR000",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00D9W5SJY8001",
+    "@type": "BlockNode",
+    "title": "**0.3.0 released, 2026-10-24 about 20:55**",
+    "text": "**0.3.0 released, 2026-10-24 about 20:55**: the user did the seven steps; I read the results (read only): `Aperas` `main` = `origin/main` at `cb84815` (\"Release 0.3.0: `--version` and `service status`, packaging fixes, release documents\"); the annotated tag `v0.3.0` (object `d3abc87d935e167f1cd2b30115b178c9e0e82a44`, pointing at `cb84815`) is on `origin`; `npm view aperas`: version 0.3.0, dist-tag `latest` 0.3.0, 176 files, shasum `89f7990e9aadc0ad4ad2ada3b98486c7f6569874` (the dry run's `9247b654…` changed, as said, because the user added the date to the changelog and rebuilt); `AperasKG` committed (`0c1d0f3`), clean. The working service had stopped on its idle timer at about 20:20 and was started again at 20:59 under the standing arrangement (pid 2308024; `check-links` a clean pass over 14,456 live blocks). For the grapher (Turn 76): the release in History, the `--help` issue closed (status 2 final), the tool gap of `show --text` for a node whose stored title is its own id, the Dashboard and the plan (the Release 0.3.0 item done), the open questions listed by title.",
+    "parent": "BlockNode:00D97W6QZR000",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00D9W6TJKR001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00D9W6TJKR001:links:Link:00D9W6TP1R002",
+        "@type": "Link",
+        "target": "BlockNode:00D9S53MG8001",
+        "props": [
+          {
+            "@id": "BlockNode:00D9W6TJKR001:links:Link:00D9W6TP1R002:props:StringProp:00D9W6TP1R003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00D9W6TJKR001:links:Link:00D9W6TP1R004",
+        "@type": "Link",
+        "target": "BlockNode:00D9QVYM5R001",
+        "props": [
+          {
+            "@id": "BlockNode:00D9W6TJKR001:links:Link:00D9W6TP1R004:props:StringProp:00D9W6TP1R005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "223"
+          }
+        ]
+      }
+    ],
+    "title": "2026-10-24, [Release 0.3.0](../planning/core.md#id/BlockNode:00D9S53MG8001)",
+    "text": "2026-10-24, [Release 0.3.0](../planning/core.md#id/BlockNode:00D9S53MG8001): `aperas` 0.3.0 is published, with the first release note and the first tag. The release is the new engine that has been the working service since [the cutover](../planning/core.md#id/BlockNode:00D9QVYM5R001) of the same day, 15:45; the user committed, tagged, published and pushed at about 20:55.",
+    "parent": "BlockNode:00D21FP4Z8005",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00D9W6TJKR002",
+      "BlockNode:00D9W6TJM0000",
+      "BlockNode:00D9W6TJM0001",
+      "BlockNode:00D9W6TJM0002",
+      "BlockNode:00D9W6TJM0003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00D9W6TJKR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00D9W6TJKR002:props:StringProp:00D9W6TP1R000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00D9W6TJKR002:props:StringProp:00D9W6TP1R001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**What the release is**",
+    "text": "**What the release is**: the package `aperas` 0.3.0 on npm, the unscoped name (the registry held `aperas` 0.2.6), dist-tag `latest`, 176 files, shasum `89f7990e9aadc0ad4ad2ada3b98486c7f6569874`; what is published is `monorepo/packages/cli/dist` only. The code repository `main` and `origin/main` are at commit `cb84815` (\"Release 0.3.0: `--version` and `service status`, packaging fixes, release documents\"), and the annotated tag `v0.3.0` (object `d3abc87d935e167f1cd2b30115b178c9e0e82a44`, pointing at `cb84815`) is on `origin`; it is the repository's first tag, the 0.2.x releases having been published untagged. `CHANGELOG.md` at the repository root is the first release note and ships in the package; its `## 0.3.0` heading carries the date 2026-10-24, added by the user before the rebuild, which is why the shasum of the last dry run (`9247b654…`) differs from the published one. The graph's own repository was committed as `0c1d0f3`.",
+    "parent": "BlockNode:00D9W6TJKR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00D9W6TJM0000",
+    "@type": "BlockNode",
+    "title": "**What it changed, as the changelog states it**",
+    "text": "**What it changed, as the changelog states it**: the graph is held in memory as records with typed fields, validated by one schema, and dumped to the mirror at each flush; Oxigraph is no longer a dependency and the published package has no runtime dependency. Measured against the previous engine on copies of this project's own mirror (about 13,000 blocks): the first ping about 5.8 s after `aperas service start` against about 20 s; 297 MB at the first ping against 637 MB; a run of 285 commands in 282 s against 918 s; the load of the mirror 0.4 to 0.5 s against 10 to 11 s. New: `aperas --version` and `aperas service status` (states `ready`, `starting`, `busy`, `stopped`), and the tools for a comparison with the previous engine (a harness, a comparer and a script of 311 commands in `monorepo/scripts/differential/`, with six test suites and `demand`). Changed: a removed node is gone from its container; a refused command leaves nothing behind; listings are sorted by id; a path-based link in an inserted body is stored; the lock reads `starting` until the first ping; `service start` waits up to 180 s and a second one joins the first; no graph, no service; the load rule and `--start-anyway`; the port is bound before ready. Packaging: `engines`, `files`, `repository`, `homepage` and `bugs`, the dependencies of the webapp updated (`npm audit` from 13 findings to 3 low, on `katex` and `remark-math`). Removed: the verbs `aperas link`, `aperas unlink` and `aperas migrate-frontmatter`. Checks at the last run before the release (load average 2.5): `commit` 1121 of 1121 in 43.8 s of 60 s, `essential` 74 of 74, `tools` 15 of 15, `cutover` 18 of 18, `models` 187 of 187, `differential` 32 of 32 in 32.0 s of 40 s.",
+    "parent": "BlockNode:00D9W6TJKR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00D9W6TJM0001",
+    "@type": "BlockNode",
+    "title": "**What it replaced**",
+    "text": "**What it replaced**: the 0.2.x line, which ran on the Oxigraph store (0.2.6 was the last on the registry). The mirror's format is new and the migration is one way: 0.2.x cannot read a migrated mirror and 0.3.0 refuses an unmigrated one; the two scripts that migrate and verify it are in `monorepo/scripts/`. The previous engine stays on the `oxigraph` branch, for reading and for a rollback to a backup of the mirror.",
+    "parent": "BlockNode:00D9W6TJKR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00D9W6TJM0002",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00D9W6TJM0002:links:Link:00D9W6TP1R006",
+        "@type": "Link",
+        "target": "BlockNode:00D9R5S9MG001",
+        "props": [
+          {
+            "@id": "BlockNode:00D9W6TJM0002:links:Link:00D9W6TP1R006:props:StringProp:00D9W6TP1R007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "67"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00D9W6TJM0002:links:Link:00D9W6TP1R008",
+        "@type": "Link",
+        "target": "BlockNode:00D9QYFFDR001",
+        "props": [
+          {
+            "@id": "BlockNode:00D9W6TJM0002:links:Link:00D9W6TP1R008:props:StringProp:00D9W6TP1R009",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "156"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00D9W6TJM0002:links:Link:00D9W6TP1R00A",
+        "@type": "Link",
+        "target": "BlockNode:00D9S53MG8001",
+        "props": [
+          {
+            "@id": "BlockNode:00D9W6TJM0002:links:Link:00D9W6TP1R00A:props:StringProp:00D9W6TP1R00B",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "284"
+          }
+        ]
+      }
+    ],
+    "title": "**Where the record is**",
+    "text": "**Where the record is**: the build of the engine, turn by turn, is [the build record](#id/BlockNode:00D9R5S9MG001) above; the comparison and the switch are [the milestone of Batch 13 and the cutover](#id/BlockNode:00D9QYFFDR001); the task list and the user's steps of the release are [Release 0.3.0](../planning/core.md#id/BlockNode:00D9S53MG8001) in the plan; the known limits at the release are the last section of `CHANGELOG.md`.",
+    "parent": "BlockNode:00D9W6TJKR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00D9W6TJM0003",
+    "@type": "BlockNode",
+    "title": "**Not shown**",
+    "text": "**Not shown**: a long run of the new engine on a real graph over days has not been measured; the figures are from scripted runs and from the start of the service.",
+    "parent": "BlockNode:00D9W6TJKR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00D9W709X8001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00D9W709X8001:links:Link:00D9W70D38000",
+        "@type": "Link",
+        "target": "BlockNode:00D9W6TJKR001",
+        "props": [
+          {
+            "@id": "BlockNode:00D9W709X8001:links:Link:00D9W70D38000:props:StringProp:00D9W70D38001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "975"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00D9W709X8001:links:Link:00D9W70D38002",
+        "@type": "Link",
+        "target": "BlockNode:00D3XQQ2W0019",
+        "props": [
+          {
+            "@id": "BlockNode:00D9W709X8001:links:Link:00D9W70D38002:props:StringProp:00D9W70D38003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "1080"
+          }
+        ]
+      }
+    ],
+    "title": "**Done, 2026-10-24**",
+    "text": "**Done, 2026-10-24**: the release is carried out. The user did the steps (b) to (g) at about 20:55: the date was added to `## 0.3.0` of `CHANGELOG.md`, the package rebuilt, `Aperas` `main` committed as `cb84815` (\"Release 0.3.0: `--version` and `service status`, packaging fixes, release documents\"), the annotated tag `v0.3.0` (object `d3abc87d935e167f1cd2b30115b178c9e0e82a44`, pointing at `cb84815`) made, `aperas@0.3.0` published, and the commit and the tag pushed: `main` equals `origin/main` and the tag is on `origin`. `npm view aperas` answers version 0.3.0, dist-tag `latest` 0.3.0, 176 files, shasum `89f7990e9aadc0ad4ad2ada3b98486c7f6569874` (the last dry run's `9247b654…` changed with the date and the rebuild). The graph's repository was committed as `0c1d0f3`. Tasks (1) to (6a) were done and checked before; (7) the check of the whole was made on a quiet machine (`commit` 1121 of 1121 in 43.8 s, `differential` 32 of 32 in 32.0 s of its 40 s). The record is [the milestone of History](../history/core.md#id/BlockNode:00D9W6TJKR001). **Next in the plan's order**: [Batch 14](#id/BlockNode:00D3XQQ2W0019), the ports, which no other batch needs; it waits for the user's go, as does the skills' next release.",
+    "parent": "BlockNode:00D9S53MG8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00D9W76558001",
+    "@type": "BlockNode",
+    "title": "**Resolved (2026-10-24), by the coder's Turns 57 and 61**",
+    "text": "**Resolved (2026-10-24), by the coder's Turns 57 and 61**: a first argument of `migrate-mirror.py` or `verify-migration.py` that starts with `-` (`--help` and `-h` among them) or is not a directory that holds `Apeiron/` is a usage error in both scripts: a usage line, exit status 2, nothing read or written. Turn 57 built the usage error for a first argument that is not a directory, and Turn 61 added the refusal of a directory with no `Apeiron/` to `migrate-mirror.py`, as `verify-migration.py` already had it, with a test (`rehearsal/migrationScripts.test.ts`, in the `cutover` suite: 18 of 18 in 23.0 s of its 40 s on the orchestrator's check) and one sentence in the changelog of 0.3.0, which says it. The migration commands passed on scratch copies with both rule sets. **Decided** by the user, through the orchestrator, on the grapher's Question of Turn 75: the usage error with status 2 for `--help` and `-h` is final; the usage on stdout with status 0 that the entry wanted is not built. Released in `aperas` 0.3.0.",
+    "parent": "BlockNode:00D9R319TR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00D9W7Y758001",
+    "@type": "BlockNode",
+    "title": "**`aperas show <id> --text` printed no text for a node whose stored title is its own id (low)**",
+    "text": "**`aperas show <id> --text` printed no text for a node whose stored title is its own id (low)**: filed 2026-10-24, from the grapher's Turn 75; not reproduced since.",
+    "parent": "BlockNode:00CF2AEAX0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00D9W7Y758002",
+      "BlockNode:00D9W7Y758003",
+      "BlockNode:00D9W7Y758004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00D9W7Y758002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00D9W7Y758002:props:StringProp:00D9W7YAKR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00D9W7Y758002:props:StringProp:00D9W7YAKR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: for the nodes `00D9S53MG8009` and `00D9TJHY0800B`, whose stored title is their own id, `aperas show <id> --text` printed nothing, while `aperas show <id>` (the JSON) and the stored file held the text; the grapher read them in the JSON. Seen while the working service held code older than the source on disk (every command printed \"Running code is stale\").",
+    "parent": "BlockNode:00D9W7Y758001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00D9W7Y758003",
+    "@type": "BlockNode",
+    "title": "00D9W7Y758003",
+    "text": "**Check, 2026-10-24, on the service started at 20:59 on current code** (version 0.3.0): `aperas show <id> --text`, with the id bare or with the `BlockNode:` prefix, printed the full text for `00D9S53MG8009` (1,518 bytes), `00D9TJHY0800B` (265 bytes) and `00D9W5TYYG002` (868 bytes); the three titles are their own ids.",
+    "parent": "BlockNode:00D9W7Y758001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00D9W7Y758004",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: if it is seen again, record the command, the service's code state and the node, and find the cause; if it is not seen again, close it as not reproduced.",
+    "parent": "BlockNode:00D9W7Y758001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00D9W84BS0001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00D9W84BS0001:links:Link:00D9W84EZR000",
+        "@type": "Link",
+        "target": "BlockNode:00D92HTDZG001",
+        "props": [
+          {
+            "@id": "BlockNode:00D9W84BS0001:links:Link:00D9W84EZR000:props:StringProp:00D9W84EZR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "59"
+          }
+        ]
+      }
+    ],
+    "title": "**The margin of the `differential` suite (a watch item)**",
+    "text": "**The margin of the `differential` suite (a watch item)**: [the suite](#id/BlockNode:00D92HTDZG001) took 32.0 s of its 40 s budget on a quiet machine (a load average of 2.5, the orchestrator, 2026-10-24), 32 cases; it took 26 s to 29 s and 27.8 s when it had 31 cases, so the margin is shrinking as the suite grows and the machine is loaded. Nothing is decided: if a run goes past 40 s on a quiet machine, the suite is split or its budget raised, as `tools` was split to make `cutover`.",
+    "parent": "BlockNode:00D1D5F64800P",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00D9W93AMG001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00D9W93AMG001:links:Link:00D9W93E6R000",
+        "@type": "Link",
+        "target": "BlockNode:00D9W5T670001",
+        "props": [
+          {
+            "@id": "BlockNode:00D9W93AMG001:links:Link:00D9W93E6R000:props:StringProp:00D9W93E6R001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "44"
+          }
+        ]
+      }
+    ],
+    "title": "**The grapher's Turn 76 read, 2026-10-24**",
+    "text": "**The grapher's Turn 76 read, 2026-10-24**: [the Report](../.threads/grapher.md#id/BlockNode:00D9W5T670001) (Turn 76 of the grapher's thread): History has the milestone \"2026-10-24, Release 0.3.0\" and the Current Status bullet; the plan's Release 0.3.0 item is done and names Batch 14 as next; the `--help` issue is closed (exit status 2 final); the audit issue stays open with its three low advisories; the `differential` margin (32.0 s of 40 s) is a watch item under the Open points of `design/testing.md`; the Dashboard's In flight is short. Answers to its two Questions: (1) the tool gap (`show --text`, not reproduced on the current service) stays open with its closing condition (\"close as not reproduced if not seen again\"), as the grapher wrote it; (2) the merge: yes, `js-apeironngn` was merged by the user into `main` before the release (the user's words of 2026-10-24: \"committed & merged (main = js-apeironngn now = dev) & switched Aperas.dev to `dev`\"; the two worktrees `Aperas` on `main` and `Aperas.dev` on `dev`, `origin/main` and the tag `v0.3.0` at `cb84815`): one dated line in the History milestone and the plan says so, in the next filing; the old \"merge\" wording of the Dashboard is rightly dropped.",
     "parent": "BlockNode:00D97W6QZR000",
     "type": "listItem",
     "children": []
