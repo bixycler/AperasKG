@@ -44,6 +44,13 @@ One open item below — links silently failing to persist or resolve, across thr
   - **Related**
     
     - [The doubled-anchor issue](#id/BlockNode:00D1A28XNG001): <a name='id/BlockNode:00D1BAWJ5800E' class='aperas-anchor aperas-id'></a> the sweep that found them also shifted two later link positions in a block it edited (139 to 112 and 235 to 181), after the repeated anchors were removed from the text.
+- **A relative-path link in the `description` of a folder is not stored: `./beta.md` resolves as a sibling of the folder, not as a file inside it**: <a name='id/BlockNode:00D9TFMYKG001' class='aperas-anchor aperas-id'></a> found 2026-10-24 by the coder's Turn 58; not fixed.
+  
+  - **Symptom**: <a name='id/BlockNode:00D9TFMYKG002' class='aperas-anchor aperas-id'></a> a probe (a throwaway test, deleted) ran `kg update cmd_demo` on a folder that was already attached, with the frontmatter `description: See [b](./beta.md)`: no link is stored. The README's frontmatter at ingest is the same case. It is not the order defect of `aperas insert` (resolved in the coder's Turn 58): the folder is attached.
+  - **Cause, read from the code**: <a name='id/BlockNode:00D9TFMYKG003' class='aperas-anchor aperas-id'></a> `artifactPathOfBlock` returns the folder's own path for a block of a folder, and `relativeToCanonicalArtifactPath` treats that path as the path of a file, so `./beta.md` is resolved as a sibling of the folder.
+  - **Not decided**: <a name='id/BlockNode:00D9TFMYKG004' class='aperas-anchor aperas-id'></a> what a relative path in a folder's description means: a file inside the folder (the folder read as a directory) or a sibling of it (the folder read as a path). The meaning is for the user to decide; nothing is fixed until then.
+  - **Source**: <a name='id/BlockNode:00D9TFMYKG005' class='aperas-anchor aperas-id'></a> plain text: the coder's Turn 58 Question "folder description path links"; the orchestrator's decision of 2026-10-24 to file it and to leave the meaning to the user.
+  - **Closing condition**: <a name='id/BlockNode:00D9TFMYKG006' class='aperas-anchor aperas-id'></a> the user decides the meaning; it is built with a test that stores the link and keeps `aperas check-links` a clean pass, or the limit is recorded as accepted with its reason.
 
 ## Pending Tasks <a name='id/BlockNode:00CDBYV5A8003' class='aperas-anchor aperas-id'></a>
 
