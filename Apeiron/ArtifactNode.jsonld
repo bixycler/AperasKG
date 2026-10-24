@@ -824,11 +824,11 @@
       "BlockNode:00CF1WZ4JG001"
     ],
     "path": "issues/core.md",
-    "fileHash": "344d0bdf34c22fecf49075ebea715127d1abc4d460a6fb9bd753d6079981aba1",
+    "fileHash": "10f70c61ff8ebd0522b0b57c6ab0b0d1963cf79f1b1cb0e249ab685abbb53f93",
     "lastTrackedAt": "2026-09-22T08:07:14.204Z",
-    "ingestedHash": "344d0bdf34c22fecf49075ebea715127d1abc4d460a6fb9bd753d6079981aba1",
-    "lastIngestedAt": "2026-10-24T08:24:38.486Z",
-    "projectedHash": "344d0bdf34c22fecf49075ebea715127d1abc4d460a6fb9bd753d6079981aba1"
+    "ingestedHash": "10f70c61ff8ebd0522b0b57c6ab0b0d1963cf79f1b1cb0e249ab685abbb53f93",
+    "lastIngestedAt": "2026-10-24T09:21:30.835Z",
+    "projectedHash": "10f70c61ff8ebd0522b0b57c6ab0b0d1963cf79f1b1cb0e249ab685abbb53f93"
   },
   {
     "@id": "ArtifactNode:00CF1WZDHG000",
@@ -848,11 +848,11 @@
       "BlockNode:00CF1WZE10001"
     ],
     "path": "discussion/core.md",
-    "fileHash": "8380ad093c8364bc91b2fc804cb62512912f3ed37175915b3c6b0666fcc1d16f",
+    "fileHash": "16d2db6160096ef118947d0db0cc632894f407d8e0ae541d725e4587ac693625",
     "lastTrackedAt": "2026-09-22T08:06:36.591Z",
-    "ingestedHash": "8380ad093c8364bc91b2fc804cb62512912f3ed37175915b3c6b0666fcc1d16f",
-    "lastIngestedAt": "2026-10-24T08:26:49.315Z",
-    "projectedHash": "8380ad093c8364bc91b2fc804cb62512912f3ed37175915b3c6b0666fcc1d16f"
+    "ingestedHash": "16d2db6160096ef118947d0db0cc632894f407d8e0ae541d725e4587ac693625",
+    "lastIngestedAt": "2026-10-24T09:22:36.272Z",
+    "projectedHash": "16d2db6160096ef118947d0db0cc632894f407d8e0ae541d725e4587ac693625"
   },
   {
     "@id": "ArtifactNode:00CF23FACG000",
@@ -866,17 +866,17 @@
       }
     ],
     "title": "core.md",
-    "text": "The plan builds the engine of [Core — Design](../design/core.md#id/BlockNode:00D24N87SR001) in plain JavaScript, in the checkout `Aperas.dev/` on branch `js-apeironngn`. The code repo `Aperas/` stays on branch `oxigraph` as the working engine the workflow uses while the new one is built. The Oxigraph-based code is kept as a frozen reference copy in `Aperas.dev/monorepo/.archive/oxigraph/` (the TerminusDB-era code is in `.archive/tdb/`), and the live code in `monorepo/packages/` is rewritten for the new engine. The plan follows the design's own boundary: first the current code moved out of the engine's directory into the shell's ([Batch 15](#id/BlockNode:00D4NBFKAG001), done), then the engine in memory (Batches 3 to 8), then the shell on disk (Batches 9 and 10), then the layers above the engine moved onto it (Batch 11, done, and Batch 12), then the comparison with the Oxigraph engine (Batch 13), and last the ports (Batch 14), which no other batch needs.",
+    "text": "The plan builds the engine of [Core — Design](../design/core.md#id/BlockNode:00D24N87SR001) in plain JavaScript, in the checkout `Aperas.dev/` on branch `js-apeironngn`. The code repo `Aperas/` stays on branch `oxigraph`: it was the working engine the workflow used while the new one was built, and since [the cutover](#id/BlockNode:00D9QVYM5R001) of 2026-10-24 it is the reference and the rollback. The Oxigraph-based code is kept as a frozen reference copy in `Aperas.dev/monorepo/.archive/oxigraph/` (the TerminusDB-era code is in `.archive/tdb/`), and the live code in `monorepo/packages/` is rewritten for the new engine. The plan follows the design's own boundary: first the current code moved out of the engine's directory into the shell's ([Batch 15](#id/BlockNode:00D4NBFKAG001), done), then the engine in memory (Batches 3 to 8), then the shell on disk (Batches 9 and 10), then the layers above the engine moved onto it (Batch 11 and Batch 12, done), then the comparison with the Oxigraph engine and the cutover (Batch 13, done), and last the ports (Batch 14), which no other batch needs.",
     "parent": "FolderNode:00CDBYV4BR004",
     "children": [
       "BlockNode:00CF23FB1G001"
     ],
     "path": "planning/core.md",
-    "fileHash": "83ccf17df162402155781200585bba935462f04826c61dc861bf5fd10f9b4dd6",
+    "fileHash": "60b0260c6e400068c605ba613c51b86d31106b9194786e8b21ab75653aed2c8a",
     "lastTrackedAt": "2026-09-22T08:07:51.361Z",
-    "ingestedHash": "83ccf17df162402155781200585bba935462f04826c61dc861bf5fd10f9b4dd6",
-    "lastIngestedAt": "2026-10-24T08:24:30.439Z",
-    "projectedHash": "83ccf17df162402155781200585bba935462f04826c61dc861bf5fd10f9b4dd6"
+    "ingestedHash": "60b0260c6e400068c605ba613c51b86d31106b9194786e8b21ab75653aed2c8a",
+    "lastIngestedAt": "2026-10-24T09:14:32.080Z",
+    "projectedHash": "60b0260c6e400068c605ba613c51b86d31106b9194786e8b21ab75653aed2c8a"
   },
   {
     "@id": "ArtifactNode:00CF2AEA78000",
@@ -1137,11 +1137,11 @@
       "BlockNode:00D21FP4Z0001"
     ],
     "path": "history/core.md",
-    "fileHash": "bb9f8aaa987ef880f0e37fb7b5b74c2ccb0b5801f1caa7af9d5933a84dfcbc04",
+    "fileHash": "274b69b6d3dab417ca309b96d01579e9fedfedbfb8f37d4d70a149b501547130",
     "lastTrackedAt": "2026-10-12T09:54:21.047Z",
-    "ingestedHash": "bb9f8aaa987ef880f0e37fb7b5b74c2ccb0b5801f1caa7af9d5933a84dfcbc04",
-    "lastIngestedAt": "2026-10-22T13:40:11.057Z",
-    "projectedHash": "bb9f8aaa987ef880f0e37fb7b5b74c2ccb0b5801f1caa7af9d5933a84dfcbc04"
+    "ingestedHash": "274b69b6d3dab417ca309b96d01579e9fedfedbfb8f37d4d70a149b501547130",
+    "lastIngestedAt": "2026-10-24T09:21:29.939Z",
+    "projectedHash": "274b69b6d3dab417ca309b96d01579e9fedfedbfb8f37d4d70a149b501547130"
   },
   {
     "@id": "ArtifactNode:00D24N84NR000",
@@ -1176,10 +1176,10 @@
       "BlockNode:00D24N87SR001"
     ],
     "path": "design/core.md",
-    "fileHash": "40e15a11305305844d0be2887fa5ff0acea29f62aa8d029e9fc84a427007e02e",
+    "fileHash": "2d8c6e3f589993fdc4d563c3b1041fac39a3197d5e7e551d6032820c8c377d53",
     "lastTrackedAt": "2026-10-12T13:36:13.399Z",
-    "ingestedHash": "40e15a11305305844d0be2887fa5ff0acea29f62aa8d029e9fc84a427007e02e",
-    "lastIngestedAt": "2026-10-24T06:53:10.703Z",
-    "projectedHash": "40e15a11305305844d0be2887fa5ff0acea29f62aa8d029e9fc84a427007e02e"
+    "ingestedHash": "2d8c6e3f589993fdc4d563c3b1041fac39a3197d5e7e551d6032820c8c377d53",
+    "lastIngestedAt": "2026-10-24T09:06:34.883Z",
+    "projectedHash": "2d8c6e3f589993fdc4d563c3b1041fac39a3197d5e7e551d6032820c8c377d53"
   }
 ]
