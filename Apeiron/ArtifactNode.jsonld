@@ -13,7 +13,6 @@
     "title": "linking.md",
     "text": "**Discussion**: [Why this syntax, and what we considered instead](../discussion/linking.md).",
     "parent": "FolderNode:00CDBYV4BR000",
-    "type": "root",
     "children": [
       "BlockNode:00CDBYV4T0001"
     ],
@@ -38,7 +37,6 @@
     "title": "linking.md",
     "text": "One open item below — links silently failing to persist or resolve, across three distinct mechanisms found so far, via unrelated causes.",
     "parent": "FolderNode:00CDBYV4BR003",
-    "type": "root",
     "children": [
       "BlockNode:00CDBYV5A8001"
     ],
@@ -63,7 +61,6 @@
     "title": "linking.md",
     "text": "Two internal-reference conventions coexist: node-ID addressing (currently implemented as `[[code]]`-wrapped `Kind:snowflake`, verified in `astParser.ts`/`resolve.ts`; the target design drops the `[[...]]` wrapper in favor of `aperas://id/<ID>` or `#id/<ID>`, see [Architecture](../design/linking.md#id/BlockNode:00CDBYV4T8002) and [Topology](../design/linking.md#id/BlockNode:00CDBYV4T8007)) and slug-anchor addressing (`#fragment` matched against an injected `<a name=\"...\">`, prototyped but not yet adopted corpus-wide — see [Open Issues](../issues/linking.md#id/BlockNode:00CDBYV5A8002)).",
     "parent": "FolderNode:00CDBYV4BR002",
-    "type": "root",
     "children": [
       "BlockNode:00CDBZ7698001"
     ],
@@ -88,7 +85,6 @@
     "title": "linking.md",
     "text": "**Design**: [Architecture](../design/linking.md#id/BlockNode:00CDBYV4T8002) — the addressing/resolution mechanics: slug-path vs node-ID, anchor syntax, and how a reference actually resolves.",
     "parent": "FolderNode:00CDBYV4BR001",
-    "type": "root",
     "children": [
       "BlockNode:00CDBZ76T8001"
     ],
@@ -113,7 +109,6 @@
     "title": "linking.md",
     "text": "Two slices carry [design/linking.md](../design/linking.md)'s addressing convention to a working implementation:",
     "parent": "FolderNode:00CDBYV4BR004",
-    "type": "root",
     "children": [
       "BlockNode:00CDBZ77EG001"
     ],
@@ -138,7 +133,6 @@
     "title": "documentation.md",
     "text": "**Discussion**: [Motivation — the mixing problem](../discussion/documentation.md#id/BlockNode:00CDD68EV8002) — rationale for adopting block-based separation, evidenced by the pre-Phase-1.1 corpus.",
     "parent": "FolderNode:00CDBYV4BR000",
-    "type": "root",
     "children": [
       "BlockNode:00CDD68E80001"
     ],
@@ -163,7 +157,6 @@
     "title": "documentation.md",
     "text": "Currently, documents in `AperasKG/artifacts/` are massive mixtures of completely different logical concerns. Looking at actual project files (e.g., `Aperas-crud-design.md` and `Aperas-treeview-design.md`), the writer often mixes everything into a single document and sometimes even the same paragraph.",
     "parent": "FolderNode:00CDBYV4BR001",
-    "type": "root",
     "children": [
       "BlockNode:00CDD68EV8001"
     ],
@@ -188,7 +181,6 @@
     "title": "documentation.md",
     "text": "None.",
     "parent": "FolderNode:00CDBYV4BR003",
-    "type": "root",
     "children": [
       "BlockNode:00CDD68FE0001"
     ],
@@ -213,7 +205,6 @@
     "title": "packaging.md",
     "text": "**Discussion**: [Motivation and the options considered](../discussion/packaging.md#id/BlockNode:00CDDVC33G006) — why this needs packaging, and why a single dispatcher over many bins.",
     "parent": "FolderNode:00CDBYV4BR000",
-    "type": "root",
     "children": [
       "BlockNode:00CDDVBXH8001"
     ],
@@ -238,10 +229,8 @@
     "title": "packaging.md",
     "text": "[Design](../design/packaging.md#id/BlockNode:00CDDVBXH8001) — architecture decisions once crystallized.",
     "parent": "FolderNode:00CDBYV4BR001",
-    "type": "root",
     "children": [
-      "BlockNode:00CDDVC338001",
-      "BlockNode:00CDG9DD4R001"
+      "BlockNode:00CDDVC338001"
     ],
     "path": "discussion/packaging.md",
     "fileHash": "d259fad226baa9eb1c1f3ca686f5b7211fe26a2701ad479e8d67717ba2ede267",
@@ -264,7 +253,6 @@
     "title": "packaging.md",
     "text": "None.",
     "parent": "FolderNode:00CDBYV4BR003",
-    "type": "root",
     "children": [
       "BlockNode:00CDDVC8N0001"
     ],
@@ -289,7 +277,6 @@
     "title": "packaging.md",
     "text": "Broken down below once [the graph-location question](../issues/packaging.md#id/BlockNode:00CDDVC8N0002) had an answer. All 19 numbered steps are done and verified — see [history](../history/packaging.md#id/BlockNode:00CDDVCKCG002) for the closing summary.",
     "parent": "FolderNode:00CDBYV4BR004",
-    "type": "root",
     "children": [
       "BlockNode:00CDDVCDW8001"
     ],
@@ -338,7 +325,6 @@
     "title": "archive-migration.md",
     "text": "**Discussion**: [Inventory and open questions](../discussion/archive-migration.md#id/BlockNode:00CE0YFEN0003) — what's in `artifacts/archive/`, and decisions still open about how to split it.",
     "parent": "FolderNode:00CDBYV4BR000",
-    "type": "root",
     "children": [
       "BlockNode:00CE01XZPG001"
     ],
@@ -363,7 +349,6 @@
     "title": "archive-migration.md",
     "text": "**`Aperas-design.md` needs a dedicated brainstorm, not a mechanical split**: unlike every other doc in this migration, it doesn't map cleanly onto one subsystem's design/issues/planning/history/discussion shape — see [Open Questions](../discussion/archive-migration.md#id/BlockNode:00CE0HD0H8001). (`Aperas-dev-status.md` is no longer grouped here — it's TDB-era in origin and follows that era's settled approach; see [design](../design/archive-migration.md#id/BlockNode:00CE0HPRV8001).)",
     "parent": "FolderNode:00CDBYV4BR003",
-    "type": "root",
     "children": [
       "BlockNode:00CE01Y0T0001"
     ],
@@ -388,7 +373,6 @@
     "title": "archive-migration.md",
     "text": "Per sub-task: author the split concern-doc-set on disk under a new concern name, `aperas ingest --track --flush`, verify round-trip fidelity (`aperas project --dry-run`, diff modulo anchors), project for real, re-ingest to confirm a clean pass, then upgrade any legacy prose cross-references into real wikilinks and verify with `aperas backlinks`. Fold anything learned back into the [`aperas`](../design/aperas-skill.md#id/BlockNode:00CEA5Y5JG00E)/`kg-doc-ingest` skills before starting the next sub-task.",
     "parent": "FolderNode:00CDBYV4BR004",
-    "type": "root",
     "children": [
       "BlockNode:00CE01Y1Z8001"
     ],
@@ -413,7 +397,6 @@
     "title": "archive-migration.md",
     "text": "Meta-task kicked off 2026-09-11: doc set created and tracked. First sub-task done: `Aperas-treeview-design.md` migrated to `treeview`'s concern-doc-set (see [Task Breakdown](../planning/archive-migration.md#id/BlockNode:00CE01Y1Z8003)). Next up: `crud`.",
     "parent": "FolderNode:00CDBYV4BR002",
-    "type": "root",
     "children": [
       "BlockNode:00CE01Y320001"
     ],
@@ -438,7 +421,6 @@
     "title": "archive-migration.md",
     "text": "[Design](../design/archive-migration.md#id/BlockNode:00CE01XZPG001) — architecture/topology once crystallized.",
     "parent": "FolderNode:00CDBYV4BR001",
-    "type": "root",
     "children": [
       "BlockNode:00CE01Y42R001"
     ],
@@ -463,7 +445,6 @@
     "title": "treeview.md",
     "text": "[Design](../design/treeview.md#id/BlockNode:00CE1GW4Y8001) — architecture once crystallized.",
     "parent": "FolderNode:00CDBYV4BR001",
-    "type": "root",
     "children": [
       "BlockNode:00CE1DDF4G001"
     ],
@@ -482,7 +463,6 @@
         "@id": "ArtifactNode:00CE1GW4B0000:links:Link:00CMZSA9XG000",
         "@type": "Link",
         "target": "BlockNode:00CDBYV4T8002",
-        "predicate": "[[wikilink]]",
         "props": [
           {
             "@id": "ArtifactNode:00CE1GW4B0000:links:Link:00CMZSA9XG000:props:StringProp:00CMZSA9XG001",
@@ -504,7 +484,6 @@
     "title": "treeview.md",
     "text": "**Discussion**: [Inventory and split rationale](../discussion/treeview.md#id/BlockNode:00CE1DDF58005) — how `Aperas-treeview-design.md` was divided across concerns.",
     "parent": "FolderNode:00CDBYV4BR000",
-    "type": "root",
     "children": [
       "BlockNode:00CE1GW4Y8001"
     ],
@@ -529,7 +508,6 @@
     "title": "treeview.md",
     "text": "**Removing a thread subtree leaks its descendants' tombstones into the tracked mirror**: this contradicts [Threads persist to `.state/` by membership, not by class](../design/treeview.md#id/BlockNode:00CR3WYRG8001), which says pruning a thread is an ordinary `remove`. Found 2026-09-27 when resetting both threads.",
     "parent": "FolderNode:00CDBYV4BR003",
-    "type": "root",
     "children": [
       "BlockNode:00CE1GW638001"
     ],
@@ -554,7 +532,6 @@
     "title": "treeview.md",
     "text": "Fix the treeview-specific gaps and the two relocated ingest/parser gaps together, since they were bundled by direct instruction rather than filed separately. No particular cross-dependency between them — order by whichever's simplest to verify in isolation.",
     "parent": "FolderNode:00CDBYV4BR004",
-    "type": "root",
     "children": [
       "BlockNode:00CE1GW7CG001"
     ],
@@ -579,7 +556,6 @@
     "title": "treeview.md",
     "text": "The `Profile`/`TreeView` data model, three-tier rendering, canonical-position rule, viewcone zoom, and the `.state/` vs. tracked-mirror git split are all implemented and live-verified (against a synthetic graph exercising every scenario the design doc worked through by hand — not yet exercised against the real `AperasKG/Apeiron/` corpus, which has no live wikilinks yet to actually escape a viewcone with). `Profile`/`kg:profile` and the upward-pointing-link fix in viewcone zoom, both originally tracked as \"designed, not yet implemented,\" are confirmed fully built — see Milestones. Three real gaps remain open: stale `TreeView.unfolds` references, a bare `aperas unfold` wrongly mutating the default view, and no raw single-node inspection command — see [Issues](../issues/treeview.md#id/BlockNode:00CE1GW638002).",
     "parent": "FolderNode:00CDBYV4BR002",
-    "type": "root",
     "children": [
       "BlockNode:00CE1GW8T8001"
     ],
@@ -604,7 +580,6 @@
     "title": "list-consumption.md",
     "text": "**Discussion**: [The unified law, and how it was found](../discussion/list-consumption.md#id/BlockNode:00CE32GXH000A) — the consumption/dissolution distinction and the corpus survey behind it.",
     "parent": "FolderNode:00CDBYV4BR000",
-    "type": "root",
     "children": [
       "BlockNode:00CE32GQM8001"
     ],
@@ -629,7 +604,6 @@
     "title": "list-consumption.md",
     "text": "None.",
     "parent": "FolderNode:00CDBYV4BR003",
-    "type": "root",
     "children": [
       "BlockNode:00CE32GRZ8001"
     ],
@@ -654,7 +628,6 @@
     "title": "list-consumption.md",
     "text": "The parser change (orphan-dissolution) and the serializer change (props-on-run-leader) land together, not sequentially — shipping either alone leaves the other case silently wrong (an orphan-dissolved run with no node-level props to read, or a node-level prop read that can't tell two dissolved runs apart). The corpus migration follows once both are verified against a synthetic multi-run case, then runs against the real corpus with a full before/after diff as the gate.",
     "parent": "FolderNode:00CDBYV4BR004",
-    "type": "root",
     "children": [
       "BlockNode:00CE32GTR8001"
     ],
@@ -679,7 +652,6 @@
     "title": "list-consumption.md",
     "text": "Fully implemented and migrated. All three cases of the unified law (consumption, dissolution via merged self, dissolution when orphaned) are live in `astParser.ts`/`project.ts`, `orderedList`/`startIndex` are normalized onto each run's own first item everywhere, and the real corpus (48 legacy anchors relocated, 59 live `list` nodes fixpoint-spliced and tombstoned) has been migrated — zero `list`-typed BlockNodes remain live. See [Issues](../issues/list-consumption.md) (now all resolved) and [Planning](../planning/list-consumption.md) (Task Breakdown, all done).",
     "parent": "FolderNode:00CDBYV4BR002",
-    "type": "root",
     "children": [
       "BlockNode:00CE32GW3G001"
     ],
@@ -704,7 +676,6 @@
     "title": "list-consumption.md",
     "text": "[Design](../design/list-consumption.md#id/BlockNode:00CE32GQM8001) — the unified law once crystallized.",
     "parent": "FolderNode:00CDBYV4BR001",
-    "type": "root",
     "children": [
       "BlockNode:00CE32GXH0001"
     ],
@@ -729,7 +700,6 @@
     "title": "aperas-skill.md",
     "text": "[Design](../design/aperas-skill.md#id/BlockNode:00CEA5Y5JG003) — the four-level shape, abstract to concrete, that the skill follows, and the multi-agent loop around it.",
     "parent": "FolderNode:00CDBYV4BR001",
-    "type": "root",
     "children": [
       "BlockNode:00CE8XWZJR001"
     ],
@@ -754,7 +724,6 @@
     "title": "aperas-skill.md",
     "text": "Four open — design drifting against SKILL.md, with the two-way wiring that detects it built but so far applied to a single section, and three blind spots in the drift check that let the record itself be corrupted without complaint. v2 closed the four found by a user read of v1.4, v1.4 closed the nine found by the session that confirmed the skill can be loaded, consented to, and still not govern the work, and the v1 restructure's seven are resolved below them. Other gaps found while working the graph stay parked in [Freeflow](../discussion/aperas-skill.md#id/BlockNode:00CE8XWZK0001) until a dedicated home exists.",
     "parent": "FolderNode:00CDBYV4BR003",
-    "type": "root",
     "children": [
       "BlockNode:00CEA5KW4G001"
     ],
@@ -779,7 +748,6 @@
     "title": "aperas-skill.md",
     "text": "Restructure in place rather than rewriting from a blank file. Every existing item was paid for by a live incident, so the content is the asset and the arrangement is the defect — a fresh draft would silently drop hard-won specifics that no one would notice missing until the incident recurred.",
     "parent": "FolderNode:00CDBYV4BR004",
-    "type": "root",
     "children": [
       "BlockNode:00CEA5M6S8001"
     ],
@@ -804,7 +772,6 @@
     "title": "aperas-skill.md",
     "text": "The restructure has landed and has been revised through [v4.8](#id/BlockNode:00D6HK42K0001) — four minor releases atop v1, a full rewrite at v2, eleven more minor releases atop that, a role split at v3, a comprehensive operational clarity rewrite at v4, and v4.1's operational gating refinements. `skills/aperas/SKILL.md` (reached by symlink from `.agents/skills/` and `.claude/skills/`) is the base every role loads, with role-specific skills defining each role's write boundaries (`aperas-orchestrator`, `aperas-grapher`, `aperas-coder`). v4 eliminated verbose prose across all skills, formalizing upfront role gating and in-flight triage. v4.1 resolved chronic gating failures by replacing passive negative prohibitions with an imperative View Triage entry bridge, establishing dual memory/rules (`.agents/rules/aperas.md`), strictly scoping native harness artifacts to human communication, and assigning codebase-tracked meta-tasks exclusively to the Coder role. The [v4](#id/BlockNode:00CTTFT4HR001), [v4.1](#id/BlockNode:00CTTFT4HR002), [v4.2](#id/BlockNode:00CVMPRD60001), [v4.3](#id/BlockNode:00CVMPRD60002), [v4.4](#id/BlockNode:00D1DCS9YG001), [v4.5](#id/BlockNode:00D1EDPP30001), [v4.6](#id/BlockNode:00D1FMR19G001), [v4.7](#id/BlockNode:00D4PQ79A8001) and [v4.8](#id/BlockNode:00D6HK42K0001) milestones below record what each of those releases shipped, v4.2 and v4.3 being the progressive-disclosure split and the one command form with a gating drift check, v4.4 the verification text that follows the new test structure, v4.5 that text brought to the built suites, v4.6 the transcript path that every Work records, v4.7 the closed standard input of every move recipe, and v4.8 the statement that the redirect belongs to a move only. Open Issues remains active, alongside the still-unmeasured [trigger accuracy against a held-out split](../planning/aperas-skill.md#id/BlockNode:00CEDFKN3000A).",
     "parent": "FolderNode:00CDBYV4BR002",
-    "type": "root",
     "children": [
       "BlockNode:00CEA5MHD8001"
     ],
@@ -829,7 +796,6 @@
     "title": "aperas-skill.md",
     "text": "**Discussion**: [Settled](../discussion/aperas-skill.md#id/BlockNode:00CEA56A0G001) — the philosophy this design is drawn from, and the incidents it was drawn from.",
     "parent": "FolderNode:00CDBYV4BR000",
-    "type": "root",
     "children": [
       "BlockNode:00CEA5Y5J8001"
     ],
@@ -839,16 +805,6 @@
     "ingestedHash": "e929c337581c454a283c7060a31d19e3b67591e218e54ea0ac55c303ca08b250",
     "lastIngestedAt": "2026-10-11T13:14:21.850Z",
     "projectedHash": "e929c337581c454a283c7060a31d19e3b67591e218e54ea0ac55c303ca08b250"
-  },
-  {
-    "@id": "ArtifactNode:00CF1TZQV8000",
-    "@type": "ArtifactNode",
-    "tombstonedAt": "2026-09-12T21:59:17.749Z",
-    "holder": true,
-    "title": "cli.md",
-    "parent": "FolderNode:00CDBYV4BR003",
-    "children": [],
-    "path": "issues/cli.md"
   },
   {
     "@id": "ArtifactNode:00CF1WZ3S0000",
@@ -864,11 +820,8 @@
     "title": "core.md",
     "text": "**Confirmed at real production scale, 2026-09-20**: a corpus-wide re-ingestion left the entire service unresponsive for 40 minutes straight, not merely slow. `kg:migrate-frontmatter` (the [frontmatter-as-props redesign](../discussion/core.md#id/BlockNode:00CKE4FFF0001)'s one-time pass, re-running `ingestFromDisk` against every live `ArtifactNode` with `bypassUnchangedCheck: true`) started 2026-09-20T05:14:39Z, ran continuously with the service process pinned at 150-280% CPU (confirmed still doing real work, never idle), and was still running with no end in sight when killed at approximately 2026-09-20T05:55Z, roughly 40 minutes in — for a corpus on the order of 50 artifacts, this is the same \"12-55 seconds per operation, compounding the longer the process has been alive\" pathology the entry above already names, stretched by scale from seconds into most of an hour. Root cause of the unresponsiveness, confirmed by reading `service.ts` directly rather than guessing: its migration loop calls `ingestArtifact` → `ingestFromDisk` → `reconcileTree` synchronously per artifact with no `await`/yield point anywhere in that path, and Node's single-threaded event loop cannot service *anything else* — a timer, a new socket connection, another CLI command — while a synchronous call is still on the stack. `service.ts`'s own 10-second auto-flush (`setInterval(() => enqueue(() => flushIfDirty()), 10_000)`, line 401-403) never got a single chance to fire for the whole run, confirmed directly: the JSON-LD mirror's own mtime never moved once during those 40 minutes. Independently corroborated live: a plain `aperas show <id>` issued from a separate terminal while the migration was still running failed with \"No ApeironNgn service running\" — not a crash, the event loop was simply never free to accept or process that new connection. Killed for an unrelated reason — a separate `reconcile.ts` bug this same run surfaced (`carryForwardFields` not re-syncing a fallback-titled block's `title` when it carries the *old* `blockId` forward, since `astParser.ts`'s own fallback sets `title` to a block's *fresh* scratch `blockId` when no real lead-in exists), not yet filed as its own entry — not because the operation had actually stalled.",
     "parent": "FolderNode:00CDBYV4BR003",
-    "type": "root",
     "children": [
-      "BlockNode:00CF1WZ4JG001",
-      "BlockNode:00CQ1SVJ28001",
-      "BlockNode:00CQ2M3QM0001"
+      "BlockNode:00CF1WZ4JG001"
     ],
     "path": "issues/core.md",
     "fileHash": "344d0bdf34c22fecf49075ebea715127d1abc4d460a6fb9bd753d6079981aba1",
@@ -891,7 +844,6 @@
     "title": "core.md",
     "text": "**Issues**: [Open Issues](../issues/core.md#id/BlockNode:00CF1WZ4JG002) — the cross-cutting bugs with no single sub-part home, plus a rollup of each sub-part's own.",
     "parent": "FolderNode:00CDBYV4BR001",
-    "type": "root",
     "children": [
       "BlockNode:00CF1WZE10001"
     ],
@@ -916,7 +868,6 @@
     "title": "core.md",
     "text": "The plan builds the engine of [Core — Design](../design/core.md#id/BlockNode:00D24N87SR001) in plain JavaScript, in the checkout `Aperas.dev/` on branch `js-apeironngn`. The code repo `Aperas/` stays on branch `oxigraph` as the working engine the workflow uses while the new one is built. The Oxigraph-based code is kept as a frozen reference copy in `Aperas.dev/monorepo/.archive/oxigraph/` (the TerminusDB-era code is in `.archive/tdb/`), and the live code in `monorepo/packages/` is rewritten for the new engine. The plan follows the design's own boundary: first the current code moved out of the engine's directory into the shell's ([Batch 15](#id/BlockNode:00D4NBFKAG001), done), then the engine in memory (Batches 3 to 8), then the shell on disk (Batches 9 and 10), then the layers above the engine moved onto it (Batch 11, done, and Batch 12), then the comparison with the Oxigraph engine (Batch 13), and last the ports (Batch 14), which no other batch needs.",
     "parent": "FolderNode:00CDBYV4BR004",
-    "type": "root",
     "children": [
       "BlockNode:00CF23FB1G001"
     ],
@@ -941,7 +892,6 @@
     "title": "cli.md",
     "text": "One open — `aperas check-links`'s runtime prefix, missed by the CLI's own `kg:*`-to-`aperas` rename.",
     "parent": "FolderNode:00CDBYV4BR003",
-    "type": "root",
     "children": [
       "BlockNode:00CF2AEAX0001"
     ],
@@ -966,7 +916,6 @@
     "title": "cli.md",
     "text": "**Issues**: [Open Issues](../issues/cli.md#id/BlockNode:00CF2AEAX0002) — what's genuinely CLI-dispatcher-specific, not engine-level.",
     "parent": "FolderNode:00CDBYV4BR001",
-    "type": "root",
     "children": [
       "BlockNode:00CF2AEMER001"
     ],
@@ -991,7 +940,6 @@
     "title": "cli.md",
     "text": "Fix the single open issue directly in `kgInsert.ts` — no `core` changes needed, unlike its former siblings that moved to `core`.",
     "parent": "FolderNode:00CDBYV4BR004",
-    "type": "root",
     "children": [
       "BlockNode:00CF2AEXN8001"
     ],
@@ -1034,7 +982,6 @@
         "@id": "ArtifactNode:00CJ6T0XAG000:links:Link:00CN3YKXMG000",
         "@type": "Link",
         "target": "BlockNode:00CF2AEMER007",
-        "predicate": "[[wikilink]]",
         "props": [
           {
             "@id": "ArtifactNode:00CJ6T0XAG000:links:Link:00CN3YKXMG000:props:StringProp:00CN3YKXMG001",
@@ -1080,7 +1027,6 @@
     "title": "webapp.md",
     "text": "**Whether the tree renderer surfaces every position of a multi-position `Link`**: the graph carries one `position` prop per occurrence, and the endnote's `^ a b` back-references need one anchor per position. Whether `renderTreeWithView` emits such a link once or once per position is unchecked. A renderer question, not a model one, and it must be answered before the endnote can claim to be faithful.",
     "parent": "FolderNode:00CDBYV4BR003",
-    "type": "root",
     "children": [
       "BlockNode:00CJ6V6370001"
     ],
@@ -1140,150 +1086,6 @@
     "projectedHash": "de3799c05a73e32c55de5c8096dde7118a5d1ea5529e3460b79747fb6f9305a6"
   },
   {
-    "@id": "ArtifactNode:00CN1QE950000",
-    "@type": "ArtifactNode",
-    "props": [
-      {
-        "@id": "ArtifactNode:00CN1QE950000:props:StringProp:00CN1QEEQ8000",
-        "@type": "StringProp",
-        "key": "description",
-        "value": "The Aperas project's knowledge-graph corpus root: every design/issues/planning/history/discussion doc lives under here, live-ingested rather than static documentation."
-      }
-    ],
-    "title": "README.md",
-    "text": "Design docs, dev status, and reports for the Aperas project, tracked as `ArtifactNode`/`FolderNode` content in ApeironNgn's own knowledge graph (`Aperas-apeironngn-design.md`) — this tree is both documentation and a live corpus the substrate ingests itself.",
-    "type": "root",
-    "children": [
-      "BlockNode:00CN1QEAGG001"
-    ],
-    "path": "README.md",
-    "fileHash": "adcb2e690fedf95d4e1af52a852b9651db8dc1344f0eb3c18812b8c0967da37d",
-    "lastTrackedAt": "2026-09-22T05:30:47.316Z",
-    "ingestedHash": "adcb2e690fedf95d4e1af52a852b9651db8dc1344f0eb3c18812b8c0967da37d",
-    "lastIngestedAt": "2026-09-22T08:22:52.719Z",
-    "projectedHash": "adcb2e690fedf95d4e1af52a852b9651db8dc1344f0eb3c18812b8c0967da37d"
-  },
-  {
-    "@id": "ArtifactNode:00CN4ZQ8Y0000",
-    "@type": "ArtifactNode",
-    "props": [
-      {
-        "@id": "ArtifactNode:00CN4ZQ8Y0000:props:StringProp:00CN4ZQFJ0000",
-        "@type": "StringProp",
-        "key": "description",
-        "value": "Crystallized architecture — settled design decisions for each concern, once they've matured out of discussion."
-      }
-    ],
-    "title": "README.md",
-    "text": "Design docs for the Aperas project, one per concern (webapp, treeview, linking, list-consumption, packaging, documentation, aperas-skill). Each holds the current, normative shape of that concern — Architecture and Topology, not the reasoning that got there; see the matching `discussion/` doc for that.",
-    "type": "root",
-    "children": [
-      "BlockNode:00CN4ZQAPG001"
-    ],
-    "path": "design/README.md",
-    "fileHash": "7d632fa044951be76ae837c637ef92bd0997fb868bebf9ee25f4eebe34e1ddb3",
-    "lastTrackedAt": "2026-09-22T09:18:35.640Z",
-    "ingestedHash": "7d632fa044951be76ae837c637ef92bd0997fb868bebf9ee25f4eebe34e1ddb3",
-    "lastIngestedAt": "2026-09-22T09:19:13.497Z",
-    "projectedHash": "7d632fa044951be76ae837c637ef92bd0997fb868bebf9ee25f4eebe34e1ddb3"
-  },
-  {
-    "@id": "ArtifactNode:00CN4ZSF58000",
-    "@type": "ArtifactNode",
-    "props": [
-      {
-        "@id": "ArtifactNode:00CN4ZSF58000:props:StringProp:00CN4ZSNK8000",
-        "@type": "StringProp",
-        "key": "description",
-        "value": "The unbounded Freeflow layer — where every incident, open question and reasoning trace starts, before anything crystallizes into design, issues, planning or history."
-      }
-    ],
-    "title": "README.md",
-    "text": "Discussion docs for the Aperas project, one per concern. Schema-free and append-only — a Dashboard of pointers, Open Questions, Settled decisions, and a Freeflow list of raw investigation notes. Most things never need to leave this layer at all.",
-    "type": "root",
-    "children": [
-      "BlockNode:00CN4ZSHMG001"
-    ],
-    "path": "discussion/README.md",
-    "fileHash": "280b5e0c70b8bf86bd00b70a0b268b9ab06fa2426cc450a950506008a3aa3788",
-    "lastTrackedAt": "2026-09-22T09:18:44.629Z",
-    "ingestedHash": "280b5e0c70b8bf86bd00b70a0b268b9ab06fa2426cc450a950506008a3aa3788",
-    "lastIngestedAt": "2026-09-22T09:19:14.701Z",
-    "projectedHash": "280b5e0c70b8bf86bd00b70a0b268b9ab06fa2426cc450a950506008a3aa3788"
-  },
-  {
-    "@id": "ArtifactNode:00CN4ZTZRR000",
-    "@type": "ArtifactNode",
-    "props": [
-      {
-        "@id": "ArtifactNode:00CN4ZTZRR000:props:StringProp:00CN4ZV5Y8000",
-        "@type": "StringProp",
-        "key": "description",
-        "value": "Open bugs and gaps for each concern, plus a Resolved record once they're fixed."
-      }
-    ],
-    "title": "README.md",
-    "text": "Issue docs for the Aperas project, one per concern. Each tracks that concern's own Open Issues and Pending Tasks, with a Resolved section recording what was found and how it was fixed, rather than deleting the record once closed.",
-    "type": "root",
-    "children": [
-      "BlockNode:00CN4ZV1G8001"
-    ],
-    "path": "issues/README.md",
-    "fileHash": "5793381ab64b95f89785dcbd9d5ecd4d48bbb3f8aca056fd80d474aff804dc4c",
-    "lastTrackedAt": "2026-09-22T09:18:50.851Z",
-    "ingestedHash": "5793381ab64b95f89785dcbd9d5ecd4d48bbb3f8aca056fd80d474aff804dc4c",
-    "lastIngestedAt": "2026-09-22T09:19:15.876Z",
-    "projectedHash": "5793381ab64b95f89785dcbd9d5ecd4d48bbb3f8aca056fd80d474aff804dc4c"
-  },
-  {
-    "@id": "ArtifactNode:00CN4ZWHCG000",
-    "@type": "ArtifactNode",
-    "props": [
-      {
-        "@id": "ArtifactNode:00CN4ZWHCG000:props:StringProp:00CN4ZWPTR000",
-        "@type": "StringProp",
-        "key": "description",
-        "value": "Implementation plans and ordered task breakdowns for each concern's outstanding work."
-      }
-    ],
-    "title": "README.md",
-    "text": "Planning docs for the Aperas project, one per concern. Each holds an Implementation Plan and a Task Breakdown — the ordered steps from a concern's Open Issues to its Current Status.",
-    "type": "root",
-    "children": [
-      "BlockNode:00CN4ZWJMG001"
-    ],
-    "path": "planning/README.md",
-    "fileHash": "b78e67d6ad5a13e3fad35e923129db96eedf907b45f7e5b6e80a3e668ac52aec",
-    "lastTrackedAt": "2026-09-22T09:18:57.203Z",
-    "ingestedHash": "b78e67d6ad5a13e3fad35e923129db96eedf907b45f7e5b6e80a3e668ac52aec",
-    "lastIngestedAt": "2026-09-22T09:19:17.005Z",
-    "projectedHash": "b78e67d6ad5a13e3fad35e923129db96eedf907b45f7e5b6e80a3e668ac52aec"
-  },
-  {
-    "@id": "ArtifactNode:00CN4ZXWJ8000",
-    "@type": "ArtifactNode",
-    "props": [
-      {
-        "@id": "ArtifactNode:00CN4ZXWJ8000:props:StringProp:00CN4ZY25G000",
-        "@type": "StringProp",
-        "key": "description",
-        "value": "Current status and milestones for each concern — what's actually built and verified today."
-      }
-    ],
-    "title": "README.md",
-    "text": "History docs for the Aperas project, one per concern. Each holds a Current Status summary and a Milestones list, recording what shipped and when, distinct from the reasoning in `discussion/` or the plan in `planning/`.",
-    "type": "root",
-    "children": [
-      "BlockNode:00CN4ZXXRR001"
-    ],
-    "path": "history/README.md",
-    "fileHash": "ab8d596e09a1e26e640b03829cf861463968488806d42683d10765dff2851e9f",
-    "lastTrackedAt": "2026-09-22T09:19:02.729Z",
-    "ingestedHash": "ab8d596e09a1e26e640b03829cf861463968488806d42683d10765dff2851e9f",
-    "lastIngestedAt": "2026-09-22T09:19:18.127Z",
-    "projectedHash": "ab8d596e09a1e26e640b03829cf861463968488806d42683d10765dff2851e9f"
-  },
-  {
     "@id": "ArtifactNode:00CR5AEJ88000",
     "@type": "ArtifactNode",
     "title": "concepts.md",
@@ -1307,7 +1109,6 @@
     "title": "testing.md",
     "text": "**Discussion**: [Decision — the test redesign is settled](../discussion/aperas-skill.md#id/BlockNode:00D1D2MKVR001) — the decision this design records; the Freeflow it sits in holds the later verification of the build and the answers that settled the open points.",
     "parent": "FolderNode:00CDBYV4BR000",
-    "type": "root",
     "children": [
       "BlockNode:00D1D5F63R001"
     ],
@@ -1332,7 +1133,6 @@
     "title": "core.md",
     "text": "As of 2026-10-12 two commits of store performance work have landed on branch `oxigraph`, and both branches (`oxigraph` and `js-apeironngn`) point at the second one, `d794060`.",
     "parent": "FolderNode:00CDBYV4BR002",
-    "type": "root",
     "children": [
       "BlockNode:00D21FP4Z0001"
     ],
@@ -1351,7 +1151,6 @@
         "@id": "ArtifactNode:00D24N84NR000:links:Link:00D4NBB84G001",
         "@type": "Link",
         "target": "BlockNode:00CF1WZE10001",
-        "predicate": "[[wikilink]]",
         "props": [
           {
             "@id": "ArtifactNode:00D24N84NR000:links:Link:00D4NBB84G001:props:StringProp:00D4NBB84G002",
@@ -1373,7 +1172,6 @@
     "title": "core.md",
     "text": "**Discussion**: [Core — Discussion](../discussion/core.md#id/BlockNode:00CF1WZE10001) — the freeflow record of the core engine: its scope and the sequencing of its issues, design and history.",
     "parent": "FolderNode:00CDBYV4BR000",
-    "type": "root",
     "children": [
       "BlockNode:00D24N87SR001"
     ],
