@@ -14,9 +14,9 @@ description: What's still open in the webapp: an unverified renderer question ab
 - **The webapp's title reads "AperasKG" for any graph, a scratch graph named "graph" included**: <a name='id/BlockNode:00D9TY10H0001' class='aperas-anchor aperas-id'></a> found 2026-10-24 by the coder's Turn 59, when it looked at the webapp on a scratch service. Low.
   
   - **Symptom**: <a name='id/BlockNode:00D9TY10H0002' class='aperas-anchor aperas-id'></a> the coder looked at the app on a scratch graph named `graph` and the title showed "AperasKG", the name of this project's graph. `App.tsx` sets `document.title` from `graphInfo().name` (`${name} | Aperas`), and `index.html` says `Aperas — Webapp`, so the cause is not in either: it is not looked at. Nothing is wrong with the data; the page names a graph that is not the one served.
-  - **Wanted**: <a name='id/BlockNode:00D9TY10H0003' class='aperas-anchor aperas-id'></a> the title and any visible name are the served graph's own name.
+  - **Wanted**: <a name='id/BlockNode:00D9TY10H0003' class='aperas-anchor aperas-id'></a> the title and any visible name are the name of the served project, the `name` of its config, which is free-form text for the UI and neither the id of the project nor the name of a graph ([The project's id and name](../design/packaging.md#id/BlockNode:00DA0NQH4R002)).
   - **Source**: <a name='id/BlockNode:00D9TY10H0004' class='aperas-anchor aperas-id'></a> plain text: the coder's Turn 59 Report (the look at the webapp on a scratch service).
-  - **Closing condition**: <a name='id/BlockNode:00D9TY10H0005' class='aperas-anchor aperas-id'></a> the cause is named, and the app on a scratch graph shows that graph's name (looked at, as in Turn 59, on a scratch service and not on the working one).
+  - **Closing condition**: <a name='id/BlockNode:00D9TY10H0005' class='aperas-anchor aperas-id'></a> the cause is named, and the app on a scratch graph shows the name of the project that service serves (looked at, as in Turn 59, on a scratch service and not on the working one).
 
 ## Pending Tasks <a name='id/BlockNode:00CJ6V6370005' class='aperas-anchor aperas-id'></a>
 

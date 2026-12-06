@@ -1,5 +1,0 @@
-{
-  "graph": { "apeiron": "./Apeiron", "artifacts": "./artifacts" },
-  "name": "AperasKG",
-  "threadSizeCap": 10000
-}

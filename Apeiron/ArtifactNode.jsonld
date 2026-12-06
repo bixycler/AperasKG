@@ -137,11 +137,11 @@
       "BlockNode:00CDD68E80001"
     ],
     "path": "design/documentation.md",
-    "fileHash": "076a565068508208b178a8c746593f169312934ea2ebee84c8555a89a3b5ab78",
+    "fileHash": "e1c72a8eca6adc80e8b0c7db2adafc13568a4c6f2d7355a5002a1fd6b61dd459",
     "lastTrackedAt": "2026-09-22T08:06:09.428Z",
-    "ingestedHash": "076a565068508208b178a8c746593f169312934ea2ebee84c8555a89a3b5ab78",
-    "lastIngestedAt": "2026-09-27T01:46:10.388Z",
-    "projectedHash": "076a565068508208b178a8c746593f169312934ea2ebee84c8555a89a3b5ab78"
+    "ingestedHash": "e1c72a8eca6adc80e8b0c7db2adafc13568a4c6f2d7355a5002a1fd6b61dd459",
+    "lastIngestedAt": "2026-10-29T13:27:07.599Z",
+    "projectedHash": "e1c72a8eca6adc80e8b0c7db2adafc13568a4c6f2d7355a5002a1fd6b61dd459"
   },
   {
     "@id": "ArtifactNode:00CDD68DSG000",
@@ -209,11 +209,11 @@
       "BlockNode:00CDDVBXH8001"
     ],
     "path": "design/packaging.md",
-    "fileHash": "dc2f33136fe89a1725bee8e5edef27620d5fae3af4670f85449ba27f096f2fa9",
+    "fileHash": "a218c8f64ee22bf354f3dba192746f74e506dcf216e748c6c37155caa07c5e35",
     "lastTrackedAt": "2026-09-22T08:06:13.848Z",
-    "ingestedHash": "dc2f33136fe89a1725bee8e5edef27620d5fae3af4670f85449ba27f096f2fa9",
-    "lastIngestedAt": "2026-10-24T12:07:10.692Z",
-    "projectedHash": "dc2f33136fe89a1725bee8e5edef27620d5fae3af4670f85449ba27f096f2fa9"
+    "ingestedHash": "a218c8f64ee22bf354f3dba192746f74e506dcf216e748c6c37155caa07c5e35",
+    "lastIngestedAt": "2026-12-06T03:23:03.639Z",
+    "projectedHash": "a218c8f64ee22bf354f3dba192746f74e506dcf216e748c6c37155caa07c5e35"
   },
   {
     "@id": "ArtifactNode:00CDDTBQWG000",
@@ -488,11 +488,11 @@
       "BlockNode:00CE1GW4Y8001"
     ],
     "path": "design/treeview.md",
-    "fileHash": "1ecbd48b9c81e7c65af8822b2c454afa481b215b21df4b5687af42ef7297b947",
+    "fileHash": "cd9ba4296ea88d83535eac61da411f9e2f6082550066a51774090b667cba4703",
     "lastTrackedAt": "2026-09-22T03:15:04.357Z",
-    "ingestedHash": "1ecbd48b9c81e7c65af8822b2c454afa481b215b21df4b5687af42ef7297b947",
-    "lastIngestedAt": "2026-09-27T07:20:02.628Z",
-    "projectedHash": "1ecbd48b9c81e7c65af8822b2c454afa481b215b21df4b5687af42ef7297b947"
+    "ingestedHash": "cd9ba4296ea88d83535eac61da411f9e2f6082550066a51774090b667cba4703",
+    "lastIngestedAt": "2026-10-29T13:27:06.034Z",
+    "projectedHash": "cd9ba4296ea88d83535eac61da411f9e2f6082550066a51774090b667cba4703"
   },
   {
     "@id": "ArtifactNode:00CE1GW4B8000",
@@ -800,11 +800,11 @@
       "BlockNode:00CEA5Y5J8001"
     ],
     "path": "design/aperas-skill.md",
-    "fileHash": "e929c337581c454a283c7060a31d19e3b67591e218e54ea0ac55c303ca08b250",
+    "fileHash": "c60530d7e876cf7784551a9cc8a9766e4526d0603444db048c9b4487f0ea76d8",
     "lastTrackedAt": "2026-09-22T05:31:16.879Z",
-    "ingestedHash": "e929c337581c454a283c7060a31d19e3b67591e218e54ea0ac55c303ca08b250",
-    "lastIngestedAt": "2026-10-11T13:14:21.850Z",
-    "projectedHash": "e929c337581c454a283c7060a31d19e3b67591e218e54ea0ac55c303ca08b250"
+    "ingestedHash": "c60530d7e876cf7784551a9cc8a9766e4526d0603444db048c9b4487f0ea76d8",
+    "lastIngestedAt": "2026-10-29T13:27:06.775Z",
+    "projectedHash": "c60530d7e876cf7784551a9cc8a9766e4526d0603444db048c9b4487f0ea76d8"
   },
   {
     "@id": "ArtifactNode:00CF1WZ3S0000",
@@ -824,11 +824,11 @@
       "BlockNode:00CF1WZ4JG001"
     ],
     "path": "issues/core.md",
-    "fileHash": "68eaaa257e0b2ee892ce0cde122fe945c8a0da7d3695201099726e30b7f292c5",
+    "fileHash": "d23440169b8c6ce4cbebbb1b72a17075b5922544a21bef2918541afe538574e2",
     "lastTrackedAt": "2026-09-22T08:07:14.204Z",
-    "ingestedHash": "68eaaa257e0b2ee892ce0cde122fe945c8a0da7d3695201099726e30b7f292c5",
-    "lastIngestedAt": "2026-10-24T14:05:10.434Z",
-    "projectedHash": "68eaaa257e0b2ee892ce0cde122fe945c8a0da7d3695201099726e30b7f292c5"
+    "ingestedHash": "d23440169b8c6ce4cbebbb1b72a17075b5922544a21bef2918541afe538574e2",
+    "lastIngestedAt": "2026-12-06T03:23:02.981Z",
+    "projectedHash": "d23440169b8c6ce4cbebbb1b72a17075b5922544a21bef2918541afe538574e2"
   },
   {
     "@id": "ArtifactNode:00CF1WZDHG000",
@@ -848,11 +848,11 @@
       "BlockNode:00CF1WZE10001"
     ],
     "path": "discussion/core.md",
-    "fileHash": "339416fb0c7e7858af0a762f6da25d50148cab24a3f1d99ed41b3cc9598b003d",
+    "fileHash": "610b5f7d5643a08faf1b13fe70d661d2f4d68bedbae8671164ea9613865c0c07",
     "lastTrackedAt": "2026-09-22T08:06:36.591Z",
-    "ingestedHash": "339416fb0c7e7858af0a762f6da25d50148cab24a3f1d99ed41b3cc9598b003d",
-    "lastIngestedAt": "2026-10-24T14:06:09.815Z",
-    "projectedHash": "339416fb0c7e7858af0a762f6da25d50148cab24a3f1d99ed41b3cc9598b003d"
+    "ingestedHash": "610b5f7d5643a08faf1b13fe70d661d2f4d68bedbae8671164ea9613865c0c07",
+    "lastIngestedAt": "2026-12-06T03:28:52.818Z",
+    "projectedHash": "610b5f7d5643a08faf1b13fe70d661d2f4d68bedbae8671164ea9613865c0c07"
   },
   {
     "@id": "ArtifactNode:00CF23FACG000",
@@ -866,17 +866,17 @@
       }
     ],
     "title": "core.md",
-    "text": "The plan builds the engine of [Core — Design](../design/core.md#id/BlockNode:00D24N87SR001) in plain JavaScript, in the checkout `Aperas.dev/` on branch `js-apeironngn`. The code repo `Aperas/` stays on branch `oxigraph`: it was the working engine the workflow used while the new one was built, and since [the cutover](#id/BlockNode:00D9QVYM5R001) of 2026-10-24 it is the reference and the rollback. The Oxigraph-based code is kept as a frozen reference copy in `Aperas.dev/monorepo/.archive/oxigraph/` (the TerminusDB-era code is in `.archive/tdb/`), and the live code in `monorepo/packages/` is rewritten for the new engine. The plan follows the design's own boundary: first the current code moved out of the engine's directory into the shell's ([Batch 15](#id/BlockNode:00D4NBFKAG001), done), then the engine in memory (Batches 3 to 8), then the shell on disk (Batches 9 and 10), then the layers above the engine moved onto it (Batch 11 and Batch 12, done), then the comparison with the Oxigraph engine and the cutover (Batch 13, done), and last the ports (Batch 14), which no other batch needs.",
+    "text": "The plan builds the engine of [Core — Design](../design/core.md#id/BlockNode:00D24N87SR001) in plain JavaScript, in the checkout `Aperas.dev/` on branch `js-apeironngn`. The code repo `Aperas/` stays on branch `oxigraph`: it was the working engine the workflow used while the new one was built, and since [the cutover](#id/BlockNode:00D9QVYM5R001) of 2026-10-24 it is the reference and the rollback. The Oxigraph-based code is kept as a frozen reference copy in `Aperas.dev/monorepo/.archive/oxigraph/` (the TerminusDB-era code is in `.archive/tdb/`), and the live code in `monorepo/packages/` is rewritten for the new engine. The plan follows the design's own boundary: first the current code moved out of the engine's directory into the shell's ([Batch 15](#id/BlockNode:00D4NBFKAG001), done), then the engine in memory (Batches 3 to 8), then the shell on disk (Batches 9 and 10), then the layers above the engine moved onto it (Batch 11 and Batch 12, done), then the comparison with the Oxigraph engine and the cutover (Batch 13, done), and last the ports (Batch 14), which no other batch needs. Batch 17, the settings, the installer and the skills 4.9.0, is outside the engine and follows the release of 0.3.0.",
     "parent": "FolderNode:00CDBYV4BR004",
     "children": [
       "BlockNode:00CF23FB1G001"
     ],
     "path": "planning/core.md",
-    "fileHash": "a21650ac0a7d2af976b8bfa5e1d171733e93d87e5fd50c1323d1f7581a3951bb",
+    "fileHash": "fb061f745f0227d67bf05d71a2abb669e87b2077471743636c704b083862aaac",
     "lastTrackedAt": "2026-09-22T08:07:51.361Z",
-    "ingestedHash": "a21650ac0a7d2af976b8bfa5e1d171733e93d87e5fd50c1323d1f7581a3951bb",
-    "lastIngestedAt": "2026-10-24T14:05:09.394Z",
-    "projectedHash": "a21650ac0a7d2af976b8bfa5e1d171733e93d87e5fd50c1323d1f7581a3951bb"
+    "ingestedHash": "fb061f745f0227d67bf05d71a2abb669e87b2077471743636c704b083862aaac",
+    "lastIngestedAt": "2026-12-06T03:23:01.919Z",
+    "projectedHash": "fb061f745f0227d67bf05d71a2abb669e87b2077471743636c704b083862aaac"
   },
   {
     "@id": "ArtifactNode:00CF2AEA78000",
@@ -896,11 +896,11 @@
       "BlockNode:00CF2AEAX0001"
     ],
     "path": "issues/cli.md",
-    "fileHash": "c8493a389b20fe668744e8bbd2b53c65a60cb7af2a3d30ef32bd1bec768439d4",
+    "fileHash": "ccca5a73d8623a2e4b39d03c4369c78b7e53dbf90d56985816b42c8559450c69",
     "lastTrackedAt": "2026-09-22T08:07:12.762Z",
-    "ingestedHash": "c8493a389b20fe668744e8bbd2b53c65a60cb7af2a3d30ef32bd1bec768439d4",
-    "lastIngestedAt": "2026-10-24T14:05:11.051Z",
-    "projectedHash": "c8493a389b20fe668744e8bbd2b53c65a60cb7af2a3d30ef32bd1bec768439d4"
+    "ingestedHash": "ccca5a73d8623a2e4b39d03c4369c78b7e53dbf90d56985816b42c8559450c69",
+    "lastIngestedAt": "2026-12-06T02:46:38.531Z",
+    "projectedHash": "ccca5a73d8623a2e4b39d03c4369c78b7e53dbf90d56985816b42c8559450c69"
   },
   {
     "@id": "ArtifactNode:00CF2AEKZG000",
@@ -1031,11 +1031,11 @@
       "BlockNode:00CJ6V6370001"
     ],
     "path": "issues/webapp.md",
-    "fileHash": "118b1fae3511e1ea2b058263f2ea0f87975677833f81b57a9b368433edbcaafb",
+    "fileHash": "2dbd027cd48dfa544de997f9c9bf68583f8575021d124586ddee3dc83f74d0b3",
     "lastTrackedAt": "2026-09-22T08:07:37.717Z",
-    "ingestedHash": "118b1fae3511e1ea2b058263f2ea0f87975677833f81b57a9b368433edbcaafb",
-    "lastIngestedAt": "2026-10-24T12:36:28.738Z",
-    "projectedHash": "118b1fae3511e1ea2b058263f2ea0f87975677833f81b57a9b368433edbcaafb"
+    "ingestedHash": "2dbd027cd48dfa544de997f9c9bf68583f8575021d124586ddee3dc83f74d0b3",
+    "lastIngestedAt": "2026-10-26T11:40:01.019Z",
+    "projectedHash": "2dbd027cd48dfa544de997f9c9bf68583f8575021d124586ddee3dc83f74d0b3"
   },
   {
     "@id": "ArtifactNode:00CJ6T19PG000",
@@ -1113,11 +1113,11 @@
       "BlockNode:00D1D5F63R001"
     ],
     "path": "design/testing.md",
-    "fileHash": "3df428e29cbe51a322840214a777a4313b7e54f3b0fedb5d5844f811efa00353",
+    "fileHash": "3e5901e4b991bf540ec5ff72271ff69157961e8df4f7368347f976bca69ab3a9",
     "lastTrackedAt": "2026-10-11T10:13:55.688Z",
-    "ingestedHash": "3df428e29cbe51a322840214a777a4313b7e54f3b0fedb5d5844f811efa00353",
-    "lastIngestedAt": "2026-10-24T14:05:11.709Z",
-    "projectedHash": "3df428e29cbe51a322840214a777a4313b7e54f3b0fedb5d5844f811efa00353"
+    "ingestedHash": "3e5901e4b991bf540ec5ff72271ff69157961e8df4f7368347f976bca69ab3a9",
+    "lastIngestedAt": "2026-12-06T03:23:04.256Z",
+    "projectedHash": "3e5901e4b991bf540ec5ff72271ff69157961e8df4f7368347f976bca69ab3a9"
   },
   {
     "@id": "ArtifactNode:00D21FP1XR000",
@@ -1137,11 +1137,11 @@
       "BlockNode:00D21FP4Z0001"
     ],
     "path": "history/core.md",
-    "fileHash": "0b34ed52acdf9b7cf0aae7fb5d7910423097dce054e04151ce178ee62560e16e",
+    "fileHash": "f09a2467b5081e729fb3bc2a26bf99f7737aee63c9cd41e16a991b553b8ce8fe",
     "lastTrackedAt": "2026-10-12T09:54:21.047Z",
-    "ingestedHash": "0b34ed52acdf9b7cf0aae7fb5d7910423097dce054e04151ce178ee62560e16e",
-    "lastIngestedAt": "2026-10-24T14:05:08.404Z",
-    "projectedHash": "0b34ed52acdf9b7cf0aae7fb5d7910423097dce054e04151ce178ee62560e16e"
+    "ingestedHash": "f09a2467b5081e729fb3bc2a26bf99f7737aee63c9cd41e16a991b553b8ce8fe",
+    "lastIngestedAt": "2026-10-26T08:18:37.201Z",
+    "projectedHash": "f09a2467b5081e729fb3bc2a26bf99f7737aee63c9cd41e16a991b553b8ce8fe"
   },
   {
     "@id": "ArtifactNode:00D24N84NR000",
@@ -1176,10 +1176,10 @@
       "BlockNode:00D24N87SR001"
     ],
     "path": "design/core.md",
-    "fileHash": "2d8c6e3f589993fdc4d563c3b1041fac39a3197d5e7e551d6032820c8c377d53",
+    "fileHash": "0132d7aef63941f92dcb9c9b5ff6bc957a699b105191b172dc485318aab46284",
     "lastTrackedAt": "2026-10-12T13:36:13.399Z",
-    "ingestedHash": "2d8c6e3f589993fdc4d563c3b1041fac39a3197d5e7e551d6032820c8c377d53",
-    "lastIngestedAt": "2026-10-24T09:06:34.883Z",
-    "projectedHash": "2d8c6e3f589993fdc4d563c3b1041fac39a3197d5e7e551d6032820c8c377d53"
+    "ingestedHash": "0132d7aef63941f92dcb9c9b5ff6bc957a699b105191b172dc485318aab46284",
+    "lastIngestedAt": "2026-10-29T13:27:05.415Z",
+    "projectedHash": "0132d7aef63941f92dcb9c9b5ff6bc957a699b105191b172dc485318aab46284"
   }
 ]

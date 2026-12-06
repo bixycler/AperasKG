@@ -21,7 +21,7 @@ To achieve pure Perata (clean projections for the reader), the storage layer mus
 5. **Discussion Docs:** Rejected ideas, motivation, and theoretical context.
 
 - **Concepts Doc**: <a name='id/BlockNode:00CR3XH5DG000' class='aperas-anchor aperas-id'></a> `artifacts/concepts.md`, one concept map shared across every concern — the vocabulary and relationships the work keeps reusing, promoted up from discussion and from agent threads. It ranks above discussion and below the formal docs.
-- **Threads**: <a name='id/BlockNode:00CR3XJX5G001' class='aperas-anchor aperas-id'></a> `artifacts/.threads/<agent>.md`, each subagent's own linear working record, the least mature tier. Gitignored and persisted to `.state/`, and cited by nothing outside itself ([threads](../design/aperas-skill.md#id/BlockNode:00CR3X3N08004)).
+- **Threads**: <a name='id/BlockNode:00CR3XJX5G001' class='aperas-anchor aperas-id'></a> `.threads/<agent>.md` (the address of a document of the threads graph of the project), each subagent's own linear working record, the least mature tier. Gitignored and persisted to the threads graph of the project, `.threads/Apeiron` (see [The project graphs](../design/packaging.md#id/BlockNode:00DB3874N8001)), and cited by nothing outside itself ([threads](../design/aperas-skill.md#id/BlockNode:00CR3X3N08004)).
 
 This guarantees that a reader parsing the "Design Doc" sees *only* the design, without needing complex transducers to strip out bug reports and history logs.
 
