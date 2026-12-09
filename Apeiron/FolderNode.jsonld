@@ -12,7 +12,7 @@
     ],
     "title": "Artifacts",
     "text": "Design docs, dev status, and reports for the Aperas project, tracked as `ArtifactNode`/`FolderNode` content in ApeironNgn's own knowledge graph (`Aperas-apeironngn-design.md`) — this tree is both documentation and a live corpus the substrate ingests itself.",
-    "path": ".",
+    "root": true,
     "children": [
       "BlockNode:00CDBYV4A0001",
       "FolderNode:00CDBYV4A8000",
@@ -29,7 +29,6 @@
     "title": "archive",
     "text": "Superseded design docs, kept for history rather than deleted. `Aperas-design.md` is the original top-level roadmap this project worked from before the ApeironNgn migration; `tdb-era/` holds the older TerminusDB-backed designs that migration replaced.",
     "parent": "FolderNode:00CDBYV47G000",
-    "path": "archive",
     "children": [
       "BlockNode:00CDBYV4B0001",
       "FolderNode:00CDBYV4B0002",
@@ -46,7 +45,6 @@
     "@type": "FolderNode",
     "title": "design",
     "parent": "FolderNode:00CDBYV4A8000",
-    "path": "archive/design",
     "children": []
   },
   {
@@ -54,7 +52,6 @@
     "@type": "FolderNode",
     "title": "discussion",
     "parent": "FolderNode:00CDBYV4A8000",
-    "path": "archive/discussion",
     "children": []
   },
   {
@@ -62,7 +59,6 @@
     "@type": "FolderNode",
     "title": "history",
     "parent": "FolderNode:00CDBYV4A8000",
-    "path": "archive/history",
     "children": []
   },
   {
@@ -70,7 +66,6 @@
     "@type": "FolderNode",
     "title": "issues",
     "parent": "FolderNode:00CDBYV4A8000",
-    "path": "archive/issues",
     "children": []
   },
   {
@@ -78,7 +73,6 @@
     "@type": "FolderNode",
     "title": "planning",
     "parent": "FolderNode:00CDBYV4A8000",
-    "path": "archive/planning",
     "children": []
   },
   {
@@ -87,7 +81,6 @@
     "title": "tdb-era",
     "text": "Design docs from when Aperas was built on TerminusDB, before the ApeironNgn migration (`Aperas-apeironngn-design.md`) replaced that storage engine outright. Kept for the history behind decisions still in force today, not as current guidance — none of these describe the live system.",
     "parent": "FolderNode:00CDBYV4A8000",
-    "path": "archive/tdb-era",
     "children": [
       "BlockNode:00CDBYV4BG001"
     ]
@@ -106,7 +99,6 @@
     "title": "design",
     "text": "Design docs for the Aperas project, one per concern (webapp, treeview, linking, list-consumption, packaging, documentation, aperas-skill). Each holds the current, normative shape of that concern — Architecture and Topology, not the reasoning that got there; see the matching `discussion/` doc for that.",
     "parent": "FolderNode:00CDBYV47G000",
-    "path": "design",
     "children": [
       "BlockNode:00CN4ZQA80001",
       "ArtifactNode:00CEA5Y4Y8000",
@@ -135,7 +127,6 @@
     "title": "discussion",
     "text": "Discussion docs for the Aperas project, one per concern. Schema-free and append-only — a Dashboard of pointers, Open Questions, Settled decisions, and a Freeflow list of raw investigation notes. Most things never need to leave this layer at all.",
     "parent": "FolderNode:00CDBYV47G000",
-    "path": "discussion",
     "children": [
       "BlockNode:00CN4ZQA8G001",
       "ArtifactNode:00CE8XWYYG000",
@@ -164,7 +155,6 @@
     "title": "history",
     "text": "History docs for the Aperas project, one per concern. Each holds a Current Status summary and a Milestones list, recording what shipped and when, distinct from the reasoning in `discussion/` or the plan in `planning/`.",
     "parent": "FolderNode:00CDBYV47G000",
-    "path": "history",
     "children": [
       "BlockNode:00CN4ZQA90001",
       "ArtifactNode:00CEA5MGZR000",
@@ -191,7 +181,6 @@
     "title": "issues",
     "text": "Issue docs for the Aperas project, one per concern. Each tracks that concern's own Open Issues and Pending Tasks, with a Resolved section recording what was found and how it was fixed, rather than deleting the record once closed.",
     "parent": "FolderNode:00CDBYV47G000",
-    "path": "issues",
     "children": [
       "BlockNode:00CN4ZQAAG001",
       "ArtifactNode:00CEA5KVFR000",
@@ -220,7 +209,6 @@
     "title": "planning",
     "text": "Planning docs for the Aperas project, one per concern. Each holds an Implementation Plan and a Task Breakdown — the ordered steps from a concern's Open Issues to its Current Status.",
     "parent": "FolderNode:00CDBYV47G000",
-    "path": "planning",
     "children": [
       "BlockNode:00CN4ZQAB0001",
       "ArtifactNode:00CEA5M69R000",
@@ -240,7 +228,6 @@
     "title": "resolved",
     "text": "Closed bug reports, moved here from `bugs/` once the underlying defect was fixed and the fix was verified live — kept as a record of what broke and why, not left in the open-bugs folder above.",
     "parent": "FolderNode:00CDD68DZR000",
-    "path": "archive/reports/bugs/resolved",
     "children": [
       "BlockNode:00CDD68E08001"
     ]
@@ -251,7 +238,6 @@
     "title": "reports",
     "text": "Working reports separate from the design docs one level up — currently just `bugs/`, filed while investigating unexpected behavior in the live system.",
     "parent": "FolderNode:00CDBYV4A8000",
-    "path": "archive/reports",
     "children": [
       "BlockNode:00CDD68DZG001",
       "FolderNode:00CDD68DZR000"
@@ -263,7 +249,6 @@
     "title": "bugs",
     "text": "Open bug reports. Each is filed once a real, reproduced defect is found in the live ApeironNgn substrate; once fixed and verified, its report moves to `resolved/` rather than being deleted, so the investigation stays around as a record. No open reports at the moment.",
     "parent": "FolderNode:00CDD68DZ8000",
-    "path": "archive/reports/bugs",
     "children": [
       "BlockNode:00CDD68E00001",
       "FolderNode:00CDBYV4CG002"

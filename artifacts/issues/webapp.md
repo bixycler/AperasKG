@@ -17,6 +17,11 @@ description: What's still open in the webapp: an unverified renderer question ab
   - **Wanted**: <a name='id/BlockNode:00D9TY10H0003' class='aperas-anchor aperas-id'></a> the title and any visible name are the name of the served project, the `name` of its config, which is free-form text for the UI and neither the id of the project nor the name of a graph ([The project's id and name](../design/packaging.md#id/BlockNode:00DA0NQH4R002)).
   - **Source**: <a name='id/BlockNode:00D9TY10H0004' class='aperas-anchor aperas-id'></a> plain text: the coder's Turn 59 Report (the look at the webapp on a scratch service).
   - **Closing condition**: <a name='id/BlockNode:00D9TY10H0005' class='aperas-anchor aperas-id'></a> the cause is named, and the app on a scratch graph shows the name of the project that service serves (looked at, as in Turn 59, on a scratch service and not on the working one).
+- **The webapp renders an `aperas://id/<ID>` link as inert text**: <a name='id/BlockNode:00E59V08SR001' class='aperas-anchor aperas-id'></a> found 2026-12-06 by the coder's survey of the link code; not fixed, and not yet visible, since no stored link has that form. It becomes a defect on the day the stored form is the canonical one ([The stored form and the conversion](../design/linking.md#id/BlockNode:00E599ZN98001)).
+  
+  - **Cause, read from the code**: <a name='id/BlockNode:00E59V08SR002' class='aperas-anchor aperas-id'></a> `ID_FRAGMENT_RE` in `monorepo/packages/web/src/Inline.tsx` is `/#(?:.*\/)?id\/(…)/` and needs a `#`; an `aperas://id/<ID>` destination has none, so the link is not navigable. The webapp takes its text from the `tree` response, whose text is the stored text with the `#id/` suffix added by `bakeResolvedLinkIds` to a relative whole-file link only.
+  - **Closing condition**: <a name='id/BlockNode:00E59V08SR003' class='aperas-anchor aperas-id'></a> piece 8 of the batch of the conversion makes the webapp read the canonical form; the webapp has no test of its own, so the check is a run in the browser on a copy that holds a canonical link (see [Batch 18](../planning/core.md#id/BlockNode:00E59VCT4R001)).
+  - **Source**: <a name='id/BlockNode:00E59V08SR004' class='aperas-anchor aperas-id'></a> plain text: the coder's survey, 2026-12-06.
 
 ## Pending Tasks <a name='id/BlockNode:00CJ6V6370005' class='aperas-anchor aperas-id'></a>
 
