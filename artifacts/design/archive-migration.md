@@ -4,7 +4,11 @@ description: How a legacy `archive/` doc gets split into its own design/issues/p
 
 # Archive Migration — Design <a name='id/BlockNode:00CE01XZPG001' class='aperas-anchor aperas-id'></a>
 
+A legacy document of `archive/` is split into a concern set of its own, one sub-task at a time and newest era first.
+
 ## Context <a name='id/BlockNode:00CE01XZPG002' class='aperas-anchor aperas-id'></a>
+
+The documents of the migration's other concerns.
 
 - **Discussion**: <a name='id/BlockNode:00CE01XZPG004' class='aperas-anchor aperas-id'></a> [Inventory and open questions](../discussion/archive-migration.md#id/BlockNode:00CE0YFEN0003) — what's in `artifacts/archive/`, and decisions still open about how to split it.
 - **Issues**: <a name='id/BlockNode:00CE01XZPG005' class='aperas-anchor aperas-id'></a> [Open Issues](../issues/archive-migration.md#id/BlockNode:00CE01Y0T0002) — hazards and pending decomposition calls.
@@ -13,16 +17,33 @@ description: How a legacy `archive/` doc gets split into its own design/issues/p
 
 ## Architecture <a name='id/BlockNode:00CE01XZPG008' class='aperas-anchor aperas-id'></a>
 
-`artifacts/archive/` holds hand-written docs that predate the [Document Topology](../design/documentation.md#id/BlockNode:00CDD68E8000E)'s concern-based separation — each one mixes design, issues, planning, and history for its subject into a single file. Migrating one means splitting it into its own concern-doc-set (`design/`, `issues/`, `planning/`, `history/`, `discussion/`) under a new concern name, using the disk-first path the `kg-doc-ingest` skill defines for a genuinely new, not-yet-tracked doc set: author the split `.md` files directly, then `aperas ingest --track --flush`, verify round-trip fidelity, project, and upgrade any legacy prose cross-references into real wikilinks.
+Each legacy document becomes a concern set of its own by the disk-first path, in sub-tasks taken one at a time.
 
-Each legacy doc (or tight cluster of docs covering one subsystem) becomes its own sub-task, run to completion — including folding whatever's learned back into the `aperas`/`kg-doc-ingest` skills — before the next one starts. Sub-tasks proceed newest era to oldest: the ApeironNgn-era top-level docs first, then `reports/bugs/`, then `tdb-era/` last, since the newer docs describe the substrate this migration itself runs on and are the most load-bearing to have in the graph early.
+`artifacts/archive/` holds hand-written documents that predate the concern-based separation of the [Document Topology](documentation.md#id/BlockNode:00CDD68E8000E). Each one mixes design, issues, planning and history for its subject in a single file. Migrating one splits it into a concern set of its own (`design/`, `issues/`, `planning/`, `history/`, `discussion/`) under a new concern name.
+
+- **Disk-first path**: <a name='id/BlockNode:00E895XQZR003' class='aperas-anchor aperas-id'></a> The split uses the path that the `kg-doc-ingest` skill defines for a new doc set that is not yet tracked. The split `.md` files are written directly and then ingested with `aperas ingest --track --flush`. The round trip is verified, the files are projected, and any legacy prose cross-references are upgraded into real wikilinks.
+
+Each legacy document, or tight cluster of documents covering one subsystem, becomes its own sub-task. A sub-task runs to completion before the next one starts, and what it teaches is folded back into the `aperas` and `kg-doc-ingest` skills.
+
+- **Order**: <a name='id/BlockNode:00E895XTK8002' class='aperas-anchor aperas-id'></a> Sub-tasks run from the newest era to the oldest: the top-level documents of the ApeironNgn era first, then `reports/bugs/`, then `tdb-era/` last. The newer documents describe the substrate this migration itself runs on, so they are the most load-bearing to have in the graph early.
 
 ## Topology <a name='id/BlockNode:00CE01XZPR000' class='aperas-anchor aperas-id'></a>
 
-`archive/{design,discussion,issues,history,planning}/linking.md` are pre-migration snapshots of a doc set already fully migrated to the top-level `linking.md` concern docs — no sub-task needed for those; they stay archived as-is for history.
+Which parts of `archive/` still need a sub-task, and how the documents of `tdb-era/` and the two top-level designs are migrated.
 
-Everything else in `archive/` still needs a sub-task. Target concern names are decided per sub-task, not fixed here — see [Task Breakdown](../planning/archive-migration.md#id/BlockNode:00CE01Y1Z8003) for the current list and [Open Issues](../issues/archive-migration.md#id/BlockNode:00CE01Y0T0002) for the ones whose split isn't obvious yet.
+The `archive/{design,discussion,issues,history,planning}/linking.md` documents are snapshots of a doc set taken before its migration, which is now fully migrated to the top-level `linking.md` concern documents. They need no sub-task and stay archived as they are, for history.
 
-For `tdb-era/` specifically (this includes `Aperas-dev-status.md`, which is TDB-era in origin despite sitting at the `archive/` top level — pulled out only because its coverage spans many future dev phases too broad for that folder): don't decompose the old docs 1:1. Instead, for whatever knowledge in them is still live in the current (ApeironNgn) system, author brand-new concern docs reflecting today's understanding — following Document Topology from the start, with concern names chosen up front to avoid any collision (no post-hoc rename needed, unlike the `cli.md` → `packaging.md` incident). Anything no longer live goes to that concern's `history` doc as retired background, not carried into `design`. See [Settled](../discussion/archive-migration.md#id/BlockNode:00CE0HD0HG002).
+Everything else in `archive/` still needs a sub-task. The target concern names are decided per sub-task and are not fixed here. The [Task Breakdown](../planning/archive-migration.md#id/BlockNode:00CE01Y1Z8003) holds the current list, and the [Open Issues](../issues/archive-migration.md#id/BlockNode:00CE01Y0T0002) hold the documents whose split is not obvious yet.
 
-`Aperas-apeironngn-design.md` is settled: <a name='id/BlockNode:00CE0HPRV8002' class='aperas-anchor aperas-id'></a> decompose into multiple concern-doc-sets — it's too broad for one. `Aperas-design.md` (the pre-ApeironNgn roadmap) is different: it doesn't map cleanly onto a single subsystem's design/issues/planning/history/discussion shape, unlike every other doc migrated so far. Its structure isn't decided yet — see [Open Questions](../discussion/archive-migration.md#id/BlockNode:00CE0HD0H8001).
+**The documents of `tdb-era/`**: <a name='id/BlockNode:00CE0HPRV8001' class='aperas-anchor aperas-id'></a> They are not decomposed one to one. The knowledge in them that is still live in the ApeironNgn system goes into new concern documents that reflect today's understanding. What is no longer live goes to that concern's `history` document as retired background, and is not carried into `design`.
+
+- **`Aperas-dev-status.md`**: <a name='id/BlockNode:00E895Y1AG000' class='aperas-anchor aperas-id'></a> It is taken with `tdb-era/`, since it is TDB-era in origin. It sits at the top level of `archive/` only because its coverage spans many future phases of development, too broad for that folder.
+- **Concern names**: <a name='id/BlockNode:00E895Y1AG001' class='aperas-anchor aperas-id'></a> The new documents follow the Document Topology from the start, with concern names chosen up front to avoid any collision. No rename is needed afterwards, unlike the `cli.md` → `packaging.md` incident.
+- **Discussion**: <a name='id/BlockNode:00E895Y1AG002' class='aperas-anchor aperas-id'></a> [TDB-era migration approach](../discussion/archive-migration.md#id/BlockNode:00CE0HD0HG002).
+
+**The two top-level designs**: <a name='id/BlockNode:00CE0HPRV8002' class='aperas-anchor aperas-id'></a> They are migrated differently.
+
+- **`Aperas-apeironngn-design.md`**: <a name='id/BlockNode:00E895Y3XG002' class='aperas-anchor aperas-id'></a> Settled. It is decomposed into several concern sets, since it is too broad for one.
+- **`Aperas-design.md`**: <a name='id/BlockNode:00E895Y3XG003' class='aperas-anchor aperas-id'></a> Its structure is not decided yet. This roadmap from before ApeironNgn does not map cleanly onto the design, issues, planning, history and discussion shape of a single subsystem, unlike every other document migrated so far.
+  
+  - **Discussion**: <a name='id/BlockNode:00E895Y3XG004' class='aperas-anchor aperas-id'></a> [Open Questions](../discussion/archive-migration.md#id/BlockNode:00CE0HD0H8001).

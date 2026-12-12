@@ -97,7 +97,7 @@
       }
     ],
     "title": "design",
-    "text": "Design docs for the Aperas project, one per concern (webapp, treeview, linking, list-consumption, packaging, documentation, aperas-skill). Each holds the current, normative shape of that concern — Architecture and Topology, not the reasoning that got there; see the matching `discussion/` doc for that.",
+    "text": "Design docs for the Aperas project, one per concern (aperas-skill, archive-migration, core, documentation, linking, list-consumption, packaging, testing, treeview, webapp). Each holds the current, normative shape of its concern, its Architecture and Topology, and not the reasoning that got there. The matching `discussion/` doc holds that reasoning.",
     "parent": "FolderNode:00CDBYV47G000",
     "children": [
       "BlockNode:00CN4ZQA80001",
@@ -111,7 +111,8 @@
       "ArtifactNode:00D1D5F2SR000",
       "ArtifactNode:00CE1GW4B0000",
       "ArtifactNode:00CJ6T0XAG000"
-    ]
+    ],
+    "projectedHash": "215a1146790b2a9f2b3fbc527beb3e3d48fe41fda094ec6d1166ad3204d69193"
   },
   {
     "@id": "FolderNode:00CDBYV4BR001",
@@ -125,7 +126,7 @@
       }
     ],
     "title": "discussion",
-    "text": "Discussion docs for the Aperas project, one per concern. Schema-free and append-only — a Dashboard of pointers, Open Questions, Settled decisions, and a Freeflow list of raw investigation notes. Most things never need to leave this layer at all.",
+    "text": "Discussion docs for the Aperas project, one per concern. Schema-free and append-only, each holds a Dashboard of pointers, Open Questions, Settled decisions, and a Freeflow list of raw investigation notes. Most things never need to leave this layer at all.",
     "parent": "FolderNode:00CDBYV47G000",
     "children": [
       "BlockNode:00CN4ZQA8G001",
@@ -139,7 +140,8 @@
       "ArtifactNode:00CDDTBQWG000",
       "ArtifactNode:00CE1DDEHG000",
       "ArtifactNode:00CJ2TCV40000"
-    ]
+    ],
+    "projectedHash": "fb2b6af2f8521efb084be7320e51a21d3fb7a0635638d5ecf9208a5ef1f3e679"
   },
   {
     "@id": "FolderNode:00CDBYV4BR002",
@@ -157,6 +159,7 @@
     "parent": "FolderNode:00CDBYV47G000",
     "children": [
       "BlockNode:00CN4ZQA90001",
+      "ArtifactNode:00E80TYA9R000",
       "ArtifactNode:00CEA5MGZR000",
       "ArtifactNode:00CE01XZ8G002",
       "ArtifactNode:00D21FP1XR000",
@@ -165,7 +168,8 @@
       "ArtifactNode:00CDDTC8H0000",
       "ArtifactNode:00CE1GW4B8002",
       "ArtifactNode:00CJ6T1G4G000"
-    ]
+    ],
+    "projectedHash": "fcc8a1d8795b2f8bb1cea64464d9f4af0a611a15a56ada93710b95defff2b44e"
   },
   {
     "@id": "FolderNode:00CDBYV4BR003",
@@ -179,7 +183,7 @@
       }
     ],
     "title": "issues",
-    "text": "Issue docs for the Aperas project, one per concern. Each tracks that concern's own Open Issues and Pending Tasks, with a Resolved section recording what was found and how it was fixed, rather than deleting the record once closed.",
+    "text": "Issue docs for the Aperas project, one per concern. Each tracks its concern's own Open Issues and Pending Tasks. A Resolved section records what was found and how it was fixed, rather than deleting the record once an issue is closed.",
     "parent": "FolderNode:00CDBYV47G000",
     "children": [
       "BlockNode:00CN4ZQAAG001",
@@ -193,7 +197,8 @@
       "ArtifactNode:00CDDTBYG0000",
       "ArtifactNode:00CE1GW4B8000",
       "ArtifactNode:00CJ6T137R000"
-    ]
+    ],
+    "projectedHash": "3d5a1400924bcb9217b3de3bc8f42ad668a892d1f2b8c98cb6e5aa026b367a71"
   },
   {
     "@id": "FolderNode:00CDBYV4BR004",
@@ -207,7 +212,7 @@
       }
     ],
     "title": "planning",
-    "text": "Planning docs for the Aperas project, one per concern. Each holds an Implementation Plan and a Task Breakdown — the ordered steps from a concern's Open Issues to its Current Status.",
+    "text": "Planning docs for the Aperas project, one per concern. Each holds an Implementation Plan and a Task Breakdown, the ordered steps from a concern's Open Issues to its Current Status.",
     "parent": "FolderNode:00CDBYV47G000",
     "children": [
       "BlockNode:00CN4ZQAB0001",
@@ -220,7 +225,8 @@
       "ArtifactNode:00CDDTC3S0000",
       "ArtifactNode:00CE1GW4B8001",
       "ArtifactNode:00CJ6T19PG000"
-    ]
+    ],
+    "projectedHash": "1dc52ab98226b200a450aba9e5be9973955e0fa4073c7cce6428250d392e3dad"
   },
   {
     "@id": "FolderNode:00CDBYV4CG002",
