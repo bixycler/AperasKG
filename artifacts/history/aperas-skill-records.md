@@ -408,7 +408,11 @@ Folded into design: [Citation direction](../design/aperas-skill.md#id/BlockNode:
 
 The sanctioned exception is a **normative, singular** pointer — one whose target is the block's whole referent rather than one of many possible mentions. A design doc's own `# Context` section is the familiar instance (one link per facet, a fixed set), but it is the *property* that is sanctioned, not that location: a history milestone announcing one snapshot, or a design block naming *the* canonical exemplar, qualify the same way.
 
+- Promoted to [The sanctioned exception](../design/aperas-skill.md#id/BlockNode:00CEA5Y5JG00H)
+
 The test is whether removing the link leaves the block **incomplete**. A milestone whose content is "this snapshot was taken" no longer says what it exists to say once its pointer is gone; "here is a discussion that also touched on this" loses only enrichment, and stays forbidden. What the rule is actually against is a *list of children* — unbounded, discretionary, accumulating — so cardinality is the real criterion and direction is only its usual symptom. [current] Generalized after a milestone needed exactly such a pointer and the rule, stated as "designated index," named an instance where it meant a property.
+
+- Promoted to [The incompleteness test](../design/aperas-skill.md#id/BlockNode:00CN6SMSX0001)
 
 ### Mechanics — Checking the skill against its own record <a name='id/BlockNode:00CF5GV8FR001' class='aperas-anchor aperas-id'></a>
 
@@ -1158,6 +1162,8 @@ grep -n 'astParser.ts' AperasKG/Apeiron/BlockNode.jsonld  # pinpoint → candida
 aperas unfold BlockNode:00CDBYV4TG000                     # follow it up to design
 # two checks documented, three in the code — that difference is the finding
 ```
+
+- Promoted to [Entry route — both directions, and the gap where they meet](../design/aperas-skill.md#id/BlockNode:00CN7XM9TG001)
 
 ### Discipline — the code-entry recipe gains its return leg <a name='id/BlockNode:00CN7YEND0003' class='aperas-anchor aperas-id'></a>
 
@@ -5199,7 +5205,28 @@ Status: **v4.11.0** — Orchestrator role skill.
 ```
 
 ```
-**Shown online**: A markdown file in that folder is the source. To show it online, convert it to an HTML artifact page and publish that; the page is regenerated whole from the markdown whenever it changes and is never edited by hand. Use whatever markdown-to-HTML converter the user has; for example, `md-to-html.py` of the `mind-trail` skill (`~/source/UniinfoNotes/.claude/skills/mind-trail/`), which is an example and not a dependency. A page must begin with `<!DOCTYPE html>` and carry a `claude:search` meta, and a converter's output may lack both, so the published copy adds them.
+**Shown online**: A markdown file in that folder is the source. To show it online, convert it to an HTML artifact page and publish that; the page is regenerated whole from the markdown whenever it changes and is never edited by hand. Convert it with `skills/aperas/scripts/md_to_html.py` (`--title`, `--search`, `--out` and the markdown files), which adds the `<!DOCTYPE html>` and the `claude:search` meta itself.
+```
+
+> [!IMPORTANT]
+> **Reload After a Compaction or a Skill Edit**:
+> A compaction keeps the latest loaded copy of a skill but can cut it short at the tail, and a long session holds the copy it loaded. After a compaction, and after a verified skill edit, call the `Skill` tool for `aperas` and `aperas-orchestrator` (the tool reads the file on disk) before the first graph write.
+
+**For Skill-only changes**: <a name='id/BlockNode:00E9ADK9E0002' class='aperas-anchor aperas-id'></a> Strictly **DO NOT** run `npm run verify`. Instead, run:
+
+```bash
+python3 <skills-dir>/aperas/scripts/skill_drift.py   # <skills-dir> is .agents/skills, .claude/skills or skills
+aperas check-links
+```
+
+Run them as two commands. For `check-links`, no finding reported is the pass: the sweep reports nothing on a clean graph, so a finding means a new one. `skill_drift.py` is expected to fail at Step 7, naming the edited units, because the Grapher has not yet recorded the delta; it is expected to pass after the Grapher's Step 8. Do not treat that failure as a Coder defect.
+Running `npm run verify` on skill modifications is a severe process violation that leads to test timeouts and compute waste.
+**After the checks pass**: Tell the user that the skills changed and that a new session reads them fresh, because this session holds the old copy until it reloads.
+
+```
+**Replies to old comment threads**: The page's "send all new comments" option carries only new comments, and a reply with a mention of Claude reaches the session at once but the user batches replies, so the only way to find a reply on an old thread is to compare the page's comment threads with a baseline you keep by hand.
+**Baseline**: After each read of the threads, write for each thread its id, comment count and last-comment time to `comments-seen.json`, a small file next to the page's markdown source in the harness artifacts folder.
+**Comparison**: At the start of every turn that touches the page, and again just before saying a round is done, list the threads and compare them with `comments-seen.json`. Read in full every thread whose count or last-comment time differs from the file, resolved threads included, and answer a new reply from the user as a new comment. Update the file after the read.
 ```
 
 ### aperas — added units, v4.11 <a name='id/BlockNode:00E8THB95R001' class='aperas-anchor aperas-id'></a>
@@ -5230,6 +5257,244 @@ Supersedes: <a name='id/BlockNode:00E8THB95R009' class='aperas-anchor aperas-id'
 
 Supersedes: [old Status line](#id/BlockNode:00E8KPTF50000)
 Supersedes: [old Where they are kept](#id/BlockNode:00E5KGFK9803F)
+
+Supersedes: <a name='id/BlockNode:00E9ADMKM8001' class='aperas-anchor aperas-id'></a> [old Skill-only verification unit](#id/BlockNode:00E7GJHN00002)
+
+### Flush rule — added and superseded units, v4.11 <a name='id/BlockNode:00E9EC0VPG001' class='aperas-anchor aperas-id'></a>
+
+```
+**Manage views**:
+```
+
+```
+aperas profile create-view <name> --profile <handle> aperas unfold <ref> --view <name> aperas fold <ref> --view <name>
+```
+
+```
+Grep a concrete symbol, filename, or error string in the raw store (run `aperas flush` first: the mirror is stale until a flush):
+```
+
+```
+aperas flush grep -n -C3 '<identifier>' <apeiron>/BlockNode.jsonld
+```
+
+```
+`<apeiron>` is the `apeiron` path of the first record of `graphs` in `aperas.config.json` (the config's own directory is the base of the path); where there is no config entry to read, the standard layout is `AperasKG/Apeiron`. `-C3` context is essential to capture the `@id` line and surrounding fields (which vary in position). > [!WARNING] > **Grep on symlinks (`git grep` and `grep -r` skip a symlinked graph)**: > `git grep` and standard `grep -r` (lowercase `-r`) do **not** follow symlinks. In this repository `AperasKG` is a symlink to `../AperasKG`, so they silently skip it when run from the code repo root. Always use `grep -R` (uppercase `-R`) to follow symlinks when searching across repos, or target `<apeiron>/BlockNode.jsonld` directly (here `AperasKG/Apeiron/BlockNode.jsonld`, and `../AperasKG/Apeiron/BlockNode.jsonld` from `monorepo/`).
+```
+
+```
+**Zooming Rule**: On every hand-off, zoom the view onto the current turn's root (`**Ask**` or `**Report**`):
+```
+
+```
+aperas zoom <turn-node-id> --view <view-name>
+```
+
+```
+The receiver always reads `aperas tree --view <sender-view>` before doing any work.
+```
+
+```
+Graph mutations: run `aperas flush` once first, then stage. A write changes the graph in the service's memory and the mirror on disk is written later, so `git add` before a flush stages the old mirror. Do not put `--flush` on each write.
+```
+
+```
+**When to `aperas flush`**: Once before `git add`; before the mirror is searched with `grep` (`<apeiron>/BlockNode.jsonld` is stale until a flush); and at the end of a turn, after the last write (the Report and its zoom). The service also flushes on its own, each content mirror every 10 seconds and the threads graph and the views graph every 3 seconds, and when it stops, but a command that reads the mirror does not wait for the timer.
+```
+
+```
+**What `aperas flush` syncs**: Every graph written since its last flush: the content graphs (every mirror of `graphs` in `aperas.config.json`), the threads graph (`.threads/Apeiron`) and the views graph (`.views`). One call syncs them all; a graph nobody wrote is skipped. A mirror file that changed on disk since the service last read it (a `git pull`, a hand-edit) makes the flush refuse and write nothing; the agent reports a refused flush and never retries it or reaches for `--clobber`: it stops and reports to its upline.
+```
+
+```
+**`--clobber` has no place in a recipe**: `aperas flush --clobber` writes every graph over the disk unconditionally, discarding the external change that made a plain flush refuse. Use it only when the user has decided to keep the service's state over the disk's. The counterpart `aperas reload --discard` keeps the disk's.
+```
+
+```
+**`--flush` on a write**: Every mutating command accepts `--flush`, and all it does is the same sync, run for the call. It has no other effect on the write, the view or the projection, so a recipe leaves it out.
+```
+
+```
+| Operation | Command Pattern | Key Rule / Note | |---|---|---| | **Peek / View** | `aperas unfold <ref> [--view <n>]` / `tree` | Peek node or render structured view lens | | **Inspect State** | `aperas show <ref> [--text]` / `backlinks` | Exact stored text, full record, or dependents | | **Insert Turn** | `cat turn.md \| aperas insert <id> --after <a>`| Pipes markdown AST subtree after anchor child | | **Zoom View** | `aperas zoom <id> --view <name>` | Re-roots view onto current Ask or Report | | **Update Node** | `echo "text" \| aperas update <id> [--text-only]`| `--text-only` preserves kids; bare tombstones | | **Insert / Reposition**| `aperas insert <par> [--after <sib>]` | Bullet `- ` inserts; no body and `< /dev/null` moves node; never `< /dev/null` on an insert with a body or pipe (it replaces the pipe, so the CLI takes it for a move) | | **Sweep / Service** | `aperas check-links` / `service status` | Sweeps internal links (about 2.4 s; every write already reports link breakage itself, so the sweep is the net, run by the Grapher at its finishing turn; it reports nothing on a clean graph, so a finding is new); reads the service without touching it (a restart is the user's to approve) | | **Flush** | `aperas flush` | Syncs every written graph to its mirror; once before `git add`, before a `grep` of the mirror, and at the end of a turn, after the last write (the Report and its zoom) | | **Link** | `[title](aperas://id/<ID>)` | The stored form of an internal reference, with `<ID>` the full `Kind:snowflake` id (`BlockNode:00E5…`); write it through `insert` and `update` and read it with `show --text` | | **Version** | `aperas --version` | Prints the version of the CLI and does not touch the service |
+```
+
+```
+aperas unfold <ref> [--view <name>] # Peek node or unfold into view aperas tree --view <name> # Render structured lens of view cat turn.md | aperas insert <turn-id> --after <ask> # Insert Work + Report tree aperas zoom <id> --view <name> # Re-root view onto Ask/Report echo "text" | aperas update <id> --text-only # Update node (preserves kids) echo "- text" | aperas insert <par> --after <sib> # Insert list item (needs bullet) aperas insert <id> --after <sib> < /dev/null # Move node, no body (a move reads stdin to its end; a harness can leave it open). Move only: never on an insert with a body or pipe, because the redirect replaces the pipe and the CLI takes it for a move aperas check-links [--repair] # Sweep / repair link integrity
+```
+
+```
+Run `aperas flush` once at the end of the turn, after the last write (the Report and its zoom; the graphs sync on a timer too), and before any `grep` of `<apeiron>/BlockNode.jsonld`, which is stale until a flush.
+```
+
+```
+# 1. Sync the mirror, then grep the raw store for the relevant filename or symbol (<apeiron> is the graph's path in aperas.config.json, here AperasKG/Apeiron): aperas flush grep -n -C3 '<filename.ts>' <apeiron>/BlockNode.jsonld
+```
+
+```
+Run `aperas flush` once, then stage verified graph mutations in the project's graph, `<apeiron>` and `<artifacts>` from `aperas.config.json`:
+```
+
+```
+aperas flush git add <apeiron> <artifacts> # the graph is in the project's repository git -C AperasKG add -u # this repository: AperasKG/ is a repository of its own
+```
+
+```
+**Project & Stage**: Project modified docs (`aperas project <path>`) run `aperas flush` once, and stage the project's graph (`<apeiron>` and `<artifacts>`, or `AperasKG/` in this repository).
+```
+
+```
+Update existing node: `echo "content" | aperas update <id>`
+```
+
+```
+Insert new node: `echo "- item" | aperas insert <parent-id>`
+```
+
+```
+Reposition node without reminting: `aperas insert <node-id> --after <anchor-id> < /dev/null`.
+```
+
+```
+Flush once with `aperas flush`, then stage: `git add <apeiron> <artifacts>/<path>` (or `git -C AperasKG add <path>` in this repository)
+```
+
+```
+**Move nodes cleanly**: Use `aperas insert <node-id> --after <anchor-id> < /dev/null`.
+```
+
+```
+Stage each write in the project's graph as it lands, after one `aperas flush` (a write reaches the mirror on a timer, so `git add` before a flush stages the old mirror): `git add <apeiron> <artifacts>` (the paths of `graphs` in `aperas.config.json`) when the graph is in the project's repository, and `git add AperasKG/` in this repository, where the graph is a repository of its own.
+```
+
+```
+**The profiles**: Create `<p>` (yours), `<p>-grapher` and `<p>-coder` when they are missing: `aperas profile create <handle> --kind agent`. Check with `aperas profile list`.
+```
+
+```
+**The views**: A view belongs to the profile of its owner in the table of *Hand-Off Views & Zooming* of the base skill. You create all of them, each with `aperas profile create-view <name> --profile <owner>`: `<p>-orchestrator-grapher` and `<p>-orchestrator-coder` under `<p>`, `<p>-grapher-orchestrator` under `<p>-grapher`, `<p>-coder-orchestrator` under `<p>-coder`, and `<p>-<topic>` under your own profile.
+```
+
+```
+`aperas insert <node-id> --after <anchor-id>` (or `--before <anchor-id>`) with no body moves the existing node next to the anchor, keeping its ID, backlinks and history; the anchor's parent becomes the node's new parent:
+```
+
+```
+aperas insert <node-id> --after <anchor-id> < /dev/null
+```
+
+```
+**Preserving Children with `--text-only`**:
+```
+
+```
+echo "updated text" | aperas update <item-id> --text-only
+```
+
+```
+`--text-only` updates the item's `.text` (and `.title` if a lead-in exists) while leaving all existing child blocks completely untouched. > [!WARNING] > **Pipe the item's text alone**: `--text-only` takes the first line as the text and prepends any overflow raw, so a piped list (or any further blocks) as the text makes new children and leaves the item with no text. A tombstoned block comes back with `aperas revive <id> [--after <sibling>]`, which restores that block alone (its tombstoned children stay so).
+```
+
+```
+**Ordinary text change without `--text-only`**: Pipe bare text with **no bullet marker**:
+```
+
+```
+echo "updated text" | aperas update <item-id>
+```
+
+```
+*Note*: Without `--text-only`, this replaces the item's text **and reconciles its children** (tombstoning any unstated child blocks).
+```
+
+```
+Use `n.` marker when updating an ordered item (e.g. `echo "1. updated text" | aperas update <item-id>`).
+```
+
+```
+**Always use `--text-only`** when retitling headings:
+```
+
+```
+echo "## Corrected Heading" | aperas update <heading-id> --text-only
+```
+
+```
+`--text-only` updates `.title` and `.text` while leaving child blocks completely untouched.
+```
+
+```
+**Single Artifact**:
+```
+
+```
+git mv old.md new.md aperas ingest <new-path> --track
+```
+
+```
+Rename detection matches by abstract-text equality against tracked nodes whose old path vanished.
+```
+
+```
+Preview commands (`tree`, `unfold`, `backlinks`) display truncated abstracts. To inspect exact stored state:
+```
+
+```
+aperas show <ref> # Full record: props, tombstonedAt, parent, children, links, text aperas show <ref> --text # Exact stored text only, undecorated
+```
+
+```
+To edit safely: dump `aperas show <ref> --text > edit.txt`, modify what is needed, and `cat edit.txt | aperas update <ref>`.
+```
+
+```
+`aperas unfold <ref> --view <name>`: Adds `<ref>` to `<name>`'s `unfolds` set for persistent rendering in `aperas tree --view <name>`.
+```
+
+```
+Grep the JSON-LD mirror directly for fast, untruncated content search, where `<apeiron>` is the `apeiron` path of a graph in the `graphs` of `aperas.config.json` (here `AperasKG/Apeiron`):
+```
+
+```
+aperas flush # the mirror is stale until a flush grep -n -C3 '<pattern>' <apeiron>/BlockNode.jsonld
+```
+
+```
+Matches are candidate IDs. Always inspect live status via `aperas show <id>`.
+```
+
+```
+Use `--view` to bring distant parts of the tree together side by side:
+```
+
+```
+for doc in issues/a.md discussion/b.md design/c.md; do aperas unfold "$doc" --view comparison-lens done aperas tree --view comparison-lens
+```
+
+Supersedes: <a name='id/BlockNode:00E9EC0VPR01D' class='aperas-anchor aperas-id'></a> [Grep a concrete symbol, filename, or err…](#id/BlockNode:00CS1593MR00J)
+Supersedes: [aperas profile create-view <name> --prof…](#id/BlockNode:00CS1593MR00X)
+Supersedes: [aperas zoom <turn-node-id> --view <view-…](#id/BlockNode:00CS1593MR01S)
+Supersedes: [Update existing node: `echo "content" | …](aperas://id/BlockNode:00CS1593NR00F)
+Supersedes: [Insert new node: `echo "- item" | aperas…](#id/BlockNode:00CS1593NR00G)
+Supersedes: [Project: `aperas project <path> --flush`…](#id/BlockNode:00CS1593NR00S)
+Supersedes: [aperas profile create-view <name> --prof…](#id/BlockNode:00CTTFFW0G007)
+Supersedes: [Grep a concrete symbol, filename, or err…](#id/BlockNode:00CV2CFX70005)
+Supersedes: [aperas zoom <report-id> --view <p>-coder…](#id/BlockNode:00CVJXQWNR00B)
+Supersedes: [echo yes | aperas project .threads/coder…](#id/BlockNode:00CVJXQWNR00D)
+Supersedes: [aperas zoom <report-id> --view <p>-graph…](#id/BlockNode:00CVJXQWNR00M)
+Supersedes: [echo yes | aperas project .threads/graph…](#id/BlockNode:00CVJXQWNR00P)
+Supersedes: [cat << 'EOF' | aperas insert <turn-id> -…](#id/BlockNode:00D1FMCWF8003)
+Supersedes: [cat << 'EOF' | aperas insert <turn-id> -…](#id/BlockNode:00D1FMGCFG003)
+Supersedes: [Grep a concrete symbol, filename, or err…](#id/BlockNode:00E5KGFK9800G)
+Supersedes: [# 1. Grep the raw store for the relevant…](#id/BlockNode:00E5KGFK9801M)
+Supersedes: [Stage verified graph mutations in the pr…](#id/BlockNode:00E5KGFK9801W)
+Supersedes: [**Project & Stage**: Project modified do…](#id/BlockNode:00E5KGFK98027)
+Supersedes: [Reposition node without reminting: `aper…](aperas://id/BlockNode:00E5KGFK98029)
+Supersedes: [Stage: `git add <apeiron> <artifacts>/<p…](#id/BlockNode:00E5KGFK9802D)
+Supersedes: [**Move nodes cleanly**: Use `aperas inse…](#id/BlockNode:00E5KGFK98030)
+Supersedes: [Stage each write in the project's graph …](#id/BlockNode:00E5KGFK9803B)
+Supersedes: [# RIGHT: an insert with a body takes the…](#id/BlockNode:00E8KPTJPR004)
+Supersedes: [echo "updated text" | aperas update <ite…](#id/BlockNode:00E8KPZSN0002)
+Supersedes: [cat <temp-file>.md | aperas update <id> …](#id/BlockNode:00E8KPZSN0005)
 
 ## references/mechanics.md — units recorded by hand <a name='id/BlockNode:00E89DRTC8000' class='aperas-anchor aperas-id'></a>
 

@@ -45,3 +45,7 @@ The full packaging effort is done, with no open gaps, and every part of it is sh
   - **Handshake**: <a name='id/BlockNode:00E93MZ5DG002' class='aperas-anchor aperas-id'></a> The handshake of the service carries the set of its operations and the stored shape of the mirror, so an old service and a new client refuse each other with the restart message ([the identity and the handshake](../design/packaging.md#id/BlockNode:00D9YRBH4G001)).
   - **Fingerprint**: <a name='id/BlockNode:00E93MZ5DG003' class='aperas-anchor aperas-id'></a> The fingerprint of the code leaves out the tests.
   - **Built copy**: <a name='id/BlockNode:00E93MZ5DG004' class='aperas-anchor aperas-id'></a> The real service runs from a built copy of the bundle, renewed by `npm run refresh:built` ([the built copy](../design/packaging.md#id/BlockNode:00E5EDGKHR001)).
+- **The socket and its run directory tightened**: <a name='id/BlockNode:00E9ZK41DG000' class='aperas-anchor aperas-id'></a> 2026-12-13. The change closes [the issue](../issues/packaging.md#id/BlockNode:00E9EESP1R002), and it is built, verified and running in the real service since its restart.
+  
+  - **Modes**: <a name='id/BlockNode:00E9ZK41DR000' class='aperas-anchor aperas-id'></a> The run directory is made at 0700 and a wider existing one is tightened at start, and the socket is 0600 as the bind completes. A test in the service suite checks both.
+  - **Checks**: <a name='id/BlockNode:00E9ZK41DR001' class='aperas-anchor aperas-id'></a> The commit suite passed 1483 of 1483 and the processes suite 28 of 28.

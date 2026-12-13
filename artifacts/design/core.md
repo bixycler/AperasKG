@@ -14,14 +14,14 @@ The discussion, issues and history that this design rests on.
 
 - **Issues**: <a name='id/BlockNode:00D24N87SR003' class='aperas-anchor aperas-id'></a> The gap this document fills, and the issues that its rules answer.
   
-  - **The gap**: <a name='id/BlockNode:00E8N6FNEG002' class='aperas-anchor aperas-id'></a> [No design for the store, hydration or the service lifecycle](../issues/core.md#id/BlockNode:00D0W07DRR000) is the gap this document fills for the store and its mirror, and the service lifecycle stays outside it.
+  - **The gap**: <a name='id/BlockNode:00E8N6FNEG002' class='aperas-anchor aperas-id'></a> This document fills the gap of a design for the store and its mirror, and the service lifecycle stays outside it.
   - **The rules that answer an issue**: <a name='id/BlockNode:00E8N6FNEG003' class='aperas-anchor aperas-id'></a> Five issues, each with the section that answers it.
     
-    - **First-match path lookup**: <a name='id/BlockNode:00E8N6FNEG004' class='aperas-anchor aperas-id'></a> [`findByExactPath` takes the first node found at a path](../issues/core.md#id/BlockNode:00D22ZMTKG001), answered in Lookups by a literal value.
-    - **Newest-first links**: <a name='id/BlockNode:00E8N6FNEG005' class='aperas-anchor aperas-id'></a> [the tree view lists a block's links newest first](../issues/core.md#id/BlockNode:00D22ZK7C8001), answered in Ordering.
-    - **Any key as a predicate**: <a name='id/BlockNode:00E8N6FNEG006' class='aperas-anchor aperas-id'></a> [`encodeDoc` and `mintEmbedded` write any key as a predicate](../issues/core.md#id/BlockNode:00D22ZWZMR001), answered in The data model and Open points.
-    - **Full-store scans**: <a name='id/BlockNode:00E8N6FNEG007' class='aperas-anchor aperas-id'></a> [full-store scans](../issues/core.md#id/BlockNode:00D0W02KPG001), answered in The data model and The index.
-    - **Two documents under one id**: <a name='id/BlockNode:00E8N6FNEG008' class='aperas-anchor aperas-id'></a> [two documents under one `@id`](../issues/core.md#id/BlockNode:00CHXSZ56R001), answered in The load and the flush.
+    - **First-match path lookup**: <a name='id/BlockNode:00E8N6FNEG004' class='aperas-anchor aperas-id'></a> `findByExactPath` takes the first node found at a path, answered in Lookups by a literal value.
+    - **Newest-first links**: <a name='id/BlockNode:00E8N6FNEG005' class='aperas-anchor aperas-id'></a> The tree view lists a block's links newest first, answered in Ordering.
+    - **Any key as a predicate**: <a name='id/BlockNode:00E8N6FNEG006' class='aperas-anchor aperas-id'></a> `encodeDoc` and `mintEmbedded` write any key as a predicate, answered in The data model and Open points.
+    - **Full-store scans**: <a name='id/BlockNode:00E8N6FNEG007' class='aperas-anchor aperas-id'></a> The scans of the whole store, answered in The data model and The index.
+    - **Two documents under one id**: <a name='id/BlockNode:00E8N6FNEG008' class='aperas-anchor aperas-id'></a> Two documents under one `@id`, answered in The load and the flush.
 - **History**: <a name='id/BlockNode:00D24N87SR004' class='aperas-anchor aperas-id'></a> [Core — History](../history/core.md#id/BlockNode:00D21FP4Z0001), which records the substrates the engine has had (TerminusDB, then Oxigraph), the reasons for each move, the rollout of ApeironNgn and the performance work on the Oxigraph store.
 
 ## Status <a name='id/BlockNode:00D24N87SR005' class='aperas-anchor aperas-id'></a>
@@ -30,28 +30,11 @@ A draft of rules the engine must satisfy, with each difference of the code from 
 
 A draft, written with the user from 2026-10-12 to 2026-10-16 and fact-checked against the code and against the mirror on 2026-10-12. The statements are rules the engine must satisfy, not a description of today's code.
 
-- **Differences from the code**: <a name='id/BlockNode:00E8N632X0003' class='aperas-anchor aperas-id'></a> Where the code differs from a rule the difference is filed as an issue, and these are the ones filed.
-  
-  - [tombstoning leaves content on the node](../issues/core.md#id/BlockNode:00D252W7VG001)
-  - [sibling indexes are not kept dense](../issues/core.md#id/BlockNode:00D252Y7WR001)
-  
-  - [a child can end with two `parent` pairs](../issues/core.md#id/BlockNode:00D2532JJR001)
-  - [the kind of an id and an id-like string](../issues/core.md#id/BlockNode:00D2534RSG001)
-  - [the store is read outside the helpers](../issues/core.md#id/BlockNode:00D2536E1R001)
-  - [the loader writes `parent` from its own pair](../issues/core.md#id/BlockNode:00D2538VKR001)
-  - [the scans behind every list of the ids of a kind](../issues/core.md#id/BlockNode:00D0W02KPG001)
-  - [artifacts ingested without a `type`](../issues/core.md#id/BlockNode:00D253D680001)
-  - [the first-match lookup of a path](../issues/core.md#id/BlockNode:00D22ZMTKG001)
-  - [the order of a block's links](../issues/core.md#id/BlockNode:00D22ZK7C8001)
-  - [`danglingRefs` computed and not read by the service](../issues/core.md#id/BlockNode:00D258W098001)
-  - [the thread-scope test inside the engine's directory](../issues/core.md#id/BlockNode:00D2590B2R001)
-  - [the code differs from the boundary](../issues/core.md#id/BlockNode:00D4NBNCF8001)
-  - [the first-match `ownerOfLink`](../issues/core.md#id/BlockNode:00D2593220001)
-  - [a repeated `@id` that is logged and merged](../issues/core.md#id/BlockNode:00D2595QAG001)
+- **Differences from the code**: <a name='id/BlockNode:00E8N632X0003' class='aperas-anchor aperas-id'></a> Where the code differs from a rule, the difference is filed as an issue.
 
 What is not decided is listed under [Open points](#id/BlockNode:00D24N87T000J), and the Open points are the work that remains.
 
-The engine of this design has been the working service's since the cutover of 2026-10-24 ([the record](../planning/core.md#id/BlockNode:00D9QVYM5R001)). The old engine stays in `Aperas/` on its branch as the reference, and the deliberate differences of the new engine from it are Layer 4 of the [Verification Plan](../planning/core.md#id/BlockNode:00D3XQW6AR002).
+The engine of this design has been the working service's since the cutover of 2026-10-24. The old engine stays in `Aperas/` on its branch as the reference, and the deliberate differences of the new engine from it are Layer 4 of its verification plan.
 
 ## Purpose and scope <a name='id/BlockNode:00D24N87SR006' class='aperas-anchor aperas-id'></a>
 
@@ -77,7 +60,7 @@ The engine is the graph the service holds in memory, between the mirror on disk 
   
   - **The workload**: <a name='id/BlockNode:00E8N6G4M0002' class='aperas-anchor aperas-id'></a> Commands read whole nodes, render trees of them, and write the mirror by a dump at each flush.
   - **The edge layout**: <a name='id/BlockNode:00E8N6G4M0003' class='aperas-anchor aperas-id'></a> An edge layout, which holds every property as a statement of its own, pays a lookup for each property read. It suits arbitrary pattern queries over an open vocabulary, and Aperas has neither: its vocabulary is closed and the shell asks no such query (see [Closed vocabulary](#id/BlockNode:00D24N87SR00E) and [Not offered](#id/BlockNode:00D24N87T000H)).
-  - **The evidence**: <a name='id/BlockNode:00E8N6G4M0004' class='aperas-anchor aperas-id'></a> It is filed in [the full-store scans](../issues/core.md#id/BlockNode:00D0W02KPG001) and [the cost of a write](../issues/core.md#id/BlockNode:00D22Z1HJ8001), and the move away from the edge layout is recorded in [the history](../history/core.md#id/BlockNode:00D21FP4ZG009).
+  - **The evidence**: <a name='id/BlockNode:00E8N6G4M0004' class='aperas-anchor aperas-id'></a> The cost of a full-store scan and of a write is measured, and the move away from the edge layout is part of the engine history.
 - **Outside this document**: <a name='id/BlockNode:00D24N87SR00C' class='aperas-anchor aperas-id'></a> The service lifecycle, the mapping of markdown, the addressing grammar and the views are left out, and each consumes the engine without changing its rules.
   
   - **The service lifecycle**: <a name='id/BlockNode:00E8N6G658002' class='aperas-anchor aperas-id'></a> Start, stop, the timing and the guard of a flush, ownership of the process, recovery and the waits of the client.
@@ -138,7 +121,7 @@ Only reference and embed fields hold pairs (see [Literal fields are properties o
     - **The wrong sort of value**: <a name='id/BlockNode:00E8N6MZ28004' class='aperas-anchor aperas-id'></a> Its value is of the wrong sort for the field, an id for a reference or embed field or a value of the declared type for a literal field (see [Storage kinds](#id/BlockNode:00D24N87SR00H) and [Literal types](#id/BlockNode:00D24N87SR00J)).
     - **A second value**: <a name='id/BlockNode:00E8N6MZ28005' class='aperas-anchor aperas-id'></a> It adds a second value to a `one` or `optional` field.
   - **Replacing a value**: <a name='id/BlockNode:00E8N6MZ28006' class='aperas-anchor aperas-id'></a> Replacing the value of such a field is a clear and then an add (see [Writes](#id/BlockNode:00D24N87T000C)).
-  - **Every write**: <a name='id/BlockNode:00E8N6MZ28007' class='aperas-anchor aperas-id'></a> The rule holds for every write, including the two paths that take keys from outside the schema, the load of a mirror document and the minting of an embedded node ([the issue](../issues/core.md#id/BlockNode:00D22ZWZMR001)), and so for the tests that write made-up predicates on scratch stores ([the stale smoke test](../issues/core.md#id/BlockNode:00D22ZV0FG001)).
+  - **Every write**: <a name='id/BlockNode:00E8N6MZ28007' class='aperas-anchor aperas-id'></a> The rule holds for every write, including the two paths that take keys from outside the schema, the load of a mirror document and the minting of an embedded node, and so for the tests that write made-up predicates on scratch stores.
   - **Partitioning**: <a name='id/BlockNode:00E8N6MZ28008' class='aperas-anchor aperas-id'></a> For a field marked partitioning the engine ensures the mark and refuses the writes that would break it (see [Partitioning fields](#id/BlockNode:00D3CJDGH8001)).
 - **Ports, the two ends of a pair**: <a name='id/BlockNode:00D3CJCK10001' class='aperas-anchor aperas-id'></a> A port is a sub-address of a node that continues its deep path, and a pair joins an outgoing port of its subject to an incoming port of its object. "Port" is one notion with these two ends.
   
@@ -166,7 +149,7 @@ Only reference and embed fields hold pairs (see [Literal fields are properties o
   - **A tombstone**: <a name='id/BlockNode:00E8N6RX38003' class='aperas-anchor aperas-id'></a> It is in no container's list (see [Tombstones](#id/BlockNode:00D3CHJXK8000)).
 - **Where a node's parent comes from**: <a name='id/BlockNode:00D2562RC8001' class='aperas-anchor aperas-id'></a> The order of the children lives in the stored containment list of their container, whose positions are the order, so the list is not derived from the parent.
   
-  - **Today's code**: <a name='id/BlockNode:00E8N6RYP0002' class='aperas-anchor aperas-id'></a> It extracts a sibling index for each child from the stored `children` at load, keeps it with the child's `parent`, and derives `children` from them afterwards. A file whose `parent` and `children` disagree loads as it stands ([the issue](../issues/core.md#id/BlockNode:00D2538VKR001)).
+  - **Today's code**: <a name='id/BlockNode:00E8N6RYP0002' class='aperas-anchor aperas-id'></a> It extracts a sibling index for each child from the stored `children` at load, keeps it with the child's `parent`, and derives `children` from them afterwards. A file whose `parent` and `children` disagree loads as it stands.
   - **The engine**: <a name='id/BlockNode:00E8N6RYP0003' class='aperas-anchor aperas-id'></a> It keeps the order in the list itself and reads an item's place from its port (see [Ordered fields](#id/BlockNode:00D255WVK0001)).
   - **The mirror**: <a name='id/BlockNode:00E8N6RYP0004' class='aperas-anchor aperas-id'></a> It states containment twice, in the container's `children` and in the child's `parent`, redundantly, for clarity. When the two disagree, the shell's load applies its rule (see [A file whose `parent` and `children` disagree](#id/BlockNode:00D2PV8GC0001)).
 - **Records follow containment**: <a name='id/BlockNode:00D2T5P9Y8001' class='aperas-anchor aperas-id'></a> The records are arranged in the containment tree, a node's record under its container's, as the documents are in the mirror, and not in one flat table of all subjects.
@@ -245,7 +228,7 @@ A tombstone marks a removed node so that the links to it do not dangle, until th
   - **The scope**: <a name='id/BlockNode:00E8N6Z370004' class='aperas-anchor aperas-id'></a> The engine tombstones one node, or a subtree over containment, and the rule that a removed artifact tombstones its whole subtree is the shell's.
   - **Why it stays**: <a name='id/BlockNode:00E8N6Z370005' class='aperas-anchor aperas-id'></a> A tombstone stays only to catch incoming links, so that they do not dangle.
   - **What the commands show**: <a name='id/BlockNode:00E8N6Z370006' class='aperas-anchor aperas-id'></a> Which commands show a tombstoned node, and how they mark it, belongs to the commands and not to the engine. The shell's rules for a removed node are under [A removed node leaves its container](#id/BlockNode:00D24N87T000R).
-  - **A recorded gap**: <a name='id/BlockNode:00E8N6Z370007' class='aperas-anchor aperas-id'></a> [A block that is unreachable and was never tombstoned is never collected](../issues/core.md#id/BlockNode:00D1A2AY68001).
+  - **A recorded gap**: <a name='id/BlockNode:00E8N6Z370007' class='aperas-anchor aperas-id'></a> A block that is unreachable and was never tombstoned is never collected.
   - **Revive and the grace window**: <a name='id/BlockNode:00E8N6Z370008' class='aperas-anchor aperas-id'></a> The engine has a `revive`, symmetric to `tombstone`, and its sweep keeps a young tombstone for a grace window. Both follow as sub-items.
   
   - **Revive**: <a name='id/BlockNode:00E8MDT6GR000' class='aperas-anchor aperas-id'></a> `revive(graph, id, host, at?)` is the engine's way back, symmetric to `tombstone`, and it works by the schema roles `containment` and `formerContainer`, with no field name in it. It clears the marker and the former container of the node and lists it in `host`, at the place `at` or at the end.
@@ -301,7 +284,7 @@ The engine holds several graphs, each named by a `graph.domain`, with an id that
 - **A reference across graphs**: <a name='id/BlockNode:00D4KD44M8001' class='aperas-anchor aperas-id'></a> The engine keeps a pair across graphs working, as [Reads and rules across graphs](#id/BlockNode:00D5AYGHJ0001) states, and for the same reason it refuses to drop a graph while a pair from another graph points into it (see [Dropping a graph](#id/BlockNode:00D3CHJXK8004)).
   
   - **The threads graph**: <a name='id/BlockNode:00E8N72WF0002' class='aperas-anchor aperas-id'></a> The main graph holds no reference into the threads graph. The root folder of the main graph has no `children` entry for a `.threads` folder, because the prefix `.threads` is the alias of the address of the threads graph, which has a root folder of its own (see [The address of a thread document](packaging.md#id/BlockNode:00DB63KR0R001)).
-  - **The older layout**: <a name='id/BlockNode:00E8N72WF0003' class='aperas-anchor aperas-id'></a> A project of the older layout still holds that reference, [the ghost folder](../issues/core.md#id/BlockNode:00D417WK80001), until the migration of the legacy state takes it out (see [The migration of the legacy state directory](packaging.md#id/BlockNode:00DB3889X0001)).
+  - **The older layout**: <a name='id/BlockNode:00E8N72WF0003' class='aperas-anchor aperas-id'></a> A project of the older layout still holds that reference, the ghost folder, until the migration of the legacy state takes it out (see [The migration of the legacy state directory](packaging.md#id/BlockNode:00DB3889X0001)).
 
 ### Ordering <a name='id/BlockNode:00D24N87SR01C' class='aperas-anchor aperas-id'></a>
 
@@ -417,7 +400,7 @@ The shell constructs the engine with its schema (see [The meta-model](#id/BlockN
   - **No load or dump**: <a name='id/BlockNode:00E8N92088003' class='aperas-anchor aperas-id'></a> The engine has none of its own. The shell loads the mirror and builds the engine's graphs through the [persistence API](#id/BlockNode:00D4MZ7DZG001), and at a flush reads the records out and dumps them (see [The shell, on disk](#id/BlockNode:00D3CHMYQG001)).
 - **Three rules of the interface**: <a name='id/BlockNode:00DB164NTR001' class='aperas-anchor aperas-id'></a> The interface is closed, so that the engine can be replaced behind it by a native one without a change in how the shell uses it.
   
-  - **The native engine**: <a name='id/BlockNode:00E8N921RR002' class='aperas-anchor aperas-id'></a> It is the engine that [the direction](../planning/core.md#id/BlockNode:00DB0G1190001) names for a later time.
+  - **The native engine**: <a name='id/BlockNode:00E8N921RR002' class='aperas-anchor aperas-id'></a> It is the engine that is planned for a later time.
   - **Who is bound**: <a name='id/BlockNode:00E8N921RR003' class='aperas-anchor aperas-id'></a> The engine today, the in-house JavaScript ApeironNgn, is bound by all three rules.
   
   - **No abuse of callbacks**: <a name='id/BlockNode:00DB164NTR002' class='aperas-anchor aperas-id'></a> An interface that reduces callbacks is considered first. Where that reduction would hurt performance or make things more complicated, the engine calls into shell code through a callback the shell registers, as [the change observer](#id/BlockNode:00E87MWY1R001) does. The schema needs no callback, since it reaches the engine as data when the shell constructs it (see [The meta-model](#id/BlockNode:00D4MYZ6Q0000)).
@@ -438,7 +421,7 @@ The shell constructs the engine with its schema (see [The meta-model](#id/BlockN
     - **The one exception**: <a name='id/BlockNode:00E8N925A8002' class='aperas-anchor aperas-id'></a> A [change observer](#id/BlockNode:00E87MWY1R001) that the shell registers with `observeChanges` is a function of the shell that the engine holds and calls with plain data, as [No abuse of callbacks](#id/BlockNode:00DB164NTR002) allows.
     - **No objects of their own**: <a name='id/BlockNode:00E8N925A8003' class='aperas-anchor aperas-id'></a> No node, record, field, view or other part of the graph is an object with a lifetime of its own on the shell's side.
     - **Batches**: <a name='id/BlockNode:00E8N925A8004' class='aperas-anchor aperas-id'></a> A read that needs many values is answered as one batch (the record of a node, the ids of a kind in a graph), not as one object for each value.
-    - **Why**: <a name='id/BlockNode:00E8N925A8005' class='aperas-anchor aperas-id'></a> A native engine, the one that [the direction](../planning/core.md#id/BlockNode:00DB0G1190001) names, can then cross the boundary with one pointer and plain values. The wrapper objects of the earlier store, one for each quad and term ([the wasm boundary](../history/core.md#id/BlockNode:00D39EQJY0002)), are why the rule exists.
+    - **Why**: <a name='id/BlockNode:00E8N925A8005' class='aperas-anchor aperas-id'></a> A native engine, the one that is planned, can then cross the boundary with one pointer and plain values. The wrapper objects of the earlier store, one for each quad and term, are why the rule exists.
 - **Outside the interface**: <a name='id/BlockNode:00E87MWY1R000' class='aperas-anchor aperas-id'></a> The engine module exports one function beside the interface, for the tests only.
   
   - **`inspectEngine`**: <a name='id/BlockNode:00E87MWY1R003' class='aperas-anchor aperas-id'></a> The tests read the engine's registry through it, and the service does not call it.
@@ -561,14 +544,14 @@ The scan that builds the folder tree skips every dot name, and the file walk dif
 - **Dot names are skipped**: <a name='id/BlockNode:00E5B9PJ6R002' class='aperas-anchor aperas-id'></a> The scan that builds the folder tree (`buildFolderTree`, `core/src/folders.ts`) ignores any entry whose name starts with a dot, in every graph, so it never builds a `FolderNode` for `.threads` or any other dot directory.
   
   - **The threads graph**: <a name='id/BlockNode:00E8NBG820002' class='aperas-anchor aperas-id'></a> It has a root of its own, `.threads/artifacts/`, and the scan of its folders starts inside it, so the skip costs it nothing; `aperas tree .threads` shows that `FolderNode`.
-- **A behaviour, not a defect**: <a name='id/BlockNode:00E5B9PJ6R003' class='aperas-anchor aperas-id'></a> The skip is meant (see [the issue of the dot-name skip](../issues/core.md#id/BlockNode:00D79JHQ40001), resolved).
+- **A behaviour, not a defect**: <a name='id/BlockNode:00E5B9PJ6R003' class='aperas-anchor aperas-id'></a> The skip is meant.
 - **The file walk differs**: <a name='id/BlockNode:00E5B9PJ6R004' class='aperas-anchor aperas-id'></a> `listArtifactFiles` (`core/src/artifacts.ts`) enters dot directories and skips only dot files, which leaves one case open (see [The folder scan skips every dot name](packaging.md#id/BlockNode:00DBR0SGT8001)).
 
 ### The load and the flush <a name='id/BlockNode:00D3CHMYQG002' class='aperas-anchor aperas-id'></a>
 
 The load rejects a repeated `@id` and settles a file whose `parent` and `children` disagree, and a flush is a dump of the engine's records.
 
-- **An `@id` names one document**: <a name='id/BlockNode:00D24N87SR01P' class='aperas-anchor aperas-id'></a> No two documents may share one, and the load rejects a repeat (see [A repeated `@id` at load](#id/BlockNode:00D2PC3ZG8001); [the issue](../issues/core.md#id/BlockNode:00CHXSZ56R001)).
+- **An `@id` names one document**: <a name='id/BlockNode:00D24N87SR01P' class='aperas-anchor aperas-id'></a> No two documents may share one, and the load rejects a repeat (see [A repeated `@id` at load](#id/BlockNode:00D2PC3ZG8001)).
 - **A repeated `@id` at load**: <a name='id/BlockNode:00D2PC3ZG8001' class='aperas-anchor aperas-id'></a> The load rejects every document that carries a repeated `@id`, keeps none of them, reports the id, and goes on with the other documents.
 - **A file whose `parent` and `children` disagree**: <a name='id/BlockNode:00D2PV8GC0001' class='aperas-anchor aperas-id'></a> The `parent` wins when it and the `children` array of the node's container state different containments. Since it carries no place, the load appends the node at the end of the `children` of the container that its `parent` names, drops its entry from the `children` of the other container, and warns, naming both containers.
   
@@ -620,7 +603,7 @@ The shell keeps maps from a literal value to an id, for handles, names and paths
   
   - **The root folder**: <a name='id/BlockNode:00E8NBNSE8002' class='aperas-anchor aperas-id'></a> It is marked and not found by lacking a parent, and its place is the directory that the `artifacts` of its mirror's record in `graphs` in the configuration names.
   - **The READMEs**: <a name='id/BlockNode:00E8NBNSE8003' class='aperas-anchor aperas-id'></a> The `README.md` files are not artifacts: the content of a README is the sub-blocks of its folder.
-  - **The stored `path`**: <a name='id/BlockNode:00E8NBNSE8004' class='aperas-anchor aperas-id'></a> It is removed by [Batch 16](../planning/core.md#id/BlockNode:00D4RNDQVG001) ([Fields per class](#id/BlockNode:00D24N87SR00M)). The load then refuses a mirror that still stores one and names `aperas migrate`, decided by the user on 2026-12-06, and the five holes that its removal found are decided below.
+  - **The stored `path`**: <a name='id/BlockNode:00E8NBNSE8004' class='aperas-anchor aperas-id'></a> It is removed in Batch 16 ([Fields per class](#id/BlockNode:00D24N87SR00M)). The load then refuses a mirror that still stores one and names `aperas migrate`, decided by the user on 2026-12-06, and the five holes that its removal found are decided below.
   
   - **Hole 1, the tracked artifact with no parent**: <a name='id/BlockNode:00E5BY6VBR001' class='aperas-anchor aperas-id'></a> Decided on 2026-10-16. `track` attaches the artifact at once and creates the folder chain, as the creation of a holder does, so the intermediate state never exists, and a file whose chain cannot reach the root is refused. The other ways out, a second stored field that keeps the identity of an unattached node (which defeats removing `path`) and a folder ingest that always follows `track`, are not taken.
   - **Hole 2, the tombstones**: <a name='id/BlockNode:00E5BY72TR001' class='aperas-anchor aperas-id'></a> Decided on 2026-12-06. Every tombstone, a block included, keeps the id of the container it was removed from, so that its path, a block's deep path included, can still be derived.
@@ -661,4 +644,4 @@ The questions the design leaves open: the size of the mirror, the search index, 
   - **Consequence**: <a name='id/BlockNode:00E8NBNZSR003' class='aperas-anchor aperas-id'></a> For [The name of a captured port view](#id/BlockNode:00D2T6X3CG001): if that reading holds, there is one kind of view with a field for the semantics, and a captured port view is a value of that field and not a new kind.
   - **Questions**: <a name='id/BlockNode:00E8NBNZSR004' class='aperas-anchor aperas-id'></a> Three are open: (1) is that the reading; (2) where the generic partition operation lives, in the engine (the partitioning of the ports) or in the shell; (3) whether the webapp gets a port view and a search view.
   - **The remark of the user**: <a name='id/BlockNode:00E8NBNZSR005' class='aperas-anchor aperas-id'></a> The largest reverse bucket of the real mirror is some dozens, so a small cap tests the function of the partitioning on the real mirror, and it is meaningful in the UI.
-  - **What waits**: <a name='id/BlockNode:00E8NBNZSR006' class='aperas-anchor aperas-id'></a> The points are for the user to discuss later, and the ports of [Batch 14](../planning/core.md#id/BlockNode:00D3XQQ2W0019) wait for this point.
+  - **What waits**: <a name='id/BlockNode:00E8NBNZSR006' class='aperas-anchor aperas-id'></a> The points are for the user to discuss later, and the ports of Batch 14 wait for this point.

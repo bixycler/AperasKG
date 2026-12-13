@@ -25,25 +25,19 @@ A markdown document in the corpus can reference another node, whether an artifac
   
   - **Drafting input**: <a name='id/BlockNode:00E89KXNSR002' class='aperas-anchor aperas-id'></a> It is converted to the id form when the document is ingested or the text is inserted or updated, and it is never stored (see [The stored form and the conversion](#id/BlockNode:00E599ZN98001)).
 - **Node-ID addressing**: <a name='id/BlockNode:00CDBYV4T8004' class='aperas-anchor aperas-id'></a> A stable, opaque identifier that exists only *after* ingestion. It is a snowflake, minted once at node creation and never derived from or invalidated by content. It is the one form that is stored.
-- **Discussion**: <a name='id/BlockNode:00E89KZ70G001' class='aperas-anchor aperas-id'></a> [The trade-off that doesn't go away](../discussion/linking.md#id/BlockNode:00CDBZ76TG001).
 
 **The compatibility bridge**: <a name='id/BlockNode:00CDC0D59000B' class='aperas-anchor aperas-id'></a> Ingestion mints a node id for the target block in the graph only, and never writes to disk. Projecting the block back to the file mirror adds an `id/<ID>` anchor beside its slug-path anchor, without replacing it (see [Workflows](#id/BlockNode:00CDBYV4TG007)). A referring link in a file so keeps navigating unchanged.
 
 - **Drafted links**: <a name='id/BlockNode:00E89KZ860002' class='aperas-anchor aperas-id'></a> A referring link drafted in a slug-path form is converted to the id form when its own document is ingested. The graph then holds no reference that the slug-path anchor serves (see [The stored form and the conversion](#id/BlockNode:00E599ZN98001)).
-- **A bridge, not a second form**: <a name='id/BlockNode:00E89KZ860003' class='aperas-anchor aperas-id'></a> The `aperas-tree` anchors are removed once the conversion has run, since the stored form needs none. [The stored form and the conversion](#id/BlockNode:00E599ZN98001), [Anchors](#id/BlockNode:00CDBYV4T800H) and the [Pending Tasks](../issues/linking.md#id/BlockNode:00CDBYV5A8003) of linking's issues hold the details.
+- **A bridge, not a second form**: <a name='id/BlockNode:00E89KZ860003' class='aperas-anchor aperas-id'></a> The `aperas-tree` anchors are removed once the conversion has run, since the stored form needs none. [The stored form and the conversion](#id/BlockNode:00E599ZN98001) and [Anchors](#id/BlockNode:00CDBYV4T800H) hold the details.
 
 This guarantee covers ingestion only. A later change of a heading's *title* is a separate, manual and untracked event, with no such promise. Resolution re-`slugify()`s a candidate's *current* title live, so a slug-path fragment written against the old title no longer reaches the renamed block.
-
-- **Discussion**: <a name='id/BlockNode:00E89KZ9CG000' class='aperas-anchor aperas-id'></a> [Landing on standard links + injected anchors](../discussion/linking.md#id/BlockNode:00CDBZ76TG002).
-- **Issue**: <a name='id/BlockNode:00E89KZ9CG001' class='aperas-anchor aperas-id'></a> ["No automated rename repair"](../issues/linking.md#id/BlockNode:00CDBYV5A800E), resolved.
 
 ## Topology <a name='id/BlockNode:00CDBYV4T8007' class='aperas-anchor aperas-id'></a>
 
 Two syntactic contexts write the two addressing styles, and the canonical id form is the one that is stored.
 
 The stored form of an internal reference is a standard CommonMark link, `[title](aperas://id/<ID>)`. The other forms below are what a projection writes and what a draft may use as input, and [The stored form and the conversion](#id/BlockNode:00E599ZN98001) gives the conversion between them. No separate bracket syntax (`[[link]]`) is needed, at least for now, since the syntactic markers below already make an internal reference unambiguous without a wrapper.
-
-- **Discussion**: <a name='id/BlockNode:00E89M1P88003' class='aperas-anchor aperas-id'></a> [Landing on standard links + injected anchors](../discussion/linking.md#id/BlockNode:00CDBZ76TG002).
 
 Two syntactic contexts apply orthogonally to the two addressing styles of Architecture. The canonical form is the stored one, and the compatible form is for a file on disk and for drafting.
 
@@ -137,7 +131,6 @@ Ingest keeps the ids it is given, so that every stored `aperas://id/<ID>` stays 
 A target block carries its anchors inline, each with a `class` that names its kind, and never on a separate line before it. The placement depends on the shape of the block, as the examples below show.
 
 - **Rationale**: <a name='id/BlockNode:00E89MA2T8002' class='aperas-anchor aperas-id'></a> `<a>` is not a CommonMark block-level HTML tag, so a standalone `<a name=...></a>` line does not stay structurally inert. It parses as an ordinary paragraph and is consumed as the following heading's leading text, which reorders it on projection. Where leading prose already exists, it displaces that prose into a separate block.
-- **Discussion**: <a name='id/BlockNode:00E89MA2T8003' class='aperas-anchor aperas-id'></a> [Verifying anchor placement against the real parser](../discussion/linking.md#id/BlockNode:00CDBZ76TG004).
 
 For a **heading**, the anchor is appended to the end of the heading's own line. Before ingestion:
 
@@ -161,11 +154,11 @@ For a **list item or a paragraph**, the anchor sits inline, right after the lead
 
 - **The rare case of `aperas-tree`**: <a name='id/BlockNode:00E89MA6FG002' class='aperas-anchor aperas-id'></a> It is left for drafting markdown where no id exists yet to reference. That is hand-editing without a running Apeiron service, or a new document whose parts refer to one another.
 - **`aperas-id` in projected files**: <a name='id/BlockNode:00E89MA6FG003' class='aperas-anchor aperas-id'></a> These anchors stay, because the compatible link of a projection navigates by them (see [The stored form and the conversion](#id/BlockNode:00E599ZN98001)).
-- **Finding the anchors to remove**: <a name='id/BlockNode:00E89MA6FG004' class='aperas-anchor aperas-id'></a> The class is what lets the removal find the `aperas-tree` anchors, rather than leaving them to accumulate (see the [Pending Tasks](../issues/linking.md#id/BlockNode:00CDBYV5A8003) of linking's issues).
+- **Finding the anchors to remove**: <a name='id/BlockNode:00E89MA6FG004' class='aperas-anchor aperas-id'></a> The class is what lets the removal find the `aperas-tree` anchors, rather than leaving them to accumulate.
 
 - **The `name` attribute**: <a name='id/BlockNode:00CDC0D59000Z' class='aperas-anchor aperas-id'></a> It holds the address, either `<block-slug-path>` or `id/<ID>`, with the same literal-prefix convention as the link fragment. `<block-slug-path>` is the `/`-joined `slugify()` output of every segment from the document root down to the target. The author hand-writes it before ingestion, and projecting the block back to the file mirror adds the `id/<ID>` form beside it (see [Workflows](#id/BlockNode:00CDBYV4TG007)).
   
-  - **A segment**: <a name='id/BlockNode:00E89MA7N8002' class='aperas-anchor aperas-id'></a> Each is `slugify()` applied to the block's own raw title text. That is a heading's raw line with its `#` markers, or at unbounded depth in a list a colon-delimited lead-in term (see the [Resolved](../issues/linking.md#id/BlockNode:00CDBYV5A800A) issues of linking).
+  - **A segment**: <a name='id/BlockNode:00E89MA7N8002' class='aperas-anchor aperas-id'></a> Each is `slugify()` applied to the block's own raw title text. That is a heading's raw line with its `#` markers, or at unbounded depth in a list a colon-delimited lead-in term.
 - **The `id` attribute**: <a name='id/BlockNode:00CDC0D590010' class='aperas-anchor aperas-id'></a> This design leaves it unassigned. `name` serves anchor and fragment navigation, and `id` serves the future webapp's own management of HTML elements, a concern this document does not specify. The slug-path form could not go there anyway, since an `id` value should not contain `/` and a slug path does.
 
 For a heading, the anchor is stripped out of the raw line before the line is used as `title`, and is kept separately (see [Workflows](#id/BlockNode:00CDBYV4TG007)), so `title` stays clean. For a list item or a paragraph, nothing is stripped, and `text` keeps the anchor unchanged where it was written, right after the lead-in colon. The block's `title` is a separate, read-only label taken from the span before the colon, and never subtracted from `text`.
@@ -176,7 +169,7 @@ For a heading, the anchor is stripped out of the raw line before the line is use
 
 A lead-in term is found by walking the block's own parsed inline structure, not by scanning raw characters. A candidate colon (`:`, or `：` for Japanese) is accepted only in plain visible text, never inside inline code or inside a `**bold**` or `*italic*` span. A rejected candidate does not end the search, which goes on to a later colon in the same text.
 
-- **The lead-in term**: <a name='id/BlockNode:00E89MAB50002' class='aperas-anchor aperas-id'></a> The colon-delimited title that a list item or a paragraph uses in place of a heading, at unbounded depth in a list (see the [Resolved](../issues/linking.md#id/BlockNode:00CDBYV5A800A) issues of linking).
+- **The lead-in term**: <a name='id/BlockNode:00E89MAB50002' class='aperas-anchor aperas-id'></a> The colon-delimited title that a list item or a paragraph uses in place of a heading, at unbounded depth in a list.
 - **Inline code**: <a name='id/BlockNode:00E89MAB50003' class='aperas-anchor aperas-id'></a> The colon in `` `Kind:snowflake` `` is data, not punctuation.
 
 Two further checks are made, and both are best-effort rather than exact.
@@ -188,7 +181,7 @@ Two further checks are made, and both are best-effort rather than exact.
   
   - **Nothing after the colon**: <a name='id/BlockNode:00E89MAENR002' class='aperas-anchor aperas-id'></a> A colon whose inline content ends there, as in a lead-in followed only by nested list children, counts as a space. There is no adjacent non-space character to be suspicious of.
 
-- **A wrongly detected term**: <a name='id/BlockNode:00E89MACA0002' class='aperas-anchor aperas-id'></a> It is corrected as any title now is, by editing the lead-in term in the text, and there is no separate override any more (see [Milestones](../history/linking.md#id/BlockNode:00CDBZ7698003)).
+- **A wrongly detected term**: <a name='id/BlockNode:00E89MACA0002' class='aperas-anchor aperas-id'></a> It is corrected as any title now is, by editing the lead-in term in the text, and there is no separate override any more.
 
 Which script's rules apply is read from a `lang: en|ja|vi` frontmatter field, defaulting to `en`, for English, Japanese and Vietnamese, the first three supported. Vietnamese, like English, is space-delimited and uses the word-count cap. Only Japanese, whose prose is not space-delimited, uses the character-count cap and skips the space-after-colon check.
 
@@ -198,7 +191,6 @@ Finding a name-token or id match for a reference's target, by the deep-path walk
 
 - **Ordinary anchor links**: <a name='id/BlockNode:00E89MFDEG002' class='aperas-anchor aperas-id'></a> A block nobody tagged is so never mistaken for a link target. That tells an internal reference apart from an unrelated same-page anchor link, such as `[jump to top](#top)`, now that no `[[...]]` wrapper marks the intent as one did before.
 - **Scope**: <a name='id/BlockNode:00E89MFDEG003' class='aperas-anchor aperas-id'></a> The requirement applies to the fragment of a compatible link only. An `aperas://` address names its target by its scheme and needs no anchor on the target. A fragment alone that no `aperas-tree` anchor of the document carries is an ordinary markdown anchor, neither converted nor a reference (see [The stored form and the conversion](#id/BlockNode:00E599ZN98001)).
-- **Discussion**: <a name='id/BlockNode:00E89MFDEG004' class='aperas-anchor aperas-id'></a> [Distinguishing a wikilink from an ordinary anchor link](../discussion/linking.md#id/BlockNode:00CDBZ76TG006).
 
 ### Full-Path Collisions <a name='id/BlockNode:00CDBYV4TG006' class='aperas-anchor aperas-id'></a>
 
@@ -235,4 +227,3 @@ Once the conversion has run, the `aperas-tree` anchors are removed, leaving only
 - **The forced re-ingest**: <a name='id/BlockNode:00E89MFKH0003' class='aperas-anchor aperas-id'></a> An artifact with at least one code that now resolves is re-ingested by force. Its own text is unchanged, so this is a refresh of link resolution and not a real re-parse, but it goes through the same reconciliation path as any other ingestion.
 - **Every code form**: <a name='id/BlockNode:00E89MFKH0004' class='aperas-anchor aperas-id'></a> The retry covers every code form, including a `#fragment` link never flagged as dangling. Most of those never resolve, by design (see [Anchor-Matching Requirement for Resolution](#id/BlockNode:00CDBYV4TG005)), and they are retried silently and never warned about.
 - **Under the conversion**: <a name='id/BlockNode:00E89MFKH0005' class='aperas-anchor aperas-id'></a> A reference to a target that does not exist yet is stored at once as the id of its placeholder, which the real content is meant to take over with the id unchanged (see [Ids that ingest keeps](#id/BlockNode:00E5A93WKG001)). The stored text of the referrer so needs no re-resolution for it. A fragment that matches no anchor is an ordinary markdown anchor and not a reference.
-- **Discussion**: <a name='id/BlockNode:00E89MFKH0006' class='aperas-anchor aperas-id'></a> [Cross-artifact link staleness](../discussion/linking.md#id/BlockNode:00CDBZ76TR008), on why re-ingesting is not re-parsing here, and why one retry pass and not a fixed-point loop.

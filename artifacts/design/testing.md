@@ -29,9 +29,9 @@ Why the earlier suite took about 24 minutes, what is shown about the cause, and 
 
 The earlier suite, `verify.ts` (deleted), ran 26 numbered steps as one function in one process, against a store loaded with the real mirror. The store held about 48,000 quads *(measured)* in a 5 MB `Apeiron/` directory *(read)*. The 26 steps are read from the step headers in the deleted file.
 
-One full run took 1,434 s, about 24 minutes at roughly 100% CPU. Steps 7, 9c, 10 and 11 took 649, 203, 188 and 202 s *(measured; [Verify emergency, Symptom](../issues/core.md#id/BlockNode:00D1BAT6Q0003))*.
+One full run took 1,434 s, about 24 minutes at roughly 100% CPU. Steps 7, 9c, 10 and 11 took 649, 203, 188 and 202 s *(measured)*.
 
-A still earlier split into `verify.ts` and `verifyExtended.ts` brought the run to about 42 s, and it had grown again *(measured, then reported by the user; [Root cause](../issues/core.md#id/BlockNode:00D1BAT6Q8000))*.
+A still earlier split into `verify.ts` and `verifyExtended.ts` brought the run to about 42 s, and it had grown again *(measured, then reported by the user)*.
 
 What is shown about the cause: <a name='id/BlockNode:00D1D5F640005' class='aperas-anchor aperas-id'></a>
 
@@ -59,7 +59,7 @@ What is shown about the cause: <a name='id/BlockNode:00D1D5F640005' class='apera
   - The same directory took 37.8 s to rehydrate in a process that had already rehydrated and dehydrated.
 - **Not shown**: <a name='id/BlockNode:00D1D5F64000A' class='aperas-anchor aperas-id'></a> The cause of the cost in steps 3 and 5g, and the cost of steps 7, 9c, 10 and 11 under the same tracing, which no run reached.
 
-The service holds the same store in one long-lived process and cannot be split by process. The remedy that landed is releasing the quads: every read of the store frees its wasm objects at the root as soon as the value is read (commit `d794060`; see [the landing, with its measurements and its live check](../issues/core.md#id/BlockNode:00D216W8Z0001)).
+The service holds the same store in one long-lived process and cannot be split by process. The remedy that landed is releasing the quads: every read of the store frees its wasm objects at the root as soon as the value is read (commit `d794060`).
 
 On a copy of the mirror, a dehydrate of both mirrors fell from 33 to 38 s to 2.5 to 3.8 s (3 samples), and the live service answered 17 s after its start at 379 MB resident (one sample) *(built, measured)*.
 
@@ -178,7 +178,7 @@ A suite lists test files, the tiers are suites, and each suite carries a budget 
         - `engine/sweepGrace.test.ts` (4 cases) covers the cutoff, with a stamp equal to it kept.
         - `engine/tombstone.model.test.ts` gained a `revive` operation of 4 percent of its operations, over 20 seeds.
         - `support/oracle.ts` gained a `revive` by scan.
-      - **In `service`**: <a name='id/BlockNode:00E8MECWY8002' class='aperas-anchor aperas-id'></a> `service/graceWindow.test.ts` (2 cases) starts a real scratch service and adds about 3 s. The suite ran 46.4 s of its declared 40 s, which is resolved by the split into `service` and `servicestate` (see [The `service` suite is over its budget](../issues/core.md#id/BlockNode:00E8ME786000B)).
+      - **In `service`**: <a name='id/BlockNode:00E8MECWY8002' class='aperas-anchor aperas-id'></a> `service/graceWindow.test.ts` (2 cases) starts a real scratch service and adds about 3 s. The suite ran 46.4 s of its declared 40 s, which is resolved by the split into `service` and `servicestate`.
       - **Changed**: <a name='id/BlockNode:00E8MECWY8003' class='aperas-anchor aperas-id'></a> Three test files were changed.
         
         - `service/lifecycle.test.ts` sets the window to 0 in its scratch config, since five of its cases remove things and count pruned tombstones.
@@ -235,7 +235,7 @@ A suite lists test files, the tiers are suites, and each suite carries a budget 
     
     - **Members**: <a name='id/BlockNode:00E8N3HKVG001' class='aperas-anchor aperas-id'></a> `service/legacyLayout.test.ts`, `service/scratchNet.test.ts`, `service/handshake.test.ts`, `service/busy.test.ts`, `service/port.test.ts`, `service/lifecycle.test.ts`, `service/severalMirrors.test.ts`, `service/projectHandoff.test.ts`, `service/graceWindow.test.ts` and `service/settings.test.ts`; the slowest files come first so that the two lanes end together.
     - **Figures**: <a name='id/BlockNode:00E8N3HKVG002' class='aperas-anchor aperas-id'></a> 68 cases, about 25 s wall (the orchestrator, 2026-12-11).
-    - **The split**: <a name='id/BlockNode:00E8N3HKVG003' class='aperas-anchor aperas-id'></a> [`servicestate`](#id/BlockNode:00E8MYZHWG000) holds the other half. The former suite, 103 cases, ran 46.4 s of its 40 s budget and was split (see [The `service` suite is over its budget](../issues/core.md#id/BlockNode:00E8ME786000B)).
+    - **The split**: <a name='id/BlockNode:00E8N3HKVG003' class='aperas-anchor aperas-id'></a> [`servicestate`](#id/BlockNode:00E8MYZHWG000) holds the other half. The former suite, 103 cases, ran 46.4 s of its 40 s budget and was split.
     - **Earlier figures of the whole suite**: <a name='id/BlockNode:00E8N3HKVG004' class='aperas-anchor aperas-id'></a> 93 cases in 37.0 s (2026-12-06, a load of 2.65 on 4 cores rising to 6.18), 39.0 s after the switch of 2026-10-29, and 75 cases in 25.7 s on 2026-10-25.
     - **What the files do**: <a name='id/BlockNode:00E8N3HKVG005' class='aperas-anchor aperas-id'></a> They are the files of `service/` that start, stop and inspect services of their own in scratch projects (the lock, the mirror lock, the handshake, the status and the lock it reads, the settings, the start wait, the port, the startup sweep, the legacy layout, the hand-off of a project, several mirrors), so none runs in `commit`. The files that send operations to a running service and check the answers (`flush`, `ops`, `refusal`, `refusalLength`, `refusedLeavesNothing`, `noGraph`, `splitCharacter`, `splitRequest`) and `mirrorLockRules` stay in `commit`.
     - **Origin**: <a name='id/BlockNode:00E8N3HKVR000' class='aperas-anchor aperas-id'></a> The undivided suite was the seventh suite, made when `commit` reached 56.0 s of its 60 with the tests of `aperas init`.
@@ -265,7 +265,7 @@ A suite lists test files, the tiers are suites, and each suite carries a budget 
     - **Who runs it**: <a name='id/BlockNode:00E8N3HTB800E' class='aperas-anchor aperas-id'></a> Whoever edits `scripts/differential/`, and the orchestrator at Step 7 of such a change. `commit` does not list them.
     - **Three flakes, fixed**: <a name='id/BlockNode:00E8N3HTB800F' class='aperas-anchor aperas-id'></a> Each had a cause in how the tests chose ports.
       
-      - **The shared HTTP port**: <a name='id/BlockNode:00E8N3HTB800G' class='aperas-anchor aperas-id'></a> One case, `commands.test.ts :: runs a step of files, a wait, a capture, the expected statuses and a hang on both sides and leaves no process`, failed in 2 of 6 runs of the 28 cases and passed 6 of 6 alone. Two test processes had chosen the same HTTP port for their services, and the suite takes its ports through `claim_port` now (an `flock` per port in `/tmp/aperas-dh-ports/`). [The flake](../issues/core.md#id/BlockNode:00D97HS0KR001) is resolved, with 10 of 10 runs of the Coder and 6 of 6 of the orchestrator ending without a failure.
+      - **The shared HTTP port**: <a name='id/BlockNode:00E8N3HTB800G' class='aperas-anchor aperas-id'></a> One case, `commands.test.ts :: runs a step of files, a wait, a capture, the expected statuses and a hang on both sides and leaves no process`, failed in 2 of 6 runs of the 28 cases and passed 6 of 6 alone. Two test processes had chosen the same HTTP port for their services, and the suite takes its ports through `claim_port` now (an `flock` per port in `/tmp/aperas-dh-ports/`). The flake is resolved, with 10 of 10 runs of the Coder and 6 of 6 of the orchestrator ending without a failure.
       - **A race in the claim test**: <a name='id/BlockNode:00E8N3HTB800H' class='aperas-anchor aperas-id'></a> `harness.test.ts :: claims the ports of the live cases…` (`test_a_claimed_port_is_refused_to_another_process_until_it_is_released` in `scripts/differential/test_harness.py`) failed once in about five runs of the suite. The test released its claim on a pool port and started a child that had to claim it, and another process choosing from the same slice could take the port in between. Alone the test ran 40 times with 0 failures, with a process hammering that slice it failed 6 times in 40, and with two suite runs at once 1 in 12.
         
         - **Fix**: <a name='id/BlockNode:00E8N3HTB800J' class='aperas-anchor aperas-id'></a> The test now checks only that a port claimed from the pool is refused while it is held, and tries release and re-claim on a private number outside the pool (`100000 + pid`). After it, 0 failures in 60 under the hammer, 12 of 12 pairs, and 20 of 20 consecutive runs of the suite.
@@ -374,7 +374,7 @@ Each workflow in this section carries its own mark.
   
   - The earlier suite of 26 steps that took 1,434 s is replaced by the `commit` suite, which takes under a minute (1029 cases in about 18 to 19 s at the time of the migration), plus the on-demand tier on a copy of the real mirror.
   - The split of tests across tiers moves with measured time.
-- **The emergency flag**: <a name='id/BlockNode:00D1D5F64800N' class='aperas-anchor aperas-id'></a> The [Verify emergency](../issues/core.md#id/BlockNode:00D1BAT6Q0001) issue was the flag; no flag file exists or was read (`monorepo/verify-emergency.json` was never created) *(read)*. The emergency ended when the legacy suite was retired and `commit` ran under a minute; both hold *(built, measured)*, the issue is resolved and the flag is off.
+- **The emergency flag**: <a name='id/BlockNode:00D1D5F64800N' class='aperas-anchor aperas-id'></a> The Verify emergency issue was the flag; no flag file exists or was read (`monorepo/verify-emergency.json` was never created) *(read)*. The emergency ended when the legacy suite was retired and `commit` ran under a minute; both hold *(built, measured)*, the issue is resolved and the flag is off.
 
 ## Open points <a name='id/BlockNode:00D1D5F64800P' class='aperas-anchor aperas-id'></a>
 

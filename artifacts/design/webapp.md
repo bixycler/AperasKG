@@ -21,7 +21,7 @@ The documents of the webapp's other concerns, and the two design documents whose
 
 The webapp renders core's structured tree and reaches the store only through an authenticated HTTP listener in the service, refreshed by a tick that a client-side poll stands in for.
 
-- **Third thin wrapper**: <a name='id/BlockNode:00CJ6TGSYG006' class='aperas-anchor aperas-id'></a> The webapp sits over `@aperas/core` as the UI-projection tier, alongside `cli`. It was anticipated by name in [cli's settled scope](../discussion/cli.md#id/BlockNode:00CF2AEMER007). It owns presentation and interaction, not graph semantics: every rule it renders (fold tiers, canonical position, zoom) is computed in core and consumed here.
+- **Third thin wrapper**: <a name='id/BlockNode:00CJ6TGSYG006' class='aperas-anchor aperas-id'></a> The webapp sits over `@aperas/core` as the UI-projection tier, alongside `cli`. It was anticipated by name in the settled scope of `cli`. It owns presentation and interaction, not graph semantics: every rule it renders (fold tiers, canonical position, zoom) is computed in core and consumed here.
 - **Sole writer**: <a name='id/BlockNode:00CJ6TGSYG007' class='aperas-anchor aperas-id'></a> The webapp never opens the store and leaves every write to the ApeironNgn service. It reaches the graph only through the service, which keeps single-writer discipline, the lock file, the code-fingerprint check and conflict reporting exactly as they are for CLI callers.
 - **Transport**: <a name='id/BlockNode:00CJ6TGSYG008' class='aperas-anchor aperas-id'></a> The webapp reaches the service through an HTTP listener inside it, not a separate bridge process and not a Node-hosted shell. Live notification can only honestly originate in the service, because it is the sole writer and the only thing that knows when the store changed. The unix socket is untouched and remains the CLI's path, and the listener is an addition beside it.
 - **Op allowlist**: <a name='id/BlockNode:00CJ6TGSYG009' class='aperas-anchor aperas-id'></a> The listener exposes only an explicit list of ops, and it is not a proxy onto the service protocol. The list holds deep read and a single-node text update. This bounds the blast radius of any auth failure, and it is the part that cannot be retrofitted cheaply.
@@ -49,7 +49,6 @@ The webapp renders core's structured tree and reaches the store only through an 
   - **Fields**: <a name='id/BlockNode:00E806RQDG002' class='aperas-anchor aperas-id'></a> `unfolds` keeps membership alone, so every existing sweep over it is untouched. `unfoldsCollapsed` and `unfoldsNoPreview` are subsets of it. The default level (previews) is the absence of both, and it costs no storage.
   - **Orthogonal**: <a name='id/BlockNode:00E806RQDG003' class='aperas-anchor aperas-id'></a> Two reasons favour two independent fields over one ordered scalar. No mutual-exclusion invariant has to be enforced in code, and stashing remembers the level to return to.
   - **Sweeps**: <a name='id/BlockNode:00E806RQDG004' class='aperas-anchor aperas-id'></a> Both new fields have to join `removeDanglingUnfolds` and `pruneStaleUnfolds`.
-  - **Discussion**: <a name='id/BlockNode:00E80FZZS0001' class='aperas-anchor aperas-id'></a> [the four sub-states, and why not a reified entry](../discussion/webapp.md#id/BlockNode:00CMWMRX88001).
 
 ## Topology <a name='id/BlockNode:00CJ6TGSYR000' class='aperas-anchor aperas-id'></a>
 
@@ -127,27 +126,23 @@ How the tree renders: the slots and glyphs of a row, its fold state and gestures
   - **Arrow glyphs**: <a name='id/BlockNode:00E806RDH8004' class='aperas-anchor aperas-id'></a> One shape, two fills, three angles: `▶` (U+25B6) is pinned and `▷` (U+25B7) is not. They rotate 0°/45°/90° through the `transform` transition `.fd-arrow` already carries.
   - **Angles**: <a name='id/BlockNode:00E806RDH8005' class='aperas-anchor aperas-id'></a> East for nothing shown, southeast for partially and south for fully. `▷` so never reaches south, since an unpinned node never shows children as content.
   - **Pinned leaf**: <a name='id/BlockNode:00E806RDH8006' class='aperas-anchor aperas-id'></a> `●` (U+25CF, not the too-small U+2022) marks a pinned leaf, a confirmed dead end.
-  - **Discussion**: <a name='id/BlockNode:00E80G04S0001' class='aperas-anchor aperas-id'></a> [every state tabulated, and why two axes rather than one bit](../discussion/webapp.md#id/BlockNode:00CMWKJYR0001).
 - **Gesture by state**: <a name='id/BlockNode:00CMX5FF3G001' class='aperas-anchor aperas-id'></a> Chosen by the state it lands on, not fixed per key.
   
   - **Bare click**: <a name='id/BlockNode:00E806RG2R000' class='aperas-anchor aperas-id'></a> Always the obvious thing for whatever is in front of it: unfold when folded, stash when open, unstash when stashed, unpin at a leaf, zoom at a depth cut-off. One click so reads as "close this" wherever the row looks closed and "open this" wherever it looks open. It never needs a second gesture to mean the same intent.
   - **Modifiers**: <a name='id/BlockNode:00E806RG2R001' class='aperas-anchor aperas-id'></a> Ranked by how often they are wanted. Shift steps the level, ctrl zooms, alt is the plain non-recursive `fold`, and alt+shift is the recursive pair.
   - **Remember and forget**: <a name='id/BlockNode:00E806RG2R002' class='aperas-anchor aperas-id'></a> Bare click therefore never removes a node from `unfolds`, except at a leaf. Click is "remember", and alt is "forget".
-  - **Ctrl on the arrow**: <a name='id/BlockNode:00E806RG2R003' class='aperas-anchor aperas-id'></a> The zoom applies on the arrow and the stem as well as on the row, which the [arrow has never actually honoured](../issues/webapp.md#id/BlockNode:00CMWN0XDG001).
-  - **Discussion**: <a name='id/BlockNode:00E80G09NR001' class='aperas-anchor aperas-id'></a> [the full gesture matrix and its transition diagram](../discussion/webapp.md#id/BlockNode:00CMWMP6X8001).
+  - **Ctrl on the arrow**: <a name='id/BlockNode:00E806RG2R003' class='aperas-anchor aperas-id'></a> The zoom applies on the arrow and the stem as well as on the row, which the arrow has never actually honoured.
 - **Stem and guide**: <a name='id/BlockNode:00CMX5FXA0001' class='aperas-anchor aperas-id'></a> The first is the fold control, and the second a passive mark of path.
   
   - **Stem**: <a name='id/BlockNode:00E806RJGG002' class='aperas-anchor aperas-id'></a> Solid and hoverable, it appears only where a node is pinned *and* its children render as content. Clicking it so always folds, and never promises an action that is not there.
   - **Guide**: <a name='id/BlockNode:00E806RJGG003' class='aperas-anchor aperas-id'></a> A row that shows a child only because something deeper is pinned, a breadcrumb, gets a non-interactive sparse dotted guide instead. The guide is a `repeating-linear-gradient` of roughly 2px on and 5px off, and `╎` on the console. It is what tells a path stairway apart from real content.
   - **Restored rule**: <a name='id/BlockNode:00E806RJGG004' class='aperas-anchor aperas-id'></a> This restores the rule that the [arrow and its stem are one control](#id/BlockNode:00CJDHYES8001) already implied. The Solid port lost it by keying the stem on "has children".
   - **Console prefix**: <a name='id/BlockNode:00E806RJGG005' class='aperas-anchor aperas-id'></a> On the console it has to be built from a per-level stack, rather than `'│ '.repeat(depth)`, which cannot vary per column.
-  - **Rationale**: <a name='id/BlockNode:00E80B9SV8001' class='aperas-anchor aperas-id'></a> [the stem as the fold control, and the guide as path](../discussion/webapp.md#id/BlockNode:00CMWMMRGG001), in the discussion.
 - **Depth limit**: <a name='id/BlockNode:00CMX5G968001' class='aperas-anchor aperas-id'></a> Derived from available width.
   
   - **Formula**: <a name='id/BlockNode:00E806RN30002' class='aperas-anchor aperas-id'></a> The limit is `floor((width − buffer) / gutter)` against a fixed `1.2rem` gutter. It is recomputed and refetched, debounced, on resize.
   - **Server render**: <a name='id/BlockNode:00E806RN30003' class='aperas-anchor aperas-id'></a> It is kept as `maxDepth` on the server render rather than truncated client-side, so that `truncated` keeps a single meaning.
   - **Backstop**: <a name='id/BlockNode:00E806RN30004' class='aperas-anchor aperas-id'></a> It is for legibility, not a performance cap. At a typical viewport it lands far past anything this corpus nests to, so the `…` control is rare by construction.
-  - **Rationale**: <a name='id/BlockNode:00E80B9W68001' class='aperas-anchor aperas-id'></a> [the depth limit from available width](../discussion/webapp.md#id/BlockNode:00CMWMVMV0001), in the discussion.
 
 ## Workflows <a name='id/BlockNode:00CJ6TGSYR006' class='aperas-anchor aperas-id'></a>
 

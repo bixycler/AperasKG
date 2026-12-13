@@ -226,6 +226,13 @@ Seventeen open: links that silently fail to persist, ids lost on the round trip 
   - **What nothing reports**: <a name='id/BlockNode:00E7D19S9G00D' class='aperas-anchor aperas-id'></a> `ingest` prints no warning, the Link index lists only the `Link`-backed citers, and the full `check-links` shows the text forms only as `nonIdForm`, as it did before the move.
   - **Identity**: <a name='id/BlockNode:00E7D19S9G00E' class='aperas-anchor aperas-id'></a> an artifact keeps its id when rename detection matches it, and gets a new id with new block ids when it does not (its first text differs from the projected file), which makes every id citer of it dead. A renamed folder is a new `FolderNode` and the old one is removed, so an id citer of the folder dangles.
   - **Closing condition**: <a name='id/BlockNode:00E7D19S9G00F' class='aperas-anchor aperas-id'></a> a move is a command that keeps the ids, or `track` and `ingest` report the citers of what a rename removed, read from the Link index (the candidate in Batch 20); the text forms that a move changes are named in that report.
+- **A start of the service costs 4.53 s, of which the link sweep is 2.78 s**: <a name='id/BlockNode:00E9XX4ZK8001' class='aperas-anchor aperas-id'></a> Open (2026-12-13). The sweep re-parses the markdown of every block that holds a link at each start.
+  
+  - **Figures**: <a name='id/BlockNode:00E9XX4ZK8002' class='aperas-anchor aperas-id'></a> A start on a copy of the real mirror (30,590 blocks, 25 MB) takes 4.53 s. The parts are the link sweep 2.78 s, the load 0.9 s, the client spawn and wait 0.28 s, the node boot 0.23 s, the warm-up 0.15 s and the tombstone cleanup 0.11 to 0.15 s. The synthetic 10 MB graph takes 5.95 s.
+  - **Cause**: <a name='id/BlockNode:00E9XX4ZK8003' class='aperas-anchor aperas-id'></a> Of the 2.78 s, 2.2 s is the markdown parse of the 7,028 blocks that hold a link, and the resolution of the codes is 17 ms. The structures of the load that hold links (the `Link` nodes, the reverse buckets, the anchor index, the path maps) cost about 0.13 s together.
+  - **Other callers**: <a name='id/BlockNode:00E9XX4ZK8004' class='aperas-anchor aperas-id'></a> `check-links` takes 2.96 s and `reload` 4.24 s, both with the same sweep inside.
+  - **Fix direction**: <a name='id/BlockNode:00E9XX4ZK8005' class='aperas-anchor aperas-id'></a> Two caches outside the mirror, stamped by the hashes of the mirror files and the code version of the sweep. One holds the link occurrences of each block (about 1.4 MB, which leaves a sweep of about 0.6 s) and one holds the whole report, valid only for byte-identical files.
+  - **Limit**: <a name='id/BlockNode:00E9XX4ZK8006' class='aperas-anchor aperas-id'></a> Without the sweep and with the warm-up after ready a start is still about 1.6 s (client 0.28, boot 0.23, load 0.9, gc 0.1, extras 0.13). Under one second needs a snapshot of the loaded engine or a lazy threads graph (half of the records) on top, an estimate of 0.7 to 1.0 s that was not tried.
 
 ## Pending Tasks <a name='id/BlockNode:00CDBYV5A8003' class='aperas-anchor aperas-id'></a>
 
@@ -238,6 +245,7 @@ Seventeen open: links that silently fail to persist, ids lost on the round trip 
   - **`Aperas-crud-design.md`**: <a name='id/BlockNode:00E8101Y58002' class='aperas-anchor aperas-id'></a> §9 still claims `kg:update` never touches a target's `type`/`title`, no longer true for a heading target, and §11 still lists `kg:title` as implemented.
   - **`Aperas-interactive-summarization-design.md`**: <a name='id/BlockNode:00E8101Y58003' class='aperas-anchor aperas-id'></a> It still describes `kg:title` as half of a still-bundled feature.
   - **`Aperas-apeironngn-design.md` and `Aperas-dev-status.md`**: <a name='id/BlockNode:00E8101Y58004' class='aperas-anchor aperas-id'></a> Both still reference it as live.
+- Promoted to [A bridge, not a second form](../design/linking.md#id/BlockNode:00E89KZ860003), [Finding the anchors to remove](../design/linking.md#id/BlockNode:00E89MA6FG004)
 
 ## Resolved <a name='id/BlockNode:00CDBYV5A800A' class='aperas-anchor aperas-id'></a>
 
@@ -395,3 +403,4 @@ Seventeen open: links that silently fail to persist, ids lost on the round trip 
   - **Fix**: <a name='id/BlockNode:00E8102TM0003' class='aperas-anchor aperas-id'></a> `collectLinkCodes` now also extracts a `./`/`../`-leading href with no fragment. `apeironNgn/artifacts.ts`'s `resolveOneCode` routes it through a new `resolveBarePathCode`, canonicalizing via the same OS-relative arithmetic the fragment form already uses (`leadingPart.ts`) and resolving directly to whatever's live there. No anchor-matching gate is needed, since a bare path names exactly one target.
   - **Documented**: <a name='id/BlockNode:00E8102TM0004' class='aperas-anchor aperas-id'></a> As its own addressing form, in [Projected/Pre-Ingestion Context](../design/linking.md#id/BlockNode:00CDBYV4T800C).
   - **Repair**: <a name='id/BlockNode:00E8102TM0005' class='aperas-anchor aperas-id'></a> Corpus-wide `check-links --repair` found and fixed 2 more pre-existing instances of the same gap once the resolver landed.
+- Promoted to [A segment](../design/linking.md#id/BlockNode:00E89MA7N8002), [The lead-in term](../design/linking.md#id/BlockNode:00E89MAB50002)

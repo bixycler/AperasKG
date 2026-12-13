@@ -29,7 +29,7 @@ A `list` block met while parsing markdown into the graph never survives as its o
 3. **Dissolution when orphaned**: <a name='id/BlockNode:00CE32GQMG000' class='aperas-anchor aperas-id'></a> Nothing precedes the list at all, neither a separate node nor a mergeable leading paragraph. The list still dissolves, and its items become flat children of the true structural parent, at the position the list itself held among its siblings.
    
    - **Cases**: <a name='id/BlockNode:00E896EZ98002' class='aperas-anchor aperas-id'></a> A code block or blockquote sits directly above the list, or the list is the first content with nothing before it.
-   - **No bare list**: <a name='id/BlockNode:00E896EZ98003' class='aperas-anchor aperas-id'></a> No case under this law makes a bare, unaddressable `list` node the correct outcome. None is left live in the corpus, since the law is fully implemented and migrated ([History](../history/list-consumption.md#id/BlockNode:00CE32GW3G002)).
+   - **No bare list**: <a name='id/BlockNode:00E896EZ98003' class='aperas-anchor aperas-id'></a> No case under this law makes a bare, unaddressable `list` node the correct outcome. None is left live in the corpus, since the law is fully implemented and migrated.
 
 `orderedList` and `startIndex` always live on the run's own first item, uniformly across all three cases above. They are never on the anchor, the merged container or a synthetic wrapper.
 

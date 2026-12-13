@@ -118,11 +118,7 @@ The concerns form an abstraction gradient: `design` most abstract, then `issues`
 
 **The sanctioned exception**: <a name='id/BlockNode:00CEA5Y5JG00H' class='aperas-anchor aperas-id'></a> A **normative, singular** pointer, one whose target is the block's whole referent rather than one of many possible mentions. A design doc's own `# Context` section is the familiar instance, one link per facet over a fixed set. It is the *property* that is sanctioned rather than that location: a history milestone announcing one snapshot, or a design block naming *the* canonical exemplar, qualify the same way.
 
-- **Record**: <a name='id/BlockNode:00E89STRB0002' class='aperas-anchor aperas-id'></a> [v1.1](../history/aperas-skill-records.md#id/BlockNode:00CF5GK5BR003).
-
 **The incompleteness test**: <a name='id/BlockNode:00CN6SMSX0001' class='aperas-anchor aperas-id'></a> A pointer qualifies when removing it leaves the block **incomplete**. A milestone whose content is "this snapshot was taken" no longer says what it exists to say once its pointer is gone, while "here is a discussion that also touched on this" loses only enrichment and stays forbidden. What the rule is actually against is a *list of children* (unbounded, discretionary, accumulating), so cardinality is the real criterion and direction is only its usual symptom.
-
-- **Record**: <a name='id/BlockNode:00E89STT6G002' class='aperas-anchor aperas-id'></a> [v1.1](../history/aperas-skill-records.md#id/BlockNode:00CF5GK5BR004).
 
 ### Entry route — both directions, and the gap where they meet <a name='id/BlockNode:00CN7XM9TG001' class='aperas-anchor aperas-id'></a>
 
@@ -134,7 +130,6 @@ The gradient that constrains citation is also the route for reading along it, an
 Drift between a tier and what it governs is detectable only where the two directions meet, because it is an absence as often as a contradiction. The abstract tier may be silent where the concrete has a rule, or assert one the concrete has since replaced, and in both forms it is indistinguishable from agreement until something has been compared against it. Descending alone confirms the abstract, and ascending alone confirms the concrete.
 
 - **The axis of the climb**: <a name='id/BlockNode:00E89STXS8000' class='aperas-anchor aperas-id'></a> It follows from citation direction. A lower block cites the higher one it realizes, so forward links usually run up the gradient, while a higher block points down only where it speaks normatively. Backlinks are that same relation from the other end and find an abstract block's realizers below, while ancestors climb within one artifact only, recovering the surrounding thread rather than the tier that governs it.
-- **Record**: <a name='id/BlockNode:00E89STXS8001' class='aperas-anchor aperas-id'></a> [v2.8](../history/aperas-skill-records.md#id/BlockNode:00CN7YEND0002).
 
 ### Crystallization — content and topology <a name='id/BlockNode:00CEA5Y5JG00J' class='aperas-anchor aperas-id'></a>
 
@@ -207,7 +202,7 @@ A dashboard is where a view is projected from: <a name='id/BlockNode:00CR3X3N080
 - **Claude Code**: <a name='id/BlockNode:00E89SVEVG003' class='aperas-anchor aperas-id'></a> The tool is its native artifact, a Claude doc or artifact where the tool is available, and the chat and the `## Dashboard` where it is not, for proposals, summaries of the discussion and approval gates.
 - **Where they are kept**: <a name='id/BlockNode:00E89SVEVG004' class='aperas-anchor aperas-id'></a> The user-facing artifacts (summaries, proposals, approval gates, anything the human reads that is not graph state) are kept in the harness's own folder for them. They are never kept in `/tmp`, in a scratch directory, or in the graph's `artifacts/`, which holds the Aperas artifacts, the graph's documents, written through the CLI.
   
-  - **The folder of Claude Code**: <a name='id/BlockNode:00E89SVEVG005' class='aperas-anchor aperas-id'></a> `~/.claude/projects/<project>/<session hash>/artifacts/`, where `<project>` is the harness's slug of the working directory and `<session hash>` is the session id (the environment variable `CLAUDE_CODE_SESSION_ID`). The orchestrator creates the folder if it is not there.
+  - **The folder of Claude Code**: <a name='id/BlockNode:00E89SVEVG005' class='aperas-anchor aperas-id'></a> `~/.claude/projects/<project>/artifacts/`, where `<project>` is the harness's slug of the working directory. The folder has no session hash, and the orchestrator creates it if it is not there.
   - **The folder of Antigravity**: <a name='id/BlockNode:00E89SVEVG006' class='aperas-anchor aperas-id'></a> Its conversation artifacts folder, `<appDataDir>/brain/<conversation-id>/`, where `other` and `implementation_plan.md` live.
 
 ### Threads <a name='id/BlockNode:00CR3X3N08004' class='aperas-anchor aperas-id'></a>
@@ -266,3 +261,10 @@ The service is the orchestrator's: a subagent that finds it down ends its turn w
 The version of a skill has three places. A downstream project that patches its installed skills counts its patches in the third place (`4.8.1`, `4.8.2`), and the skills of this repository count their releases in the second place (`4.9.0`). A change made downstream that belongs to every project is taken in by raising the second place, so it reaches every project by `npm update aperas` and `aperas skill install --force`.
 
 - **Project facts**: <a name='id/BlockNode:00E89SVTTR002' class='aperas-anchor aperas-id'></a> The project's own facts, such as its port or its run directory, are settings in `aperas.config.json` and not skill text (see [Configuration](packaging.md#id/BlockNode:00CDHSJQE8001)).
+- **Reload after a compaction or a skill edit**: <a name='id/BlockNode:00E9ADQZRG001' class='aperas-anchor aperas-id'></a> A session reads a skill once, when it loads it, so a long session keeps the copy it loaded while the files move on. A compaction keeps the latest loaded copy but can cut it short at the tail. The orchestrator therefore calls the `Skill` tool for `aperas` and `aperas-orchestrator` after a compaction and after a verified skill edit, before its first graph write, because the tool reads the file on disk. After the checks of a skill-only task pass, the orchestrator tells the user that the skills changed and that a new session reads them fresh. Subagents and new sessions load from disk and are not affected.
+- **A write carries no `--flush`; a flush runs at set points**: <a name='id/BlockNode:00E9EC8560001' class='aperas-anchor aperas-id'></a> Settled 2026-12-12. A flush rewrites each class file whole, so a flush on every write costs the size of the graph each time. The recipes of the skills therefore carry no `--flush`, and `aperas flush` runs at three points.
+  
+  - **When**: <a name='id/BlockNode:00E9EC8560002' class='aperas-anchor aperas-id'></a> Once before `git add`, once before the mirror is searched with `grep` (its files are stale until a flush), and once at the end of a turn, after the last write (the Report and its zoom).
+  - **What else flushes**: <a name='id/BlockNode:00E9EC8560003' class='aperas-anchor aperas-id'></a> The service's timers (10 seconds for a content graph, 3 for the threads and views graphs) and its stop flush as before.
+  - **What `--flush` is**: <a name='id/BlockNode:00E9EC8560004' class='aperas-anchor aperas-id'></a> The same sync, run for the one call, and nothing more; no recipe uses it.
+  - **A refused flush**: <a name='id/BlockNode:00E9EC8560005' class='aperas-anchor aperas-id'></a> A flush refuses, and writes nothing, when a mirror file changed on disk since the service last read it. An agent reports the refusal to its upline and never retries it or reaches for `--clobber`.
