@@ -51,7 +51,7 @@ The unit of the text and the vector indexes is the block, with short leaves comp
 
 Each index declares what it hashes, so that a change it does not depend on never invalidates it.
 
-- **Per index**: <a name='id/BlockNode:00E9DFN84R00G' class='aperas-anchor aperas-id'></a> The link parse hashes the text, the text index the text and the title, and the vectors the text, the title and the deep path. The position is left out, because the rule of no duplicate deep link makes it redundant.
+- **Per index**: <a name='id/BlockNode:00E9DFN84R00G' class='aperas-anchor aperas-id'></a> The link status hashes the text of a block, the text index the text and the title, and the vectors the text, the title and the deep path. The position is left out, because the rule of no duplicate deep link makes it redundant.
 - **The title and the deep path**: <a name='id/BlockNode:00E9DFN84R00H' class='aperas-anchor aperas-id'></a> A heading has a title of its own, so the title is a part of the hash, and the deep path stays too.
 - **The deep path is chained**: <a name='id/BlockNode:00E9DFN84R00J' class='aperas-anchor aperas-id'></a> The hash of a child comes from the hash of its parent and its own title, so it is one hash per block and not a walk up the ancestors.
 - **The text**: <a name='id/BlockNode:00E9DFN84R00K' class='aperas-anchor aperas-id'></a> It is the abstract of a node for an index whose unit is a block, and the full text of the subtree for an index whose unit is a subtree.
@@ -63,7 +63,7 @@ Each index declares what it hashes, so that a change it does not depend on never
 
 The write path stays in the service, and the heavy index work runs in one worker thread behind a queue.
 
-- **In the service**: <a name='id/BlockNode:00E9DFN84R00R' class='aperas-anchor aperas-id'></a> The hash, the structure and the link-parse cache, on the write path.
+- **In the service**: <a name='id/BlockNode:00E9DFN84R00R' class='aperas-anchor aperas-id'></a> The hash, the structure and the link status, on the write path.
 - **In the worker**: <a name='id/BlockNode:00E9DFN84R00S' class='aperas-anchor aperas-id'></a> Embedding, the update of the text index, the insert into the vector index and the queries to the large indexes, behind a queue of changed blocks. The worker is the only writer of the cache store.
 - **No process per index**: <a name='id/BlockNode:00E9DFN84R00T' class='aperas-anchor aperas-id'></a> For now the indexes share the worker.
 - **Allowed to lag**: <a name='id/BlockNode:00E9DFN84R00V' class='aperas-anchor aperas-id'></a> The worker may lag a write, and a query says how far.
@@ -80,7 +80,7 @@ Each index keeps one snapshot file per graph in the cache directory of the proje
 - **The verbs**: <a name='id/BlockNode:00E9DFN84R010' class='aperas-anchor aperas-id'></a> `entries()` gives the keys and hashes the cache holds, `apply(upserts, removes)` changes it, `query(q, k)` searches it, `snapshot()` and `load()` persist it, and `stamp()` names it.
 - **The driver**: <a name='id/BlockNode:00E9DFN84R011' class='aperas-anchor aperas-id'></a> One driver in the service builds the units of a graph (the compounds and the chunks), diffs their hashes against `entries()` and sends only the difference.
 - **The one observer**: <a name='id/BlockNode:00E9DFN84R012' class='aperas-anchor aperas-id'></a> The driver hears of a write through [`observeChanges`](core.md#id/BlockNode:00E87MWY1R001), the one change observer of the shell, and recomputes the units of the blocks reported, of their compound and of their parent. A start diffs every hash against the snapshots, so a missed event costs staleness until the next pass and never a wrong answer.
-- **The indexes**: <a name='id/BlockNode:00E9DFN84R013' class='aperas-anchor aperas-id'></a> The link parse runs in the service, and the text index and the vector index run in the worker.
+- **The indexes**: <a name='id/BlockNode:00E9DFN84R013' class='aperas-anchor aperas-id'></a> The link status is kept in the service, and the text index and the vector index run in the worker.
 - **Each graph has its own indexes**: <a name='id/BlockNode:00E9DFN84R014' class='aperas-anchor aperas-id'></a> A search of the project merges the results of each.
 
 ## The embedder <a name='id/BlockNode:00E9DFN84R015' class='aperas-anchor aperas-id'></a>
@@ -141,25 +141,35 @@ A project chooses how much search the service builds, and the `search` operation
 
 - **The setting**: <a name='id/BlockNode:00E9ZFMZD8002' class='aperas-anchor aperas-id'></a> `search` takes `off`, `text`, `vector` or `hybrid`, and a project sets it for itself. Each value loads only what it names: `text` the text index, `vector` the embedder and the vectors, `hybrid` both.
 - **Where the setting lives**: <a name='id/BlockNode:00E9ZR273R001' class='aperas-anchor aperas-id'></a> In the `aperas.config.json` of the project, with an environment override for tests.
-- **Off loads nothing**: <a name='id/BlockNode:00E9ZFMZE8000' class='aperas-anchor aperas-id'></a> With `off` the service loads no embedder, no vectors and no text index. Its memory is that of the service without search plus the link index, and a test of the commit suite compares it with a baseline.
+- **Off loads nothing**: <a name='id/BlockNode:00E9ZFMZE8000' class='aperas-anchor aperas-id'></a> With `off` the service loads no embedder, no vectors and no text index. Its memory is that of the service without search plus the link status, and a test of the commit suite compares it with a baseline.
 - **The operation when off**: <a name='id/BlockNode:00E9ZFMZE8001' class='aperas-anchor aperas-id'></a> `search` is always among the operations, so the handshake's list does not change with the option. When the option is `off` it answers with a marked-up field, such as a field in JSON or marked-up result text, and never with a bare word.
 
 ## Link integrity <a name='id/BlockNode:00E9DFN84R01K' class='aperas-anchor aperas-id'></a>
 
-Link integrity is guaranteed within the project, and the cache of the link parse lifts the limit of the sweep.
+Link integrity is guaranteed within the project, and the standing link status lifts the limit of the sweep.
 
 - **The guarantee**: <a name='id/BlockNode:00E9DFN84R01M' class='aperas-anchor aperas-id'></a> A graph outside the project that cites a graph of the project can still hold broken links.
 - **The sweep scope today**: <a name='id/BlockNode:00E9DFN84R01N' class='aperas-anchor aperas-id'></a> The sweeps cover only the default and the threads graphs, as a trade-off for the slow sweep and because the links of the whole world cannot be checked.
-- **The cache lifts the limit**: <a name='id/BlockNode:00E9DFN84R01P' class='aperas-anchor aperas-id'></a> With the project and a cache of the link parse, the sweep can cover every graph of the project. The fix of the two-graph coverage waits for that cache.
-- **The link index**: <a name='id/BlockNode:00E9ZQYYV0001' class='aperas-anchor aperas-id'></a> Built. It holds the link occurrences of each block, as a cache under the rule above.
-- **The report of the whole sweep**: <a name='id/BlockNode:00E9ZQZ04R001' class='aperas-anchor aperas-id'></a> Built. It records the result of a full sweep and is valid only for mirror files that are byte-identical to those it swept and for the same code version of the sweep.
+- **The status lifts the limit**: <a name='id/BlockNode:00E9DFN84R01P' class='aperas-anchor aperas-id'></a> With the link status the sweep covers every graph of the project, because a graph that has not changed costs nothing. This replaces the coverage of the default and the threads graphs only.
+- **The link status**: <a name='id/BlockNode:00E9ZQYYV0001' class='aperas-anchor aperas-id'></a> Settled (2026-12-14), not built. It is a cache of the broken links of each block, keyed by the content hash of the block and derived from the mirror under the rule above.
+  
+  - **What it holds**: <a name='id/BlockNode:00EAHBHY5R001' class='aperas-anchor aperas-id'></a> Only the broken links of a block, since the resolved ones are the block's own `Link` records. A broken count bubbles up to the root at every write, so a check skips every subtree whose count is zero.
+  - **Where it lives**: <a name='id/BlockNode:00EAHBHY5R002' class='aperas-anchor aperas-id'></a> In the XDG cache directory, as a file derived from the mirror and safe to delete. A missing file means one full sweep.
+  - **Its stamp**: <a name='id/BlockNode:00EAHBHY5R003' class='aperas-anchor aperas-id'></a> One per graph, so the threads graph, which changes in every session, does not force a sweep of a content graph.
+  - **Its scope**: <a name='id/BlockNode:00EAHBHY5R004' class='aperas-anchor aperas-id'></a> Every graph of the project, since a graph that has not changed costs nothing.
+  - **The write keeps it current**: <a name='id/BlockNode:00EAHBHY5R005' class='aperas-anchor aperas-id'></a> The write-side check is its incremental update, so a break that a write reports is also recorded.
+  - **The sweep catches external changes**: <a name='id/BlockNode:00EAHBHY5R006' class='aperas-anchor aperas-id'></a> Start and reload are the same sweep, and it has two gates.
+    
+    - **The coarse gate**: <a name='id/BlockNode:00EAHBHY5R007' class='aperas-anchor aperas-id'></a> Settled, not built. It compares the stamps of the mirror files of a graph; when they are unchanged, nothing is done and the status stored at the root is read back.
+    - **The fine gate**: <a name='id/BlockNode:00EAHBHY5R008' class='aperas-anchor aperas-id'></a> Settled, not built. It finds the blocks whose content hash changed and runs the write-side check on each of them, and on no other.
+- **The report of the whole sweep**: <a name='id/BlockNode:00E9ZQZ04R001' class='aperas-anchor aperas-id'></a> Dropped (2026-12-14). The write-side check kept no record of a break, so a report of a whole sweep would record nothing; the link status keeps that record.
 
 ## The load at start <a name='id/BlockNode:00E9ZYT948001' class='aperas-anchor aperas-id'></a>
 
 - **Status**: <a name='id/BlockNode:00E9ZYT948002' class='aperas-anchor aperas-id'></a> This section holds what is known and what is open. Nothing in it is decided.
 - **The measured start**: <a name='id/BlockNode:00E9ZYT948003' class='aperas-anchor aperas-id'></a> A copy of the real mirror (30,590 blocks) starts in steps, measured on the service side. Node boot takes 0.23 s, the load 0.9 s, the link sweep 2.78 s, the warm-up 0.15 s and the tombstone cleanup 0.11 to 0.15 s. The client's 0.28 s lies outside the target.
 - **The target**: <a name='id/BlockNode:00E9ZYT94R000' class='aperas-anchor aperas-id'></a> A service is ready in under one second as a client of HTTP or a fast CLI sees it.
-- **What is left**: <a name='id/BlockNode:00E9ZYT94R001' class='aperas-anchor aperas-id'></a> The two gates, [the link index](#id/BlockNode:00E9ZQYYV0001) and [the report of the whole sweep](#id/BlockNode:00E9ZQZ04R001), remove the link sweep from the start. The warm-up and the cleanup then run after the service is ready. About 1.2 s remain, of which the load is 0.9 s.
+- **What is left**: <a name='id/BlockNode:00E9ZYT94R001' class='aperas-anchor aperas-id'></a> The [link status](#id/BlockNode:00E9ZQYYV0001) removes the link sweep from the start, since a graph that has not changed is read back at its coarse gate and a changed one is checked block by block. The warm-up and the cleanup then run after the service is ready. About 1.2 s remain, of which the load is 0.9 s.
 - **Open: a lazy threads graph**: <a name='id/BlockNode:00E9ZYT94R002' class='aperas-anchor aperas-id'></a> The threads graph is loaded on its first use and not at start. Whether it can be, and what a first use then costs, is not settled.
 - **Open: a snapshot of the loaded engine**: <a name='id/BlockNode:00E9ZYT94R003' class='aperas-anchor aperas-id'></a> The start reads a snapshot of the engine's loaded state in place of building it from the mirror files. What the snapshot holds, how it is kept valid against the mirror and where it lives are not settled.
 - **The estimate**: <a name='id/BlockNode:00E9ZYT94R004' class='aperas-anchor aperas-id'></a> The coder's untried estimate with both is 0.7 to 1.0 s. It has not been measured.
@@ -176,8 +186,8 @@ A failure of the embedder never stops the text index, and a lag is visible.
 
 The indexes are built in the order of what each depends on, and tested against a rebuild.
 
-- **The order**: <a name='id/BlockNode:00E9DFN84R01W' class='aperas-anchor aperas-id'></a> The link-parse cache, then the driver and the port, then the text index, then the embedder and the vectors, then the hybrid verb.
-- **The order before the first integration**: <a name='id/BlockNode:00E9DFN84R022' class='aperas-anchor aperas-id'></a> The user settled on 2026-12-13 that the work before the first WeKnora integration is built in this order: the search option, the link index, the atomic mirror write, the HTTP API, the log. The first three are small steps, and the API comes before the log; the API is in [The HTTP API](packaging.md#id/BlockNode:00E9EEM3DG001) and the log in [Durability](packaging.md#id/BlockNode:00E9ZFDXD0001), both of `design/packaging.md`.
+- **The order**: <a name='id/BlockNode:00E9DFN84R01W' class='aperas-anchor aperas-id'></a> The link status, then the driver and the port, then the text index, then the embedder and the vectors, then the hybrid verb.
+- **The order before the first integration**: <a name='id/BlockNode:00E9DFN84R022' class='aperas-anchor aperas-id'></a> The user settled on 2026-12-13 that the work before the first WeKnora integration is built in six steps: 1 the search option, 2 the link status, 3 the atomic mirror write, 4 the HTTP API, 5 the Rust thin client, 6 the log. The first three are small steps, and the API and the Rust client come before the log; the API is in [The HTTP API](packaging.md#id/BlockNode:00E9EEM3DG001) and the log in [Durability](packaging.md#id/BlockNode:00E9ZFDXD0001), both of `design/packaging.md`.
 - **The tests**: <a name='id/BlockNode:00E9DFN84R01X' class='aperas-anchor aperas-id'></a> Each test compares a rebuilt index with an incrementally updated one, and the scale bench measures the build time of the indexes.
 
 ## Open <a name='id/BlockNode:00E9DFN84R01Y' class='aperas-anchor aperas-id'></a>
