@@ -1,5 +1,5 @@
 ---
-description: The issues of the engine, its store and the service, 62 open and 79 resolved; the first open one is the 40-minute stall of a corpus-wide re-ingestion that ran synchronously.
+description: The issues of the engine, its store and the service, 68 open and 88 resolved; the first open one is the 40-minute stall of a corpus-wide re-ingestion that ran synchronously.
 ---
 
 # Core — Issues <a name='id/BlockNode:00CF1WZ4JG001' class='aperas-anchor aperas-id'></a>
@@ -8,7 +8,7 @@ The defects and gaps of the engine, its store and the service, open and resolved
 
 ## Open Issues <a name='id/BlockNode:00CF1WZ4JG002' class='aperas-anchor aperas-id'></a>
 
-Sixty-one are open, on the stalls and the lifecycle of the service, the cost of writes and of the whole-graph verbs, gaps in the stored data, and flaky or missing tests.
+Sixty-nine are open, on the stalls and the lifecycle of the service, the cost of writes and of the whole-graph verbs, gaps in the stored data, and flaky or missing tests.
 
 - **Unresponsive service during a corpus-wide re-ingestion**: <a name='id/BlockNode:00CKSAK04R001' class='aperas-anchor aperas-id'></a> Confirmed at real production scale on 2026-09-20: the whole service stopped answering for 40 minutes, not merely slowed. The migration ran synchronously, so the event loop was never free.
   
@@ -1120,39 +1120,13 @@ Sixty-one are open, on the stalls and the lifecycle of the service, the cost of 
   - **Effect**: <a name='id/BlockNode:00E9C4B5NG004' class='aperas-anchor aperas-id'></a> The service dies at load and leaves nothing in `service.log` (see [the silent death](#id/BlockNode:00CRBJ0VYG001)). A flush writes the whole class file for each graph ([each flush writes a graph's file whole](#id/BlockNode:00E87N3DZ0001)), so the wall is also the largest file a flush can write.
   - **Source**: <a name='id/BlockNode:00E9C4B5NG005' class='aperas-anchor aperas-id'></a> [the measuring survey of 2026-12-12](../planning/core.md#id/BlockNode:00E5E4QCH8001).
   - **Not chosen**: <a name='id/BlockNode:00E9C4B5NG006' class='aperas-anchor aperas-id'></a> No fix is chosen. Graphs of at most about 150 MB of text each would stay under the wall.
-- **The sweeps cover two graphs only**: <a name='id/BlockNode:00E9C4B5NG007' class='aperas-anchor aperas-id'></a> The startup sweep and `check-links` cover the default graph and the threads graph, so the other graphs of a project are never swept. Found 2026-12-12 by the Coder's scale survey, read from `pathGraphs`.
-  
-  - **Effect**: <a name='id/BlockNode:00E9C4B5NG008' class='aperas-anchor aperas-id'></a> In a project of many graphs, a broken link in a graph other than the default or the threads graph is never reported at startup or by `check-links`.
-  - **Cost left out**: <a name='id/BlockNode:00E9C4B5NG009' class='aperas-anchor aperas-id'></a> The figures of the survey for the sweep and `check-links` (0.26 to 0.34 s and 0.23 to 0.32 s for each MB of text) cover those two graphs only. A sweep of one more graph of 10 MB costs about 3.4 s, extrapolated and not measured.
-  - **Not known**: <a name='id/BlockNode:00E9C4B5NG00A' class='aperas-anchor aperas-id'></a> Settled (2026-12-14): the coverage is a gap, and the sweep is to cover every graph of the project.
-  - **Source**: <a name='id/BlockNode:00E9C4B5NG00B' class='aperas-anchor aperas-id'></a> [the measuring survey of 2026-12-12](../planning/core.md#id/BlockNode:00E5E4QCH8001), and [the cost of the link-integrity sweep](#id/BlockNode:00D9BYHP6G001) for the sweep itself.
-  - **Fix chosen**: <a name='id/BlockNode:00E9C4B5NG00C' class='aperas-anchor aperas-id'></a> The link status covers every graph of the project, since a graph that has not changed costs nothing; it is planned as step 2 of the work before the first integration and not built.
-  - **Written to the design**: <a name='id/BlockNode:00E9EK9KAG001' class='aperas-anchor aperas-id'></a> [The status lifts the limit](../design/scale.md#id/BlockNode:00E9DFN84R01P) and [The link status](../design/scale.md#id/BlockNode:00E9ZQYYV0001).
-
-- **The mirror is written in place, with no atomic write**: <a name='id/BlockNode:00E9XX4Y7R001' class='aperas-anchor aperas-id'></a> Open (2026-12-13). A kill during a flush can tear a mirror file, and the next start refuses it.
-  
-  - **Symptom**: <a name='id/BlockNode:00E9XX4Y7R002' class='aperas-anchor aperas-id'></a> `writeGraph` calls `writeFileSync(path, text)` straight onto each mirror file, with no temporary file, no rename and no fsync (`service.ts` line 348 and `mirrorDump.ts`). A kill in the middle of a flush can leave a file cut short. `loadMirror` then throws `MirrorFileError` ("not JSON") and the start ends.
-  - **Scale**: <a name='id/BlockNode:00E9XX4Y7R003' class='aperas-anchor aperas-id'></a> A one-block write to the threads graph rewrites 13,074,389 bytes in 73 to 200 ms, and the real service has written 631,772,017 bytes in 64 flushes. Each of those writes is a window for a torn file.
-  - **Status**: <a name='id/BlockNode:00E9XX4Y7R004' class='aperas-anchor aperas-id'></a> Read from the code and confirmed in the source by the orchestrator; a kill was not tried.
-  - **Wanted**: <a name='id/BlockNode:00E9XX4Y7R005' class='aperas-anchor aperas-id'></a> A write to a temporary file in the same directory, an fsync of the file, a rename over the mirror file and an fsync of the directory.
-  - **Also**: <a name='id/BlockNode:00E9XX4Y7R006' class='aperas-anchor aperas-id'></a> An appending log cannot promise recovery until the flush is atomic, so this comes before the log. It is a defect by itself, with or without a log.
-  - **Closing condition**: <a name='id/BlockNode:00E9XX4Y7R007' class='aperas-anchor aperas-id'></a> A crash test that kills the service in the middle of a flush and finds the mirror whole at the next start.
-    
-    - **What the test proves**: <a name='id/BlockNode:00EAHCFW58001' class='aperas-anchor aperas-id'></a> A `SIGKILL` does not lose the page cache, so the test proves that no mirror file is torn and cannot tell a missing fsync from a present one. Durability against a power cut rests on the sequence of the write.
 - **A flush of a graph is whole per file, not per graph**: <a name='id/BlockNode:00EAHC9840001' class='aperas-anchor aperas-id'></a> Open (2026-12-14). After the atomic write of each file, a kill between two files of one graph still leaves a mix of old and new files.
   
   - **Symptom**: <a name='id/BlockNode:00EAHC9840002' class='aperas-anchor aperas-id'></a> A flush of one graph writes up to five files in turn. A kill between two leaves the new `BlockNode.jsonld` beside the old `ArtifactNode.jsonld`, so a container is named in one file and not in the other. The loader reports such ids as "referenced and never defined" and does not refuse the start.
   - **Effect**: <a name='id/BlockNode:00EAHC9840003' class='aperas-anchor aperas-id'></a> The load passes with a warning, and the graph is the repaired state of a partial flush. Whether that state is acceptable is a design point.
   - **Wanted**: <a name='id/BlockNode:00EAHC9840004' class='aperas-anchor aperas-id'></a> A flush atomic across the files of a graph needs a commit record, which is the appending log of [Durability](../design/packaging.md#id/BlockNode:00E9ZFDXD0001). It waits for the log.
-  - **Until then**: <a name='id/BlockNode:00EAHC9848000' class='aperas-anchor aperas-id'></a> The crash test of [the atomic write](#id/BlockNode:00E9XX4Y7R001) asserts that the load succeeds and that the warning is the only difference.
-- **No kill at a stated point in the test harness**: <a name='id/BlockNode:00E9XX4Y7R008' class='aperas-anchor aperas-id'></a> Open (2026-12-13). A crash test of the write path cannot be written yet.
-  
-  - **Symptom**: <a name='id/BlockNode:00E9XX4Y7R009' class='aperas-anchor aperas-id'></a> `tests/support/serviceHarness.ts` starts a scratch service and `service/mirrorLock.test.ts` and `service/status.test.ts` send it a `SIGKILL`, but only at a time of the test's choosing. The test hooks inside the service are `APERAS_TEST_SWEEP_HOLD_MS`, `APERAS_TEST_SWEEP_FAULT`, `APERAS_TEST_STATE_FLUSH_MS`, `APERAS_TEST_NO_WARMUP` and `APERAS_TEST_PERF_MINUTE_MS`.
-  - **Wanted**: <a name='id/BlockNode:00E9XX4Y80000' class='aperas-anchor aperas-id'></a> A hook of that family, for example `APERAS_TEST_CRASH_AT` with the points after the append, in the middle of a flush, after a flush and before the truncation, and during a replay. The test restarts on the same directories and compares the graph with the answered writes.
-    
-    - **Built in step 3**: <a name='id/BlockNode:00EAHCMSYG000' class='aperas-anchor aperas-id'></a> Decided (2026-12-14). The hook `APERAS_TEST_CRASH_AT` is built in the atomic write step as a test-only variable, with the points before the temporary file, after it is written, after the fsync, after the rename, after the directory fsync and between two files of one graph. The points of the log wait for the log.
-  - **Budget**: <a name='id/BlockNode:00E9XX4Y80001' class='aperas-anchor aperas-id'></a> A case on a tiny store starts fast, so the tests fit the 60 second budget of the service suite.
-- **No search, embedder or text index exists in the code**: <a name='id/BlockNode:00E9XX4Y80002' class='aperas-anchor aperas-id'></a> Open (2026-12-13). The optional search has nothing to build on, and the rule of the design that "off" costs nothing is not yet tested.
+  - **Until then**: <a name='id/BlockNode:00EAHC9848000' class='aperas-anchor aperas-id'></a> The crash test of [the atomic write](#id/BlockNode:00E9XX4Y7R001) has a `between-files` case (built, 2026-12-14). It kills the service after the file of the blocks is renamed and checks that the next start loads and answers; it does not assert the loader's warning about ids that are referenced and never defined.
+- **No search, embedder or text index exists in the code**: <a name='id/BlockNode:00E9XX4Y80002' class='aperas-anchor aperas-id'></a> Open (2026-12-13), partly built (2026-12-14). The setting, the operation and the proof that `off` loads nothing exist, and the index, the embedder and the text index do not.
   
   - **Symptom**: <a name='id/BlockNode:00E9XX4Y80003' class='aperas-anchor aperas-id'></a> There is no verb in `aperas.ts`, none of the 28 operations of `SERVICE_OPS`, none of the 8 routes of `apiRoutes.ts`, no dependency and no schema field for search. The nearest things are `backlinks`, path resolution and the anchor index, which hold names only.
   - **Hooks**: <a name='id/BlockNode:00E9XX4Y80004' class='aperas-anchor aperas-id'></a> The setting is read in `graphConfig.ts` and `resolveServiceSettings`, shown in `service status`, started in `main()` after `acceptLoad` and before the socket binds, and fed from `engine.observeChanges`. Its own bounded queue is needed, since the one queue is a single promise chain and an embedder is slow.
@@ -1160,6 +1134,36 @@ Sixty-one are open, on the stalls and the lifecycle of the service, the cost of 
     
     - **The test in the first step**: <a name='id/BlockNode:00EAHCFYS8001' class='aperas-anchor aperas-id'></a> No search code exists, so `off` and the old code are the same code and a memory comparison proves nothing. The first step asserts that a service started with `off` has loaded no search module and added no timer, queue or schema field; the comparison with a baseline belongs to the first step that adds an index.
   - **Memory now**: <a name='id/BlockNode:00E9XX4Y80006' class='aperas-anchor aperas-id'></a> On the real copy the engine records are 93 MB for 68,237 records, the reverse buckets 7 MB, the dump cache 83 MB after the first flush and the modules 7 MB (resident 295 MB at ready, 328 MB after the flushes).
+  - **Built (2026-12-14)**: <a name='id/BlockNode:00EAJ6ASAR001' class='aperas-anchor aperas-id'></a> Step 1 of the work before the first integration added the setting `search` (`off` by default, `APERAS_SEARCH`), the service operation `search` that is always listed and answers that no index is built, the line of `aperas service status`, and the structural test of the `caches` suite that a service started with `off` loads no search module. The design is [The search option](../design/scale.md#id/BlockNode:00E9ZFMZD8001).
+    
+    - **What is left**: <a name='id/BlockNode:00EAJ6ASAR002' class='aperas-anchor aperas-id'></a> The index, the embedder and the text index, the `aperas search` verb and the route, and the comparison of heap and resident memory with a baseline, which needs search code to compare against.
+
+- **The `cutover` suite fails in `smoke/cutoverSmoke.test.ts` after a restart**: <a name='id/BlockNode:00EAJ5XJP0001' class='aperas-anchor aperas-id'></a> Open (2026-12-14). One case of the suite fails and the cause is not yet found; it is not from the three steps of the scale work.
+  
+  - **Symptom**: <a name='id/BlockNode:00EAJ5XJP0002' class='aperas-anchor aperas-id'></a> The case `show ... after the restart still finds a node` of `smoke/cutoverSmoke.test.ts` fails. The coder reads it as a tombstone that the grace window of the sweep keeps, so that a node the test expects to be gone after the restart is still found.
+  - **Evidence**: <a name='id/BlockNode:00EAJ5XJP8000' class='aperas-anchor aperas-id'></a> The same failure on a clean checkout of `HEAD` in a scratch worktree (the coder, 2026-12-14), so no change of the steps caused it. The suite is outside `npm run verify`, which is why nothing flagged it.
+  - **Not known**: <a name='id/BlockNode:00EAJ5XJP8001' class='aperas-anchor aperas-id'></a> Whether the test is stale since the grace window and `revive` of 2026-12-11, or the code is wrong.
+  - **Wanted**: <a name='id/BlockNode:00EAJ5XJP8002' class='aperas-anchor aperas-id'></a> A decision on which of the two changes, and the suite passing again.
+- **The client's request never settles when the service is killed mid-request**: <a name='id/BlockNode:00EAJ5XJP8003' class='aperas-anchor aperas-id'></a> Open (2026-12-14). `aperas` would hang until it is killed.
+  
+  - **Symptom**: <a name='id/BlockNode:00EAJ5XJP8004' class='aperas-anchor aperas-id'></a> `sendRaw` in `serviceClient.ts` settles only on data or on `error`. A socket that closes with no answer, as when the service is killed in the middle of a request, never settles the promise.
+  - **Found**: <a name='id/BlockNode:00EAJ5XJP8005' class='aperas-anchor aperas-id'></a> By the crash test of the atomic write (the coder, 2026-12-14), which waits for the pid of the killed service and does not await the flush.
+  - **Wanted**: <a name='id/BlockNode:00EAJ5XJP8006' class='aperas-anchor aperas-id'></a> A `close` handler that rejects when no answer came, which the coder calls a one-line fix, and a test of it.
+- **The empty files of `aperas init` and the `.rejected-` side file are not written atomically**: <a name='id/BlockNode:00EAJ5XJP8007' class='aperas-anchor aperas-id'></a> Open (2026-12-14), low. A kill in the middle of either write leaves a cut-short file.
+  
+  - **Where**: <a name='id/BlockNode:00EAJ5XJP8008' class='aperas-anchor aperas-id'></a> `kgInit.ts` writes the empty mirror files of a new project and `saveSkipped` writes the `.rejected-` side file, both with `writeFileSync`. The atomic write of the steps covered only `writeGraph` and `dumpMirror`, which the plan names.
+  - **Risk**: <a name='id/BlockNode:00EAJ5XJP8009' class='aperas-anchor aperas-id'></a> Low, since both are rare writes and a new project's files are empty.
+  - **Wanted**: <a name='id/BlockNode:00EAJ5XJP800A' class='aperas-anchor aperas-id'></a> Both through `atomicWriteFile`, or a decision that they stay.
+- **The crash hook counts the files of one flush and names no graph**: <a name='id/BlockNode:00EAJ5XJP800B' class='aperas-anchor aperas-id'></a> Open (2026-12-14), low. A test cannot choose which graph is killed.
+  
+  - **What it does**: <a name='id/BlockNode:00EAJ5XJP800C' class='aperas-anchor aperas-id'></a> `APERAS_TEST_CRASH_AT=<point>:<n>` kills at the n-th file of the flush of whichever graph flushes first. The crash test kills on the file of the blocks in a service whose only written graph is the content graph.
+  - **Wanted**: <a name='id/BlockNode:00EAJ5XJP800D' class='aperas-anchor aperas-id'></a> A graph name in the variable when a test must kill a flush of the threads graph or the views graph, for instance in the crash tests of the log.
+- **A commit test fails in some full runs of `verify`**: <a name='id/BlockNode:00EASQQJJG001' class='aperas-anchor aperas-id'></a> In one full run of `npm run verify` 2 tests of the `commit` suite failed, among them `runner/suites.test.ts`, and four later runs without an edit passed. Not reproduced, and the cause is not known. Filed 2026-12-15.
+  
+  - **Symptom**: <a name='id/BlockNode:00EASQQJJG002' class='aperas-anchor aperas-id'></a> `runner/suites.test.ts`, a listing of the suite that showed the `corpus/*` files missing from the commit list, failed together with one other test (not named in the note) in one full run of the coder's Turn 6 of the HTTP API (part 5). The coder could not make it fail in two further runs with no edit between, and the orchestrator's two runs and the coder's later run passed, so four later runs were clean.
+  - **Cause**: <a name='id/BlockNode:00EASQQJJG003' class='aperas-anchor aperas-id'></a> Not known. The coder did not keep the failing output beyond the name of the first test, and the turn that saw it changed the HTTP API and its tests, with no change to the runner known to be related.
+  - **Closing condition**: <a name='id/BlockNode:00EASQQJJG004' class='aperas-anchor aperas-id'></a> A loop of full runs of `npm run verify` that keeps the output of the first failure, and a fix of what it shows.
+  - **Source**: <a name='id/BlockNode:00EASQQJJG005' class='aperas-anchor aperas-id'></a> The coder's Turn 6 of `http-api-v1`, 2026-12-15, the note on the flaky full run.
 
 ## Sub-Parts <a name='id/BlockNode:00CF1WZ4JG00A' class='aperas-anchor aperas-id'></a>
 
@@ -1176,8 +1180,45 @@ See [Task Breakdown](../planning/core.md#id/BlockNode:00CF23FB1G003) for the pla
 
 ## Resolved <a name='id/BlockNode:00CF1WZ4JG00J' class='aperas-anchor aperas-id'></a>
 
-Eighty-five are resolved, with the newest first.
+Eighty-eight are resolved, with the newest first.
 
+- **The sweeps cover two graphs only**: <a name='id/BlockNode:00E9C4B5NG007' class='aperas-anchor aperas-id'></a> Resolved (2026-12-14). The startup sweep and `check-links` covered the default graph and the threads graph, so the other graphs of a project were never swept. Found 2026-12-12 by the Coder's scale survey, read from `pathGraphs`.
+  
+  - **Effect**: <a name='id/BlockNode:00E9C4B5NG008' class='aperas-anchor aperas-id'></a> In a project of many graphs, a broken link in a graph other than the default or the threads graph is never reported at startup or by `check-links`.
+  - **Cost left out**: <a name='id/BlockNode:00E9C4B5NG009' class='aperas-anchor aperas-id'></a> The figures of the survey for the sweep and `check-links` (0.26 to 0.34 s and 0.23 to 0.32 s for each MB of text) cover those two graphs only. A sweep of one more graph of 10 MB costs about 3.4 s, extrapolated and not measured.
+  - **Not known**: <a name='id/BlockNode:00E9C4B5NG00A' class='aperas-anchor aperas-id'></a> Settled (2026-12-14): the coverage is a gap, and the sweep is to cover every graph of the project.
+  - **Source**: <a name='id/BlockNode:00E9C4B5NG00B' class='aperas-anchor aperas-id'></a> [the measuring survey of 2026-12-12](../planning/core.md#id/BlockNode:00E5E4QCH8001), and [the cost of the link-integrity sweep](#id/BlockNode:00D9BYHP6G001) for the sweep itself.
+  - **Fix chosen**: <a name='id/BlockNode:00E9C4B5NG00C' class='aperas-anchor aperas-id'></a> The link status covers every graph of the project, since a graph that has not changed costs nothing; it is planned as step 2 of the work before the first integration and not built.
+  - **Written to the design**: <a name='id/BlockNode:00E9EK9KAG001' class='aperas-anchor aperas-id'></a> [The status lifts the limit](../design/scale.md#id/BlockNode:00E9DFN84R01P) and [The link status](../design/scale.md#id/BlockNode:00E9ZQYYV0001).
+  - **Resolution**: <a name='id/BlockNode:00EAJ6217R001' class='aperas-anchor aperas-id'></a> Resolved 2026-12-14 by step 2 of the work before the first integration. The link status keeps the broken links of every graph of the project (the content mirrors, the threads graph and the views graph), and `check-links`, the `linkWarning` of the start and the repair read it. On the real mirror the numbers are the same as before, since the views graph holds no block, and a second content mirror is now swept.
+    
+    - **Designed in**: <a name='id/BlockNode:00EAJ6217R002' class='aperas-anchor aperas-id'></a> [The status lifts the limit](../design/scale.md#id/BlockNode:00E9DFN84R01P) and [The link status](../design/scale.md#id/BlockNode:00E9ZQYYV0001).
+- **No kill at a stated point in the test harness**: <a name='id/BlockNode:00E9XX4Y7R008' class='aperas-anchor aperas-id'></a> Resolved (2026-12-14). A crash test of the write path could not be written.
+  
+  - **Symptom**: <a name='id/BlockNode:00E9XX4Y7R009' class='aperas-anchor aperas-id'></a> `tests/support/serviceHarness.ts` starts a scratch service and `service/mirrorLock.test.ts` and `service/status.test.ts` send it a `SIGKILL`, but only at a time of the test's choosing. The test hooks inside the service are `APERAS_TEST_SWEEP_HOLD_MS`, `APERAS_TEST_SWEEP_FAULT`, `APERAS_TEST_STATE_FLUSH_MS`, `APERAS_TEST_NO_WARMUP` and `APERAS_TEST_PERF_MINUTE_MS`.
+  - **Wanted**: <a name='id/BlockNode:00E9XX4Y80000' class='aperas-anchor aperas-id'></a> A hook of that family, for example `APERAS_TEST_CRASH_AT` with the points after the append, in the middle of a flush, after a flush and before the truncation, and during a replay. The test restarts on the same directories and compares the graph with the answered writes.
+    
+    - **Built in step 3**: <a name='id/BlockNode:00EAHCMSYG000' class='aperas-anchor aperas-id'></a> Decided (2026-12-14). The hook `APERAS_TEST_CRASH_AT` is built in the atomic write step as a test-only variable, with the points before the temporary file, after it is written, after the fsync, after the rename, after the directory fsync and between two files of one graph. The points of the log wait for the log.
+  - **Budget**: <a name='id/BlockNode:00E9XX4Y80001' class='aperas-anchor aperas-id'></a> A case on a tiny store starts fast, so the tests fit the 60 second budget of the service suite.
+  - **Resolution**: <a name='id/BlockNode:00EAJ61YP8001' class='aperas-anchor aperas-id'></a> Resolved 2026-12-14 by step 3 of the work before the first integration. `APERAS_TEST_CRASH_AT=<point>[:<n>]` kills the service with `SIGKILL` at the temporary file written, before the rename, after the rename and between two files of one flush, and `caches/crashFlush.test.ts` restarts on the same directories and compares the graph with the written text. The points of the log (after the append, after a flush and before the cut, during a replay) come with the log.
+    
+    - **Designed in**: <a name='id/BlockNode:00EAJ61YP8002' class='aperas-anchor aperas-id'></a> [The crash hook](../design/packaging.md#id/BlockNode:00EAJ58DC8004) and [What the crash test proves](../design/packaging.md#id/BlockNode:00EAJ58DC8005).
+    - **What stays open**: <a name='id/BlockNode:00EAJ61YP8003' class='aperas-anchor aperas-id'></a> [The crash hook counts the files of one flush and names no graph](#id/BlockNode:00EAJ5XJP800B).
+
+- **The mirror is written in place, with no atomic write**: <a name='id/BlockNode:00E9XX4Y7R001' class='aperas-anchor aperas-id'></a> Resolved (2026-12-14). A kill during a flush could tear a mirror file, and the next start refused it.
+  
+  - **Symptom**: <a name='id/BlockNode:00E9XX4Y7R002' class='aperas-anchor aperas-id'></a> `writeGraph` calls `writeFileSync(path, text)` straight onto each mirror file, with no temporary file, no rename and no fsync (`service.ts` line 348 and `mirrorDump.ts`). A kill in the middle of a flush can leave a file cut short. `loadMirror` then throws `MirrorFileError` ("not JSON") and the start ends.
+  - **Scale**: <a name='id/BlockNode:00E9XX4Y7R003' class='aperas-anchor aperas-id'></a> A one-block write to the threads graph rewrites 13,074,389 bytes in 73 to 200 ms, and the real service has written 631,772,017 bytes in 64 flushes. Each of those writes is a window for a torn file.
+  - **Status**: <a name='id/BlockNode:00E9XX4Y7R004' class='aperas-anchor aperas-id'></a> Read from the code and confirmed in the source by the orchestrator; a kill was not tried.
+  - **Wanted**: <a name='id/BlockNode:00E9XX4Y7R005' class='aperas-anchor aperas-id'></a> A write to a temporary file in the same directory, an fsync of the file, a rename over the mirror file and an fsync of the directory.
+  - **Also**: <a name='id/BlockNode:00E9XX4Y7R006' class='aperas-anchor aperas-id'></a> An appending log cannot promise recovery until the flush is atomic, so this comes before the log. It is a defect by itself, with or without a log.
+  - **Closing condition**: <a name='id/BlockNode:00E9XX4Y7R007' class='aperas-anchor aperas-id'></a> A crash test that kills the service in the middle of a flush and finds the mirror whole at the next start.
+    
+    - **What the test proves**: <a name='id/BlockNode:00EAHCFW58001' class='aperas-anchor aperas-id'></a> A `SIGKILL` does not lose the page cache, so the test proves that no mirror file is torn and cannot tell a missing fsync from a present one. Durability against a power cut rests on the sequence of the write.
+  - **Resolution**: <a name='id/BlockNode:00EAJ61W6G001' class='aperas-anchor aperas-id'></a> Resolved 2026-12-14 by step 3 of the work before the first integration. `writeGraph` and `dumpMirror` write through `atomicWriteFile` (a temporary file, an fsync, a rename and an fsync of the directory), the stamp is taken after the rename, and the start removes the leftovers of the mirror files. `caches/crashFlush.test.ts` kills the service at four points of a flush and finds no torn file, and a flush of the 12.6 MB blocks file costs 4.9 ms more (13.3 to 18.2 ms).
+    
+    - **Designed in**: <a name='id/BlockNode:00EAJ61W6G002' class='aperas-anchor aperas-id'></a> [The atomic mirror write](../design/packaging.md#id/BlockNode:00E9ZFDXD0003) and planned in [Atomic mirror write](../planning/packaging.md#id/BlockNode:00E9XX7HWR005).
+    - **What stays open**: <a name='id/BlockNode:00EAJ61W6G003' class='aperas-anchor aperas-id'></a> [A flush of a graph is whole per file, not per graph](#id/BlockNode:00EAHC9840001) waits for the log, and [the empty files and the side file](#id/BlockNode:00EAJ5XJP8007) are still written in place.
 - **Cost of one `insert`**: <a name='id/BlockNode:00D22Z1HJ8001' class='aperas-anchor aperas-id'></a> It blocked the service for 1.6 to 3.2 s before its reply and for 1.4 s more after it, and none of it was the parse, the write or the dehydrate on `--flush`. Profiled 2026-10-12 by the Coder (`write-cost-profile`, Turn 1) on a scratch copy of the mirror, after the `free()` patch (commit `d794060`). Filed 2026-10-12.
   
   - **Where it goes**: <a name='id/BlockNode:00E81564MR002' class='aperas-anchor aperas-id'></a> A path index rebuilt over every live block, two link sweeps of the target artifact, and the timed dehydrate of all four content classes.

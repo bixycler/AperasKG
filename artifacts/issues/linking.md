@@ -1,12 +1,12 @@
 ---
-description: Seventeen open, from links that silently fail to persist and ids lost on the round trip of a projection to the gaps of the link conversion; eighteen resolved.
+description: Twenty open, from links that silently fail to persist and ids lost on the round trip of a projection to the gaps of the link conversion; eighteen resolved.
 ---
 
 # Linking — Issues <a name='id/BlockNode:00CDBYV5A8001' class='aperas-anchor aperas-id'></a>
 
 ## Open Issues <a name='id/BlockNode:00CDBYV5A8002' class='aperas-anchor aperas-id'></a>
 
-Seventeen open: links that silently fail to persist, ids lost on the round trip of a projection, gaps in the conversion and storage of link forms, and two title defects. One of the four mechanisms of lost links is still unreproduced.
+Twenty open: links that silently fail to persist, ids lost on the round trip of a projection, gaps in the conversion and storage of link forms, two title defects, and two gaps of the link status. One of the four mechanisms of lost links is still unreproduced.
 
 - **Links that silently fail to persist or resolve**: <a name='id/BlockNode:00CGMWQ6T0001' class='aperas-anchor aperas-id'></a> At least four distinct mechanisms are found so far, and nothing detects any of them on its own. A claim's `.links` field can go empty, or never populate, while every other signal looks completely normal: the write's own summary line, the projected markdown and a plain `unfold` preview. Nothing renders `.links` by default, and no command reports "this claim's provenance just went missing."
   
@@ -233,6 +233,20 @@ Seventeen open: links that silently fail to persist, ids lost on the round trip 
   - **Other callers**: <a name='id/BlockNode:00E9XX4ZK8004' class='aperas-anchor aperas-id'></a> `check-links` takes 2.96 s and `reload` 4.24 s, both with the same sweep inside.
   - **Fix direction**: <a name='id/BlockNode:00E9XX4ZK8005' class='aperas-anchor aperas-id'></a> A standing link status outside the mirror, keyed by the content hash of each block and stamped per graph, as [the design](../design/scale.md#id/BlockNode:00E9ZQYYV0001) settles on 2026-12-14. It keeps the broken links of a block with a count that bubbles up to the root, the write-side check updates it, and a start or reload reads back a graph whose mirror files are unchanged and checks only the blocks whose hash changed.
   - **Limit**: <a name='id/BlockNode:00E9XX4ZK8006' class='aperas-anchor aperas-id'></a> Without the sweep and with the warm-up after ready a start is still about 1.6 s (client 0.28, boot 0.23, load 0.9, gc 0.1, extras 0.13). Under one second needs a snapshot of the loaded engine or a lazy threads graph (half of the records) on top, an estimate of 0.7 to 1.0 s that was not tried.
+  - **Built (2026-12-14)**: <a name='id/BlockNode:00EAJ6ATKG001' class='aperas-anchor aperas-id'></a> Step 2 of the work before the first integration built the link status ([The link status](../design/scale.md#id/BlockNode:00E9ZQYYV0001)). On a copy of the real mirror (31,699 nodes) the start of the service went from 4.66 s to 1.9 to 2.0 s, and the sweep of a start on identical files from 2.7 to 3.1 s to 67 to 68 ms.
+    
+    - **What is left**: <a name='id/BlockNode:00EAJ6ATKG002' class='aperas-anchor aperas-id'></a> The issue stays open for the target of one second. The load is 0.9 s of the 1.9 to 2.0 s, the warm-up and the cleanup still run before the service is ready, and a snapshot of the loaded engine or a lazy threads graph is still to try.
+
+- **The temporary file of the link status is left by a kill and the start does not remove it**: <a name='id/BlockNode:00EAJ5XM1R001' class='aperas-anchor aperas-id'></a> Open (2026-12-14), low. The file stays in the cache directory.
+  
+  - **Symptom**: <a name='id/BlockNode:00EAJ5XM1R002' class='aperas-anchor aperas-id'></a> The link status file is written by `atomicWriteFile`, whose temporary name is `link-status.json.tmp-<pid>` in `$XDG_CACHE_HOME/aperas/<projectId>/`. A kill between the temporary write and the rename leaves it there, and the start removes the leftovers of the mirror files only.
+  - **Effect**: <a name='id/BlockNode:00EAJ5XM1R003' class='aperas-anchor aperas-id'></a> No data is lost, since the status is a cache. A file of up to 1.55 MB stays for each such kill.
+  - **Wanted**: <a name='id/BlockNode:00EAJ5XM1R004' class='aperas-anchor aperas-id'></a> The start removes the leftovers of the files of its cache directory as it does for the mirror.
+- **A heading renamed outside and cited by path is not seen by the fine gate**: <a name='id/BlockNode:00EAJ5XM1R005' class='aperas-anchor aperas-id'></a> Open (2026-12-14). The standing link status can miss a break of that kind until a full sweep.
+  
+  - **Symptom**: <a name='id/BlockNode:00EAJ5XM1R006' class='aperas-anchor aperas-id'></a> The fine gate checks the blocks whose content hash changed and the volatile ones. An outside edit that renames a heading or a document changes no hash in the blocks that cite it by path or title, so a break there is not found.
+  - **Until then**: <a name='id/BlockNode:00EAJ5XM1R007' class='aperas-anchor aperas-id'></a> `aperas check-links --full` ignores the stored status and sweeps every graph, and so does deleting `link-status.json`. The design states the limit in [What the status cannot see](../design/scale.md#id/BlockNode:00EAJ4N6Y0001).
+  - **Wanted**: <a name='id/BlockNode:00EAJ5XM1R008' class='aperas-anchor aperas-id'></a> A decision whether the limit is accepted, or whether the gate also checks the citers of a renamed heading or document.
 
 ## Pending Tasks <a name='id/BlockNode:00CDBYV5A8003' class='aperas-anchor aperas-id'></a>
 

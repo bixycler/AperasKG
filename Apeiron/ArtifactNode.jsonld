@@ -42,23 +42,23 @@
     "@type": "ArtifactNode",
     "props": [
       {
-        "@id": "ArtifactNode:00CDBYV468000:props:StringProp:00E8105658000",
+        "@id": "ArtifactNode:00CDBYV468000:props:StringProp:00EAKF1PXR000",
         "@type": "StringProp",
         "key": "description",
-        "value": "Seventeen open, from links that silently fail to persist and ids lost on the round trip of a projection to the gaps of the link conversion; eighteen resolved."
+        "value": "Twenty open, from links that silently fail to persist and ids lost on the round trip of a projection to the gaps of the link conversion; eighteen resolved."
       }
     ],
     "title": "linking.md",
-    "text": "Seventeen open: links that silently fail to persist, ids lost on the round trip of a projection, gaps in the conversion and storage of link forms, and two title defects. One of the four mechanisms of lost links is still unreproduced.",
+    "text": "Twenty open: links that silently fail to persist, ids lost on the round trip of a projection, gaps in the conversion and storage of link forms, two title defects, and two gaps of the link status. One of the four mechanisms of lost links is still unreproduced.",
     "parent": "FolderNode:00CDBYV4BR003",
     "children": [
       "BlockNode:00CDBYV5A8001"
     ],
-    "fileHash": "a6c98c323d2561229b6e0b3fe87a55e5360ec14f40e883277aa5b5c18b54246b",
+    "fileHash": "336a5fff914e545538c7160b94be7cdf40590524351cb093cc6a8cfe198c2367",
     "lastTrackedAt": "2026-09-22T08:07:16.888Z",
-    "ingestedHash": "a6c98c323d2561229b6e0b3fe87a55e5360ec14f40e883277aa5b5c18b54246b",
-    "lastIngestedAt": "2026-12-14T07:45:20.546Z",
-    "projectedHash": "a6c98c323d2561229b6e0b3fe87a55e5360ec14f40e883277aa5b5c18b54246b"
+    "ingestedHash": "336a5fff914e545538c7160b94be7cdf40590524351cb093cc6a8cfe198c2367",
+    "lastIngestedAt": "2026-12-14T10:10:27.460Z",
+    "projectedHash": "336a5fff914e545538c7160b94be7cdf40590524351cb093cc6a8cfe198c2367"
   },
   {
     "@id": "ArtifactNode:00CDBYV46G000",
@@ -269,11 +269,11 @@
     "children": [
       "BlockNode:00CDDVBXH8001"
     ],
-    "fileHash": "a1d342a8795fc89c0f00a238a972b8a603b337f2983b92b5399c518f8904e4b8",
+    "fileHash": "fb44ae6e8158677dd9b91167e07c2c3677c6a4afd97d5a32c287513bea6d6ce2",
     "lastTrackedAt": "2026-09-22T08:06:13.848Z",
-    "ingestedHash": "a1d342a8795fc89c0f00a238a972b8a603b337f2983b92b5399c518f8904e4b8",
-    "lastIngestedAt": "2026-12-14T08:49:19.348Z",
-    "projectedHash": "a1d342a8795fc89c0f00a238a972b8a603b337f2983b92b5399c518f8904e4b8"
+    "ingestedHash": "fb44ae6e8158677dd9b91167e07c2c3677c6a4afd97d5a32c287513bea6d6ce2",
+    "lastIngestedAt": "2026-12-14T20:51:25.346Z",
+    "projectedHash": "fb44ae6e8158677dd9b91167e07c2c3677c6a4afd97d5a32c287513bea6d6ce2"
   },
   {
     "@id": "ArtifactNode:00CDDTBQWG000",
@@ -303,10 +303,10 @@
     "@type": "ArtifactNode",
     "props": [
       {
-        "@id": "ArtifactNode:00CDDTBYG0000:props:StringProp:00E87P6930000",
+        "@id": "ArtifactNode:00CDDTBYG0000:props:StringProp:00EAKY4P28000",
         "@type": "StringProp",
         "key": "description",
-        "value": "Two open, the module-load cost of the client and build scripts outside the source hash, and no pending tasks; eleven resolved, from the build to a `bin` and the explicit-start service to four gaps of the 0.3.0 package."
+        "value": "Ten open, among them the HTTP path that bypasses the queue, the missing limit on a request body and the browser's update that answers only `ok`, and no pending tasks; twelve resolved, from the build to a `bin` and the explicit-start service to four gaps of the 0.3.0 package and the socket that was open to the group."
       }
     ],
     "title": "packaging.md",
@@ -315,34 +315,34 @@
     "children": [
       "BlockNode:00CDDVC8N0001"
     ],
-    "fileHash": "87b5fea9aed1f692c54e3dfa15205041c4bdd69aa11068a8eceba04d0e4fe309",
+    "fileHash": "3f6c4232454dfa583bd22d6dbea289a864e6c4bcb940d31a05890a4ef550b5c5",
     "lastTrackedAt": "2026-09-22T08:07:34.967Z",
-    "ingestedHash": "87b5fea9aed1f692c54e3dfa15205041c4bdd69aa11068a8eceba04d0e4fe309",
-    "lastIngestedAt": "2026-12-13T13:53:56.304Z",
-    "projectedHash": "87b5fea9aed1f692c54e3dfa15205041c4bdd69aa11068a8eceba04d0e4fe309"
+    "ingestedHash": "3f6c4232454dfa583bd22d6dbea289a864e6c4bcb940d31a05890a4ef550b5c5",
+    "lastIngestedAt": "2026-12-14T20:51:25.987Z",
+    "projectedHash": "3f6c4232454dfa583bd22d6dbea289a864e6c4bcb940d31a05890a4ef550b5c5"
   },
   {
     "@id": "ArtifactNode:00CDDTC3S0000",
     "@type": "ArtifactNode",
     "props": [
       {
-        "@id": "ArtifactNode:00CDDTC3S0000:props:StringProp:00CN3ZHZX0000",
+        "@id": "ArtifactNode:00CDDTC3S0000:props:StringProp:00EAKXXJR0000",
         "@type": "StringProp",
         "key": "description",
-        "value": "The 19-step packaging build-out, all done and verified, from the three-package workspace split through the `aperas` dispatcher."
+        "value": "The 20-step packaging build-out, all done and verified, from the three-package workspace split through the `aperas` dispatcher, and the plan of the work before the first WeKnora integration, with the HTTP API in parts."
       }
     ],
     "title": "packaging.md",
-    "text": "The 19-step packaging build-out, all done and verified, from the three-package workspace split through the `aperas` dispatcher.",
+    "text": "The 20-step packaging build-out, all done and verified, from the three-package workspace split through the `aperas` dispatcher, and the plan of the work before the first WeKnora integration, with the HTTP API in parts.",
     "parent": "FolderNode:00CDBYV4BR004",
     "children": [
       "BlockNode:00CDDVCDW8001"
     ],
-    "fileHash": "1e266659472f090cd055d60970af0ee8643c074cc8efc29131e813e92c04e5f1",
+    "fileHash": "ec8b2336e407e3f6797a3e8582dc81fec29313d62d028330791a938b33017a6d",
     "lastTrackedAt": "2026-09-22T08:08:19.554Z",
-    "ingestedHash": "1e266659472f090cd055d60970af0ee8643c074cc8efc29131e813e92c04e5f1",
-    "lastIngestedAt": "2026-12-14T07:45:19.388Z",
-    "projectedHash": "1e266659472f090cd055d60970af0ee8643c074cc8efc29131e813e92c04e5f1"
+    "ingestedHash": "ec8b2336e407e3f6797a3e8582dc81fec29313d62d028330791a938b33017a6d",
+    "lastIngestedAt": "2026-12-14T20:51:25.604Z",
+    "projectedHash": "ec8b2336e407e3f6797a3e8582dc81fec29313d62d028330791a938b33017a6d"
   },
   {
     "@id": "ArtifactNode:00CDDTC8H0000",
@@ -361,11 +361,11 @@
     "children": [
       "BlockNode:00CDDVCKCG001"
     ],
-    "fileHash": "94d3e01e180b4adc61355dee90ae154f3afbe73938be61a5834fd3073d198d18",
+    "fileHash": "f1766ca8b11eea087b09f8414c749029911dd07d765a396597abf9b1a6376f20",
     "lastTrackedAt": "2026-09-22T08:08:41.526Z",
-    "ingestedHash": "94d3e01e180b4adc61355dee90ae154f3afbe73938be61a5834fd3073d198d18",
-    "lastIngestedAt": "2026-12-14T08:49:19.756Z",
-    "projectedHash": "94d3e01e180b4adc61355dee90ae154f3afbe73938be61a5834fd3073d198d18"
+    "ingestedHash": "f1766ca8b11eea087b09f8414c749029911dd07d765a396597abf9b1a6376f20",
+    "lastIngestedAt": "2026-12-14T20:51:25.799Z",
+    "projectedHash": "f1766ca8b11eea087b09f8414c749029911dd07d765a396597abf9b1a6376f20"
   },
   {
     "@id": "ArtifactNode:00CE01XZ88000",
@@ -847,10 +847,10 @@
     "@type": "ArtifactNode",
     "props": [
       {
-        "@id": "ArtifactNode:00CF1WZ3S0000:props:StringProp:00E87Y69Q0000",
+        "@id": "ArtifactNode:00CF1WZ3S0000:props:StringProp:00EAKF39JG000",
         "@type": "StringProp",
         "key": "description",
-        "value": "The issues of the engine, its store and the service, 62 open and 79 resolved; the first open one is the 40-minute stall of a corpus-wide re-ingestion that ran synchronously."
+        "value": "The issues of the engine, its store and the service, 68 open and 88 resolved; the first open one is the 40-minute stall of a corpus-wide re-ingestion that ran synchronously."
       }
     ],
     "title": "core.md",
@@ -859,11 +859,11 @@
     "children": [
       "BlockNode:00CF1WZ4JG001"
     ],
-    "fileHash": "61a60abbb27cbd78bfac7699036f19f262a9355349b8daec2ad7a8792f868d25",
+    "fileHash": "40b153c3b4300a72b14c16a15098be5b7c26522891a0cb917099a7feb66d8d42",
     "lastTrackedAt": "2026-09-22T08:07:14.204Z",
-    "ingestedHash": "61a60abbb27cbd78bfac7699036f19f262a9355349b8daec2ad7a8792f868d25",
-    "lastIngestedAt": "2026-12-14T07:45:20.266Z",
-    "projectedHash": "61a60abbb27cbd78bfac7699036f19f262a9355349b8daec2ad7a8792f868d25"
+    "ingestedHash": "40b153c3b4300a72b14c16a15098be5b7c26522891a0cb917099a7feb66d8d42",
+    "lastIngestedAt": "2026-12-14T17:28:46.144Z",
+    "projectedHash": "40b153c3b4300a72b14c16a15098be5b7c26522891a0cb917099a7feb66d8d42"
   },
   {
     "@id": "ArtifactNode:00CF1WZDHG000",
@@ -928,11 +928,11 @@
     "children": [
       "BlockNode:00CF2AEAX0001"
     ],
-    "fileHash": "99c248716bad3877fd4ba0a2624a9a195755a42cee9906e6241e360cc685eee2",
+    "fileHash": "6be4ce82543058955a90401adac8459d99a5b4cfec37405ed9b62bf1c176d0b7",
     "lastTrackedAt": "2026-09-22T08:07:12.762Z",
-    "ingestedHash": "99c248716bad3877fd4ba0a2624a9a195755a42cee9906e6241e360cc685eee2",
-    "lastIngestedAt": "2026-12-10T20:26:04.722Z",
-    "projectedHash": "99c248716bad3877fd4ba0a2624a9a195755a42cee9906e6241e360cc685eee2"
+    "ingestedHash": "6be4ce82543058955a90401adac8459d99a5b4cfec37405ed9b62bf1c176d0b7",
+    "lastIngestedAt": "2026-12-14T16:44:30.515Z",
+    "projectedHash": "6be4ce82543058955a90401adac8459d99a5b4cfec37405ed9b62bf1c176d0b7"
   },
   {
     "@id": "ArtifactNode:00CF2AEKZG000",
@@ -1050,11 +1050,11 @@
     "children": [
       "BlockNode:00CJ6TGSX8001"
     ],
-    "fileHash": "a740d463cb25c74a7e7f493323550b61a27d882aea35a741ef88ba27fc33c39a",
+    "fileHash": "f8175820beffcb5d434312e38dbd9831691c824f48fe2a7860649ee5e83668f2",
     "lastTrackedAt": "2026-09-22T08:06:16.357Z",
-    "ingestedHash": "a740d463cb25c74a7e7f493323550b61a27d882aea35a741ef88ba27fc33c39a",
-    "lastIngestedAt": "2026-12-13T06:17:02.101Z",
-    "projectedHash": "a740d463cb25c74a7e7f493323550b61a27d882aea35a741ef88ba27fc33c39a"
+    "ingestedHash": "f8175820beffcb5d434312e38dbd9831691c824f48fe2a7860649ee5e83668f2",
+    "lastIngestedAt": "2026-12-14T17:42:48.396Z",
+    "projectedHash": "f8175820beffcb5d434312e38dbd9831691c824f48fe2a7860649ee5e83668f2"
   },
   {
     "@id": "ArtifactNode:00CJ6T137R000",
@@ -1231,11 +1231,11 @@
     "children": [
       "BlockNode:00D1D5F63R001"
     ],
-    "fileHash": "e22082a0e9a5bfd98e6a2bab509e60a2ba73d5f5fb7520eb3ffd5325ab751835",
+    "fileHash": "64150a367759e391b8fa7f0bf8ee1be65aca1f7eb17081763924f9e907b3577e",
     "lastTrackedAt": "2026-10-11T10:13:55.688Z",
-    "ingestedHash": "e22082a0e9a5bfd98e6a2bab509e60a2ba73d5f5fb7520eb3ffd5325ab751835",
-    "lastIngestedAt": "2026-12-14T08:49:19.571Z",
-    "projectedHash": "e22082a0e9a5bfd98e6a2bab509e60a2ba73d5f5fb7520eb3ffd5325ab751835"
+    "ingestedHash": "64150a367759e391b8fa7f0bf8ee1be65aca1f7eb17081763924f9e907b3577e",
+    "lastIngestedAt": "2026-12-14T10:59:00.641Z",
+    "projectedHash": "64150a367759e391b8fa7f0bf8ee1be65aca1f7eb17081763924f9e907b3577e"
   },
   {
     "@id": "ArtifactNode:00D21FP1XR000",
@@ -1338,11 +1338,11 @@
     "children": [
       "BlockNode:00E9BE7NA0001"
     ],
-    "fileHash": "6d37a27a26cde3e99890748ff0f292b00d1082b12a4eeb7199054915ad32cfb8",
+    "fileHash": "83276ba3b5235b35f6227552bb3598a4ef8c62448f29953d096e81b111878b89",
     "lastTrackedAt": "2026-12-12T11:31:45.414Z",
-    "ingestedHash": "6d37a27a26cde3e99890748ff0f292b00d1082b12a4eeb7199054915ad32cfb8",
-    "lastIngestedAt": "2026-12-14T07:45:20.848Z",
-    "projectedHash": "6d37a27a26cde3e99890748ff0f292b00d1082b12a4eeb7199054915ad32cfb8"
+    "ingestedHash": "83276ba3b5235b35f6227552bb3598a4ef8c62448f29953d096e81b111878b89",
+    "lastIngestedAt": "2026-12-14T20:51:26.310Z",
+    "projectedHash": "83276ba3b5235b35f6227552bb3598a4ef8c62448f29953d096e81b111878b89"
   },
   {
     "@id": "ArtifactNode:00E9DFN7VG000",
@@ -1361,10 +1361,10 @@
     "children": [
       "BlockNode:00E9DFN84G001"
     ],
-    "fileHash": "2a564161887c25a66eda2e04bfd4c9303df4b5e67a494d04e87c67937fedd488",
+    "fileHash": "e7416648b3c3bbaef4e21eda79ebe0af34a8569a75ca91902269fb57ca415747",
     "lastTrackedAt": "2026-12-12T13:54:40.751Z",
-    "ingestedHash": "2a564161887c25a66eda2e04bfd4c9303df4b5e67a494d04e87c67937fedd488",
-    "lastIngestedAt": "2026-12-14T07:45:19.173Z",
-    "projectedHash": "2a564161887c25a66eda2e04bfd4c9303df4b5e67a494d04e87c67937fedd488"
+    "ingestedHash": "e7416648b3c3bbaef4e21eda79ebe0af34a8569a75ca91902269fb57ca415747",
+    "lastIngestedAt": "2026-12-14T17:10:03.136Z",
+    "projectedHash": "e7416648b3c3bbaef4e21eda79ebe0af34a8569a75ca91902269fb57ca415747"
   }
 ]
