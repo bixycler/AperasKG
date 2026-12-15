@@ -31,11 +31,11 @@
     "children": [
       "BlockNode:00CDBYV4T0001"
     ],
-    "fileHash": "c26c5d5b3445e1202695e1c03f9b52084ee2d44df79d809e228c09f11f782f25",
+    "fileHash": "cedaa15f37c0151773a66175e709150c78070a40528ac1709beeeec984c40f64",
     "lastTrackedAt": "2026-09-22T08:06:10.910Z",
-    "ingestedHash": "c26c5d5b3445e1202695e1c03f9b52084ee2d44df79d809e228c09f11f782f25",
-    "lastIngestedAt": "2026-12-13T06:17:03.773Z",
-    "projectedHash": "c26c5d5b3445e1202695e1c03f9b52084ee2d44df79d809e228c09f11f782f25"
+    "ingestedHash": "cedaa15f37c0151773a66175e709150c78070a40528ac1709beeeec984c40f64",
+    "lastIngestedAt": "2026-12-15T07:02:18.871Z",
+    "projectedHash": "cedaa15f37c0151773a66175e709150c78070a40528ac1709beeeec984c40f64"
   },
   {
     "@id": "ArtifactNode:00CDBYV468000",
@@ -269,11 +269,11 @@
     "children": [
       "BlockNode:00CDDVBXH8001"
     ],
-    "fileHash": "ebbc96be17406dbaae729d83f62c8861842e43c7250aa186fa67a7fc18813e25",
+    "fileHash": "c6aab04aaa96f5753dccda3c454e04479acf2216b36e52a8dae2835c059d5e6a",
     "lastTrackedAt": "2026-09-22T08:06:13.848Z",
-    "ingestedHash": "ebbc96be17406dbaae729d83f62c8861842e43c7250aa186fa67a7fc18813e25",
-    "lastIngestedAt": "2026-12-15T04:02:23.959Z",
-    "projectedHash": "ebbc96be17406dbaae729d83f62c8861842e43c7250aa186fa67a7fc18813e25"
+    "ingestedHash": "c6aab04aaa96f5753dccda3c454e04479acf2216b36e52a8dae2835c059d5e6a",
+    "lastIngestedAt": "2026-12-15T07:23:38.745Z",
+    "projectedHash": "c6aab04aaa96f5753dccda3c454e04479acf2216b36e52a8dae2835c059d5e6a"
   },
   {
     "@id": "ArtifactNode:00CDDTBQWG000",
@@ -315,11 +315,11 @@
     "children": [
       "BlockNode:00CDDVC8N0001"
     ],
-    "fileHash": "3e4725e6c75f4bc97f34358a3cb9d9042e1c3419017e8bb826a72e8e9d0f9877",
+    "fileHash": "6470111da4c70a4cb4d2aa9ff5c916107a82fdfed68ca53098b861826d2ee28d",
     "lastTrackedAt": "2026-09-22T08:07:34.967Z",
-    "ingestedHash": "3e4725e6c75f4bc97f34358a3cb9d9042e1c3419017e8bb826a72e8e9d0f9877",
-    "lastIngestedAt": "2026-12-15T04:02:24.586Z",
-    "projectedHash": "3e4725e6c75f4bc97f34358a3cb9d9042e1c3419017e8bb826a72e8e9d0f9877"
+    "ingestedHash": "6470111da4c70a4cb4d2aa9ff5c916107a82fdfed68ca53098b861826d2ee28d",
+    "lastIngestedAt": "2026-12-15T07:23:38.945Z",
+    "projectedHash": "6470111da4c70a4cb4d2aa9ff5c916107a82fdfed68ca53098b861826d2ee28d"
   },
   {
     "@id": "ArtifactNode:00CDDTC3S0000",
@@ -361,11 +361,11 @@
     "children": [
       "BlockNode:00CDDVCKCG001"
     ],
-    "fileHash": "4e6f767fe4a085efeaac9e42dc575ed3185268e4fe165d9559dbaf2c97e45bec",
+    "fileHash": "0d1fb1ac589c7e06eca252cc27a328b31fd8ce294c22080c6cc327ef505bf125",
     "lastTrackedAt": "2026-09-22T08:08:41.526Z",
-    "ingestedHash": "4e6f767fe4a085efeaac9e42dc575ed3185268e4fe165d9559dbaf2c97e45bec",
-    "lastIngestedAt": "2026-12-15T04:02:24.389Z",
-    "projectedHash": "4e6f767fe4a085efeaac9e42dc575ed3185268e4fe165d9559dbaf2c97e45bec"
+    "ingestedHash": "0d1fb1ac589c7e06eca252cc27a328b31fd8ce294c22080c6cc327ef505bf125",
+    "lastIngestedAt": "2026-12-15T07:02:21.885Z",
+    "projectedHash": "0d1fb1ac589c7e06eca252cc27a328b31fd8ce294c22080c6cc327ef505bf125"
   },
   {
     "@id": "ArtifactNode:00CE01XZ88000",
@@ -767,11 +767,11 @@
     "children": [
       "BlockNode:00CEA5KW4G001"
     ],
-    "fileHash": "06ebbc6df600d063ae9aa8e501c78253ba77d2e9cab0d557b820821b71d3df47",
+    "fileHash": "8558919a4c37f1c381a737f413e3623439a784261e67b9dc46fa90d0990783a4",
     "lastTrackedAt": "2026-09-22T13:10:43.858Z",
-    "ingestedHash": "06ebbc6df600d063ae9aa8e501c78253ba77d2e9cab0d557b820821b71d3df47",
-    "lastIngestedAt": "2026-12-12T03:15:38.632Z",
-    "projectedHash": "06ebbc6df600d063ae9aa8e501c78253ba77d2e9cab0d557b820821b71d3df47"
+    "ingestedHash": "8558919a4c37f1c381a737f413e3623439a784261e67b9dc46fa90d0990783a4",
+    "lastIngestedAt": "2026-12-15T07:02:21.690Z",
+    "projectedHash": "8558919a4c37f1c381a737f413e3623439a784261e67b9dc46fa90d0990783a4"
   },
   {
     "@id": "ArtifactNode:00CEA5M69R000",
@@ -859,11 +859,11 @@
     "children": [
       "BlockNode:00CF1WZ4JG001"
     ],
-    "fileHash": "a7129b6e5408f5f15d7b328e1aa143f33c28403a24cd9926700a87cf8d3725f4",
+    "fileHash": "b852e3a345da95390459b76d6bbea5d15af2af3a39b50ed719a726bb5d898695",
     "lastTrackedAt": "2026-09-22T08:07:14.204Z",
-    "ingestedHash": "a7129b6e5408f5f15d7b328e1aa143f33c28403a24cd9926700a87cf8d3725f4",
-    "lastIngestedAt": "2026-12-15T04:02:25.347Z",
-    "projectedHash": "a7129b6e5408f5f15d7b328e1aa143f33c28403a24cd9926700a87cf8d3725f4"
+    "ingestedHash": "b852e3a345da95390459b76d6bbea5d15af2af3a39b50ed719a726bb5d898695",
+    "lastIngestedAt": "2026-12-15T07:02:21.493Z",
+    "projectedHash": "b852e3a345da95390459b76d6bbea5d15af2af3a39b50ed719a726bb5d898695"
   },
   {
     "@id": "ArtifactNode:00CF1WZDHG000",
@@ -905,11 +905,11 @@
     "children": [
       "BlockNode:00CF23FB1G001"
     ],
-    "fileHash": "a9130e998aea76d827fdb283d53fca2166df127dedfaad291bbf3a4e65e80849",
+    "fileHash": "431dc8021e146d17c8a97bff4201d7522daa31528ca1553757375efbc9ab8675",
     "lastTrackedAt": "2026-09-22T08:07:51.361Z",
-    "ingestedHash": "a9130e998aea76d827fdb283d53fca2166df127dedfaad291bbf3a4e65e80849",
-    "lastIngestedAt": "2026-12-13T11:35:54.643Z",
-    "projectedHash": "a9130e998aea76d827fdb283d53fca2166df127dedfaad291bbf3a4e65e80849"
+    "ingestedHash": "431dc8021e146d17c8a97bff4201d7522daa31528ca1553757375efbc9ab8675",
+    "lastIngestedAt": "2026-12-15T07:02:20.278Z",
+    "projectedHash": "431dc8021e146d17c8a97bff4201d7522daa31528ca1553757375efbc9ab8675"
   },
   {
     "@id": "ArtifactNode:00CF2AEA78000",
@@ -1292,11 +1292,11 @@
     "children": [
       "BlockNode:00D24N87SR001"
     ],
-    "fileHash": "4bf01c7eca1080164991a5db4e7ea2f20b735aadd02fe34612974efc431a7676",
+    "fileHash": "7129e635db50c1c5c0379907c5e3b9b1184b1cfd4f61ee61c60e04a5fcb29b5c",
     "lastTrackedAt": "2026-10-12T13:36:13.399Z",
-    "ingestedHash": "4bf01c7eca1080164991a5db4e7ea2f20b735aadd02fe34612974efc431a7676",
-    "lastIngestedAt": "2026-12-13T07:00:31.026Z",
-    "projectedHash": "4bf01c7eca1080164991a5db4e7ea2f20b735aadd02fe34612974efc431a7676"
+    "ingestedHash": "7129e635db50c1c5c0379907c5e3b9b1184b1cfd4f61ee61c60e04a5fcb29b5c",
+    "lastIngestedAt": "2026-12-15T07:02:19.170Z",
+    "projectedHash": "7129e635db50c1c5c0379907c5e3b9b1184b1cfd4f61ee61c60e04a5fcb29b5c"
   },
   {
     "@id": "ArtifactNode:00E80TYA9R000",
@@ -1338,11 +1338,11 @@
     "children": [
       "BlockNode:00E9BE7NA0001"
     ],
-    "fileHash": "2f8189621cb8a51d223cce24d0d52ac8ad514b81e08716e8a113c0bd0e1ef17c",
+    "fileHash": "ca5fd790fe4bc31f64e00585206e67a6a270c22a6400beab999aeccb636798be",
     "lastTrackedAt": "2026-12-12T11:31:45.414Z",
-    "ingestedHash": "2f8189621cb8a51d223cce24d0d52ac8ad514b81e08716e8a113c0bd0e1ef17c",
-    "lastIngestedAt": "2026-12-15T04:02:25.685Z",
-    "projectedHash": "2f8189621cb8a51d223cce24d0d52ac8ad514b81e08716e8a113c0bd0e1ef17c"
+    "ingestedHash": "ca5fd790fe4bc31f64e00585206e67a6a270c22a6400beab999aeccb636798be",
+    "lastIngestedAt": "2026-12-15T07:02:22.235Z",
+    "projectedHash": "ca5fd790fe4bc31f64e00585206e67a6a270c22a6400beab999aeccb636798be"
   },
   {
     "@id": "ArtifactNode:00E9DFN7VG000",

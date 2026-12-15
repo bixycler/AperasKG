@@ -3930,17 +3930,16 @@
       "BlockNode:00E9EESP1R008",
       "BlockNode:00E9EESP20001",
       "BlockNode:00E9EESP20007",
-      "BlockNode:00EA1ZDCF0001",
       "BlockNode:00EAKXMMM8004",
       "BlockNode:00EAM59NCR001",
-      "BlockNode:00EAM59ND0004",
       "BlockNode:00EAM59ND000A",
       "BlockNode:00EAWMH72R001",
       "BlockNode:00EAWMH72R005",
-      "BlockNode:00EB2GASXR001",
       "BlockNode:00EB2GASXR005",
       "BlockNode:00EB2GASXR009",
-      "BlockNode:00EB2SP6M0001"
+      "BlockNode:00EB2SP6M0001",
+      "BlockNode:00EB5B4GC8001",
+      "BlockNode:00EB5N2MYR001"
     ]
   },
   {
@@ -3960,6 +3959,7 @@
     "type": "heading",
     "children": [
       "BlockNode:00CDWQ0V88002",
+      "BlockNode:00EB2GASXR001",
       "BlockNode:00CDWQ0V88003",
       "BlockNode:00CDXG7H30002",
       "BlockNode:00CDY7A3P0002",
@@ -3974,7 +3974,9 @@
       "BlockNode:00EA1ZDCF0007",
       "BlockNode:00E9EESP1G001",
       "BlockNode:00EAKXMMM0001",
-      "BlockNode:00EB2ACKER000"
+      "BlockNode:00EB2ACKER000",
+      "BlockNode:00EAM59ND0004",
+      "BlockNode:00EA1ZDCF0001"
     ]
   },
   {
@@ -4122,7 +4124,8 @@
       "BlockNode:00EAWMMV8R007",
       "BlockNode:00EB2A8TMG001",
       "BlockNode:00EB2G8VFR001",
-      "BlockNode:00EB2SJEN8001"
+      "BlockNode:00EB2SJEN8001",
+      "BlockNode:00EB5C6WX8001"
     ]
   },
   {
@@ -11790,7 +11793,8 @@
       "BlockNode:00CVMPB2Y0001",
       "BlockNode:00CVMYE11G001",
       "BlockNode:00D8N77YWR001",
-      "BlockNode:00E9EC95AR001"
+      "BlockNode:00E9EC95AR001",
+      "BlockNode:00EB5B4GK0001"
     ]
   },
   {
@@ -14901,7 +14905,6 @@
       "BlockNode:00E5J1M3N0001",
       "BlockNode:00E5J7AJWR001",
       "BlockNode:00E5JBFQEG001",
-      "BlockNode:00E5JBFQEG005",
       "BlockNode:00E5KAYJ0R001",
       "BlockNode:00E5KHCW88001",
       "BlockNode:00E7B5PQS8000",
@@ -14916,7 +14919,9 @@
       "BlockNode:00EAJ5XJP8003",
       "BlockNode:00EAJ5XJP8007",
       "BlockNode:00EAJ5XJP800B",
-      "BlockNode:00EASQQJJG001"
+      "BlockNode:00EASQQJJG001",
+      "BlockNode:00EB5B4GFR001",
+      "BlockNode:00EB5B4GFR006"
     ]
   },
   {
@@ -15236,7 +15241,8 @@
       "BlockNode:00DAB83Z6R001",
       "BlockNode:00CVQ4Z968001",
       "BlockNode:00D0W02KPG001",
-      "BlockNode:00DA0M8PKR001"
+      "BlockNode:00DA0M8PKR001",
+      "BlockNode:00E5JBFQEG005"
     ]
   },
   {
@@ -146202,16 +146208,16 @@
         "target": "BlockNode:00DB6BBH28001",
         "props": [
           {
-            "@id": "BlockNode:00DB37ZVAG00D:links:Link:00DBMPY0K8000:props:StringProp:00DBMPY0K8001",
+            "@id": "BlockNode:00DB37ZVAG00D:links:Link:00DBMPY0K8000:props:StringProp:00EB5B7F98002",
             "@type": "StringProp",
             "key": "position",
-            "value": "144"
+            "value": "150"
           }
         ]
       }
     ],
     "title": "00DB37ZVAG00D",
-    "text": "A path without a graph means `aperas.kg`; `aperas://notes.kg/…` is refused as not designed yet, and a node of the notes is named by its id (see [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001)). The service writes four mirror locks and has the identity `aperas.prj` with the list of the four real pairs.",
+    "text": "A path without a graph means `aperas.kg`, and `aperas://notes.kg/…` names the notes, whose paths are relative to the files folder of that mirror (see [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001)). The service writes four mirror locks and has the identity `aperas.prj` with the list of the four real pairs.",
     "parent": "BlockNode:00DB37ZVAG007",
     "type": "paragraph",
     "children": []
@@ -147568,7 +147574,7 @@
       }
     ],
     "title": "**A default mirror with no projection**",
-    "text": "**A default mirror with no projection**: a note and not a rule. When the record of the default graph has `artifacts: \"\"`, the service starts and serves it, and everything else works. Whether the service should refuse a default graph with no projection at its start is still open.",
+    "text": "**A default mirror with no projection**: a note and not a rule. When the record of the default graph, or of any other graph, has `artifacts: \"\"`, the service starts and serves it, everything else works, and the file operations refuse that graph. Whether the service should refuse a default graph with no projection at its start is still open.",
     "parent": "BlockNode:00DB267YB0001",
     "type": "listItem",
     "children": [
@@ -147843,7 +147849,9 @@
     "text": "**Before B1**: Settled (the user, 2026-10-26 21:22). The operations that take a path (`track`, `ingest`, `project`, the folder sweep, `resolve`, `tree`, `show`, `insert` and the others) work on the default graph and the threads graph, and every other content mirror is loaded, dumped and locked but refused by a path operation, with a message that says it is not designed yet and names the graph, until a design says how several content mirrors are addressed (see [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001)).",
     "parent": "BlockNode:00DB5D75X8001",
     "type": "listItem",
-    "children": []
+    "children": [
+      "BlockNode:00EB5BRRE0001"
+    ]
   },
   {
     "@id": "BlockNode:00DB5D75X8003",
@@ -148021,7 +148029,8 @@
     "parent": "BlockNode:00DB27BEAG001",
     "type": "listItem",
     "children": [
-      "BlockNode:00E8P9GJTG001"
+      "BlockNode:00E8P9GJTG001",
+      "BlockNode:00EB5BRRJG001"
     ]
   },
   {
@@ -148530,7 +148539,7 @@
         "target": "BlockNode:00D9YRDCW0001",
         "props": [
           {
-            "@id": "BlockNode:00DB6BBH28001:links:Link:00DB6BBMGR000:props:StringProp:00DB6BBMGR001",
+            "@id": "BlockNode:00DB6BBH28001:links:Link:00DB6BBMGR000:props:StringProp:00EB5B994R000",
             "@type": "StringProp",
             "key": "position",
             "value": "177"
@@ -148539,7 +148548,7 @@
       }
     ],
     "title": "**Several content mirrors and the operations that take a path**",
-    "text": "**Several content mirrors and the operations that take a path**: The service loads every content mirror of the project, dumps each on its own flush interval and locks each (see [The mirror lock](aperas://id/BlockNode:00D9YRDCW0001)). An operation that names a node by its id works on a node of any served mirror, because the engine knows the graph of every id and each mirror's files are written by its own flush. What needs a path, the root folder or the projection works on the default graph and the threads graph only.",
+    "text": "**Several content mirrors and the operations that take a path**: The service loads every content mirror of the project, dumps each on its own flush interval and locks each (see [The mirror lock](aperas://id/BlockNode:00D9YRDCW0001)). An operation that names a node by its id works on a node of any served mirror, because the engine knows the graph of every id and each mirror's files are written by its own flush. An operation that takes a path works in the graph the call names, and the file operations (`track`, `trackReverse`, `ingest` and `project`) read and write that graph's own files folder.",
     "parent": "BlockNode:00CDHSJQE8001",
     "type": "listItem",
     "children": [
@@ -148702,16 +148711,16 @@
         "target": "BlockNode:00E599ZN98001",
         "props": [
           {
-            "@id": "BlockNode:00DBMNR0NG001:links:Link:00E59APAZR000:props:StringProp:00E8NNGN8R000",
+            "@id": "BlockNode:00DBMNR0NG001:links:Link:00E59APAZR000:props:StringProp:00EB5BBF10000",
             "@type": "StringProp",
             "key": "position",
-            "value": "397"
+            "value": "413"
           }
         ]
       }
     ],
     "title": "**The links of a second mirror**",
-    "text": "**The links of a second mirror**: not settled and not designed. How the links of a second mirror are resolved and how they are checked is open; it goes with the design of how a path names one of several content mirrors. The stored form of a reference, `aperas://id/<ID>`, names a node of any served mirror by its id and is outside this open point, and the path forms of a draft are inside it (see [The stored form and the conversion](aperas://id/BlockNode:00E599ZN98001)).",
+    "text": "**The links of a second mirror**: not settled and not designed. How the links of a second mirror are checked is settled, since `check-links` and the link status cover every graph of the project; how its path links are resolved is open. The stored form of a reference, `aperas://id/<ID>`, names a node of any served mirror by its id and is outside this open point, and the path forms of a draft are inside it (see [The stored form and the conversion](aperas://id/BlockNode:00E599ZN98001)).",
     "parent": "BlockNode:00DB267YB0001",
     "type": "listItem",
     "children": [
@@ -150902,16 +150911,16 @@
         "target": "BlockNode:00DB6BBH28001",
         "props": [
           {
-            "@id": "BlockNode:00E599ZN98008:links:Link:00E599ZPX000A:props:StringProp:00E89M61EG002",
+            "@id": "BlockNode:00E599ZN98008:links:Link:00E599ZPX000A:props:StringProp:00EB5B7FAR002",
             "@type": "StringProp",
             "key": "position",
-            "value": "304"
+            "value": "314"
           }
         ]
       }
     ],
     "title": "**The graph in a path address**",
-    "text": "**The graph in a path address**: `<graph id>` is the id of a graph of the project, as [Addressing](aperas://id/BlockNode:00D5AYBPWR001) defines it. A path into a content mirror other than the default one is refused as not designed yet, so a draft reference to one is written by the id of its target (see [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001)). The id takes three values:",
+    "text": "**The graph in a path address**: `<graph id>` is the id of a graph of the project, as [Addressing](aperas://id/BlockNode:00D5AYBPWR001) defines it. A path into a content mirror other than the default one is resolved in that mirror, and a draft reference to a node can still be written by the id of its target (see [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001)). The id takes three values:",
     "parent": "BlockNode:00E599ZN98001",
     "type": "listItem",
     "children": [
@@ -167528,13 +167537,14 @@
     "@id": "BlockNode:00E5JBFQEG005",
     "@type": "BlockNode",
     "title": "**One content graph addressable by path**",
-    "text": "**One content graph addressable by path**: `track`, `ingest` and `tree` resolve a path in the default content graph only, so a second content graph cannot be addressed from the CLI. Found 2026-12-06 by the coder's Turn 18.",
-    "parent": "BlockNode:00CF1WZ4JG002",
+    "text": "**One content graph addressable by path**: Resolved (2026-12-15). `track`, `ingest` and `tree` resolved a path in the default content graph only, so a second content graph could not be addressed from the CLI. Found 2026-12-06 by the coder's Turn 18.",
+    "parent": "BlockNode:00CF1WZ4JG00J",
     "type": "listItem",
     "children": [
       "BlockNode:00E5JBFQEG006",
       "BlockNode:00E5JBFQEG007",
-      "BlockNode:00E5JBFQEG008"
+      "BlockNode:00E5JBFQEG008",
+      "BlockNode:00EB5C54R8001"
     ]
   },
   {
@@ -212498,16 +212508,16 @@
         "target": "BlockNode:00DB6BBH28001",
         "props": [
           {
-            "@id": "BlockNode:00E8NB51FG007:links:Link:00E8NB51HG002:props:StringProp:00E8NB51HG003",
+            "@id": "BlockNode:00E8NB51FG007:links:Link:00E8NB51HG002:props:StringProp:00EB5B7FD0002",
             "@type": "StringProp",
             "key": "position",
-            "value": "580"
+            "value": "571"
           }
         ]
       }
     ],
     "title": "**Printed addresses**",
-    "text": "**Printed addresses**: The shell prints the address of a node of the default graph with the id of the default graph, `aperas://<default id>/<path>`. It prints the address of a node of the threads graph as `aperas://<default id>/.threads/<path>` (the alias below, added on output; the `path` op answers it, the results of `unfold` and `zoom` carry it as `address`, and the breadcrumbs of a render print it; for a mirror with no id it is `aperas://tree/…`, unchanged). The address of a node of another content mirror carries its own graph id, an address that the input refuses (see [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001)).",
+    "text": "**Printed addresses**: The shell prints the address of a node of the default graph with the id of the default graph, `aperas://<default id>/<path>`. It prints the address of a node of the threads graph as `aperas://<default id>/.threads/<path>` (the alias below, added on output; the `path` op answers it, the results of `unfold` and `zoom` carry it as `address`, and the breadcrumbs of a render print it; for a mirror with no id it is `aperas://tree/…`, unchanged). The address of a node of another content mirror carries its own graph id, and the input accepts it (see [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001)); the file operations print the untracked and pending paths of such a mirror in that form.",
     "parent": "BlockNode:00D5AYBPWR001",
     "type": "listItem",
     "children": []
@@ -214999,7 +215009,7 @@
       }
     ],
     "title": "**Paths**",
-    "text": "**Paths**: A path without a graph means the default graph (see [Addressing](aperas://id/BlockNode:00D5AYBPWR001)), a path equal to or under `.threads` is in the threads graph, and every other content mirror has a path map of its own that no path of the default graph reaches.",
+    "text": "**Paths**: A path without a graph means the default graph (see [Addressing](aperas://id/BlockNode:00D5AYBPWR001)), a path equal to or under `.threads` is in the threads graph, and the address `aperas://<graph id>/<path>` names any other content mirror. A path is relative to the files folder of its graph (the `artifacts` of its record in the config), and no disk path or absolute path names a graph.",
     "parent": "BlockNode:00DB6BBH28001",
     "type": "listItem",
     "children": []
@@ -215008,7 +215018,7 @@
     "@id": "BlockNode:00E8NEFXJ8001",
     "@type": "BlockNode",
     "title": "**The refusal**",
-    "text": "**The refusal**: An operation of that kind that would act on another content mirror is refused with a message that says it is not designed yet how several content mirrors are addressed and names the graph, and it changes nothing. The operations are `tree`, `resolve` and `unfold` by an address `aperas://<graph id>/…` of the mirror, and `project`, `track` and `ingest` by such an address or by the id of a node of it. A served mirror is addressable by the ids of its nodes and not by a path, and the refusal stays until a design says how a path names one of several content mirrors.",
+    "text": "**The refusal**: A graph with no files folder (`\"artifacts\": \"\"`) is refused by `track`, `ingest` and `project` with a message that says so, and by a route with 422, while `trackReverse` skips it. Nothing else about a path names a graph that is refused, and a node of a served mirror is addressable by its id and by a path in its own graph.",
     "parent": "BlockNode:00DB6BBH28001",
     "type": "listItem",
     "children": []
@@ -215023,16 +215033,29 @@
         "target": "BlockNode:00DBMNR0NG001",
         "props": [
           {
-            "@id": "BlockNode:00E8NEFXJ8002:links:Link:00E8NEFXN8004:props:StringProp:00E8NEFXN8005",
+            "@id": "BlockNode:00E8NEFXJ8002:links:Link:00E8NEFXN8004:props:StringProp:00EB5B7F20002",
             "@type": "StringProp",
             "key": "position",
-            "value": "324"
+            "value": "536"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00E8NEFXJ8002:links:Link:00EB5B7F20000",
+        "@type": "Link",
+        "target": "BlockNode:00EB5B4GC8001",
+        "props": [
+          {
+            "@id": "BlockNode:00E8NEFXJ8002:links:Link:00EB5B7F20000:props:StringProp:00EB5B7F20001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "383"
           }
         ]
       }
     ],
     "title": "**The sweeps**",
-    "text": "**The sweeps**: They are bounded by their scope and not by an argument. `track` and `ingest` with no argument act on the root of the default graph alone and leave the nodes of the other mirrors untouched. `check-links` sweeps the default graph and the threads graph only, so the links of another mirror are not checked (see [The links of a second mirror](aperas://id/BlockNode:00DBMNR0NG001)).",
+    "text": "**The sweeps**: They are bounded by their scope and not by an argument. On a route, `track` and `ingest` with no path act on the route's graph alone, and a client that wants a project-wide sweep calls the route once for each graph. On the command line the no-argument form sweeps every content mirror that has a files folder and leaves out the threads graph and the views graph (see [The CLI file sweeps leave out the threads and views graphs](aperas://id/BlockNode:00EB5B4GC8001)). `check-links` sweeps every graph of the project (see [The links of a second mirror](aperas://id/BlockNode:00DBMNR0NG001)).",
     "parent": "BlockNode:00DB6BBH28001",
     "type": "listItem",
     "children": []
@@ -218147,7 +218170,7 @@
     "@id": "BlockNode:00E8NKC8Y8002",
     "@type": "BlockNode",
     "title": "**A path**",
-    "text": "**A path**: A path, the root folder or the projection is looked up in the default graph, or in the threads graph when the path is `.threads` or begins `.threads/`. That is the alias: the prefix is stripped on input and added on output, so a thread document prints as `aperas://<default id>/.threads/<path>`.",
+    "text": "**A path**: A path, the root folder or the projection is looked up in the default graph, in the threads graph when the path is `.threads` or begins `.threads/`, or in the graph that its address names. The `.threads` prefix is an alias: it is stripped on input and added on output, so a thread document prints as `aperas://<default id>/.threads/<path>`.",
     "parent": "BlockNode:00DADERG88000",
     "type": "listItem",
     "children": []
@@ -218156,7 +218179,7 @@
     "@id": "BlockNode:00E8NKC8Y8003",
     "@type": "BlockNode",
     "title": "**A refused path**",
-    "text": "**A refused path**: A path that names another content mirror (`aperas://<graph id>/...`) is refused, changing nothing, with \"How several content mirrors are addressed is not designed yet\" and the graph named. `aperas://views.<projectId>/...` is refused, the views graph having no paths.",
+    "text": "**A refused path**: A path that names a content mirror (`aperas://<graph id>/...`) is looked up in that mirror, relative to its files folder. `aperas://views.<projectId>/...` is refused, changing nothing, the views graph having no paths.",
     "parent": "BlockNode:00DADERG88000",
     "type": "listItem",
     "children": []
@@ -218165,7 +218188,7 @@
     "@id": "BlockNode:00E8NKC8Y8004",
     "@type": "BlockNode",
     "title": "**No path**",
-    "text": "**No path**: `track` and `ingest` with no argument act on the default graph alone, and `check-links` sweeps the default graph and the threads graph.",
+    "text": "**No path**: On a route, `track` and `ingest` with no path act on the route's graph alone; on the command line they sweep every content mirror that has a files folder, and `check-links` sweeps every graph of the project.",
     "parent": "BlockNode:00DADERG88000",
     "type": "listItem",
     "children": []
@@ -219232,16 +219255,16 @@
         "target": "BlockNode:00DB6BBH28001",
         "props": [
           {
-            "@id": "BlockNode:00E8NNGCZ8002:links:Link:00E8NNGCZ8005:props:StringProp:00E8NNGCZ8006",
+            "@id": "BlockNode:00E8NNGCZ8002:links:Link:00E8NNGCZ8005:props:StringProp:00EB5B7FER002",
             "@type": "StringProp",
             "key": "position",
-            "value": "217"
+            "value": "192"
           }
         ]
       }
     ],
     "title": "**Another mirror**",
-    "text": "**Another mirror**: A mirror other than the default with `artifacts: \"\"` is not distinguished. No operation reaches its root, since the operations that take a path work on the default graph and the threads graph (see [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001)).",
+    "text": "**Another mirror**: A mirror other than the default with `artifacts: \"\"` has no projection either: the file operations refuse it as they do the default graph, and `trackReverse` skips it (see [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001)).",
     "parent": "BlockNode:00DB5CVF6R001",
     "type": "listItem",
     "children": []
@@ -219368,16 +219391,16 @@
         "target": "BlockNode:00DB6BBH28001",
         "props": [
           {
-            "@id": "BlockNode:00E8NNGPV0003:links:Link:00E8NNGPVG000:props:StringProp:00E8NNGPVG001",
+            "@id": "BlockNode:00E8NNGPV0003:links:Link:00E8NNGPVG000:props:StringProp:00EB5BBEYG002",
             "@type": "StringProp",
             "key": "position",
-            "value": "210"
+            "value": "260"
           }
         ]
       }
     ],
     "title": "**The collision index**",
-    "text": "**The collision index**: The index of full slug paths is per namespace, so a heading of a second mirror may have the name of one in the default. The corpus sweep `check-links` leaves the second mirror out (see [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001)).",
+    "text": "**The collision index**: The index of full slug paths is per namespace, so a heading of a second mirror may have the name of one in the default. The corpus sweep `check-links` covers every graph of the project, so the links of a second mirror are checked (see [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001)).",
     "parent": "BlockNode:00DBMNR0NG001",
     "type": "listItem",
     "children": []
@@ -225138,7 +225161,9 @@
     "text": "**Before B1a**: The way the operations that take a path address several content mirrors, settled on 2026-10-26: the default graph and the threads graph, and a refusal for another mirror.",
     "parent": "BlockNode:00DB26JA3R002",
     "type": "listItem",
-    "children": []
+    "children": [
+      "BlockNode:00EB5BRRN8001"
+    ]
   },
   {
     "@id": "BlockNode:00E8P4H9EG002",
@@ -225495,7 +225520,7 @@
     "@id": "BlockNode:00E8P4Q4ZG005",
     "@type": "BlockNode",
     "title": "**The artifacts root**",
-    "text": "**The artifacts root**: The shell's single artifacts root, since `getArtifactsDir()` answers the default mirror's.",
+    "text": "**The artifacts root**: Each graph has its own files folder, the `artifacts` of its record in the config; `getArtifactsDir()` answers the default mirror's, which is the root of the paths that carry no graph.",
     "parent": "BlockNode:00DB5D4MK8005",
     "type": "listItem",
     "children": []
@@ -225563,7 +225588,9 @@
     "text": "**The path rule**: By the rule of [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001), the operations that take a path work on the default graph and the threads graph. One that would act on another content mirror is refused as not designed yet, naming the graph.",
     "parent": "BlockNode:00DB4JMFHG003",
     "type": "listItem",
-    "children": []
+    "children": [
+      "BlockNode:00EB5BRRR0001"
+    ]
   },
   {
     "@id": "BlockNode:00E8P500Z8000",
@@ -225613,7 +225640,9 @@
     "text": "**The operations**: The operations by id work on a node of any served mirror. `tree`, `resolve` and `unfold` by an address of another mirror, and `project`, `track` and `ingest` by an address or by the id of a node of one, are refused as not designed yet. `track` and `ingest` with no argument and `check-links` read the default and threads graphs only.",
     "parent": "BlockNode:00DBMNSYVR002",
     "type": "listItem",
-    "children": []
+    "children": [
+      "BlockNode:00EB5BRRB0001"
+    ]
   },
   {
     "@id": "BlockNode:00E8P500Z8004",
@@ -284778,7 +284807,22 @@
       "BlockNode:00EB2FK7EG001",
       "BlockNode:00EB2MZ8A0001",
       "BlockNode:00EB2RPET8001",
-      "BlockNode:00EB2TA55G001"
+      "BlockNode:00EB2TA55G001",
+      "BlockNode:00EB2TQQYG001",
+      "BlockNode:00EB30VF78001",
+      "BlockNode:00EB336DMR001",
+      "BlockNode:00EB38GZ8R001",
+      "BlockNode:00EB3F5PF0001",
+      "BlockNode:00EB3H2R1R001",
+      "BlockNode:00EB414N10001",
+      "BlockNode:00EB4412QR001",
+      "BlockNode:00EB57PX40001",
+      "BlockNode:00EB5A86CR001",
+      "BlockNode:00EB5HQ2J0001",
+      "BlockNode:00EB5JRKMG001",
+      "BlockNode:00EB5MRYH0001",
+      "BlockNode:00EB5RH3AR001",
+      "BlockNode:00EB5C998R001"
     ]
   },
   {
@@ -303665,7 +303709,9 @@
     "parent": "BlockNode:00EA1Z9CER001",
     "type": "listItem",
     "children": [
-      "BlockNode:00EAM4PBH8001"
+      "BlockNode:00EAM4PBH8001",
+      "BlockNode:00EB5BCHZ8001",
+      "BlockNode:00EB5BCHZ8002"
     ]
   },
   {
@@ -303881,7 +303927,8 @@
     "type": "listItem",
     "children": [
       "BlockNode:00EAT1VQQ0001",
-      "BlockNode:00EAT1VQQ0002"
+      "BlockNode:00EAT1VQQ0002",
+      "BlockNode:00EB5BJS5R001"
     ]
   },
   {
@@ -303944,8 +303991,8 @@
       }
     ],
     "title": "**One content mirror takes no path**",
-    "text": "**One content mirror takes no path**: A path on a content mirror other than the default one is refused, though most operations work there by node id.",
-    "parent": "BlockNode:00CDDVC8N0002",
+    "text": "**One content mirror takes no path**: Resolved (2026-12-15). A path on a content mirror other than the default one was refused, though most operations work there by node id.",
+    "parent": "BlockNode:00CDDVC8N0007",
     "type": "listItem",
     "children": [
       "BlockNode:00EA1ZDCF0002",
@@ -303953,7 +304000,8 @@
       "BlockNode:00EA1ZDCF0004",
       "BlockNode:00EA1ZDCF0005",
       "BlockNode:00EAKXQC40001",
-      "BlockNode:00EA1ZDCF0006"
+      "BlockNode:00EA1ZDCF0006",
+      "BlockNode:00EB5C54M0001"
     ]
   },
   {
@@ -310546,7 +310594,7 @@
       }
     ],
     "title": "**Path scope**",
-    "text": "**Path scope**: The resolver and the address code read the graph a route names, held in the field `scope` of the store for the one operation that runs, and with no scope a path is the default graph's, as on the command line. A route naming another graph resolves plain paths, `.`, `..` and the address of its own graph there, and the alias `.threads` and the address of the default graph keep their meaning. The address of a third graph is still refused with the old words, ids work in every graph, and `track`, `trackReverse`, `ingest` and `project` answer 422 `refused` on a route naming another graph.",
+    "text": "**Path scope**: The resolver and the address code read the graph a route names, held in the field `scope` of the store for the one operation that runs, and with no scope a path is the default graph's, as on the command line. A route naming another graph resolves plain paths, `.`, `..` and the address of any graph there, and the alias `.threads` keeps its meaning. Ids work in every graph, and `track`, `trackReverse`, `ingest` and `project` act on the files folder of the graph the route names.",
     "parent": "BlockNode:00EA1Z9CG0001",
     "type": "listItem",
     "children": []
@@ -310810,15 +310858,16 @@
     "@id": "BlockNode:00EAM59ND0004",
     "@type": "BlockNode",
     "title": "**The file operations refuse a route that names another graph**",
-    "text": "**The file operations refuse a route that names another graph**: Four operations that act on the artifacts directory answer 422 on any graph but the default one.",
-    "parent": "BlockNode:00CDDVC8N0002",
+    "text": "**The file operations refuse a route that names another graph**: Resolved (2026-12-15). Four operations that act on the artifacts directory answered 422 on any graph but the default one.",
+    "parent": "BlockNode:00CDDVC8N0007",
     "type": "listItem",
     "children": [
       "BlockNode:00EAM59ND0005",
       "BlockNode:00EAM59ND0006",
       "BlockNode:00EAM59ND0007",
       "BlockNode:00EAM59ND0008",
-      "BlockNode:00EAM59ND0009"
+      "BlockNode:00EAM59ND0009",
+      "BlockNode:00EB5C54F8001"
     ]
   },
   {
@@ -310857,7 +310906,7 @@
     "@id": "BlockNode:00EAM59ND0007",
     "@type": "BlockNode",
     "title": "**Wanted**",
-    "text": "**Wanted**: Either they work on the artifacts root of the graph the route names, or they move to the project level. It is left to the user until the projection of other mirrors is designed.",
+    "text": "**Wanted**: They work on the files folder of the graph the route names. Decided by the user on 2026-12-15, in place of the move to the project level.",
     "parent": "BlockNode:00EAM59ND0004",
     "type": "listItem",
     "children": []
@@ -312553,7 +312602,7 @@
     "@id": "BlockNode:00EASQEXQ8002",
     "@type": "BlockNode",
     "title": "**Checked before it runs**",
-    "text": "**Checked before it runs**: Every entry is checked first (shape, `op`, fields, and the rule of the files operations on the default graph), and a bad one answers 400 or 422 naming its `index`, so a malformed batch changes nothing.",
+    "text": "**Checked before it runs**: Every entry is checked first (shape, `op` and fields), and a bad one answers 400 or 422 naming its `index`, so a malformed batch changes nothing.",
     "parent": "BlockNode:00EA1Z9CG000E",
     "type": "listItem",
     "children": []
@@ -312571,7 +312620,7 @@
     "@id": "BlockNode:00EASQEXQ8004",
     "@type": "BlockNode",
     "title": "**What a batch may contain**",
-    "text": "**What a batch may contain**: Any graph route (`unfold`, `fold`, `zoom`, `resolve`, `insert`, `update`, `remove`, `revive`, `retype`, `show`, `tree`, `path`, `backlinks`, `search`, and the files operations on the default graph). No project-level operation (`reload`, `flush`, `views`, `profiles`, `checkLinks`, `perf`, `ping`, `settings`) and no nested batch, and each answers 400.",
+    "text": "**What a batch may contain**: Any graph route (`unfold`, `fold`, `zoom`, `resolve`, `insert`, `update`, `remove`, `revive`, `retype`, `show`, `tree`, `path`, `backlinks`, `search`, and the file operations `track`, `trackReverse`, `ingest` and `project`). No project-level operation (`reload`, `flush`, `views`, `profiles`, `checkLinks`, `perf`, `ping`, `settings`) and no nested batch, and each answers 400.",
     "parent": "BlockNode:00EA1Z9CG000E",
     "type": "listItem",
     "children": []
@@ -316600,10 +316649,14 @@
     "@id": "BlockNode:00EB2G1DX8007",
     "@type": "BlockNode",
     "title": "**A broken config**",
-    "text": "**A broken config**: Decided (2026-12-15, the orchestrator). The client prints the Node CLI's text for no config, for a missing or invalid `projectId`, `graphs`, `default` or `runtimeDir` and for a missing catalog. A config that is invalid JSON prints the parser's own message, and the refusal for two mirrors with one graph id is not ported, so the words of those refusals may differ from the Node CLI's.",
+    "text": "**A broken config**: Built (2026-12-15, the orchestrator decided the port). The client refuses every broken config that the Node loader refuses, with Node's words, before it looks for a service. The hand-off to Node is dropped, because the client can only hand over what its own loader detects, so a hand-off would add no check.",
     "parent": "BlockNode:00E9EEM3DG00E",
     "type": "listItem",
-    "children": []
+    "children": [
+      "BlockNode:00EB5N3S90001",
+      "BlockNode:00EB5N3S90002",
+      "BlockNode:00EB5N3S90004"
+    ]
   },
   {
     "@id": "BlockNode:00EB2G4CQ8001",
@@ -316838,12 +316891,13 @@
     ],
     "title": "**The client's refusals for a broken config may differ from the Node CLI's**",
     "text": "**The client's refusals for a broken config may differ from the Node CLI's**: The client prints the Node CLI's words for no config and for the common refusals, and not for every broken config.",
-    "parent": "BlockNode:00CDDVC8N0002",
+    "parent": "BlockNode:00CDDVC8N0007",
     "type": "listItem",
     "children": [
       "BlockNode:00EB2GASXR002",
       "BlockNode:00EB2GASXR003",
-      "BlockNode:00EB2GASXR004"
+      "BlockNode:00EB2GASXR004",
+      "BlockNode:00EB5N3SBG001"
     ]
   },
   {
@@ -317702,6 +317756,2339 @@
     "title": "**State**",
     "text": "**State**: steps 1 to 5 are built; step 4 is committed and live; step 5 (parts 1 and 2) is staged, not committed; the log (step 6) is next, and its design (write-through only with an appending log, one per graph) wants the user's go before a survey.",
     "parent": "BlockNode:00EB2TA55G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2TQQYG001",
+    "@type": "BlockNode",
+    "title": "**Step 5 committed, refreshed, restarted, shim installed (the user, 2026-12-15)**",
+    "text": "**Step 5 committed, refreshed, restarted, shim installed (the user, 2026-12-15)**: The user asked me to install the shim, commit both repositories, then refresh and restart.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2TQQYG002",
+      "BlockNode:00EB2TQQYG003",
+      "BlockNode:00EB2TQQYG004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2TQQYG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2TQQYG002:props:StringProp:00EB2TQQZ0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2TQQYG002:props:StringProp:00EB2TQQZ0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Commits**",
+    "text": "**Commits**: `4dbf014` (code, 24 files) and `cce351d` (graph, 9 files).",
+    "parent": "BlockNode:00EB2TQQYG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2TQQYG003",
+    "@type": "BlockNode",
+    "title": "**Refresh and restart**",
+    "text": "**Refresh and restart**: `refresh:built` with cargo on the PATH built the bundle, the web page and the client `aperas-client-Linux-x86_64` (cargo build in `monorepo/packages/client/`, copied into `.built/current/`); the service restarted onto the build of 2026-12-15 04:03.",
+    "parent": "BlockNode:00EB2TQQYG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2TQQYG004",
+    "@type": "BlockNode",
+    "title": "**Shim**",
+    "text": "**Shim**: `.built/aperas.built` (the shell script the build writes, 781 bytes) was copied over `~/.local/bin/aperas`; the old Node-only shim is kept as `~/.local/bin/aperas.node-only.bak`. Through the installed shim `show` takes 7 to 13 ms; `check-links` is clean; the service is ready. `aperas-src` and `aperas-dev` are untouched.",
+    "parent": "BlockNode:00EB2TQQYG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB30VF78001",
+    "@type": "BlockNode",
+    "title": "**File operations move to the project level (the user, 2026-12-15)**",
+    "text": "**File operations move to the project level (the user, 2026-12-15)**: The user asked whether `track`, `trackReverse`, `ingest` and `project` were at the project level, and I answered that they were still under `/graphs/{graphId}/`. The user decided to move them, because v1 is not released and this is an internal fix. The user also reminded me to reload the skills, which I had not done after the compaction; I reloaded both.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB30VF78002",
+      "BlockNode:00EB30VF78003",
+      "BlockNode:00EB30VF78004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB30VF78002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB30VF78002:props:StringProp:00EB30VF7R000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB30VF78002:props:StringProp:00EB30VF7R001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Decision**",
+    "text": "**Decision**: `track`, `trackReverse`, `ingest` and `project` become project-level routes (`/v1/projects/{projectId}/track` and so on), taking the graph from the request body where a graph is needed.",
+    "parent": "BlockNode:00EB30VF78001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB30VF78003",
+    "@type": "BlockNode",
+    "title": "**Why**",
+    "text": "**Why**: These operations read and write files in the project's folder, and no outside client has used v1 yet, so the move costs no `/v2`.",
+    "parent": "BlockNode:00EB30VF78001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB30VF78004",
+    "@type": "BlockNode",
+    "title": "**Open for the survey**",
+    "text": "**Open for the survey**: How each verb finds its graph when the request names none, and what the Node CLI, the Rust client, the webapp and the OpenAPI file change.",
+    "parent": "BlockNode:00EB30VF78001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB336DMR001",
+    "@type": "BlockNode",
+    "title": "**The file path may already name the graph (the user, 2026-12-15)**",
+    "text": "**The file path may already name the graph (the user, 2026-12-15)**: I put the choice of graph to the user as three options. The user answered that a required field would make the move pointless, and then that both remaining options are inappropriate, because the file path should already determine the graph.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB336DMR002",
+      "BlockNode:00EB336DMR003",
+      "BlockNode:00EB336DMR004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB336DMR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB336DMR002:props:StringProp:00EB336DN8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB336DMR002:props:StringProp:00EB336DN8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Reading to check**",
+    "text": "**Reading to check**: Each graph has its own `artifacts` folder, so a path as it sits on disk names its graph and the service can find it, with no `graph` field. A path under no graph's folder is refused.",
+    "parent": "BlockNode:00EB336DMR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB336DMR003",
+    "@type": "BlockNode",
+    "title": "**Doubt to check**",
+    "text": "**Doubt to check**: The CLI takes paths relative to the default graph's `artifacts`, which do not name a graph. `project` starts from a node path and may not fit.",
+    "parent": "BlockNode:00EB336DMR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB336DMR004",
+    "@type": "BlockNode",
+    "title": "**State**",
+    "text": "**State**: Not a decision yet. The Coder surveys the code to see whether it holds; the survey makes no edits.",
+    "parent": "BlockNode:00EB336DMR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB38GZ8R001",
+    "@type": "BlockNode",
+    "title": "**The disk path names the graph; an optional `graph` restricts (the user, 2026-12-15)**",
+    "text": "**The disk path names the graph; an optional `graph` restricts (the user, 2026-12-15)**: The Coder's survey held the user's reading (a path on disk names its graph, `project` included). My pop-up on path forms got an answer the user then voided, because toggling the pop-up in and out of review produced a stray selection; it carries no decision. The user stated the design in chat.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB38GZ8R002",
+      "BlockNode:00EB38GZ8R003",
+      "BlockNode:00EB38GZ8R004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB38GZ8R002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB38GZ8R002:props:StringProp:00EB38GZ9G000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB38GZ8R002:props:StringProp:00EB38GZ9G001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Decision**",
+    "text": "**Decision**: The disk path determines the graph. An optional `graph` parameter restricts a call to one graph, and it reaches `reload` and `flush` as well.",
+    "parent": "BlockNode:00EB38GZ8R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB38GZ8R003",
+    "@type": "BlockNode",
+    "title": "**Understood, not yet confirmed**",
+    "text": "**Understood, not yet confirmed**: The route takes the disk form only, with no `aperas://` form and no bare artifact-relative path. `graph` makes a path outside that graph's folder a refusal, and on `reload` and `flush` it limits the call to that graph.",
+    "parent": "BlockNode:00EB38GZ8R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB38GZ8R004",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB38GZ8R004:links:Link:00EB38GZ9G002",
+        "@type": "Link",
+        "target": "BlockNode:00EB33SB9R006",
+        "props": [
+          {
+            "@id": "BlockNode:00EB38GZ8R004:links:Link:00EB38GZ9G002:props:StringProp:00EB38GZ9R000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "**Source**",
+    "text": "**Source**: [Coder Report](aperas://id/BlockNode:00EB33SB9R006) with the overlap, no-root mirror and sweep points still to settle.",
+    "parent": "BlockNode:00EB38GZ8R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB3F5PF0001",
+    "@type": "BlockNode",
+    "title": "**Nothing is restricted to the default graph (the user, 2026-12-15)**",
+    "text": "**Nothing is restricted to the default graph (the user, 2026-12-15)**: The user agreed to the first two rules (the longest matching `artifacts` folder wins on overlap; a mirror with no `artifacts` folder is refused by the file verbs and still accepted by `reload` and `flush`). On the third the user corrected me: the link sweep already covers the whole project, and no operation may be restricted to the default graph, because the default exists only to stay compatible with old projects that have the triple (main, threads, views) and the user's pending designs wait for several graphs.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB3F5PF0002",
+      "BlockNode:00EB3F5PF8000",
+      "BlockNode:00EB3F5PF8001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB3F5PF0002",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB3F5PF0002:links:Link:00EB3F5PFR002",
+        "@type": "Link",
+        "target": "BlockNode:00E9DFN84R01N",
+        "props": [
+          {
+            "@id": "BlockNode:00EB3F5PF0002:links:Link:00EB3F5PFR002:props:StringProp:00EB3F5PFR003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "13"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB3F5PF0002:links:Link:00EB3F5PG0000",
+        "@type": "Link",
+        "target": "BlockNode:00E8NEFXJ8002",
+        "props": [
+          {
+            "@id": "BlockNode:00EB3F5PF0002:links:Link:00EB3F5PG0000:props:StringProp:00EB3F5PG0001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "238"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB3F5PF0002:links:Link:00EB3F5PG0002",
+        "@type": "Link",
+        "target": "BlockNode:00E8NKC8Y8004",
+        "props": [
+          {
+            "@id": "BlockNode:00EB3F5PF0002:links:Link:00EB3F5PG0002:props:StringProp:00EB3F5PG0003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "289"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00EB3F5PF0002:props:StringProp:00EB3F5PFR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB3F5PF0002:props:StringProp:00EB3F5PFR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Checked**",
+    "text": "**Checked**: [The earlier sweep scope](aperas://id/BlockNode:00E9DFN84R01N) in `design/scale.md` says `check-links` covers every graph since 2026-12-14. Two blocks of `design/packaging.md` still say \"default graph and the threads graph\" ([The sweeps](aperas://id/BlockNode:00E8NEFXJ8002), [No path](aperas://id/BlockNode:00E8NKC8Y8004)) and are stale.",
+    "parent": "BlockNode:00EB3F5PF0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB3F5PF8000",
+    "@type": "BlockNode",
+    "title": "**Rule**",
+    "text": "**Rule**: `track` and `ingest` with no argument, `trackReverse` and `project` act on every graph that has a files folder, and `graph` restricts a call to one graph. The `notDesignedYet` refusal for other mirrors goes away for these verbs.",
+    "parent": "BlockNode:00EB3F5PF0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB3F5PF8001",
+    "@type": "BlockNode",
+    "title": "**Open**",
+    "text": "**Open**: Whether the routes take the disk form only, as I understood it; the user has not answered that yet.",
+    "parent": "BlockNode:00EB3F5PF0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB3H2R1R001",
+    "@type": "BlockNode",
+    "title": "**Survey for default-graph restrictions before building (the user, 2026-12-15)**",
+    "text": "**Survey for default-graph restrictions before building (the user, 2026-12-15)**: The user asked for a survey first, and then to work the design out together: stale docs that say a behaviour is limited to the default graph, and code that still limits it. I also owe an elaboration of my first question (the path forms of the routes).",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB3H2R1R002",
+      "BlockNode:00EB3H2R1R003",
+      "BlockNode:00EB3H2R1R004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB3H2R1R002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB3H2R1R002:props:StringProp:00EB3H2R28000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB3H2R1R002:props:StringProp:00EB3H2R28001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Graph survey**",
+    "text": "**Graph survey**: Every design, planning, issue and history block that says an operation, sweep or refusal is limited to the default graph, and says whether it is still true.",
+    "parent": "BlockNode:00EB3H2R1R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB3H2R1R003",
+    "@type": "BlockNode",
+    "title": "**Code survey**",
+    "text": "**Code survey**: Every place in the code that restricts to the default graph, with the reason in the code or the tests.",
+    "parent": "BlockNode:00EB3H2R1R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB3H2R1R004",
+    "@type": "BlockNode",
+    "title": "**No edits**",
+    "text": "**No edits**: Both surveys change nothing; the Grapher files nothing yet.",
+    "parent": "BlockNode:00EB3H2R1R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB414N10001",
+    "@type": "BlockNode",
+    "title": "**The file operations stay per graph; no disk path; no default-graph restriction (the user, 2026-12-15)**",
+    "text": "**The file operations stay per graph; no disk path; no default-graph restriction (the user, 2026-12-15)**: The user decided the design after both surveys and replaced the earlier decision to move `track`, `trackReverse`, `ingest` and `project` to the project level. A graph is defined logically, and its physical bases (`apeiron` and `artifacts`) are independent from the API, so a disk path has no place in it.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB414N10002",
+      "BlockNode:00EB414N10003",
+      "BlockNode:00EB414N10004",
+      "BlockNode:00EB414N10005",
+      "BlockNode:00EB414N10006",
+      "BlockNode:00EB414N10007"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB414N10002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB414N10002:props:StringProp:00EB414N1G000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB414N10002:props:StringProp:00EB414N1G001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Routes**",
+    "text": "**Routes**: The four file operations stay under `/v1/projects/{projectId}/graphs/{graphId}/…`, as today. The earlier move and the path-form question are closed.",
+    "parent": "BlockNode:00EB414N10001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB414N10003",
+    "@type": "BlockNode",
+    "title": "**Paths**",
+    "text": "**Paths**: A path is relative to the graph's own `artifacts` base, the canonical path; no disk path and no absolute path on a route.",
+    "parent": "BlockNode:00EB414N10001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB414N10004",
+    "@type": "BlockNode",
+    "title": "**`graph` on the project operations**",
+    "text": "**`graph` on the project operations**: `reload` and `flush`, the two project operations that act on graphs, take an optional `graph` that limits the call to that graph.",
+    "parent": "BlockNode:00EB414N10001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB414N10005",
+    "@type": "BlockNode",
+    "title": "**Default graph**",
+    "text": "**Default graph**: The limit to the default graph is removed from the file operations; the route's graph decides, and the address code stops refusing other content mirrors.",
+    "parent": "BlockNode:00EB414N10001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB414N10006",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB414N10006:links:Link:00EB414N1R000",
+        "@type": "Link",
+        "target": "BlockNode:00EB33SB9R006",
+        "props": [
+          {
+            "@id": "BlockNode:00EB414N10006:links:Link:00EB414N1R000:props:StringProp:00EB414N1R001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "11"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB414N10006:links:Link:00EB414N1R002",
+        "@type": "Link",
+        "target": "BlockNode:00EB3HQAQ8007",
+        "props": [
+          {
+            "@id": "BlockNode:00EB414N10006:links:Link:00EB414N1R002:props:StringProp:00EB414N1R003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "75"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB414N10006:links:Link:00EB414N1R004",
+        "@type": "Link",
+        "target": "BlockNode:00EB3HVPQR006",
+        "props": [
+          {
+            "@id": "BlockNode:00EB414N10006:links:Link:00EB414N1R004:props:StringProp:00EB414N1R005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "122"
+          }
+        ]
+      }
+    ],
+    "title": "**Basis**",
+    "text": "**Basis**: [Coder Report, Turn 1](aperas://id/BlockNode:00EB33SB9R006) and [Turn 2](aperas://id/BlockNode:00EB3HQAQ8007), [Grapher Report, Turn 2](aperas://id/BlockNode:00EB3HVPQR006).",
+    "parent": "BlockNode:00EB414N10001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB414N10007",
+    "@type": "BlockNode",
+    "title": "**State**",
+    "text": "**State**: Settled in chat; the build awaits the user's go.",
+    "parent": "BlockNode:00EB414N10001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB4412QR001",
+    "@type": "BlockNode",
+    "title": "**Go for the build, with the sweep rule (the user, 2026-12-15)**",
+    "text": "**Go for the build, with the sweep rule (the user, 2026-12-15)**: The user answered yes to both questions: the no-argument rule and the build.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB4412QR002",
+      "BlockNode:00EB4412R0000"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB4412QR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB4412QR002:props:StringProp:00EB4412R8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB4412QR002:props:StringProp:00EB4412R8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Sweep rule**",
+    "text": "**Sweep rule**: On a route, `track` and `ingest` with no path act on the route's graph only. The CLI's no-argument form is the project-wide file sweep, over every graph that has a files folder. A backend client that wants a project-wide sweep calls the route once per graph itself.",
+    "parent": "BlockNode:00EB4412QR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB4412R0000",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB4412R0000:links:Link:00EB4412R8002",
+        "@type": "Link",
+        "target": "BlockNode:00EB414N10001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB4412R0000:links:Link:00EB4412R8002:props:StringProp:00EB4412R8003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "48"
+          }
+        ]
+      }
+    ],
+    "title": "**Go**",
+    "text": "**Go**: The Coder builds the design recorded in [the file operations stay per graph](aperas://id/BlockNode:00EB414N10001); I check it, and the Grapher files it afterwards.",
+    "parent": "BlockNode:00EB4412QR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB57PX40001",
+    "@type": "BlockNode",
+    "title": "**`reload` takes no `graph`; the Coder's build is verified (the user, 2026-12-15)**",
+    "text": "**`reload` takes no `graph`; the Coder's build is verified (the user, 2026-12-15)**: The user decided to leave `graph` off `reload`, after I explained the Coder's reason: the engine rebuilds all graphs together because they hold each other's ids, so `graph` would only name-check a project-wide reload.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB57PX40002",
+      "BlockNode:00EB57PX40003",
+      "BlockNode:00EB57PX40004",
+      "BlockNode:00EB57PX40005"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB57PX40002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB57PX40002:props:StringProp:00EB57PX4G000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB57PX40002:props:StringProp:00EB57PX4G001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Decision**",
+    "text": "**Decision**: `reload` stays project-wide with no `graph`; `flush` keeps its optional `graph`. Adding `graph` to `reload` later is not breaking, once the engine can replace one graph.",
+    "parent": "BlockNode:00EB57PX40001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB57PX40003",
+    "@type": "BlockNode",
+    "title": "**Decided by the Orchestrator**",
+    "text": "**Decided by the Orchestrator**: `LINK_STATUS_CODE_VERSION` stays at 2, at the cost of one link-status resweep at the next start.",
+    "parent": "BlockNode:00EB57PX40001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB57PX40004",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB57PX40004:links:Link:00EB57PX4R000",
+        "@type": "Link",
+        "target": "BlockNode:00EB4AFYS8008",
+        "props": [
+          {
+            "@id": "BlockNode:00EB57PX40004:links:Link:00EB57PX4R000:props:StringProp:00EB57PX4R001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "14"
+          }
+        ]
+      }
+    ],
+    "title": "**Verified** ([Coder Report, Turn 3](aperas://id/BlockNode:00EB4AFYS8008))",
+    "text": "**Verified** ([Coder Report, Turn 3](aperas://id/BlockNode:00EB4AFYS8008)): I ran `npm run verify`: commit 1739/1739 in 46.9 s, processes 28/28, caches 13/13, client 116/116; the diff is 21 files, staged.",
+    "parent": "BlockNode:00EB57PX40001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB57PX40005",
+    "@type": "BlockNode",
+    "title": "**Next**",
+    "text": "**Next**: Coder Turn 4 takes `graph` off `reload`; I verify again; the Grapher files the step.",
+    "parent": "BlockNode:00EB57PX40001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5A86CR001",
+    "@type": "BlockNode",
+    "title": "**Verified, coder Turn 4; the user asks about the client's config refusals (the Orchestrator, 2026-12-15)**",
+    "text": "**Verified, coder Turn 4; the user asks about the client's config refusals (the Orchestrator, 2026-12-15)**: `reload` no longer takes `graph` and a `graph` on it answers 400; `flush` keeps it.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB5A86CR002",
+      "BlockNode:00EB5A86CR003",
+      "BlockNode:00EB5A86CR004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB5A86CR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB5A86CR002:props:StringProp:00EB5A86DG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5A86CR002:props:StringProp:00EB5A86DG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Verified**",
+    "text": "**Verified**: I read the route table and the `openapi.yaml` text of `reload`, and ran `npm run verify`: commit 1739/1739 in 46.8 s, processes 28/28 in 21.2 s, caches 13/13, client 116/116.",
+    "parent": "BlockNode:00EB5A86CR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5A86CR003",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5A86CR003:links:Link:00EB5A86DR000",
+        "@type": "Link",
+        "target": "BlockNode:00EB2GASXR001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5A86CR003:links:Link:00EB5A86DR000:props:StringProp:00EB5A86DR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "149"
+          }
+        ]
+      }
+    ],
+    "title": "**The user's question**",
+    "text": "**The user's question**: The issue on the Rust client's refusals for a broken config sounds like a wording issue; why not fix it at once? The issue ([The client's refusals for a broken config may differ](aperas://id/BlockNode:00EB2GASXR001)) is two things: the JSON parser's message (V8's in Node, `serde_json`'s in Rust) and config checks the client does not repeat (two mirrors with one graph id and the like). I answered with options and left it open.",
+    "parent": "BlockNode:00EB5A86CR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5A86CR004",
+    "@type": "BlockNode",
+    "title": "**Next**",
+    "text": "**Next**: The Grapher files the whole step now.",
+    "parent": "BlockNode:00EB5A86CR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5B4GC8001",
+    "@type": "BlockNode",
+    "title": "**The CLI file sweeps leave out the threads and views graphs**",
+    "text": "**The CLI file sweeps leave out the threads and views graphs**: Open (2026-12-15). The no-argument `track` and `ingest` of the command line sweep every content mirror that has a files folder, and not the threads graph or the views graph.",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB5B4GC8002",
+      "BlockNode:00EB5B4GC8003",
+      "BlockNode:00EB5B4GC8004",
+      "BlockNode:00EB5B4GC8005"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB5B4GC8002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB5B4GC8002:props:StringProp:00EB5B4GCG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5B4GC8002:props:StringProp:00EB5B4GCG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: A thread document is tracked only by an explicit `.threads/...` path, and a no-argument `track` does not list the threads graph's untracked files or its nodes with no file.",
+    "parent": "BlockNode:00EB5B4GC8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5B4GC8003",
+    "@type": "BlockNode",
+    "title": "**Cause**",
+    "text": "**Cause**: The sweep code compares the nodes of one graph with one files folder, and the folder tree of the threads graph is built elsewhere. The Coder did not find where.",
+    "parent": "BlockNode:00EB5B4GC8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5B4GC8004",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: A decision whether the threads graph joins the no-argument sweep; the views graph has no files folder, so it has nothing to sweep.",
+    "parent": "BlockNode:00EB5B4GC8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5B4GC8005",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's report of the file operations per graph, 2026-12-15, checked by the Orchestrator. Filed 2026-12-15.",
+    "parent": "BlockNode:00EB5B4GC8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5B4GFR001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB5B4GFR001:props:StringProp:00EB5B4GG0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5B4GFR001:props:StringProp:00EB5B4GG0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**`reload` takes no `graph` until the engine can replace one graph**",
+    "text": "**`reload` takes no `graph` until the engine can replace one graph**: Open (2026-12-15). A `graph` on `reload` answers 400, and `flush` keeps its `graph`.",
+    "parent": "BlockNode:00CF1WZ4JG002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB5B4GFR002",
+      "BlockNode:00EB5B4GFR003",
+      "BlockNode:00EB5B4GFR004",
+      "BlockNode:00EB5B4GFR005"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB5B4GFR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB5B4GFR002:props:StringProp:00EB5B4GG0002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5B4GFR002:props:StringProp:00EB5B4GG0003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: The project `reload` cannot be limited to one graph, though `flush` can.",
+    "parent": "BlockNode:00EB5B4GFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5B4GFR003",
+    "@type": "BlockNode",
+    "title": "**Cause**",
+    "text": "**Cause**: The engine cannot replace one graph in place, since a graph that others point into is not dropped and the rebuild swaps the whole store. The graphs hold each other's ids, so a `reload` with `graph` would read every graph and only check the name.",
+    "parent": "BlockNode:00EB5B4GFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5B4GFR004",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: A `graph` on `reload` once the engine can replace one graph, with `discard` limited to that graph's pending changes.",
+    "parent": "BlockNode:00EB5B4GFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5B4GFR005",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's question on `reload` with `graph` and the user's decision to leave it off, 2026-12-15. Filed 2026-12-15.",
+    "parent": "BlockNode:00EB5B4GFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5B4GFR006",
+    "@type": "BlockNode",
+    "title": "**`LINK_STATUS_CODE_VERSION` is now 2**",
+    "text": "**`LINK_STATUS_CODE_VERSION` is now 2**: Open (2026-12-15), low. The default `check-links` sweep now covers a second mirror's blocks, so the code version of the link status was raised from 1 to 2.",
+    "parent": "BlockNode:00CF1WZ4JG002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB5B4GFR007",
+      "BlockNode:00EB5B4GFR008",
+      "BlockNode:00EB5B4GFR009",
+      "BlockNode:00EB5B4GFR00A"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB5B4GFR007",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB5B4GFR007:props:StringProp:00EB5B4GG0004",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5B4GFR007:props:StringProp:00EB5B4GG0005",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Effect**",
+    "text": "**Effect**: A service that runs the new code makes one link-status resweep at its next start, and the real service has not yet run it.",
+    "parent": "BlockNode:00EB5B4GFR006",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5B4GFR008",
+    "@type": "BlockNode",
+    "title": "**Decided**",
+    "text": "**Decided**: The Orchestrator kept it at 2 at the cost of that one resweep.",
+    "parent": "BlockNode:00EB5B4GFR006",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5B4GFR009",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: The real service has started on the new code and the resweep has run once.",
+    "parent": "BlockNode:00EB5B4GFR006",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5B4GFR00A",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's question on the version, 2026-12-15. Filed 2026-12-15.",
+    "parent": "BlockNode:00EB5B4GFR006",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5B4GK0001",
+    "@type": "BlockNode",
+    "title": "**The base skill's recipes take the first graph only**",
+    "text": "**The base skill's recipes take the first graph only**: Open (2026-12-15). The recipes of the `aperas` skill read `<apeiron>` as the first record of `graphs` and stage `<apeiron> <artifacts>` for that one graph.",
+    "parent": "BlockNode:00CEA5KW4G002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB5B4GK0002",
+      "BlockNode:00EB5B4GK0003",
+      "BlockNode:00EB5B4GK0004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB5B4GK0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB5B4GK0002:props:StringProp:00EB5B4GK8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5B4GK0002:props:StringProp:00EB5B4GK8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Effect**",
+    "text": "**Effect**: In a project of several content graphs, `aperas flush` syncs every graph, but the staging and the `grep` of the mirror cover the first graph only.",
+    "parent": "BlockNode:00EB5B4GK0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5B4GK0003",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5B4GK0003:links:Link:00EB5B4GK8002",
+        "@type": "Link",
+        "target": "BlockNode:00E5KGFK9800J",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5B4GK0003:links:Link:00EB5B4GK8002:props:StringProp:00EB5B4GK8003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "135"
+          }
+        ]
+      }
+    ],
+    "title": "**Wanted**",
+    "text": "**Wanted**: Recipes that take every record of `graphs`, which is a decision for the skill text and not for the code. It is recorded in [the grep recipe](aperas://id/BlockNode:00E5KGFK9800J).",
+    "parent": "BlockNode:00EB5B4GK0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5B4GK0004",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Grapher's survey of the file operations, 2026-12-15, outside that survey's Ask. Filed 2026-12-15.",
+    "parent": "BlockNode:00EB5B4GK0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5BCHZ8001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB5BCHZ8001:props:StringProp:00EB5BCJ0G000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5BCHZ8001:props:StringProp:00EB5BCJ0G001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The file operations**",
+    "text": "**The file operations**: `track`, `trackReverse`, `ingest` and `project` act on the graph the route names, with paths relative to that graph's files folder, or an address `aperas://<graph id>/<path>`, and no disk path or absolute path is accepted. A graph with no files folder answers 422 `refused`. With no path, `track` and `ingest` act on that graph alone.",
+    "parent": "BlockNode:00EA1Z9CG0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5BCHZ8002",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5BCHZ8002:links:Link:00EB5BCJ0G002",
+        "@type": "Link",
+        "target": "BlockNode:00EB5B4GFR001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5BCHZ8002:links:Link:00EB5BCJ0G002:props:StringProp:00EB5BCJ0G003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "305"
+          }
+        ]
+      }
+    ],
+    "title": "**`graph` on the project operations**",
+    "text": "**`graph` on the project operations**: `flush` takes an optional `graph` that limits the write to that graph, also with `clobber`, and a graph of the project that has no files folder is accepted. `reload` takes no `graph` and a `graph` on it answers 400, because the engine reads all graphs together (see [`reload` takes no `graph` until the engine can replace one graph](aperas://id/BlockNode:00EB5B4GFR001)).",
+    "parent": "BlockNode:00EA1Z9CG0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5BJS5R001",
+    "@type": "BlockNode",
+    "title": "**The file operations and `graph`**",
+    "text": "**The file operations and `graph`**: The descriptions of `track`, `trackReverse`, `ingest` and `project` say that they act on the files folder of the route's graph, with paths relative to it, and that a graph with no files folder answers 422. The `flush` description and its request body carry the optional `graph`, and the `reload` description says that it takes none.",
+    "parent": "BlockNode:00EA1Z9CG000H",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5BRRB0001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5BRRB0001:links:Link:00EB5BRRBG002",
+        "@type": "Link",
+        "target": "BlockNode:00DB6BBH28001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5BRRB0001:links:Link:00EB5BRRBG002:props:StringProp:00EB5BRRBG003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "261"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00EB5BRRB0001:props:StringProp:00EB5BRRBG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5BRRB0001:props:StringProp:00EB5BRRBG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Superseded (2026-12-15)**",
+    "text": "**Superseded (2026-12-15)**: The file operations of a path or an address of another mirror, and the no-argument `track` and `ingest`, no longer stop at the default and threads graphs, and `check-links` covers every graph of the project. The design now reads as [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001).",
+    "parent": "BlockNode:00E8P500Z8003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5BRRE0001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5BRRE0001:links:Link:00EB5BRRF0000",
+        "@type": "Link",
+        "target": "BlockNode:00DB6BBH28001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5BRRE0001:links:Link:00EB5BRRF0000:props:StringProp:00EB5BRRF0001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "193"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00EB5BRRE0001:props:StringProp:00EB5BRRE8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5BRRE0001:props:StringProp:00EB5BRRE8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Superseded (2026-12-15)**",
+    "text": "**Superseded (2026-12-15)**: The operations that take a path work in the graph the call names, and no mirror is refused for the lack of a design of how it is addressed. The design now reads as [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001).",
+    "parent": "BlockNode:00DB5D75X8002",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5BRRJG001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5BRRJG001:links:Link:00EB5BRRJG002",
+        "@type": "Link",
+        "target": "BlockNode:00DB6BBH28001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5BRRJG001:links:Link:00EB5BRRJG002:props:StringProp:00EB5BRRJG003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "168"
+          }
+        ]
+      }
+    ],
+    "title": "**Superseded (2026-12-15)**",
+    "text": "**Superseded (2026-12-15)**: A path, the root folder and the projection work in any served mirror, and the refusal as not designed yet is gone. The design now reads as [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001).",
+    "parent": "BlockNode:00DB640GS8007",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5BRRN8001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5BRRN8001:links:Link:00EB5BRRNG000",
+        "@type": "Link",
+        "target": "BlockNode:00DB6BBH28001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5BRRN8001:links:Link:00EB5BRRNG000:props:StringProp:00EB5BRRNG001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "185"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00EB5BRRN8001:props:StringProp:00EB5BRRN8002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5BRRN8001:props:StringProp:00EB5BRRN8003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Superseded (2026-12-15)**",
+    "text": "**Superseded (2026-12-15)**: The default graph and the threads graph are no longer the only graphs that take a path, and the refusal for another mirror is gone. The design now reads as [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001).",
+    "parent": "BlockNode:00E8P4H9EG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5BRRR0001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5BRRR0001:links:Link:00EB5BRRR8002",
+        "@type": "Link",
+        "target": "BlockNode:00DB6BBH28001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5BRRR0001:links:Link:00EB5BRRR8002:props:StringProp:00EB5BRRR8003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "159"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00EB5BRRR0001:props:StringProp:00EB5BRRR8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5BRRR0001:props:StringProp:00EB5BRRR8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Superseded (2026-12-15)**",
+    "text": "**Superseded (2026-12-15)**: An operation that takes a path acts in the graph the call names, and none is refused as not designed yet. The design now reads as [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001).",
+    "parent": "BlockNode:00E8P4ZX3R003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5C54F8001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5C54F8001:links:Link:00EB5C54F8002",
+        "@type": "Link",
+        "target": "BlockNode:00DB6BBH28001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C54F8001:links:Link:00EB5C54F8002:props:StringProp:00EB5C54F8003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "259"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C54F8001:links:Link:00EB5C54F8004",
+        "@type": "Link",
+        "target": "BlockNode:00EA1Z9CG0001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C54F8001:links:Link:00EB5C54F8004:props:StringProp:00EB5C54F8005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "362"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved 2026-12-15 by the file operations per graph. `track`, `trackReverse`, `ingest` and `project` act on the files folder of the graph the route names, with paths relative to it, and a graph with no files folder answers 422. The design is [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001) and [Graph id and paths](aperas://id/BlockNode:00EA1Z9CG0001); the tests are `mirror/severalMirrorsFiles.test.ts` and `service/httpApiService.test.ts`, with `npm run verify` passing.",
+    "parent": "BlockNode:00EAM59ND0004",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5C54M0001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5C54M0001:links:Link:00EB5C54M8000",
+        "@type": "Link",
+        "target": "BlockNode:00E8NEFXJ8000",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C54M0001:links:Link:00EB5C54M8000:props:StringProp:00EB5C54M8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "311"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved 2026-12-15. Part 1 of step 4 lifted the refusal for the routes, and the file operations per graph lifted it for `track`, `trackReverse`, `ingest`, `project` and the command line, so `aperas://<graph id>/<path>` names a mirror everywhere and `notDesignedYet` and its tests are gone. See [Paths](aperas://id/BlockNode:00E8NEFXJ8000).",
+    "parent": "BlockNode:00EA1ZDCF0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5C54R8001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5C54R8001:links:Link:00EB5C54RG000",
+        "@type": "Link",
+        "target": "BlockNode:00E8NEFXJ8000",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C54R8001:links:Link:00EB5C54RG000:props:StringProp:00EB5C54RG001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "208"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved 2026-12-15. A path or an address `aperas://<graph id>/<path>` is looked up in the graph it names, by the command line and the routes alike, relative to that graph's files folder. See [Paths](aperas://id/BlockNode:00E8NEFXJ8000).",
+    "parent": "BlockNode:00E5JBFQEG005",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5C6WX8001",
+    "@type": "BlockNode",
+    "title": "**The file operations per graph**",
+    "text": "**The file operations per graph**: Built and verified 2026-12-15. `track`, `trackReverse`, `ingest` and `project` no longer stop at the default graph.",
+    "parent": "BlockNode:00CDDVCKCG003",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB5C6WX8002",
+      "BlockNode:00EB5C6WX8003",
+      "BlockNode:00EB5C6WX8004",
+      "BlockNode:00EB5C6WX8005"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB5C6WX8002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB5C6WX8002:props:StringProp:00EB5C6WYR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5C6WX8002:props:StringProp:00EB5C6WYR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**What was built**",
+    "text": "**What was built**: The graph a route names decides for the four file operations, with paths relative to that graph's files folder, and the address `aperas://<graph id>/<path>` names any mirror on the command line and on a route. A graph with no files folder is refused (422 on a route), and `trackReverse` skips it. `flush` takes an optional `graph`, and `reload` takes none.",
+    "parent": "BlockNode:00EB5C6WX8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5C6WX8003",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5C6WX8003:links:Link:00EB5C6WYR002",
+        "@type": "Link",
+        "target": "BlockNode:00DB6BBH28001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C6WX8003:links:Link:00EB5C6WYR002:props:StringProp:00EB5C6WYR003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "279"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C6WX8003:links:Link:00EB5C6WYR004",
+        "@type": "Link",
+        "target": "BlockNode:00EA1Z9CG0001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C6WX8003:links:Link:00EB5C6WYR004:props:StringProp:00EB5C6WYR005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "382"
+          }
+        ]
+      }
+    ],
+    "title": "**What it settled**",
+    "text": "**What it settled**: The user decided that no operation is restricted to the default graph and that no disk path names a graph. A no-path `track` or `ingest` acts on the route's graph, and on the command line it sweeps every content mirror that has a files folder. The design is [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001) and [Graph id and paths](aperas://id/BlockNode:00EA1Z9CG0001).",
+    "parent": "BlockNode:00EB5C6WX8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5C6WX8004",
+    "@type": "BlockNode",
+    "title": "**Checks**",
+    "text": "**Checks**: `npm run verify` passed with commit 1739 of 1739, processes 28 of 28, caches 13 of 13 and the client 116 of 116, and the new test is `mirror/severalMirrorsFiles.test.ts`.",
+    "parent": "BlockNode:00EB5C6WX8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5C6WX8005",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5C6WX8005:links:Link:00EB5C6WYR006",
+        "@type": "Link",
+        "target": "BlockNode:00EB5B4GC8001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C6WX8005:links:Link:00EB5C6WYR006:props:StringProp:00EB5C6WYR007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "10"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C6WX8005:links:Link:00EB5C6WYR008",
+        "@type": "Link",
+        "target": "BlockNode:00EB5B4GFR001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C6WX8005:links:Link:00EB5C6WYR008:props:StringProp:00EB5C6WYR009",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "109"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C6WX8005:links:Link:00EB5C6WYR00A",
+        "@type": "Link",
+        "target": "BlockNode:00EB5B4GFR006",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C6WX8005:links:Link:00EB5C6WYR00A:props:StringProp:00EB5C6WYR00B",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "214"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C6WX8005:links:Link:00EB5C6WYR00C",
+        "@type": "Link",
+        "target": "BlockNode:00EB5B4GK0001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C6WX8005:links:Link:00EB5C6WYR00C:props:StringProp:00EB5C6WYR00D",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "293"
+          }
+        ]
+      }
+    ],
+    "title": "**Open**",
+    "text": "**Open**: [The CLI file sweeps leave out the threads and views graphs](aperas://id/BlockNode:00EB5B4GC8001), [`reload` takes no `graph` until the engine can replace one graph](aperas://id/BlockNode:00EB5B4GFR001), [`LINK_STATUS_CODE_VERSION` is now 2](aperas://id/BlockNode:00EB5B4GFR006) and [the base skill's recipes take the first graph only](aperas://id/BlockNode:00EB5B4GK0001).",
+    "parent": "BlockNode:00EB5C6WX8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5C998R001",
+    "@type": "BlockNode",
+    "title": "**File operations per graph filed (the Grapher, 2026-12-15)**",
+    "text": "**File operations per graph filed (the Grapher, 2026-12-15)**: The Grapher recorded the result of the Coder's Turns 3 and 4 and rewrote the blocks the survey found stale.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB5C998R002",
+      "BlockNode:00EB5C998R003",
+      "BlockNode:00EB5C998R004",
+      "BlockNode:00EB5C998R005",
+      "BlockNode:00EB5C998R006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB5C998R002",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AG002",
+        "@type": "Link",
+        "target": "BlockNode:00DB6BBH28001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AG002:props:StringProp:00EB5C99AG003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR000",
+        "@type": "Link",
+        "target": "BlockNode:00E8NEFXJ8000",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR000:props:StringProp:00EB5C99AR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "116"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR002",
+        "@type": "Link",
+        "target": "BlockNode:00E8NEFXJ8001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR002:props:StringProp:00EB5C99AR003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "162"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR004",
+        "@type": "Link",
+        "target": "BlockNode:00E8NEFXJ8002",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR004:props:StringProp:00EB5C99AR005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "217"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR006",
+        "@type": "Link",
+        "target": "BlockNode:00E8NKC8Y8004",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR006:props:StringProp:00EB5C99AR007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "268"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR008",
+        "@type": "Link",
+        "target": "BlockNode:00E8NKC8Y8002",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR008:props:StringProp:00EB5C99AR009",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "316"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR00A",
+        "@type": "Link",
+        "target": "BlockNode:00E8NKC8Y8003",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR00A:props:StringProp:00EB5C99AR00B",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "363"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR00C",
+        "@type": "Link",
+        "target": "BlockNode:00EAM4PBH8001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR00C:props:StringProp:00EB5C99AR00D",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "418"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR00E",
+        "@type": "Link",
+        "target": "BlockNode:00EASQEXQ8004",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR00E:props:StringProp:00EB5C99AR00F",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "486"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR00G",
+        "@type": "Link",
+        "target": "BlockNode:00EASQEXQ8002",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR00G:props:StringProp:00EB5C99AR00H",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "546"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR00J",
+        "@type": "Link",
+        "target": "BlockNode:00E599ZN98008",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR00J:props:StringProp:00EB5C99AR00K",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "610"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR00M",
+        "@type": "Link",
+        "target": "BlockNode:00E8NB51FG007",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR00M:props:StringProp:00EB5C99AR00N",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "700"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR00P",
+        "@type": "Link",
+        "target": "BlockNode:00EB5BCHZ8001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99AR00P:props:StringProp:00EB5C99B0000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "778"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99B0001",
+        "@type": "Link",
+        "target": "BlockNode:00EB5BCHZ8002",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99B0001:props:StringProp:00EB5C99B0002",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "838"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99B0003",
+        "@type": "Link",
+        "target": "BlockNode:00EA1Z9CG000H",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R002:links:Link:00EB5C99B0003:props:StringProp:00EB5C99B0004",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "915"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00EB5C998R002:props:StringProp:00EB5C99AG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5C998R002:props:StringProp:00EB5C99AG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Design**",
+    "text": "**Design**: [Several content mirrors and the operations that take a path](aperas://id/BlockNode:00DB6BBH28001), its [Paths](aperas://id/BlockNode:00E8NEFXJ8000), [The refusal](aperas://id/BlockNode:00E8NEFXJ8001) and [The sweeps](aperas://id/BlockNode:00E8NEFXJ8002), [No path](aperas://id/BlockNode:00E8NKC8Y8004), [A path](aperas://id/BlockNode:00E8NKC8Y8002), [A refused path](aperas://id/BlockNode:00E8NKC8Y8003), [Path scope](aperas://id/BlockNode:00EAM4PBH8001), the batch lists ([what it may contain](aperas://id/BlockNode:00EASQEXQ8004), [checked before it runs](aperas://id/BlockNode:00EASQEXQ8002)), [The graph in a path address](aperas://id/BlockNode:00E599ZN98008) in design/linking, and [Printed addresses](aperas://id/BlockNode:00E8NB51FG007) in design/core. New: [The file operations](aperas://id/BlockNode:00EB5BCHZ8001), [`graph` on the project operations](aperas://id/BlockNode:00EB5BCHZ8002) and [Documentation](aperas://id/BlockNode:00EA1Z9CG000H).",
+    "parent": "BlockNode:00EB5C998R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5C998R003",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5C998R003:links:Link:00EB5C99B0005",
+        "@type": "Link",
+        "target": "BlockNode:00E8P500Z8003",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R003:links:Link:00EB5C99B0005:props:StringProp:00EB5C99B0006",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "55"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R003:links:Link:00EB5C99B0007",
+        "@type": "Link",
+        "target": "BlockNode:00DB5D75X8002",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R003:links:Link:00EB5C99B0007:props:StringProp:00EB5C99B0008",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "110"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R003:links:Link:00EB5C99B0009",
+        "@type": "Link",
+        "target": "BlockNode:00DB640GS8007",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R003:links:Link:00EB5C99B0009:props:StringProp:00EB5C99B000A",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "160"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R003:links:Link:00EB5C99B000B",
+        "@type": "Link",
+        "target": "BlockNode:00E8P4H9EG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R003:links:Link:00EB5C99B000B:props:StringProp:00EB5C99B000C",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "224"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R003:links:Link:00EB5C99B000D",
+        "@type": "Link",
+        "target": "BlockNode:00E8P4ZX3R003",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R003:links:Link:00EB5C99B000D:props:StringProp:00EB5C99B000E",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "278"
+          }
+        ]
+      }
+    ],
+    "title": "**Planning**",
+    "text": "**Planning**: A superseded note on five landed blocks: [The operations](aperas://id/BlockNode:00E8P500Z8003), [Before B1](aperas://id/BlockNode:00DB5D75X8002), [Several content mirrors](aperas://id/BlockNode:00DB640GS8007), [Before B1a](aperas://id/BlockNode:00E8P4H9EG001) and [The path rule](aperas://id/BlockNode:00E8P4ZX3R003).",
+    "parent": "BlockNode:00EB5C998R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5C998R004",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5C998R004:links:Link:00EB5C99B000F",
+        "@type": "Link",
+        "target": "BlockNode:00EAM59ND0004",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R004:links:Link:00EB5C99B000F:props:StringProp:00EB5C99B000G",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "14"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R004:links:Link:00EB5C99B000H",
+        "@type": "Link",
+        "target": "BlockNode:00EA1ZDCF0001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R004:links:Link:00EB5C99B000H:props:StringProp:00EB5C99B000J",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "114"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R004:links:Link:00EB5C99B000K",
+        "@type": "Link",
+        "target": "BlockNode:00E5JBFQEG005",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R004:links:Link:00EB5C99B000K:props:StringProp:00EB5C99B000M",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "205"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolved**",
+    "text": "**Resolved**: [The file operations refuse a route that names another graph](aperas://id/BlockNode:00EAM59ND0004), [One content mirror takes no path](aperas://id/BlockNode:00EA1ZDCF0001) and its older twin [One content graph addressable by path](aperas://id/BlockNode:00E5JBFQEG005).",
+    "parent": "BlockNode:00EB5C998R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5C998R005",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5C998R005:links:Link:00EB5C99B8000",
+        "@type": "Link",
+        "target": "BlockNode:00EB5B4GC8001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R005:links:Link:00EB5C99B8000:props:StringProp:00EB5C99B8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R005:links:Link:00EB5C99B8002",
+        "@type": "Link",
+        "target": "BlockNode:00EB5B4GFR001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R005:links:Link:00EB5C99B8002:props:StringProp:00EB5C99B8003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "111"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R005:links:Link:00EB5C99B8004",
+        "@type": "Link",
+        "target": "BlockNode:00EB5B4GFR006",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R005:links:Link:00EB5C99B8004:props:StringProp:00EB5C99B8005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "216"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB5C998R005:links:Link:00EB5C99B8006",
+        "@type": "Link",
+        "target": "BlockNode:00EB5B4GK0001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R005:links:Link:00EB5C99B8006:props:StringProp:00EB5C99B8007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "295"
+          }
+        ]
+      }
+    ],
+    "title": "**Opened**",
+    "text": "**Opened**: [The CLI file sweeps leave out the threads and views graphs](aperas://id/BlockNode:00EB5B4GC8001), [`reload` takes no `graph` until the engine can replace one graph](aperas://id/BlockNode:00EB5B4GFR001), [`LINK_STATUS_CODE_VERSION` is now 2](aperas://id/BlockNode:00EB5B4GFR006) and [the base skill's recipes take the first graph only](aperas://id/BlockNode:00EB5B4GK0001).",
+    "parent": "BlockNode:00EB5C998R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5C998R006",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5C998R006:links:Link:00EB5C99B8008",
+        "@type": "Link",
+        "target": "BlockNode:00EB5C6WX8001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5C998R006:links:Link:00EB5C99B8008:props:StringProp:00EB5C99B8009",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "13"
+          }
+        ]
+      }
+    ],
+    "title": "**History**",
+    "text": "**History**: [The file operations per graph](aperas://id/BlockNode:00EB5C6WX8001).",
+    "parent": "BlockNode:00EB5C998R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5HQ2J0001",
+    "@type": "BlockNode",
+    "title": "**The client's config refusals: port the checks, map the unmatchable text (the user, 2026-12-15)**",
+    "text": "**The client's config refusals: port the checks, map the unmatchable text (the user, 2026-12-15)**: The user asked whether the Rust client's config refusals are a wording issue, and then how the client could hand a broken config to Node without checking it. I conceded that it cannot: it can only hand over what its own loader detects, so the hand-off adds no check.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB5HQ2J0002",
+      "BlockNode:00EB5HQ2J0003",
+      "BlockNode:00EB5HQ2J0004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB5HQ2J0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB5HQ2J0002:props:StringProp:00EB5HQ2JG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5HQ2J0002:props:StringProp:00EB5HQ2JG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Finding**",
+    "text": "**Finding**: The client already copies most of Node's config refusals with the same words (`config.rs`). Node's duplicate graph id check (`graphConfig.ts:449`, \"two mirrors have the graph id\") has no counterpart in the client; I found it by reading, and did not run it.",
+    "parent": "BlockNode:00EB5HQ2J0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5HQ2J0003",
+    "@type": "BlockNode",
+    "title": "**Decision**",
+    "text": "**Decision**: The Coder diffs the two loaders and ports every missing check with Node's words. The comparison test gets a table of equivalent pairs for text that cannot be identical (the JSON parser's message of V8 and of `serde_json`), and treats a pair as matched. The hand-off to Node is dropped.",
+    "parent": "BlockNode:00EB5HQ2J0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5HQ2J0004",
+    "@type": "BlockNode",
+    "title": "**Go**",
+    "text": "**Go**: The user said yes. The commit, refresh and restart of the per-graph step are still waiting for the user.",
+    "parent": "BlockNode:00EB5HQ2J0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5JRKMG001",
+    "@type": "BlockNode",
+    "title": "**Migrate the rest of the verbs to Rust (the user, 2026-12-15)**",
+    "text": "**Migrate the rest of the verbs to Rust (the user, 2026-12-15)**: The user asked, once the Rust client is shown to match the Node CLI (the Coder's Turn 5 on the config refusals is running), to build the rest of the verbs in Rust, in order to migrate to Rust.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB5JRKMG002",
+      "BlockNode:00EB5JRKMG003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB5JRKMG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB5JRKMG002:props:StringProp:00EB5JRKN0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5JRKMG002:props:StringProp:00EB5JRKN0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Reading**",
+    "text": "**Reading**: This is a new step after step 5, which built the seven hot verbs; the goal is that the Rust client takes over the whole CLI. Whether the service commands, `init` and `skill install` come with it is not decided.",
+    "parent": "BlockNode:00EB5JRKMG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5JRKMG003",
+    "@type": "BlockNode",
+    "title": "**State**",
+    "text": "**State**: A go to open the task and survey, not yet a go to build; the survey and the questions it raises come first. The Coder's survey waits for Turn 5 to finish, because it reads the same code.",
+    "parent": "BlockNode:00EB5JRKMG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5MRYH0001",
+    "@type": "BlockNode",
+    "title": "**Verified, coder Turn 5: the client refuses what the Node config loader refuses (the Orchestrator, 2026-12-15)**",
+    "text": "**Verified, coder Turn 5: the client refuses what the Node config loader refuses (the Orchestrator, 2026-12-15)**: The Coder ported every missing refusal with Node's words and added a test that runs both on the same broken config.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB5MRYH0002",
+      "BlockNode:00EB5MRYH0003",
+      "BlockNode:00EB5MRYH0004",
+      "BlockNode:00EB5MRYH0005",
+      "BlockNode:00EB5MRYH0006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB5MRYH0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB5MRYH0002:props:StringProp:00EB5MRYHG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5MRYH0002:props:StringProp:00EB5MRYHR000",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Result**",
+    "text": "**Result**: `config.rs` ports the duplicate graph id, the threads or views id in a catalog, `name`, the old table shape of `graphs`, `flushIntervalMs`, a threads or views folder with another id, `default` naming the threads or views graph, `parent`, the settings keys and `runtimeDir` with `APERAS_RUNTIME_DIR` set. Messages that differed are fixed, and `js_json` prints values as `JSON.stringify` does.",
+    "parent": "BlockNode:00EB5MRYH0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5MRYH0003",
+    "@type": "BlockNode",
+    "title": "**Test**",
+    "text": "**Test**: `configRefusals.test.ts` has 73 cases comparing the words exactly, with an `EQUIVALENT` table of mapped pairs (one pair so far: V8's invalid-JSON text against `serde_json`'s).",
+    "parent": "BlockNode:00EB5MRYH0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5MRYH0004",
+    "@type": "BlockNode",
+    "title": "**Verified**",
+    "text": "**Verified**: I read the diff stat (config.rs, the new test, two suite lines) and ran `npm run verify`: commit 1739/1739 in 47.0 s, processes 28/28 in 21.2 s, caches 13/13, client 191/191.",
+    "parent": "BlockNode:00EB5MRYH0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5MRYH0005",
+    "@type": "BlockNode",
+    "title": "**Decided by the Orchestrator**",
+    "text": "**Decided by the Orchestrator**: The refusals that depend on the filesystem (an unreadable config or catalog) stay out of the comparison, because each runtime words an OS error its own way; a mapped pair would hide a real difference. The IPv6 zone edge of the IP check is filed as an open point.",
+    "parent": "BlockNode:00EB5MRYH0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5MRYH0006",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5MRYH0006:links:Link:00EB5MRYHR001",
+        "@type": "Link",
+        "target": "BlockNode:00EB5KXQQ8007",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5MRYH0006:links:Link:00EB5MRYHR001:props:StringProp:00EB5MRYHR002",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "**Source**",
+    "text": "**Source**: [Coder Report, Turn 5](aperas://id/BlockNode:00EB5KXQQ8007).",
+    "parent": "BlockNode:00EB5MRYH0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5N2MYR001",
+    "@type": "BlockNode",
+    "title": "**The client's IP check may differ from Node's `isIP` at its edges**",
+    "text": "**The client's IP check may differ from Node's `isIP` at its edges**: The client accepts what Rust's `IpAddr` parses plus an IPv6 zone after `%`, and no test case probes where Node's `isIP` disagrees.",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB5N2MYR002",
+      "BlockNode:00EB5N2MYR003",
+      "BlockNode:00EB5N2MYR004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB5N2MYR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB5N2MYR002:props:StringProp:00EB5N2MZ0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5N2MYR002:props:StringProp:00EB5N2MZ0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: An address with a zone after `%`, or an odd IPv4 form, may pass in one runtime and be refused in the other.",
+    "parent": "BlockNode:00EB5N2MYR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5N2MYR003",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: Probe both checks with such addresses and fix the client where they differ, or record the difference as accepted with a test.",
+    "parent": "BlockNode:00EB5N2MYR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5N2MYR004",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's Turn 5 of project-file-ops, filed on 2026-12-15 at the orchestrator's decision.",
+    "parent": "BlockNode:00EB5N2MYR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5N3S90001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB5N3S90001:props:StringProp:00EB5N3S90005",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5N3S90001:props:StringProp:00EB5N3S90006",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**What it ports**",
+    "text": "**What it ports**: `config.rs` refuses a duplicate graph id, a threads or views id in a catalog, a bad `name`, the old table shape of `graphs`, a bad `flushIntervalMs`, a threads or views folder with another id, a `default` that names the threads or views graph, a bad `parent`, bad settings keys, and `runtimeDir` when `APERAS_RUNTIME_DIR` is set. Values in a message print as `JSON.stringify` prints them.",
+    "parent": "BlockNode:00EB2G1DX8007",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5N3S90002",
+    "@type": "BlockNode",
+    "title": "**The test of the refusals**",
+    "text": "**The test of the refusals**: Built (2026-12-15). `configRefusals.test.ts` runs the Node CLI and the client on the same broken config in 73 cases and compares the words exactly.",
+    "parent": "BlockNode:00EB2G1DX8007",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB5N3S90003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB5N3S90003",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB5N3S90003:props:StringProp:00EB5N3S90007",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5N3S90003:props:StringProp:00EB5N3S98000",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Equivalent pairs**",
+    "text": "**Equivalent pairs**: Text that cannot be identical goes in an `EQUIVALENT` table of mapped pairs, and a pair counts as matched. The table holds one pair so far, the invalid-JSON text of V8 against that of `serde_json`.",
+    "parent": "BlockNode:00EB5N3S90002",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5N3S90004",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5N3S90004:links:Link:00EB5N3S98001",
+        "@type": "Link",
+        "target": "BlockNode:00EB5N2MYR001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5N3S90004:links:Link:00EB5N3S98001:props:StringProp:00EB5N3S98002",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "285"
+          }
+        ]
+      }
+    ],
+    "title": "**What the test does not cover**",
+    "text": "**What the test does not cover**: Decided (2026-12-15, the orchestrator). A config or catalog that cannot be read is refused by each runtime in the operating system's own words, so the test leaves it out, because a mapped pair would hide a real difference. The edge of the IP check is [an open issue](aperas://id/BlockNode:00EB5N2MYR001).",
+    "parent": "BlockNode:00EB2G1DX8007",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5N3SBG001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5N3SBG001:links:Link:00EB5N3SBG002",
+        "@type": "Link",
+        "target": "BlockNode:00EB2G1DX8007",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5N3SBG001:links:Link:00EB5N3SBG002:props:StringProp:00EB5N3SBG003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "251"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved (2026-12-15). The client ports every refusal the Node loader has and the client lacked, with Node's words, and `configRefusals.test.ts` compares the two on 73 cases with a table of mapped pairs for text that cannot match. See [A broken config](aperas://id/BlockNode:00EB2G1DX8007).",
+    "parent": "BlockNode:00EB2GASXR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5RH3AR001",
+    "@type": "BlockNode",
+    "title": "**Migration scope and way decided; commit, refresh, restart and shim approved (the user, 2026-12-15)**",
+    "text": "**Migration scope and way decided; commit, refresh, restart and shim approved (the user, 2026-12-15)**: The user answered yes to the three proposals made after the migration survey.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB5RH3AR002",
+      "BlockNode:00EB5RH3AR003",
+      "BlockNode:00EB5RH3AR004",
+      "BlockNode:00EB5RH3AR005",
+      "BlockNode:00EB5RH3AR006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB5RH3AR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB5RH3AR002:props:StringProp:00EB5RH3B8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB5RH3AR002:props:StringProp:00EB5RH3B8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Scope**",
+    "text": "**Scope**: The client takes over every verb that does not need the engine, including `init`, `skill install`, `--version` and the top-level help; `service`, `serve` and `migrate` stay in Node, and Node stays in the install, because the service is Node.",
+    "parent": "BlockNode:00EB5RH3AR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5RH3AR003",
+    "@type": "BlockNode",
+    "title": "**Way**",
+    "text": "**Way**: The shim widens one verb at a time, and the golden file (the oracle) is extended per verb before the verb is switched.",
+    "parent": "BlockNode:00EB5RH3AR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5RH3AR004",
+    "@type": "BlockNode",
+    "title": "**Approved**",
+    "text": "**Approved**: Commit both repositories for the per-graph file operations and the client's config refusals, then `refresh:built`, restart the service and replace the shim.",
+    "parent": "BlockNode:00EB5RH3AR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5RH3AR005",
+    "@type": "BlockNode",
+    "title": "**Next**",
+    "text": "**Next**: The Coder surveys the code for the migration, then the Grapher files, then the build is planned.",
+    "parent": "BlockNode:00EB5RH3AR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB5RH3AR006",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB5RH3AR006:links:Link:00EB5RH3BR000",
+        "@type": "Link",
+        "target": "BlockNode:00EB5KH1H8006",
+        "props": [
+          {
+            "@id": "BlockNode:00EB5RH3AR006:links:Link:00EB5RH3BR000:props:StringProp:00EB5RH3BR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "**Source**",
+    "text": "**Source**: [Grapher Report of the migration survey](aperas://id/BlockNode:00EB5KH1H8006).",
+    "parent": "BlockNode:00EB5RH3AR001",
     "type": "listItem",
     "children": []
   }

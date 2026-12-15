@@ -76,15 +76,6 @@ description: Ten open, among them the HTTP path that bypasses the queue, the mis
   - **Cause**: <a name='id/BlockNode:00E9EESP20009' class='aperas-anchor aperas-id'></a> `clientIdentity()` runs twice per call, and `getSocketPath()` and `resolveServiceSettings()` each resolve again in `sendRaw`.
   - **Wanted**: <a name='id/BlockNode:00E9EESP2000A' class='aperas-anchor aperas-id'></a> One resolution per call. The gain is small, and a thin client replaces the code that does it ([The HTTP API](../design/packaging.md#id/BlockNode:00E9EEM3DG001)).
   - **Source**: <a name='id/BlockNode:00E9EESP2000B' class='aperas-anchor aperas-id'></a> The coder's code map of the network API, 2026-12-11 (project resolution from the working directory). Filed 2026-12-12.
-
-- **One content mirror takes no path**: <a name='id/BlockNode:00EA1ZDCF0001' class='aperas-anchor aperas-id'></a> A path on a content mirror other than the default one is refused, though most operations work there by node id.
-  
-  - **Symptom**: <a name='id/BlockNode:00EA1ZDCF0002' class='aperas-anchor aperas-id'></a> A path on a second content mirror is answered by the refusal of `notDesignedYet`.
-  - **Cause**: <a name='id/BlockNode:00EA1ZDCF0003' class='aperas-anchor aperas-id'></a> One function, `notDesignedYet` in `address.ts`, refuses it, at line 82 for the address and at line 120 for a node id in `track`, `ingest` and `project`.
-  - **Wanted**: <a name='id/BlockNode:00EA1ZDCF0004' class='aperas-anchor aperas-id'></a> A path resolves inside the graph named in the route of [The HTTP API](../design/packaging.md#id/BlockNode:00E9EEM3DG001), so the refusal is lifted for the API.
-  - **Closing condition**: <a name='id/BlockNode:00EA1ZDCF0005' class='aperas-anchor aperas-id'></a> A test resolves a path and runs an operation on a second content mirror through the API.
-  - **Built by**: <a name='id/BlockNode:00EAKXQC40001' class='aperas-anchor aperas-id'></a> [Part 1 of step 4](../planning/packaging.md#id/BlockNode:00EAKX7NHG000), built and verified (2026-12-14): the resolver and the address code of core read the graph a route names, with `mirror/pathScope.test.ts` and `service/httpApiService.test.ts` as the tests, which show a path resolved and an operation run on a second content mirror through the API. The command line is unchanged, and `track`, `trackReverse`, `ingest` and `project` still refuse another mirror, which is [an issue of its own](#id/BlockNode:00EAM59ND0004).
-  - **Source**: <a name='id/BlockNode:00EA1ZDCF0006' class='aperas-anchor aperas-id'></a> The Coder's survey of the results of the operations, 2026-12-12, on a scratch project with two content mirrors. Filed 2026-12-13.
 - **The browser's update answers only `ok`**: <a name='id/BlockNode:00EAKXMMM8004' class='aperas-anchor aperas-id'></a> The route of the browser's edit returns `{ok:true}` and drops what the write check found.
   
   - **Symptom**: <a name='id/BlockNode:00EAKXMMM8005' class='aperas-anchor aperas-id'></a> An `update` through `/api/update` that breaks links or grows a thread past its cap shows the browser nothing, though the same call from the CLI reports both.
@@ -101,13 +92,6 @@ description: Ten open, among them the HTTP path that bypasses the queue, the mis
   - **Wanted**: <a name='id/BlockNode:00EAM59ND0001' class='aperas-anchor aperas-id'></a> Typed errors in the operations, each carrying its code, so that the handler reads the code and not the wording. It touches every `throw` of the `kg*.ts` files, so it is a later part and not part of step 4.
   - **Closing condition**: <a name='id/BlockNode:00EAM59ND0002' class='aperas-anchor aperas-id'></a> A test throws each kind of error from an operation and finds its status and code, with no case decided by a message.
   - **Source**: <a name='id/BlockNode:00EAM59ND0003' class='aperas-anchor aperas-id'></a> The coder's report of parts 1 and 2 of step 4, 2026-12-14, and the orchestrator's decision of the same day. Filed 2026-12-14.
-- **The file operations refuse a route that names another graph**: <a name='id/BlockNode:00EAM59ND0004' class='aperas-anchor aperas-id'></a> Four operations that act on the artifacts directory answer 422 on any graph but the default one.
-  
-  - **Symptom**: <a name='id/BlockNode:00EAM59ND0005' class='aperas-anchor aperas-id'></a> `track`, `trackReverse`, `ingest` and `project` answer 422 `refused` on `/v1/projects/<p>/graphs/<g>/<op>` when `<g>` is not the default graph.
-  - **Cause**: <a name='id/BlockNode:00EAM59ND0006' class='aperas-anchor aperas-id'></a> They read or write the artifacts directory by a path and act on the default graph's artifacts root only, so with the refusal of a path on another mirror lifted, they would otherwise act silently on the default graph.
-  - **Wanted**: <a name='id/BlockNode:00EAM59ND0007' class='aperas-anchor aperas-id'></a> Either they work on the artifacts root of the graph the route names, or they move to the project level. It is left to the user until the projection of other mirrors is designed.
-  - **Closing condition**: <a name='id/BlockNode:00EAM59ND0008' class='aperas-anchor aperas-id'></a> A test runs each of the four on a second graph and finds it acting on that graph, or finds the route gone.
-  - **Source**: <a name='id/BlockNode:00EAM59ND0009' class='aperas-anchor aperas-id'></a> The coder's report of parts 1 and 2 of step 4, 2026-12-14, accepted for step 4 by the orchestrator the same day. Filed 2026-12-14.
 - **The path scope is a field of the store**: <a name='id/BlockNode:00EAM59ND000A' class='aperas-anchor aperas-id'></a> The graph a path resolves in is state of the store set around one operation, not a parameter.
   
   - **Symptom**: <a name='id/BlockNode:00EAM59ND000B' class='aperas-anchor aperas-id'></a> `Db.scope` holds the graph a path resolves in while one operation runs, so a reader of the store outside that operation would see it.
@@ -126,12 +110,6 @@ description: Ten open, among them the HTTP path that bypasses the queue, the mis
   - **Symptom**: <a name='id/BlockNode:00EAWMH72R006' class='aperas-anchor aperas-id'></a> The lock of a new mirror is written after the new store is in, and the check for a live holder runs before, which differs from the start. No test waits out the timer of 10 s or checks that order.
   - **Wanted**: <a name='id/BlockNode:00EAWMH72R007' class='aperas-anchor aperas-id'></a> A test that shows the timer of a created graph firing, and the order of its lock, without a wait of 10 s (a short interval set for the test).
   - **Source**: <a name='id/BlockNode:00EAWMH72R008' class='aperas-anchor aperas-id'></a> The coder's friction "locks" and its report of the closing condition in its Turn 1 of http-api-catalog (step 4b), decided by the orchestrator on 2026-12-15 as an issue.
-
-- **The client's refusals for a broken config may differ from the Node CLI's**: <a name='id/BlockNode:00EB2GASXR001' class='aperas-anchor aperas-id'></a> The client prints the Node CLI's words for no config and for the common refusals, and not for every broken config.
-  
-  - **Symptom**: <a name='id/BlockNode:00EB2GASXR002' class='aperas-anchor aperas-id'></a> A config that is invalid JSON prints the Rust parser's message where the Node CLI prints V8's, and the refusals for two mirrors with one graph id and the like are not ported. The client cannot fall back to Node for these, because the shim chooses by verb.
-  - **Wanted**: <a name='id/BlockNode:00EB2GASXR003' class='aperas-anchor aperas-id'></a> Either port the rest of the refusals, or record the difference as accepted, with a test that fixes the words the client prints.
-  - **Source**: <a name='id/BlockNode:00EB2GASXR004' class='aperas-anchor aperas-id'></a> The Coder's Turn 2 of rust-client (part 1 of step 5), decided by the orchestrator on 2026-12-15 as an issue and not ported now.
 - **The first `cargo build` of a fresh checkout needs crates.io once**: <a name='id/BlockNode:00EB2GASXR005' class='aperas-anchor aperas-id'></a> The crate's one dependency, `serde_json`, and its own dependencies are downloaded on the first build.
   
   - **Symptom**: <a name='id/BlockNode:00EB2GASXR006' class='aperas-anchor aperas-id'></a> On a machine with cargo and no network the `client` suite fails, and on a machine with no cargo it skips with a reason. A clean checkout with no network cannot build the client.
@@ -147,6 +125,17 @@ description: Ten open, among them the HTTP path that bypasses the queue, the mis
   - **Symptom**: <a name='id/BlockNode:00EB2SP6M0002' class='aperas-anchor aperas-id'></a> No insert or update makes a broken link on a scratch service, so the note cannot be recorded from the Node CLI. The client's lines for it are tested by a Rust unit test, `note_lines` in `service.rs`, that is not compared with the Node CLI.
   - **Wanted**: <a name='id/BlockNode:00EB2SP6M0003' class='aperas-anchor aperas-id'></a> A case that makes the service report link breakage on a write, if a way is found, and otherwise the unit test stays as the only cover.
   - **Source**: <a name='id/BlockNode:00EB2SP6M0004' class='aperas-anchor aperas-id'></a> The Coder's Turn 3 of rust-client (part 2 of step 5), in the note on the extended golden test.
+- **The CLI file sweeps leave out the threads and views graphs**: <a name='id/BlockNode:00EB5B4GC8001' class='aperas-anchor aperas-id'></a> Open (2026-12-15). The no-argument `track` and `ingest` of the command line sweep every content mirror that has a files folder, and not the threads graph or the views graph.
+  
+  - **Symptom**: <a name='id/BlockNode:00EB5B4GC8002' class='aperas-anchor aperas-id'></a> A thread document is tracked only by an explicit `.threads/...` path, and a no-argument `track` does not list the threads graph's untracked files or its nodes with no file.
+  - **Cause**: <a name='id/BlockNode:00EB5B4GC8003' class='aperas-anchor aperas-id'></a> The sweep code compares the nodes of one graph with one files folder, and the folder tree of the threads graph is built elsewhere. The Coder did not find where.
+  - **Wanted**: <a name='id/BlockNode:00EB5B4GC8004' class='aperas-anchor aperas-id'></a> A decision whether the threads graph joins the no-argument sweep; the views graph has no files folder, so it has nothing to sweep.
+  - **Source**: <a name='id/BlockNode:00EB5B4GC8005' class='aperas-anchor aperas-id'></a> The Coder's report of the file operations per graph, 2026-12-15, checked by the Orchestrator. Filed 2026-12-15.
+- **The client's IP check may differ from Node's `isIP` at its edges**: <a name='id/BlockNode:00EB5N2MYR001' class='aperas-anchor aperas-id'></a> The client accepts what Rust's `IpAddr` parses plus an IPv6 zone after `%`, and no test case probes where Node's `isIP` disagrees.
+  
+  - **Symptom**: <a name='id/BlockNode:00EB5N2MYR002' class='aperas-anchor aperas-id'></a> An address with a zone after `%`, or an odd IPv4 form, may pass in one runtime and be refused in the other.
+  - **Wanted**: <a name='id/BlockNode:00EB5N2MYR003' class='aperas-anchor aperas-id'></a> Probe both checks with such addresses and fix the client where they differ, or record the difference as accepted with a test.
+  - **Source**: <a name='id/BlockNode:00EB5N2MYR004' class='aperas-anchor aperas-id'></a> The Coder's Turn 5 of project-file-ops, filed on 2026-12-15 at the orchestrator's decision.
 
 ## Pending Tasks <a name='id/BlockNode:00CDDVC8N0006' class='aperas-anchor aperas-id'></a>
 
@@ -155,6 +144,13 @@ None.
 ## Resolved <a name='id/BlockNode:00CDDVC8N0007' class='aperas-anchor aperas-id'></a>
 
 - **Usage lines of the commands**: <a name='id/BlockNode:00CDWQ0V88002' class='aperas-anchor aperas-id'></a> Each command's own `--help` usage line prints `aperas <verb>` instead of `kg:X --`, and so does its fallback for a missing required argument. The rewrite covers all 18 `kgX.ts` files.
+
+- **The client's refusals for a broken config may differ from the Node CLI's**: <a name='id/BlockNode:00EB2GASXR001' class='aperas-anchor aperas-id'></a> The client prints the Node CLI's words for no config and for the common refusals, and not for every broken config.
+  
+  - **Symptom**: <a name='id/BlockNode:00EB2GASXR002' class='aperas-anchor aperas-id'></a> A config that is invalid JSON prints the Rust parser's message where the Node CLI prints V8's, and the refusals for two mirrors with one graph id and the like are not ported. The client cannot fall back to Node for these, because the shim chooses by verb.
+  - **Wanted**: <a name='id/BlockNode:00EB2GASXR003' class='aperas-anchor aperas-id'></a> Either port the rest of the refusals, or record the difference as accepted, with a test that fixes the words the client prints.
+  - **Source**: <a name='id/BlockNode:00EB2GASXR004' class='aperas-anchor aperas-id'></a> The Coder's Turn 2 of rust-client (part 1 of step 5), decided by the orchestrator on 2026-12-15 as an issue and not ported now.
+  - **Resolution**: <a name='id/BlockNode:00EB5N3SBG001' class='aperas-anchor aperas-id'></a> Resolved (2026-12-15). The client ports every refusal the Node loader has and the client lacked, with Node's words, and `configRefusals.test.ts` compares the two on 73 cases with a table of mapped pairs for text that cannot match. See [A broken config](../design/packaging.md#id/BlockNode:00EB2G1DX8007).
 - **Build to a `bin`**: <a name='id/BlockNode:00CDWQ0V88003' class='aperas-anchor aperas-id'></a> `packages/cli/build.mjs` (`esbuild`, `oxigraph` external) produces a self-contained `packages/cli/dist/`, a bundle and a minimal `package.json` with a `bin` entry. It was verified running standalone through plain `node`, with no `tsx`, against the real graph.
   
   - **Discussion**: <a name='id/BlockNode:00E80Q251R002' class='aperas-anchor aperas-id'></a> [Freeflow](../discussion/packaging.md#id/BlockNode:00CDWP69B8001).
@@ -286,3 +282,21 @@ None.
   - **Wanted**: <a name='id/BlockNode:00EB2ACKER002' class='aperas-anchor aperas-id'></a> A decision of the user before part 1 and a test of it in the client's runner.
   - **Resolution**: <a name='id/BlockNode:00EB2GARKG001' class='aperas-anchor aperas-id'></a> Decided and built on 2026-12-15 (the orchestrator, part 1 of the Rust client). The client waits on a starting service as the Node CLI does, and a lock whose pid lives or a 503 on the `ping` counts as starting. The test is in the client's runner. See [A starting service](../design/packaging.md#id/BlockNode:00EB2G1DX8005) and [Part 1, the read side](../planning/packaging.md#id/BlockNode:00EB2A66DG003).
   - **Source**: <a name='id/BlockNode:00EB2ACKER003' class='aperas-anchor aperas-id'></a> The Coder's survey of step 5 of the thin client.
+- **The file operations refuse a route that names another graph**: <a name='id/BlockNode:00EAM59ND0004' class='aperas-anchor aperas-id'></a> Resolved (2026-12-15). Four operations that act on the artifacts directory answered 422 on any graph but the default one.
+  
+  - **Symptom**: <a name='id/BlockNode:00EAM59ND0005' class='aperas-anchor aperas-id'></a> `track`, `trackReverse`, `ingest` and `project` answer 422 `refused` on `/v1/projects/<p>/graphs/<g>/<op>` when `<g>` is not the default graph.
+  - **Cause**: <a name='id/BlockNode:00EAM59ND0006' class='aperas-anchor aperas-id'></a> They read or write the artifacts directory by a path and act on the default graph's artifacts root only, so with the refusal of a path on another mirror lifted, they would otherwise act silently on the default graph.
+  - **Wanted**: <a name='id/BlockNode:00EAM59ND0007' class='aperas-anchor aperas-id'></a> They work on the files folder of the graph the route names. Decided by the user on 2026-12-15, in place of the move to the project level.
+  - **Closing condition**: <a name='id/BlockNode:00EAM59ND0008' class='aperas-anchor aperas-id'></a> A test runs each of the four on a second graph and finds it acting on that graph, or finds the route gone.
+  - **Source**: <a name='id/BlockNode:00EAM59ND0009' class='aperas-anchor aperas-id'></a> The coder's report of parts 1 and 2 of step 4, 2026-12-14, accepted for step 4 by the orchestrator the same day. Filed 2026-12-14.
+  - **Resolution**: <a name='id/BlockNode:00EB5C54F8001' class='aperas-anchor aperas-id'></a> Resolved 2026-12-15 by the file operations per graph. `track`, `trackReverse`, `ingest` and `project` act on the files folder of the graph the route names, with paths relative to it, and a graph with no files folder answers 422. The design is [Several content mirrors and the operations that take a path](../design/packaging.md#id/BlockNode:00DB6BBH28001) and [Graph id and paths](../design/packaging.md#id/BlockNode:00EA1Z9CG0001); the tests are `mirror/severalMirrorsFiles.test.ts` and `service/httpApiService.test.ts`, with `npm run verify` passing.
+
+- **One content mirror takes no path**: <a name='id/BlockNode:00EA1ZDCF0001' class='aperas-anchor aperas-id'></a> Resolved (2026-12-15). A path on a content mirror other than the default one was refused, though most operations work there by node id.
+  
+  - **Symptom**: <a name='id/BlockNode:00EA1ZDCF0002' class='aperas-anchor aperas-id'></a> A path on a second content mirror is answered by the refusal of `notDesignedYet`.
+  - **Cause**: <a name='id/BlockNode:00EA1ZDCF0003' class='aperas-anchor aperas-id'></a> One function, `notDesignedYet` in `address.ts`, refuses it, at line 82 for the address and at line 120 for a node id in `track`, `ingest` and `project`.
+  - **Wanted**: <a name='id/BlockNode:00EA1ZDCF0004' class='aperas-anchor aperas-id'></a> A path resolves inside the graph named in the route of [The HTTP API](../design/packaging.md#id/BlockNode:00E9EEM3DG001), so the refusal is lifted for the API.
+  - **Closing condition**: <a name='id/BlockNode:00EA1ZDCF0005' class='aperas-anchor aperas-id'></a> A test resolves a path and runs an operation on a second content mirror through the API.
+  - **Built by**: <a name='id/BlockNode:00EAKXQC40001' class='aperas-anchor aperas-id'></a> [Part 1 of step 4](../planning/packaging.md#id/BlockNode:00EAKX7NHG000), built and verified (2026-12-14): the resolver and the address code of core read the graph a route names, with `mirror/pathScope.test.ts` and `service/httpApiService.test.ts` as the tests, which show a path resolved and an operation run on a second content mirror through the API. The command line is unchanged, and `track`, `trackReverse`, `ingest` and `project` still refuse another mirror, which is [an issue of its own](#id/BlockNode:00EAM59ND0004).
+  - **Source**: <a name='id/BlockNode:00EA1ZDCF0006' class='aperas-anchor aperas-id'></a> The Coder's survey of the results of the operations, 2026-12-12, on a scratch project with two content mirrors. Filed 2026-12-13.
+  - **Resolution**: <a name='id/BlockNode:00EB5C54M0001' class='aperas-anchor aperas-id'></a> Resolved 2026-12-15. Part 1 of step 4 lifted the refusal for the routes, and the file operations per graph lifted it for `track`, `trackReverse`, `ingest`, `project` and the command line, so `aperas://<graph id>/<path>` names a mirror everywhere and `notDesignedYet` and its tests are gone. See [Paths](../design/packaging.md#id/BlockNode:00E8NEFXJ8000).
