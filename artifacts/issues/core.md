@@ -1180,8 +1180,15 @@ See [Task Breakdown](../planning/core.md#id/BlockNode:00CF23FB1G003) for the pla
 
 ## Resolved <a name='id/BlockNode:00CF1WZ4JG00J' class='aperas-anchor aperas-id'></a>
 
-Eighty-eight are resolved, with the newest first.
+Eighty-nine are resolved, with the newest first.
 
+- **A test of the `client` suite failed in about one run in ten**: <a name='id/BlockNode:00EB2SQXH8001' class='aperas-anchor aperas-id'></a> Resolved (2026-12-15). The case `update with no path prints the usage` of `extendedGolden.test.ts` failed with `spawnSync .../aperas-client EPIPE`, under every form of standard input.
+  
+  - **Cause**: <a name='id/BlockNode:00EB2SQXH8002' class='aperas-anchor aperas-id'></a> The helper `runBinary` gave the binary the case's text as `input`, which `spawnSync` writes to a pipe. For `update` with no path the client prints the usage and exits before it reads standard input, and when the child closed its end before the parent wrote, the write failed with EPIPE. The golden text was unaffected. The first diagnosis, that the test depended on the parent's standard input, was wrong: `< /dev/null` had only happened to show the failure.
+  - **Fix**: <a name='id/BlockNode:00EB2SQXH8003' class='aperas-anchor aperas-id'></a> In `extendedGolden.test.ts` the input goes to a temporary file that is the child's standard input, so no pipe is left to break. `readGolden.test.ts` and `clientShim.test.ts` pass `input: ''`, so their children have an explicit empty standard input too. The golden file is unchanged and no file of the build changed.
+  - **Runs**: <a name='id/BlockNode:00EB2SQXH8004' class='aperas-anchor aperas-id'></a> 24 runs of `--suite client` (8 each under `</dev/null`, with no redirect and with `<&-`) and 1 under a pipe passed 116 of 116, where the loop before the fix failed 2 in about 20. The orchestrator's 15 runs under `/dev/null` passed, and the full `npm run verify` and `tsc` pass.
+  - **Related**: <a name='id/BlockNode:00EB2SQXH8005' class='aperas-anchor aperas-id'></a> [A commit test fails in some full runs of `verify`](#id/BlockNode:00EASQQJJG001), the earlier flaky test of `runner/suites.test.ts`, stays open and is a separate case.
+  - **Source**: <a name='id/BlockNode:00EB2SQXH8006' class='aperas-anchor aperas-id'></a> The Coder's Turn 4 of rust-client, step 5 of the scale topic, 2026-12-15.
 - **The sweeps cover two graphs only**: <a name='id/BlockNode:00E9C4B5NG007' class='aperas-anchor aperas-id'></a> Resolved (2026-12-14). The startup sweep and `check-links` covered the default graph and the threads graph, so the other graphs of a project were never swept. Found 2026-12-12 by the Coder's scale survey, read from `pathGraphs`.
   
   - **Effect**: <a name='id/BlockNode:00E9C4B5NG008' class='aperas-anchor aperas-id'></a> In a project of many graphs, a broken link in a graph other than the default or the threads graph is never reported at startup or by `check-links`.

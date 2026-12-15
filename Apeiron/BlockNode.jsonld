@@ -3920,6 +3920,10 @@
     "type": "heading",
     "children": [
       "BlockNode:00E87N4ZY0001",
+      "BlockNode:00EB2ACKEG001",
+      "BlockNode:00EB2ACKEG005",
+      "BlockNode:00EB2ACKEG009",
+      "BlockNode:00EB2ACKEG00D",
       "BlockNode:00E87N4ZY0007",
       "BlockNode:00EAT1X5HG001",
       "BlockNode:00EAT1X5HG005",
@@ -3932,7 +3936,11 @@
       "BlockNode:00EAM59ND0004",
       "BlockNode:00EAM59ND000A",
       "BlockNode:00EAWMH72R001",
-      "BlockNode:00EAWMH72R005"
+      "BlockNode:00EAWMH72R005",
+      "BlockNode:00EB2GASXR001",
+      "BlockNode:00EB2GASXR005",
+      "BlockNode:00EB2GASXR009",
+      "BlockNode:00EB2SP6M0001"
     ]
   },
   {
@@ -3965,7 +3973,8 @@
       "BlockNode:00E9EESP1R002",
       "BlockNode:00EA1ZDCF0007",
       "BlockNode:00E9EESP1G001",
-      "BlockNode:00EAKXMMM0001"
+      "BlockNode:00EAKXMMM0001",
+      "BlockNode:00EB2ACKER000"
     ]
   },
   {
@@ -4110,7 +4119,10 @@
       "BlockNode:00EAT22ENR001",
       "BlockNode:00EAT22ENR006",
       "BlockNode:00EAWMMV8R001",
-      "BlockNode:00EAWMMV8R007"
+      "BlockNode:00EAWMMV8R007",
+      "BlockNode:00EB2A8TMG001",
+      "BlockNode:00EB2G8VFR001",
+      "BlockNode:00EB2SJEN8001"
     ]
   },
   {
@@ -15132,10 +15144,11 @@
     "@id": "BlockNode:00CF1WZ4JG00J",
     "@type": "BlockNode",
     "title": "## Resolved",
-    "text": "Eighty-eight are resolved, with the newest first.",
+    "text": "Eighty-nine are resolved, with the newest first.",
     "parent": "BlockNode:00CF1WZ4JG001",
     "type": "heading",
     "children": [
+      "BlockNode:00EB2SQXH8001",
       "BlockNode:00E9C4B5NG007",
       "BlockNode:00E9XX4Y7R008",
       "BlockNode:00E9XX4Y7R001",
@@ -284757,7 +284770,15 @@
       "BlockNode:00EASYJAPR001",
       "BlockNode:00EAT1D2NR001",
       "BlockNode:00EAWCDQ9R001",
-      "BlockNode:00EAWKKB5G001"
+      "BlockNode:00EAWKKB5G001",
+      "BlockNode:00EB1R8X20001",
+      "BlockNode:00EB23RKM0001",
+      "BlockNode:00EB29JX1G001",
+      "BlockNode:00EB2AMWAG001",
+      "BlockNode:00EB2FK7EG001",
+      "BlockNode:00EB2MZ8A0001",
+      "BlockNode:00EB2RPET8001",
+      "BlockNode:00EB2TA55G001"
     ]
   },
   {
@@ -289224,10 +289245,10 @@
         "target": "BlockNode:00E9EEM3DG001",
         "props": [
           {
-            "@id": "BlockNode:00E9DFN84R022:links:Link:00E9ZFTW90000:props:StringProp:00EAJ4QF8R000",
+            "@id": "BlockNode:00E9DFN84R022:links:Link:00E9ZFTW90000:props:StringProp:00EB24CXV8000",
             "@type": "StringProp",
             "key": "position",
-            "value": "394"
+            "value": "375"
           }
         ]
       },
@@ -289237,16 +289258,29 @@
         "target": "BlockNode:00E9ZFDXD0001",
         "props": [
           {
-            "@id": "BlockNode:00E9DFN84R022:links:Link:00E9ZFTW90002:props:StringProp:00EAJ4QF8R001",
+            "@id": "BlockNode:00E9DFN84R022:links:Link:00E9ZFTW90002:props:StringProp:00EB24CXV8003",
             "@type": "StringProp",
             "key": "position",
-            "value": "461"
+            "value": "518"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00E9DFN84R022:links:Link:00EB24CXV8001",
+        "@type": "Link",
+        "target": "BlockNode:00E9EEM3DG00E",
+        "props": [
+          {
+            "@id": "BlockNode:00E9DFN84R022:links:Link:00EB24CXV8001:props:StringProp:00EB24CXV8002",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "442"
           }
         ]
       }
     ],
     "title": "**The order before the first integration**",
-    "text": "**The order before the first integration**: The user settled on 2026-12-13 that the work before the first WeKnora integration is built in six steps: 1 the search option, 2 the link status, 3 the atomic mirror write, 4 the HTTP API, 5 the Rust thin client, 6 the log. The first three are small steps and are built (2026-12-14), and the API and the Rust client come before the log; the API is in [The HTTP API](aperas://id/BlockNode:00E9EEM3DG001) and the log in [Durability](aperas://id/BlockNode:00E9ZFDXD0001), both of `design/packaging.md`.",
+    "text": "**The order before the first integration**: The user settled on 2026-12-13 that the work before the first WeKnora integration is built in six steps: 1 the search option, 2 the link status, 3 the atomic mirror write, 4 the HTTP API, 5 the Rust thin client, 6 the log. The first four are built (2026-12-14 and 2026-12-15), and the Rust client and the log remain; the API is in [The HTTP API](aperas://id/BlockNode:00E9EEM3DG001), the client in [A thin client in Rust](aperas://id/BlockNode:00E9EEM3DG00E) and the log in [Durability](aperas://id/BlockNode:00E9ZFDXD0001), all of `design/packaging.md`.",
     "parent": "BlockNode:00E9DFN84R01V",
     "type": "listItem",
     "children": []
@@ -291355,11 +291389,44 @@
   {
     "@id": "BlockNode:00E9EEM3DG00E",
     "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00E9EEM3DG00E:links:Link:00EB249SJ0000",
+        "@type": "Link",
+        "target": "BlockNode:00EB248528001",
+        "props": [
+          {
+            "@id": "BlockNode:00E9EEM3DG00E:links:Link:00EB249SJ0000:props:StringProp:00EB249SJ0001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "269"
+          }
+        ]
+      }
+    ],
     "title": "**A thin client in Rust, after the HTTP API**",
-    "text": "**A thin client in Rust, after the HTTP API**: A Rust client for the hot verbs is built after the HTTP API, on the same API, and its output is compared with the Node CLI's output for output. Shrinking the Node bundle is not pursued for this aim.",
+    "text": "**A thin client in Rust, after the HTTP API**: A Rust client for the hot verbs is built after the HTTP API, on the same API, and its output is compared with the Node CLI's output for output. Shrinking the Node bundle is not pursued for this aim. The client checks both [version numbers](aperas://id/BlockNode:00EB248528001) before it calls.",
     "parent": "BlockNode:00E9EEM3DG001",
     "type": "listItem",
-    "children": []
+    "children": [
+      "BlockNode:00EB249TWG001",
+      "BlockNode:00EB249TWG002",
+      "BlockNode:00EB249TWG003",
+      "BlockNode:00EB249TWG004",
+      "BlockNode:00EB249TWG005",
+      "BlockNode:00EB2A3Q6G001",
+      "BlockNode:00EB2A3Q6R000",
+      "BlockNode:00EB2A3Q6R001",
+      "BlockNode:00EB2A3Q6R002",
+      "BlockNode:00EB2G1DX8001",
+      "BlockNode:00EB2G1DX8002",
+      "BlockNode:00EB2G1DX8003",
+      "BlockNode:00EB2G1DX8004",
+      "BlockNode:00EB2G1DX8005",
+      "BlockNode:00EB2G1DX8006",
+      "BlockNode:00EB2G1DX8007",
+      "BlockNode:00EB2SCSK0001"
+    ]
   },
   {
     "@id": "BlockNode:00E9EEM3DG00F",
@@ -292118,11 +292185,38 @@
   {
     "@id": "BlockNode:00E9EEX20R009",
     "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00E9EEX20R009:links:Link:00EB24D230000",
+        "@type": "Link",
+        "target": "BlockNode:00E9EEM3DG00E",
+        "props": [
+          {
+            "@id": "BlockNode:00E9EEX20R009:links:Link:00EB24D230000:props:StringProp:00EB24D230001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "167"
+          }
+        ]
+      }
+    ],
     "title": "**The thin client**",
-    "text": "**The thin client**: A Rust client for the hot verbs on the same API, built after the HTTP API and compared output for output with the Node CLI.",
+    "text": "**The thin client**: Step 5, a Rust client for the hot verbs on the same API, built after the HTTP API and compared output for output with the Node CLI. The design is [A thin client in Rust](aperas://id/BlockNode:00E9EEM3DG00E), settled with the user on 2026-12-15. Built (2026-12-15): parts 1 and 2 are done and verified, and what is left is the user's install of the shim over `~/.local/bin/aperas` and a build on a Mac.",
     "parent": "BlockNode:00E9EEX20R001",
     "type": "listItem",
-    "children": []
+    "children": [
+      "BlockNode:00EB24D3F0001",
+      "BlockNode:00EB24D3F0002",
+      "BlockNode:00EB24D3F0003",
+      "BlockNode:00EB24D3F0004",
+      "BlockNode:00EB24D3F0005",
+      "BlockNode:00EB24D3F0006",
+      "BlockNode:00EB2A66DG001",
+      "BlockNode:00EB2A66DG002",
+      "BlockNode:00EB2A66DG003",
+      "BlockNode:00EB2A66DG006",
+      "BlockNode:00EB2G4GBR001"
+    ]
   },
   {
     "@id": "BlockNode:00E9EEZ2VG001",
@@ -298175,21 +298269,6 @@
   {
     "@id": "BlockNode:00E9XX7HWR002",
     "@type": "BlockNode",
-    "links": [
-      {
-        "@id": "BlockNode:00E9XX7HWR002:links:Link:00EAKXE4MR000",
-        "@type": "Link",
-        "target": "BlockNode:00E9EEX20R001",
-        "props": [
-          {
-            "@id": "BlockNode:00E9XX7HWR002:links:Link:00EAKXE4MR000:props:StringProp:00EAKXE4MR001",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "298"
-          }
-        ]
-      }
-    ],
     "props": [
       {
         "@id": "BlockNode:00E9XX7HWR002:props:StringProp:00E9XX7HX0000",
@@ -298205,7 +298284,7 @@
       }
     ],
     "title": "**Status**",
-    "text": "**Status**: The order below is accepted by the user (2026-12-13): 1 the search option, 2 the link status, 3 the atomic mirror write, 4 the HTTP API, 5 the Rust thin client, 6 the log. Steps 1, 2 and 3 are built and verified (2026-12-14), and the order is unchanged. Step 4 is built in the parts of [the plan of the HTTP API](aperas://id/BlockNode:00E9EEX20R001): parts 1 and 2 are built and verified (2026-12-14), and parts 3, 4, 5, 7 and 8 are not built. The catalog follows as step 4b. The shape of each step was settled with the user before any code, and the settled decisions went to the design in batches.",
+    "text": "**Status**: The order below is accepted by the user (2026-12-13): 1 the search option, 2 the link status, 3 the atomic mirror write, 4 the HTTP API, 5 the Rust thin client, 6 the log. Steps 1, 2 and 3 are built and verified (2026-12-14), and step 4 is built, with parts 1 to 8 and the catalog of step 4b, verified and committed (2026-12-15). The order is unchanged. The shape of each step was settled with the user before any code, and the settled decisions went to the design in batches.",
     "parent": "BlockNode:00E9XX7HWR001",
     "type": "listItem",
     "children": []
@@ -302551,16 +302630,16 @@
         "target": "BlockNode:00E9ZGEVP0001",
         "props": [
           {
-            "@id": "BlockNode:00EA0385QG003:links:Link:00EA0385QR002:props:StringProp:00EAWMR5X8002",
+            "@id": "BlockNode:00EA0385QG003:links:Link:00EA0385QR002:props:StringProp:00EB2SXGA0002",
             "@type": "StringProp",
             "key": "position",
-            "value": "149"
+            "value": "200"
           }
         ]
       }
     ],
     "title": "**Next**",
-    "text": "**Next**: The first build step is the search option, then the link index, the atomic mirror write, the HTTP API (built) and the log, in the order of [the work before the first integration](aperas://id/BlockNode:00E9ZGEVP0001).",
+    "text": "**Next**: The first build step was the search option, then the link index, the atomic mirror write and the HTTP API, all built, and the Rust client, built. What comes next is the log, in the order of [the work before the first integration](aperas://id/BlockNode:00E9ZGEVP0001).",
     "parent": "BlockNode:00E9BE7NA0002",
     "type": "listItem",
     "children": []
@@ -303719,11 +303798,28 @@
   {
     "@id": "BlockNode:00EA1Z9CG000C",
     "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EA1Z9CG000C:links:Link:00EB249R90002",
+        "@type": "Link",
+        "target": "BlockNode:00EB248528001",
+        "props": [
+          {
+            "@id": "BlockNode:00EA1Z9CG000C:links:Link:00EB249R90002:props:StringProp:00EB249R90003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "256"
+          }
+        ]
+      }
+    ],
     "title": "**Version**",
-    "text": "**Version**: `/v1` is in the path and additions keep v1. HTTP callers have no op-list handshake, they send the project id in the route and no pairs, and `GET .../graphs` lists the graphs.",
+    "text": "**Version**: `/v1` is in the path and additions keep v1. HTTP callers have no op-list handshake, they send the project id in the route and no pairs, and `GET .../graphs` lists the graphs. The URL number and `PROTOCOL` are two different numbers, set out in [The two version numbers](aperas://id/BlockNode:00EB248528001).",
     "parent": "BlockNode:00EA1Z9CER001",
     "type": "listItem",
-    "children": []
+    "children": [
+      "BlockNode:00EB248528001"
+    ]
   },
   {
     "@id": "BlockNode:00EA1Z9CG000D",
@@ -312203,16 +312299,29 @@
         "target": "BlockNode:00EA1Z9CER001",
         "props": [
           {
-            "@id": "BlockNode:00EASFCBA0001:links:Link:00EASFCBB0002:props:StringProp:00EAWMQY20000",
+            "@id": "BlockNode:00EASFCBA0001:links:Link:00EASFCBB0002:props:StringProp:00EB2SXDSG000",
             "@type": "StringProp",
             "key": "position",
-            "value": "538"
+            "value": "461"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EASFCBA0001:links:Link:00EB2SXDSR000",
+        "@type": "Link",
+        "target": "BlockNode:00EB2SJEN8001",
+        "props": [
+          {
+            "@id": "BlockNode:00EASFCBA0001:links:Link:00EB2SXDSR000:props:StringProp:00EB2SXDSR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "724"
           }
         ]
       }
     ],
     "title": "**State on 2026-12-15**",
-    "text": "**State on 2026-12-15**: Steps 1 to 3 of the work before the first integration are built, and so is step 4, the HTTP API, complete in parts 1 to 8 and step 4b (the server and its routes, the structured results, the `settings` operation, the `search` and `batch` routes, the webapp's move onto `/v1`, the OpenAPI file with its test, and the graph catalog), all staged and none committed. The shape of the HTTP API is settled: the routes, the scopes, the structured forms, the settings operation, the batch and the catalog of graphs are in [the interface of v1](aperas://id/BlockNode:00EA1Z9CER001). The real service still runs the build of 2026-12-14 at protocol 3 until the user approves a refresh and a restart.",
+    "text": "**State on 2026-12-15**: Steps 1 to 3 of the work before the first integration are built, and so are step 4, the HTTP API, and step 5, the Rust client, all staged and none committed. The HTTP API is complete in parts 1 to 8 and step 4b (the server and its routes, the structured results, the `settings` operation, the `search` and `batch` routes, the webapp's move onto `/v1`, the OpenAPI file with its test, and the graph catalog), and its shape is settled in [the interface of v1](aperas://id/BlockNode:00EA1Z9CER001). The client serves the seven hot verbs `tree`, `show`, `unfold`, `resolve`, `path`, `insert` and `update` in about 10 ms against about 150 ms for the Node CLI, with output byte-equal on the golden files ([the milestone](aperas://id/BlockNode:00EB2SJEN8001)). The real service still runs the build of 2026-12-14 at protocol 3 until the user approves a refresh and a restart.",
     "parent": "BlockNode:00E9BE7NA0002",
     "type": "listItem",
     "children": [
@@ -312229,10 +312338,10 @@
         "target": "BlockNode:00EAT1X5HG001",
         "props": [
           {
-            "@id": "BlockNode:00EASFCBA0002:links:Link:00EAT25A98000:props:StringProp:00EAWMR0GG004",
+            "@id": "BlockNode:00EASFCBA0002:links:Link:00EAT25A98000:props:StringProp:00EB2SXF38000",
             "@type": "StringProp",
             "key": "position",
-            "value": "245"
+            "value": "259"
           }
         ]
       },
@@ -312242,10 +312351,10 @@
         "target": "BlockNode:00EAT1X5HG005",
         "props": [
           {
-            "@id": "BlockNode:00EASFCBA0002:links:Link:00EAT25A98002:props:StringProp:00EAWMR0GR000",
+            "@id": "BlockNode:00EASFCBA0002:links:Link:00EAT25A98002:props:StringProp:00EB2SXF38001",
             "@type": "StringProp",
             "key": "position",
-            "value": "317"
+            "value": "331"
           }
         ]
       },
@@ -312255,10 +312364,10 @@
         "target": "BlockNode:00EAWMH72R001",
         "props": [
           {
-            "@id": "BlockNode:00EASFCBA0002:links:Link:00EAWMR0GG000:props:StringProp:00EAWMR0GG001",
+            "@id": "BlockNode:00EASFCBA0002:links:Link:00EAWMR0GG000:props:StringProp:00EB2SXF30002",
             "@type": "StringProp",
             "key": "position",
-            "value": "69"
+            "value": "83"
           }
         ]
       },
@@ -312268,10 +312377,23 @@
         "target": "BlockNode:00EAWMH72R005",
         "props": [
           {
-            "@id": "BlockNode:00EASFCBA0002:links:Link:00EAWMR0GG002:props:StringProp:00EAWMR0GG003",
+            "@id": "BlockNode:00EASFCBA0002:links:Link:00EAWMR0GG002:props:StringProp:00EB2SXF30003",
             "@type": "StringProp",
             "key": "position",
-            "value": "148"
+            "value": "162"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EASFCBA0002:links:Link:00EB2SXF38002",
+        "@type": "Link",
+        "target": "BlockNode:00EB2SP6M0001",
+        "props": [
+          {
+            "@id": "BlockNode:00EASFCBA0002:links:Link:00EB2SXF38002:props:StringProp:00EB2SXF38003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "615"
           }
         ]
       }
@@ -312291,7 +312413,7 @@
       }
     ],
     "title": "**Still open**",
-    "text": "**Still open**: Four follow-ups filed as issues: two of the catalog, [a rebuild that fails after the drop](aperas://id/BlockNode:00EAWMH72R001) and [the timer and the lock of a new graph](aperas://id/BlockNode:00EAWMH72R005), and two of part 8, [the request fields can drift](aperas://id/BlockNode:00EAT1X5HG001) and [most results have no schema](aperas://id/BlockNode:00EAT1X5HG005). Step 4 is done, and the Rust client (step 5) and the log (step 6) come next. The refresh and restart of the real service, and the commits, wait for the user.",
+    "text": "**Still open**: Four follow-ups of step 4 are filed as issues: two of the catalog, [a rebuild that fails after the drop](aperas://id/BlockNode:00EAWMH72R001) and [the timer and the lock of a new graph](aperas://id/BlockNode:00EAWMH72R005), and two of part 8, [the request fields can drift](aperas://id/BlockNode:00EAT1X5HG001) and [most results have no schema](aperas://id/BlockNode:00EAT1X5HG005). Of step 5, what is left is the user's install of the built shim over `~/.local/bin/aperas` (the client runs for the user only after it), the Mac build, which a Mac runs without until a Mac binary is built there, and [the link breakage of a write tested by a unit test only](aperas://id/BlockNode:00EB2SP6M0001). The log (step 6) comes next. The refresh and restart of the real service, and the commits, wait for the user.",
     "parent": "BlockNode:00EASFCBA0001",
     "type": "listItem",
     "children": []
@@ -314048,7 +314170,7 @@
     "@id": "BlockNode:00EAT22ENR008",
     "@type": "BlockNode",
     "title": "**Where it runs**",
-    "text": "**Where it runs**: Not yet in the real service. The real service still runs the built copy of 2026-12-14 08:48, which holds steps 1 to 3 only, and the source speaks protocol 4 against the built copy's 3. A refresh of the built copy and a restart, which the user approves, put parts 1 to 8 live, and the page of the browser gets its token injected only after that restart.",
+    "text": "**Where it runs**: Live (2026-12-15). The real service runs the built copy of 2026-12-15 02:48, since the restart the user approved, with step 4 on `/v1` and the socket at protocol 4. Step 4 is committed in the code repository (`cfcee70`) and in the graph repository (`5095fd7`).",
     "parent": "BlockNode:00EAT22ENR006",
     "type": "listItem",
     "children": []
@@ -314966,7 +315088,8 @@
     "type": "listItem",
     "children": [
       "BlockNode:00EAWMMV8R008",
-      "BlockNode:00EAWMMV8R009"
+      "BlockNode:00EAWMMV8R009",
+      "BlockNode:00EB24D4R8001"
     ]
   },
   {
@@ -315113,6 +315236,2472 @@
     "title": "00EAWMR89G001",
     "text": "Promoted to [Catalog](aperas://id/BlockNode:00EA1Z9CG000F), its [drop rule](aperas://id/BlockNode:00EAWME0T0006) and [Routes](aperas://id/BlockNode:00EA1Z9CG0000) (`design/packaging.md`), to [the Built item of step 4b](aperas://id/BlockNode:00EAWMJSJR001) (`planning/packaging.md`), to [step 4b](aperas://id/BlockNode:00EAWMMV8R001) and [step 4 complete](aperas://id/BlockNode:00EAWMMV8R007) (`history/packaging.md`), and to the issues [a rebuild that fails after the drop](aperas://id/BlockNode:00EAWMH72R001) and [the timer and the lock of a new graph](aperas://id/BlockNode:00EAWMH72R005) (`issues/packaging.md`).",
     "parent": "BlockNode:00EAWKKB5G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB1R8X20001",
+    "@type": "BlockNode",
+    "title": "**Committed, refreshed, restarted; step 5 survey starts (the user, 2026-12-15)**",
+    "text": "**Committed, refreshed, restarted; step 5 survey starts (the user, 2026-12-15)**: The user corrected my order of steps: the catalog was meant to come after the thin client, which he misread as \"after the webapp\"; it stays built.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB1R8X20002",
+      "BlockNode:00EB1R8X20003",
+      "BlockNode:00EB1R8X20004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB1R8X20002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB1R8X20002:props:StringProp:00EB1R8X28000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB1R8X20002:props:StringProp:00EB1R8X28001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Commits**",
+    "text": "**Commits**: the user asked me to commit both repositories, as he is remote: `cfcee70` (code, 85 files) and `5095fd7` (graph, 13 files).",
+    "parent": "BlockNode:00EB1R8X20001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB1R8X20003",
+    "@type": "BlockNode",
+    "title": "**Restart**",
+    "text": "**Restart**: the user approved a refresh and restart. `refresh:built` made the build of 2026-12-15 02:48, the restart took 1.99 s, the service is ready; `check-links` is clean over 32,661 live blocks, and the served page carries the injected `window.__APERAS__`. Step 4 is live.",
+    "parent": "BlockNode:00EB1R8X20001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB1R8X20004",
+    "@type": "BlockNode",
+    "title": "**Next**",
+    "text": "**Next**: the survey of step 5, the Rust thin client (Grapher on the design and plan, then the Coder on the code).",
+    "parent": "BlockNode:00EB1R8X20001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB23RKM0001",
+    "@type": "BlockNode",
+    "title": "**Decisions on step 5, the Rust thin client (the user, 2026-12-15)**",
+    "text": "**Decisions on step 5, the Rust thin client (the user, 2026-12-15)**: The user answered the Grapher's questions after the survey and settled the versioning rule.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB23RKM0002",
+      "BlockNode:00EB23RKM0003",
+      "BlockNode:00EB23RKM0004",
+      "BlockNode:00EB23RKM0005",
+      "BlockNode:00EB23RKM0006",
+      "BlockNode:00EB23RKM0007"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB23RKM0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB23RKM0002:props:StringProp:00EB23RKMR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB23RKM0002:props:StringProp:00EB23RKMR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Hot verbs**",
+    "text": "**Hot verbs**: `tree`, `show`, `unfold`, `resolve`, `path`, and the two stdin writes `insert` and `update`.",
+    "parent": "BlockNode:00EB23RKM0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB23RKM0003",
+    "@type": "BlockNode",
+    "title": "**Output for output**",
+    "text": "**Output for output**: byte-equal stdout, stderr and exit code with the Node CLI for the same call, tested with the golden file of 102 cases extended to the other hot verbs.",
+    "parent": "BlockNode:00EB23RKM0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB23RKM0004",
+    "@type": "BlockNode",
+    "title": "**No service**",
+    "text": "**No service**: the client refuses like the Node CLI (\"No ApeironNgn service running\", with the pointer to `aperas service start`); a client verb never starts a service and does not fall back to the Node CLI.",
+    "parent": "BlockNode:00EB23RKM0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB23RKM0005",
+    "@type": "BlockNode",
+    "title": "**Stale service**",
+    "text": "**Stale service**: before the verb the client calls the v1 `ping` and refuses unless the protocol equals the one it was built for and the project id (and the graph paths, which the Orchestrator proposed adding to the check) match; it may keep the answer for the run.",
+    "parent": "BlockNode:00EB23RKM0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB23RKM0006",
+    "@type": "BlockNode",
+    "title": "**Two version numbers**",
+    "text": "**Two version numbers**: the `/vN` of the URL is the major version of the HTTP contract and changes only for a breaking change that reaches an outside client; `PROTOCOL` is the minor version, the lockstep number between the service and the clients that ship with it, and it changes whenever the wire between Aperas's own parts changes, breaking for HTTP or not (an additive field that the new CLI relies on raises it and leaves the URL alone). Outside backend clients rely on the URL only; the Rust client checks both. The user asked for this to be written clearly in the design.",
+    "parent": "BlockNode:00EB23RKM0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB23RKM0007",
+    "@type": "BlockNode",
+    "title": "**Open**",
+    "text": "**Open**: where the client lives, how it is released and how `aperas` picks it over the Node CLI; the Coder's survey maps what exists before the user decides.",
+    "parent": "BlockNode:00EB23RKM0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB248528001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB248528001:props:StringProp:00EB248538003",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB248528001:props:StringProp:00EB248538004",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The two version numbers**",
+    "text": "**The two version numbers**: Aperas has two numbers that both say \"version\" and answer different questions. The `/vN` of the URL tells an outside caller whether the contract it was written against still holds. `PROTOCOL` tells Aperas's own parts, the service and the clients that ship with it, whether they speak the same wire.",
+    "parent": "BlockNode:00EA1Z9CG000C",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB248528002",
+      "BlockNode:00EB248538000",
+      "BlockNode:00EB248538001",
+      "BlockNode:00EB248538002"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB248528002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB248528002:props:StringProp:00EB24853G000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB248528002:props:StringProp:00EB24853G001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**`/vN`, the major version of the HTTP contract**",
+    "text": "**`/vN`, the major version of the HTTP contract**: It is the `v1` in `/v1/projects/<projectId>/…`. It changes only for a breaking change that reaches an outside client, such as a removed route, a removed or renamed field, or a changed meaning. An addition (a route, an optional field, a new member of an answer) keeps the number.",
+    "parent": "BlockNode:00EB248528001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB248538000",
+    "@type": "BlockNode",
+    "title": "**`PROTOCOL`, the minor version in lockstep**",
+    "text": "**`PROTOCOL`, the minor version in lockstep**: It is the number the service reports in `ping` and the CLI is built for, today 4. It changes whenever the wire between Aperas's own parts changes, whether the change breaks HTTP or not. An additive field that the new CLI relies on raises it and leaves the URL alone, because an outside caller never sees a break but an old service would serve the new CLI wrongly.",
+    "parent": "BlockNode:00EB248528001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB248538001",
+    "@type": "BlockNode",
+    "title": "**Who relies on which**",
+    "text": "**Who relies on which**: An outside backend client relies on the URL alone and may ignore `PROTOCOL`. The Node CLI, the browser page and the Rust client ship with the service and rely on `PROTOCOL`, and the Rust client checks both: the `v1` it was written against is the one it calls, and the `PROTOCOL` it was built for is the one `ping` answers.",
+    "parent": "BlockNode:00EB248528001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB248538002",
+    "@type": "BlockNode",
+    "title": "**Example, part 3 of step 4**",
+    "text": "**Example, part 3 of step 4**: The structured results (part 3) raised `PROTOCOL` from 3 to 4 while the URL stayed `v1`. The shapes of `tree`, `resolve`, `insert` and `unfold` changed from text to data, which an older service could not serve to the new CLI. No outside client had a released `v1` to break, so the major version did not move.",
+    "parent": "BlockNode:00EB248528001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB249TWG001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB249TWG001:props:StringProp:00EB249TWG006",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB249TWG001:props:StringProp:00EB249TWG007",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Hot verbs**",
+    "text": "**Hot verbs**: Decided (2026-12-15, the user). They are `tree`, `show`, `unfold`, `resolve`, `path` and the two writes that read standard input, `insert` and `update`. Every other verb stays with the Node CLI.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB249TWG002",
+    "@type": "BlockNode",
+    "title": "**Output for output**",
+    "text": "**Output for output**: Decided (2026-12-15, the user). For the same call the client prints byte-equal stdout, byte-equal stderr and the same exit code as the Node CLI. The test is the golden file of the CLI's text, which holds 102 cases and is extended to cover each hot verb, with `show` and `update` added where they have no case.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB249TWG003",
+    "@type": "BlockNode",
+    "title": "**No service**",
+    "text": "**No service**: Decided (2026-12-15, the user). The client refuses as the Node CLI does, with \"No ApeironNgn service running\" and the pointer to `aperas service start`. A client verb never starts a service and never falls back to the Node CLI.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB249TWG004",
+    "@type": "BlockNode",
+    "title": "**Stale or foreign service**",
+    "text": "**Stale or foreign service**: Decided (2026-12-15, the user and the orchestrator). Before the verb the client calls the `ping` of v1 and refuses unless three things match. The `PROTOCOL` equals the one it was built for, the project id equals that of the nearest `aperas.config.json`, and the graph paths equal those of the config. It may keep the answer for the run.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB249TWG005",
+    "@type": "BlockNode",
+    "title": "**Home**",
+    "text": "**Home**: Decided (2026-12-15, the user). The client lives in `monorepo/packages/client/`, a Cargo project with a private `package.json`, so its build and tests join `npm run verify` and `refresh:built`.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB24D3F0001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB24D3F0001:props:StringProp:00EB24D3F8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB24D3F0001:props:StringProp:00EB24D3F8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Scope**",
+    "text": "**Scope**: The hot verbs are `tree`, `show`, `unfold`, `resolve`, `path`, `insert` and `update`. The client calls the `/v1` routes of the socket, which holds the backend scope with no token, and rebuilds the text of the Node CLI from the structured results.",
+    "parent": "BlockNode:00E9EEX20R009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB24D3F0002",
+    "@type": "BlockNode",
+    "title": "**What it rests on**",
+    "text": "**What it rests on**: The route table and `openapi.yaml` for field names, and the structured results of part 3 with the golden file of 102 cases as the oracle for text. `batch` serves a multi-operation call, and the two scopes mean the socket needs no secret. The client finds the service by the Node CLI's rule: the nearest `aperas.config.json` from `APERAS_CWD` or the working directory, the project id, then the run directory and the socket.",
+    "parent": "BlockNode:00E9EEX20R009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB24D3F0003",
+    "@type": "BlockNode",
+    "title": "**The test**",
+    "text": "**The test**: The golden file is extended to the other hot verbs, so the same call run through the Node CLI and through the client gives byte-equal stdout, stderr and exit code. `show` and `update` have no case today and get one. The golden test runs `main()` in the process and records no exit code, so a runner of its own runs the client binary per case against the scratch service and checks the exit code too.",
+    "parent": "BlockNode:00E9EEX20R009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB24D3F0004",
+    "@type": "BlockNode",
+    "title": "**No service, stale service**",
+    "text": "**No service, stale service**: With no service the client refuses like the Node CLI and never starts one or falls back to it. Before a verb it calls the `ping` of v1 and refuses unless `PROTOCOL`, the project id and the graph paths match what it was built for and the config it found. The `ping` answer already carries all three (the survey of step 5 called it), so the check needs no change to the service.",
+    "parent": "BlockNode:00E9EEX20R009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB24D3F0005",
+    "@type": "BlockNode",
+    "title": "**Earlier plan**",
+    "text": "**Earlier plan**: The first plan had one line and no entry for the socket as the door, the golden file as the oracle, `batch` or the scopes, which this item now names.",
+    "parent": "BlockNode:00E9EEX20R009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB24D3F0006",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB24D3F0006:links:Link:00EB2A63T8000",
+        "@type": "Link",
+        "target": "BlockNode:00E9EEM3DG00E",
+        "props": [
+          {
+            "@id": "BlockNode:00EB24D3F0006:links:Link:00EB2A63T8000:props:StringProp:00EB2A63T8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "96"
+          }
+        ]
+      }
+    ],
+    "title": "**Home, release and dispatch**",
+    "text": "**Home, release and dispatch**: Settled (2026-12-15, the user); the design holds the decisions ([A thin client in Rust](aperas://id/BlockNode:00E9EEM3DG00E)). Home is `monorepo/packages/client/`, the release is the local build in `.built/current/` only, and dispatch is a `case` on the verb in the `sh` shims. One question stays open for part 1: what the client does on a service that is starting, since the Node CLI waits up to 180 s for one.",
+    "parent": "BlockNode:00E9EEX20R009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB24D4R8001",
+    "@type": "BlockNode",
+    "title": "**Step 4 is live and committed**",
+    "text": "**Step 4 is live and committed**: 2026-12-15. The code is committed as `cfcee70` and the graph as `5095fd7`, and the real service has run the built copy of 2026-12-15 02:48 since the restart the user approved, so `/v1` answers at protocol 4. This replaces the \"Where it runs\" line above, which was true when it was written.",
+    "parent": "BlockNode:00EAWMMV8R007",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB29JX1G001",
+    "@type": "BlockNode",
+    "title": "**Coder's survey of step 5 and the user's answers (the user, 2026-12-15)**",
+    "text": "**Coder's survey of step 5 and the user's answers (the user, 2026-12-15)**: The Coder found no Rust toolchain and no Rust file in the repository; the Node CLI does not use `/v1` today (it sends NDJSON); `/v1` works on the socket with `curl` against the real service, and `ping` already carries protocol, projectId and pairs, so the check needs no service change. Node baseline on the real service (median of five): `show` 150 ms, `tree` 162 ms, of which the bundle's startup is about 135 ms; over the socket `show` takes about 0.5 ms and `tree` about 5 ms.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB29JX1G002",
+      "BlockNode:00EB29JX1G003",
+      "BlockNode:00EB29JX1G004",
+      "BlockNode:00EB29JX1G005",
+      "BlockNode:00EB29JX1G006",
+      "BlockNode:00EB2ADVFR001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB29JX1G002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB29JX1G002:props:StringProp:00EB29JX20000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB29JX1G002:props:StringProp:00EB29JX20001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Toolchain**",
+    "text": "**Toolchain**: The user answered \"I install it, with your yes\", the option that has me run the rustup installer from rust-lang.org. I downloaded `rustup-init.sh` (30 KB, from sh.rustup.rs) to a scratch directory, read its head, and ran it with `--profile minimal --no-modify-path`: cargo and rustc 1.100.1 are in `~/.cargo/bin` (21 MB and 600 MB on disk), and no shell profile was edited, so `~/.cargo/bin` is not on the PATH yet.",
+    "parent": "BlockNode:00EB29JX1G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB29JX1G003",
+    "@type": "BlockNode",
+    "title": "**Home**",
+    "text": "**Home**: `monorepo/packages/client/`, with a private `package.json` so its build and tests join `npm run verify` and `refresh:built`.",
+    "parent": "BlockNode:00EB29JX1G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB29JX1G004",
+    "@type": "BlockNode",
+    "title": "**Dispatch**",
+    "text": "**Dispatch**: a `case` in the existing `sh` shims for the hot verbs, dispatch by verb and never by failure; later the release may make the Rust binary `aperas` itself.",
+    "parent": "BlockNode:00EB29JX1G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB29JX1G005",
+    "@type": "BlockNode",
+    "title": "**Release**",
+    "text": "**Release**: the local build into `.built/current/` only for now; per-platform packages wait until the client works; Windows stays out.",
+    "parent": "BlockNode:00EB29JX1G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB29JX1G006",
+    "@type": "BlockNode",
+    "title": "**Orchestrator's decisions**",
+    "text": "**Orchestrator's decisions**: `--flush` and `--reload` on a hot verb make the client call the project `reload` route before and the `flush` route after (no contract change); `--help` is handed to Node; the golden test gets a binary-driven runner that also checks exit codes. The build is cut in two coder turns: first the crate, finding the service, the `ping` check, the five read verbs, the dispatch case and the golden runner on the reads; then `insert` and `update`, the stderr notes, `--flush` and `--reload`, the extended golden file, and the timing against the baseline.",
+    "parent": "BlockNode:00EB29JX1G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2A3Q6G001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2A3Q6G001:props:StringProp:00EB2A3Q6R003",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2A3Q6G001:props:StringProp:00EB2A3Q6R004",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Dispatch**",
+    "text": "**Dispatch**: Decided (2026-12-15, the user). The `sh` shims, the project wrapper and `~/.local/bin/aperas`, get a `case` on the verb that runs the client for a hot verb when it is installed and the Node CLI otherwise. The choice is by verb and never by failure. A later release may make the Rust binary `aperas` itself, with the Node CLI for the other verbs.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2A3Q6R000",
+    "@type": "BlockNode",
+    "title": "**Release**",
+    "text": "**Release**: Decided (2026-12-15, the user). For now the client is built only into `.built/current/` for the machine it runs on. Per-platform packages wait until the client works, and Windows stays out.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2A3Q6R001",
+    "@type": "BlockNode",
+    "title": "**`--flush` and `--reload`**",
+    "text": "**`--flush` and `--reload`**: Decided (2026-12-15, the orchestrator), built in part 2. They are the client's own flags and the shim sends them to it. `--reload` makes the client call the project `reload` route before the verb, for the five reads and the two writes alike, as the service does for every verb. `--flush` makes it call the project `flush` route after the verb, and only for `insert`, `update`, `resolve` and `unfold` in a view, which are the verbs where the Node CLI flushes. On `tree`, `show`, `path` and a plain `unfold` the Node CLI does nothing with `--flush`, so the client leaves it in the arguments and does nothing. The two calls are quiet, the contract of v1 does not change, and the three calls are not atomic with the verb.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2A3Q6R002",
+    "@type": "BlockNode",
+    "title": "**`--help`**",
+    "text": "**`--help`**: Decided (2026-12-15, the orchestrator). The client hands `--help` of a verb, and any argument it does not know, to the Node CLI. It carries the usage lines of the hot verbs, since those are the errors a hot call can print.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2A66DG001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2A66DG001:props:StringProp:00EB2A66DR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2A66DG001:props:StringProp:00EB2A66DR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Where it runs**",
+    "text": "**Where it runs**: The Rust toolchain is installed on this machine (2026-12-15, with the user's yes). It is cargo and rustc 1.100.1 in `~/.cargo/bin`, from the rustup installer run with `--profile minimal --no-modify-path`. No shell profile was edited, so the `PATH` of a shell does not hold it and a session that builds the client puts `~/.cargo/bin` on its `PATH` first.",
+    "parent": "BlockNode:00E9EEX20R009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2A66DG002",
+    "@type": "BlockNode",
+    "title": "**Baseline**",
+    "text": "**Baseline**: Measured on the real service, median of five. The Node CLI takes about 150 ms for `show` and 162 ms for `tree`, of which about 135 ms is the Node bundle starting before it reads anything. Over the socket `show` takes about 0.5 ms and `tree` about 5 ms, so only a client that does not start Node can come near the 12 ms aim.",
+    "parent": "BlockNode:00E9EEX20R009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2A66DG003",
+    "@type": "BlockNode",
+    "title": "**Part 1, the read side**",
+    "text": "**Part 1, the read side**: The crate in `packages/client/`. The client finds the service by the Node CLI's rule, calls `ping` and checks the three values, and serves the five read verbs `tree`, `show`, `unfold`, `resolve` and `path`. This part also adds the dispatch `case` to the shims and the golden runner, which covers the reads.",
+    "parent": "BlockNode:00E9EEX20R009",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2A66DG004",
+      "BlockNode:00EB2A66DG005",
+      "BlockNode:00EB2G4CQ8001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2A66DG004",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2A66DG004:props:StringProp:00EB2A66DR002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2A66DG004:props:StringProp:00EB2A66DR003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**What it rests on**",
+    "text": "**What it rests on**: The coder's survey of the seven verbs (the call, the result, the text, stderr and exit of each). `show` re-prints the stored document as JSON, so the client keeps the key order of the answer and never sorts keys.",
+    "parent": "BlockNode:00EB2A66DG003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2A66DG005",
+    "@type": "BlockNode",
+    "title": "**Decided**",
+    "text": "**Decided**: A service that is starting is waited on as the Node CLI waits on it (2026-12-15, the orchestrator).",
+    "parent": "BlockNode:00EB2A66DG003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2A66DG006",
+    "@type": "BlockNode",
+    "title": "**Part 2, the writes and the extended file**",
+    "text": "**Part 2, the writes and the extended file**: `insert` and `update`, the stderr notes, `--flush` and `--reload`, the `storedShape` check of the `ping` answer, and the extended golden file. It ends with the timing of `show` and `tree` against the baseline of 150 and 162 ms.",
+    "parent": "BlockNode:00E9EEX20R009",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2A66DG007",
+      "BlockNode:00EB2SFZH0001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2A66DG007",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2A66DG007:props:StringProp:00EB2A66DR004",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2A66DG007:props:StringProp:00EB2A66DR005",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**What it rests on**",
+    "text": "**What it rests on**: The survey's account of the writes, whose stderr carries the standing, link-breakage and thread-size notes. `--flush` and `--reload` are the project `reload` route before and the `flush` route after the verb.",
+    "parent": "BlockNode:00EB2A66DG006",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2A8TMG001",
+    "@type": "BlockNode",
+    "title": "**Step 5, the Rust client: surveyed and settled**",
+    "text": "**Step 5, the Rust client: surveyed and settled**: 2026-12-15. The code was mapped and nothing was changed, and the user settled the home, the release and the dispatch.",
+    "parent": "BlockNode:00CDDVCKCG003",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2A8TMG002",
+      "BlockNode:00EB2A8TMG003",
+      "BlockNode:00EB2A8TMG004",
+      "BlockNode:00EB2A8TMG005",
+      "BlockNode:00EB2A8TMG006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2A8TMG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2A8TMG002:props:StringProp:00EB2A8TMG007",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2A8TMG002:props:StringProp:00EB2A8TMG008",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**What the survey found**",
+    "text": "**What the survey found**: There was no Rust toolchain, crate or CI on the machine or in the repository. The Node CLI does not use `/v1` today and sends NDJSON, while `/v1` already serves every hot verb on the socket. The `ping` of v1 carries `protocol`, `projectId` and the graph paths, so the version check needs no change to the service.",
+    "parent": "BlockNode:00EB2A8TMG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2A8TMG003",
+    "@type": "BlockNode",
+    "title": "**Baseline**",
+    "text": "**Baseline**: On the real service, median of five, the Node CLI takes about 150 ms for `show` and 162 ms for `tree`, of which about 135 ms is the Node bundle starting. Over the socket `show` takes about 0.5 ms and `tree` about 5 ms.",
+    "parent": "BlockNode:00EB2A8TMG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2A8TMG004",
+    "@type": "BlockNode",
+    "title": "**Toolchain**",
+    "text": "**Toolchain**: The user agreed that the orchestrator runs the rustup installer. Cargo and rustc 1.100.1 are in `~/.cargo/bin`, installed with `--profile minimal --no-modify-path`, so no shell profile changed.",
+    "parent": "BlockNode:00EB2A8TMG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2A8TMG005",
+    "@type": "BlockNode",
+    "title": "**Decided**",
+    "text": "**Decided**: The home is `monorepo/packages/client/`, the release is the local `.built/current/` only, and dispatch is a `case` on the verb in the shims. `--flush` and `--reload` become `reload` and `flush` route calls around the verb, and `--help` goes to the Node CLI. The build is cut into two parts, the read side first.",
+    "parent": "BlockNode:00EB2A8TMG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2A8TMG006",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2A8TMG006:links:Link:00EB2A8TMR000",
+        "@type": "Link",
+        "target": "BlockNode:00E9EEX20R009",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2A8TMG006:links:Link:00EB2A8TMR000:props:StringProp:00EB2A8TMR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "24"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB2A8TMG006:links:Link:00EB2A8TMR002",
+        "@type": "Link",
+        "target": "BlockNode:00E9EEM3DG00E",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2A8TMG006:links:Link:00EB2A8TMR002:props:StringProp:00EB2A8TMR003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "121"
+          }
+        ]
+      }
+    ],
+    "title": "**Step 5 in the plan**",
+    "text": "**Step 5 in the plan**: [The thin client](aperas://id/BlockNode:00E9EEX20R009), with its two parts; the decisions are in [A thin client in Rust](aperas://id/BlockNode:00E9EEM3DG00E).",
+    "parent": "BlockNode:00EB2A8TMG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2ACKEG001:props:StringProp:00EB2ACKER004",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2ACKEG001:props:StringProp:00EB2ACKER005",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The golden file records no exit code, failure prefix or usage line**",
+    "text": "**The golden file records no exit code, failure prefix or usage line**: The test of the CLI's text runs `main()` in the process, so a client compared against it has nothing to match for the exit code, the `[aperas] Failed:` prefix or the usage lines.",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2ACKEG002",
+      "BlockNode:00EB2ACKEG003",
+      "BlockNode:00EB2ACKEG004",
+      "BlockNode:00EB2SMYPR001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2ACKEG002:props:StringProp:00EB2ACKF0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2ACKEG002:props:StringProp:00EB2ACKF0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: The file holds stdout and stderr per case. A client that prints a wrong exit code, or no `[aperas] Failed:` prefix on a refusal, passes it.",
+    "parent": "BlockNode:00EB2ACKEG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG003",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: A field for the exit code in each case, and cases for the refusals and the usage errors of the hot verbs. The Rust client's runner reads them.",
+    "parent": "BlockNode:00EB2ACKEG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG004",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's survey of step 5 of the thin client.",
+    "parent": "BlockNode:00EB2ACKEG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG005",
+    "@type": "BlockNode",
+    "title": "**The golden file has almost no stderr and no write notes**",
+    "text": "**The golden file has almost no stderr and no write notes**: Its stderr is non-empty in three cases and none of them is a hot verb. It has no write case with a link-breakage, thread-size or conflict note.",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2ACKEG006",
+      "BlockNode:00EB2ACKEG007",
+      "BlockNode:00EB2ACKEG008",
+      "BlockNode:00EB2SQW88001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG006",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2ACKEG006:props:StringProp:00EB2ACKF0002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2ACKEG006:props:StringProp:00EB2ACKF0003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: The notes the hot verbs print to stderr are not compared, so a client that drops them passes.",
+    "parent": "BlockNode:00EB2ACKEG005",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG007",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: Write cases that fire each note, and read cases that print the three notes of a read.",
+    "parent": "BlockNode:00EB2ACKEG005",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG008",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's survey of step 5 of the thin client.",
+    "parent": "BlockNode:00EB2ACKEG005",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG009",
+    "@type": "BlockNode",
+    "title": "**The golden file has no `show` case for properties, tombstones or escapes**",
+    "text": "**The golden file has no `show` case for properties, tombstones or escapes**: `show` re-prints the stored document as JSON, and the file does not exercise a node with props, a tombstoned node or text that needs escaping.",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2ACKEG00A",
+      "BlockNode:00EB2ACKEG00B",
+      "BlockNode:00EB2ACKEG00C",
+      "BlockNode:00EB2SN14G001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG00A",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2ACKEG00A:props:StringProp:00EB2ACKF0004",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2ACKEG00A:props:StringProp:00EB2ACKF0005",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: A client that sorts keys or escapes differently passes the file.",
+    "parent": "BlockNode:00EB2ACKEG009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG00B",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: `show` cases for each of the three, which also catch the key order of the stored document.",
+    "parent": "BlockNode:00EB2ACKEG009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG00C",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's survey of step 5 of the thin client.",
+    "parent": "BlockNode:00EB2ACKEG009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG00D",
+    "@type": "BlockNode",
+    "title": "**The golden file has no `--flush` or `--reload` case**",
+    "text": "**The golden file has no `--flush` or `--reload` case**: The two flags change what a hot verb sends and calls, and no case runs a verb with either.",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2ACKEG00E",
+      "BlockNode:00EB2ACKEG00F",
+      "BlockNode:00EB2ACKEG00G",
+      "BlockNode:00EB2SN2B0001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG00E",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2ACKEG00E:props:StringProp:00EB2ACKF0006",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2ACKEG00E:props:StringProp:00EB2ACKF0007",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: The client's `reload` before and `flush` after a verb are tested by nothing.",
+    "parent": "BlockNode:00EB2ACKEG00D",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG00F",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: One case per flag and one with both, for a read and for a write.",
+    "parent": "BlockNode:00EB2ACKEG00D",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ACKEG00G",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's survey of step 5 of the thin client.",
+    "parent": "BlockNode:00EB2ACKEG00D",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ACKER000",
+    "@type": "BlockNode",
+    "title": "**The rule for a starting service is open for the Rust client**",
+    "text": "**The rule for a starting service is open for the Rust client**: The Node CLI waits up to 180 s on a service that is starting. The client has no rule yet, and the one-minute limit of the skills points to a shorter wait.",
+    "parent": "BlockNode:00CDDVC8N0007",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2ACKER001",
+      "BlockNode:00EB2ACKER002",
+      "BlockNode:00EB2GARKG001",
+      "BlockNode:00EB2ACKER003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2ACKER001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2ACKER001:props:StringProp:00EB2ACKF0008",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2ACKER001:props:StringProp:00EB2ACKF0009",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: A client call on a starting service would refuse at once or hang, whichever the client is built to do.",
+    "parent": "BlockNode:00EB2ACKER000",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ACKER002",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: A decision of the user before part 1 and a test of it in the client's runner.",
+    "parent": "BlockNode:00EB2ACKER000",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ACKER003",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's survey of step 5 of the thin client.",
+    "parent": "BlockNode:00EB2ACKER000",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ADVFR001",
+    "@type": "BlockNode",
+    "title": "**Filed (2026-12-15)**",
+    "text": "**Filed (2026-12-15)**: The survey and the answers went to the design, the plan, the history and five issues.",
+    "parent": "BlockNode:00EB29JX1G001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2ADVFR002",
+      "BlockNode:00EB2ADVFR003",
+      "BlockNode:00EB2ADVG0000",
+      "BlockNode:00EB2ADVG0001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2ADVFR002",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2ADVFR002:links:Link:00EB2ADVGR002",
+        "@type": "Link",
+        "target": "BlockNode:00E9EEM3DG00E",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2ADVFR002:links:Link:00EB2ADVGR002:props:StringProp:00EB2ADVGR003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00EB2ADVFR002:props:StringProp:00EB2ADVGR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2ADVFR002:props:StringProp:00EB2ADVGR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "00EB2ADVFR002",
+    "text": "[A thin client in Rust](aperas://id/BlockNode:00E9EEM3DG00E) — the home, dispatch, release, `--flush` and `--reload`, and `--help` decisions.",
+    "parent": "BlockNode:00EB2ADVFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ADVFR003",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2ADVFR003:links:Link:00EB2ADVGR004",
+        "@type": "Link",
+        "target": "BlockNode:00E9EEX20R009",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2ADVFR003:links:Link:00EB2ADVGR004:props:StringProp:00EB2ADVH0000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "title": "00EB2ADVFR003",
+    "text": "[The thin client](aperas://id/BlockNode:00E9EEX20R009) — the two parts, the baseline and the toolchain.",
+    "parent": "BlockNode:00EB2ADVFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ADVG0000",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2ADVG0000:links:Link:00EB2ADVH0001",
+        "@type": "Link",
+        "target": "BlockNode:00EB2A8TMG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2ADVG0000:links:Link:00EB2ADVH0001:props:StringProp:00EB2ADVH0002",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "0"
+          }
+        ]
+      }
+    ],
+    "title": "00EB2ADVG0000",
+    "text": "[Step 5, surveyed and settled](aperas://id/BlockNode:00EB2A8TMG001) — the history entry.",
+    "parent": "BlockNode:00EB2ADVFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2ADVG0001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2ADVG0001:links:Link:00EB2ADVH0003",
+        "@type": "Link",
+        "target": "BlockNode:00EB2ACKEG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2ADVG0001:links:Link:00EB2ADVH0003:props:StringProp:00EB2ADVH0004",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB2ADVG0001:links:Link:00EB2ADVH0005",
+        "@type": "Link",
+        "target": "BlockNode:00EB2ACKEG005",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2ADVG0001:links:Link:00EB2ADVH0005:props:StringProp:00EB2ADVH0006",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "107"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB2ADVG0001:links:Link:00EB2ADVH0007",
+        "@type": "Link",
+        "target": "BlockNode:00EB2ACKEG009",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2ADVG0001:links:Link:00EB2ADVH0007:props:StringProp:00EB2ADVH0008",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "183"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB2ADVG0001:links:Link:00EB2ADVH0009",
+        "@type": "Link",
+        "target": "BlockNode:00EB2ACKEG00D",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2ADVG0001:links:Link:00EB2ADVH0009:props:StringProp:00EB2ADVH000A",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "276"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB2ADVG0001:links:Link:00EB2ADVH000B",
+        "@type": "Link",
+        "target": "BlockNode:00EB2ACKER000",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2ADVG0001:links:Link:00EB2ADVH000B:props:StringProp:00EB2ADVH000C",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "348"
+          }
+        ]
+      }
+    ],
+    "title": "00EB2ADVG0001",
+    "text": "[The golden file records no exit code, failure prefix or usage line](aperas://id/BlockNode:00EB2ACKEG001), [almost no stderr and no write notes](aperas://id/BlockNode:00EB2ACKEG005), [no `show` case for properties, tombstones or escapes](aperas://id/BlockNode:00EB2ACKEG009), [no `--flush` or `--reload` case](aperas://id/BlockNode:00EB2ACKEG00D), [the rule for a starting service](aperas://id/BlockNode:00EB2ACKER000) — the issues.",
+    "parent": "BlockNode:00EB2ADVFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2AMWAG001",
+    "@type": "BlockNode",
+    "title": "**Grapher filed the step 5 survey; two rules for part 1 (the Orchestrator, 2026-12-15)**",
+    "text": "**Grapher filed the step 5 survey; two rules for part 1 (the Orchestrator, 2026-12-15)**: The survey and the user's answers are filed (design, plan, history, five golden-file issues).",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2AMWAG002",
+      "BlockNode:00EB2AMWAG003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2AMWAG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2AMWAG002:props:StringProp:00EB2AMWBG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2AMWAG002:props:StringProp:00EB2AMWBG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Starting service**",
+    "text": "**Starting service**: The Grapher's question is answered, and the Ask to the Coder already says so: the Rust client waits on a service that answers \"starting\" like the Node CLI (poll, up to 180 s, the same words). The Grapher closes the issue and the Open item when it files part 1.",
+    "parent": "BlockNode:00EB2AMWAG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2AMWAG003",
+    "@type": "BlockNode",
+    "title": "**The Mac**",
+    "text": "**The Mac**: The user also runs Aperas on a Mac, where no Rust binary will exist until a per-platform build is made. I told the running Coder that the shim takes the Rust path only when the binary for the platform is present and executable (by presence and verb, never by failure), with a test that no binary means Node runs the hot verb with the same output, and that the Report says how binaries are named per platform. Known Mac risks, not tested: the unix socket path limit of about 104 bytes against the long macOS temp directory (`APERAS_RUNTIME_DIR` set short avoids it), and `fsync` without `F_FULLFSYNC` (no torn file, weaker durability on a power loss). The user was offered install steps for a second machine, written by the Grapher once the release is settled.",
+    "parent": "BlockNode:00EB2AMWAG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2FK7EG001",
+    "@type": "BlockNode",
+    "title": "**Verified, coder Turn 2 (part 1 of step 5, the Rust client)**",
+    "text": "**Verified, coder Turn 2 (part 1 of step 5, the Rust client)**: Part 1 is built and staged, not committed; the Coder also ran `refresh:built` after its checks (the real service was not restarted).",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2FK7EG002",
+      "BlockNode:00EB2FK7EG003",
+      "BlockNode:00EB2FK7EG004",
+      "BlockNode:00EB2FK7EG005",
+      "BlockNode:00EB2FK7EG006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2FK7EG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2FK7EG002:props:StringProp:00EB2FK7F0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2FK7EG002:props:StringProp:00EB2FK7F0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Checks**",
+    "text": "**Checks**: `npm run verify` with cargo on the PATH passes: commit 1729/1729 in 46.7 s, processes 28/28 in 21.3 s, caches 13/13 in 13.9 s, and the new `client` suite 52/52 in 1.9 s (budget 60); `tsc --noEmit` clean on core and cli.",
+    "parent": "BlockNode:00EB2FK7EG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2FK7EG003",
+    "@type": "BlockNode",
+    "title": "**My own check on the real service**",
+    "text": "**My own check on the real service**: the built binary `aperas-client-Linux-x86_64` and the Node CLI print byte-identical stdout and stderr and the same exit status for `show BlockNode:00EAKM557G001` (452 bytes) and `tree design/scale.md` (8,953 bytes); the binary takes 4 ms for `show` and 6 to 9 ms for `tree` (five runs each, including the `date` calls), against 150 and 157 to 162 ms on Node.",
+    "parent": "BlockNode:00EB2FK7EG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2FK7EG004",
+    "@type": "BlockNode",
+    "title": "**Built**",
+    "text": "**Built**: `packages/client/` (one crate dependency, `serde_json`; HTTP, config and rendering hand-written on `std`), the shim dispatch in `buildPlan.mjs` (Rust only for the five reads, only when `aperas-client-<uname -s>-<uname -m>` is executable beside `aperas.js`, and never with `--help`, `-h`, `--reload` or `--flush`; a failing binary is never retried on Node), the `client` suite and `protocol.test.ts`.",
+    "parent": "BlockNode:00EB2FK7EG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2FK7EG005",
+    "@type": "BlockNode",
+    "title": "**Orchestrator's decisions**",
+    "text": "**Orchestrator's decisions**: The `ping` check also compares `storedShape` (a mismatch of the stored shape is refused like a protocol mismatch; `ops` is not compared); the client's refusals for a broken config may differ from Node's words (invalid JSON, two mirrors with one graph id) and are filed as an issue, not ported now; the installed shims `~/.local/bin/aperas` and `aperas-src` are the user's: `aperas-src` stays on Node, and installing the built shim over `~/.local/bin/aperas` is the user's yes to give.",
+    "parent": "BlockNode:00EB2FK7EG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2FK7EG006",
+    "@type": "BlockNode",
+    "title": "**Next**",
+    "text": "**Next**: the Grapher files part 1 (and closes the starting-service issue), and the Coder builds part 2: `insert` and `update`, the stderr notes, `--flush` and `--reload`, the `storedShape` check, the extended golden file, and the timing.",
+    "parent": "BlockNode:00EB2FK7EG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G1DX8001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2G1DX8001:props:StringProp:00EB2G1DXG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2G1DX8001:props:StringProp:00EB2G1DXG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The crate**",
+    "text": "**The crate**: Built (2026-12-15, part 1). The crate in `monorepo/packages/client/` has one dependency, `serde_json` 1 with `preserve_order`, which keeps the key order of the service's answer for `show` and for `tree --format render-tree`. The HTTP client, the config reader and the renderer are written on `std`.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G1DX8002",
+    "@type": "BlockNode",
+    "title": "**The shim rule**",
+    "text": "**The shim rule**: Decided (2026-12-15, the orchestrator; widened in part 2). The shim runs the Rust client for a call whose verb is one of the seven hot verbs `tree`, `show`, `unfold`, `resolve`, `path`, `insert` and `update`, and runs the Node CLI for every other call. It also runs Node when the call has `--help` or `-h` anywhere, and when the binary is not an executable file beside `aperas.js`. `--reload` and `--flush` go to the client, which handles them itself. `unfold --view` and `resolve --create-holder` write on the service and still run in the client, since they are the same operations.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G1DX8003",
+    "@type": "BlockNode",
+    "title": "**The binary's name**",
+    "text": "**The binary's name**: Decided (2026-12-15, the orchestrator). The file is `aperas-client-<uname -s>-<uname -m>` beside `aperas.js` in `.built/current/`, for example `aperas-client-Linux-x86_64` or `aperas-client-Darwin-arm64`. `clientBinaryName()` in `buildPlan.mjs` and the shim build the same name, so a platform is added by putting one more file of that name in the build, and a machine with no such file runs Node. The only process the shim adds is `uname -sm`.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G1DX8004",
+    "@type": "BlockNode",
+    "title": "**What the `ping` check compares**",
+    "text": "**What the `ping` check compares**: Decided (2026-12-15, the orchestrator), built in parts 1 and 2. The client refuses unless the `PROTOCOL`, the project id, the graph paths and the `storedShape` of the answer equal what it was built for and what its config says. The `storedShape` is checked after the protocol and before the project, and its refusal reads `the service in <dir> stores shape <n> and this command stored shape 2; restart it from this code: aperas service restart`, the words of the Node CLI. A test pins the client's `STORED_SHAPE` to the one in `@aperas/core`. It does not compare `ops` and prints no note of a stale fingerprint, because it cannot compute the fingerprint.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G1DX8005",
+    "@type": "BlockNode",
+    "title": "**A starting service**",
+    "text": "**A starting service**: Decided (2026-12-15, the orchestrator). A service whose lock names a live pid, or whose ping answers 503, is waited on as the Node CLI waits on it.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G1DX8006",
+    "@type": "BlockNode",
+    "title": "**A failing binary**",
+    "text": "**A failing binary**: Decided (2026-12-15, the orchestrator). The shim chooses by verb and never by failure, so a client that exits with an error is never retried on the Node CLI, and its refusal and exit status stand.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G1DX8007",
+    "@type": "BlockNode",
+    "title": "**A broken config**",
+    "text": "**A broken config**: Decided (2026-12-15, the orchestrator). The client prints the Node CLI's text for no config, for a missing or invalid `projectId`, `graphs`, `default` or `runtimeDir` and for a missing catalog. A config that is invalid JSON prints the parser's own message, and the refusal for two mirrors with one graph id is not ported, so the words of those refusals may differ from the Node CLI's.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G4CQ8001",
+    "@type": "BlockNode",
+    "title": "**Built**",
+    "text": "**Built**: Done (2026-12-15), the coder's Turn 2, verified by the orchestrator and staged, not committed. The crate is `monorepo/packages/client/`, the shim dispatch is in `shimText` of `monorepo/packages/cli/buildPlan.mjs`, `refreshBuilt.mjs` builds the client by default, and the tests are `src/tests/client/{cargo,protocol,readGolden}.test.ts`, `src/tests/shell/clientShim.test.ts` and the suite `client.suite.mjs`.",
+    "parent": "BlockNode:00EB2A66DG003",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2G4CQ8002",
+      "BlockNode:00EB2G4CQ8003",
+      "BlockNode:00EB2G4CQ8004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2G4CQ8002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2G4CQ8002:props:StringProp:00EB2G4CQG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2G4CQ8002:props:StringProp:00EB2G4CQG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Checks**",
+    "text": "**Checks**: `npm run verify` with cargo on the `PATH` passes, with `commit` at 1,729 of 1,729 in 46.7 s of 60, `processes` 28 of 28 in 21.3 s of 30, `caches` 13 of 13 in 13.9 s of 25 and the new `client` suite 52 of 52 in 1.9 s of 60, and `tsc --noEmit` is clean on core and cli. The `client` suite skips with a reason on a machine with no cargo and fails on one with cargo and no network.",
+    "parent": "BlockNode:00EB2G4CQ8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G4CQ8003",
+    "@type": "BlockNode",
+    "title": "**Times**",
+    "text": "**Times**: On the real service the client and the Node CLI print byte-identical stdout, stderr and exit status for `show` and for `tree` (the orchestrator's own comparison, 452 and 8,953 bytes). The client takes 4 to 6 ms for `show` and 6 to 12 ms for `tree` through the shim, against about 150 ms and 157 to 162 ms on Node.",
+    "parent": "BlockNode:00EB2G4CQ8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G4CQ8004",
+    "@type": "BlockNode",
+    "title": "**Left**",
+    "text": "**Left**: The Coder ran `refresh:built` after its checks and the real service was not restarted. The installed `~/.local/bin/aperas` is a copy of an earlier text of the shim, so the client runs for the user only after `.built/aperas.built` is installed over it, which is the user's yes to give, and `aperas-src` stays on Node.",
+    "parent": "BlockNode:00EB2G4CQ8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G4GBR001",
+    "@type": "BlockNode",
+    "title": "**On a Mac**",
+    "text": "**On a Mac**: The dispatch rule and the binary name are what a Mac build will use. A Mac binary is built on the Mac and named `aperas-client-Darwin-<arch>`, where `<arch>` is `uname -m` (`arm64` or `x86_64`), and until one exists every command on a Mac runs on Node. The page `mac-check.md` of the harness's artifacts folder (published) lists the checks to run on the Mac, and its part 8 builds the client.",
+    "parent": "BlockNode:00E9EEX20R009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G8VFR001",
+    "@type": "BlockNode",
+    "title": "**Step 5, part 1 of the Rust client: built**",
+    "text": "**Step 5, part 1 of the Rust client: built**: 2026-12-15. The Rust crate serves the five read verbs `tree`, `show`, `unfold`, `resolve` and `path` with output byte-equal to the Node CLI's, and it was built and verified but not committed.",
+    "parent": "BlockNode:00CDDVCKCG003",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2G8VFR002",
+      "BlockNode:00EB2G8VFR003",
+      "BlockNode:00EB2G8VFR004",
+      "BlockNode:00EB2G8VFR005",
+      "BlockNode:00EB2G8VFR006",
+      "BlockNode:00EB2G8VFR007"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2G8VFR002",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2G8VFR002:links:Link:00EB2G8VG8000",
+        "@type": "Link",
+        "target": "BlockNode:00E9EEM3DG00E",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2G8VFR002:links:Link:00EB2G8VG8000:props:StringProp:00EB2G8VG8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "383"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00EB2G8VFR002:props:StringProp:00EB2G8VG0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2G8VFR002:props:StringProp:00EB2G8VG0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**What was built**",
+    "text": "**What was built**: The crate `monorepo/packages/client/` has one dependency, `serde_json` with `preserve_order`, and writes the HTTP client, the config reader and the renderer on `std`. The shim chooses the client by verb when `aperas-client-<uname -s>-<uname -m>` is an executable file beside `aperas.js` in `.built/current/`, and `refresh:built` builds the client by default. See [A thin client in Rust](aperas://id/BlockNode:00E9EEM3DG00E).",
+    "parent": "BlockNode:00EB2G8VFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G8VFR003",
+    "@type": "BlockNode",
+    "title": "**Checks**",
+    "text": "**Checks**: `commit` 1,729 of 1,729 in 46.7 s, `processes` 28 of 28 in 21.3 s, `caches` 13 of 13 in 13.9 s and the new `client` suite 52 of 52 in 1.9 s, with `tsc --noEmit` clean (the orchestrator). The client and the Node CLI print byte-identical stdout, stderr and exit status for `show` and `tree` on the real service.",
+    "parent": "BlockNode:00EB2G8VFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G8VFR004",
+    "@type": "BlockNode",
+    "title": "**Times**",
+    "text": "**Times**: The client takes 4 to 6 ms for `show` and 6 to 12 ms for `tree` through the shim, against about 150 ms and 157 to 162 ms on Node.",
+    "parent": "BlockNode:00EB2G8VFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G8VFR005",
+    "@type": "BlockNode",
+    "title": "**Decided by the orchestrator**",
+    "text": "**Decided by the orchestrator**: A starting service is waited on as the Node CLI waits on it, the `ping` check also compares `storedShape` (built in part 2), a broken config may print other words than the Node CLI, and `aperas-src` stays on Node.",
+    "parent": "BlockNode:00EB2G8VFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G8VFR006",
+    "@type": "BlockNode",
+    "title": "**Left**",
+    "text": "**Left**: The real service was not restarted, and the installed `~/.local/bin/aperas` runs the client only after the built shim is installed over it, which is the user's to approve.",
+    "parent": "BlockNode:00EB2G8VFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2G8VFR007",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2G8VFR007:links:Link:00EB2G8VGG000",
+        "@type": "Link",
+        "target": "BlockNode:00EB2A66DG003",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2G8VFR007:links:Link:00EB2G8VGG000:props:StringProp:00EB2G8VGG001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "24"
+          }
+        ]
+      }
+    ],
+    "title": "**Step 5 in the plan**",
+    "text": "**Step 5 in the plan**: [Part 1, the read side](aperas://id/BlockNode:00EB2A66DG003).",
+    "parent": "BlockNode:00EB2G8VFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2GARKG001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2GARKG001:links:Link:00EB2GARKR000",
+        "@type": "Link",
+        "target": "BlockNode:00EB2G1DX8005",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2GARKG001:links:Link:00EB2GARKR000:props:StringProp:00EB2GARKR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "266"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB2GARKG001:links:Link:00EB2GARKR002",
+        "@type": "Link",
+        "target": "BlockNode:00EB2A66DG003",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2GARKG001:links:Link:00EB2GARKR002:props:StringProp:00EB2GARKR003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "328"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolution**",
+    "text": "**Resolution**: Decided and built on 2026-12-15 (the orchestrator, part 1 of the Rust client). The client waits on a starting service as the Node CLI does, and a lock whose pid lives or a 503 on the `ping` counts as starting. The test is in the client's runner. See [A starting service](aperas://id/BlockNode:00EB2G1DX8005) and [Part 1, the read side](aperas://id/BlockNode:00EB2A66DG003).",
+    "parent": "BlockNode:00EB2ACKER000",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2GASXR001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2GASXR001:props:StringProp:00EB2GASY0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2GASXR001:props:StringProp:00EB2GASY0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The client's refusals for a broken config may differ from the Node CLI's**",
+    "text": "**The client's refusals for a broken config may differ from the Node CLI's**: The client prints the Node CLI's words for no config and for the common refusals, and not for every broken config.",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2GASXR002",
+      "BlockNode:00EB2GASXR003",
+      "BlockNode:00EB2GASXR004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2GASXR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2GASXR002:props:StringProp:00EB2GASY0002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2GASXR002:props:StringProp:00EB2GASY0003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: A config that is invalid JSON prints the Rust parser's message where the Node CLI prints V8's, and the refusals for two mirrors with one graph id and the like are not ported. The client cannot fall back to Node for these, because the shim chooses by verb.",
+    "parent": "BlockNode:00EB2GASXR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2GASXR003",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: Either port the rest of the refusals, or record the difference as accepted, with a test that fixes the words the client prints.",
+    "parent": "BlockNode:00EB2GASXR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2GASXR004",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's Turn 2 of rust-client (part 1 of step 5), decided by the orchestrator on 2026-12-15 as an issue and not ported now.",
+    "parent": "BlockNode:00EB2GASXR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2GASXR005",
+    "@type": "BlockNode",
+    "title": "**The first `cargo build` of a fresh checkout needs crates.io once**",
+    "text": "**The first `cargo build` of a fresh checkout needs crates.io once**: The crate's one dependency, `serde_json`, and its own dependencies are downloaded on the first build.",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2GASXR006",
+      "BlockNode:00EB2GASXR007",
+      "BlockNode:00EB2GASXR008"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2GASXR006",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2GASXR006:props:StringProp:00EB2GASY8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2GASXR006:props:StringProp:00EB2GASY8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: On a machine with cargo and no network the `client` suite fails, and on a machine with no cargo it skips with a reason. A clean checkout with no network cannot build the client.",
+    "parent": "BlockNode:00EB2GASXR005",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2GASXR007",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: Decide whether to vendor the crates or to accept the one fetch, and say so where the build is described.",
+    "parent": "BlockNode:00EB2GASXR005",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2GASXR008",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's Turn 2 of rust-client (part 1 of step 5), Friction on the first fetch of crates.",
+    "parent": "BlockNode:00EB2GASXR005",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2GASXR009",
+    "@type": "BlockNode",
+    "title": "**The installed shim and `aperas-src` do not carry the client dispatch**",
+    "text": "**The installed shim and `aperas-src` do not carry the client dispatch**: The dispatch is in `shimText`, which `refresh:built` writes to `.built/aperas.built`.",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2GASXR00A",
+      "BlockNode:00EB2GASXR00B",
+      "BlockNode:00EB2GASXR00C"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2GASXR00A",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2GASXR00A:props:StringProp:00EB2GASY8002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2GASXR00A:props:StringProp:00EB2GASY8003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: `~/.local/bin/aperas` is a copy of an earlier text of the shim, so the client runs for the user only after the built shim is installed over it. `aperas-src` is outside the repository and stays on Node.",
+    "parent": "BlockNode:00EB2GASXR009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2GASXR00B",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: The user installs `.built/aperas.built` over `~/.local/bin/aperas` when the client is to go live.",
+    "parent": "BlockNode:00EB2GASXR009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2GASXR00C",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's Turn 2 of rust-client, decided by the orchestrator on 2026-12-15 as the user's to give.",
+    "parent": "BlockNode:00EB2GASXR009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2MZ8A0001",
+    "@type": "BlockNode",
+    "title": "**Verified, coder Turn 3 (part 2 of step 5): one test depends on stdin; fix ordered**",
+    "text": "**Verified, coder Turn 3 (part 2 of step 5): one test depends on stdin; fix ordered**: Part 2 is built and staged, not committed (`insert` and `update` over `/v1`, `--reload` and `--flush` the client's own, the `storedShape` check, the extended golden file of 64 cases, timing 8 to 10 ms against 152 to 156 ms on Node, writes measured on a scratch service).",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2MZ8A0002",
+      "BlockNode:00EB2MZ8A0003",
+      "BlockNode:00EB2MZ8A0004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2MZ8A0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2MZ8A0002:props:StringProp:00EB2MZ8AG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2MZ8A0002:props:StringProp:00EB2MZ8AG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Checks**",
+    "text": "**Checks**: `tsc --noEmit` clean on core and cli; commit 1731/1731, processes 28/28, caches 13/13. The `client` suite passed 116/116 in the Coder's run and in three of my runs, but failed 1 of 116 in my first full `verify` and when run with `< /dev/null`: `client/extendedGolden.test.ts :: update with no path prints the usage`. With stdin on `/dev/null` the binary and the Node CLI print the same usage and exit 1 when I call them by hand, so the behaviour is equal and the test is what depends on how its parent's stdin is attached.",
+    "parent": "BlockNode:00EB2MZ8A0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2MZ8A0003",
+    "@type": "BlockNode",
+    "title": "**Reads re-checked**",
+    "text": "**Reads re-checked**: `show`, `tree`, `path` and `unfold` print byte-identical stdout, stderr and exit status through the binary and through Node on the real service.",
+    "parent": "BlockNode:00EB2MZ8A0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2MZ8A0004",
+    "@type": "BlockNode",
+    "title": "**Decisions**",
+    "text": "**Decisions**: `update` with a terminal on stdin waits for input like the Node CLI (byte-equal rule, no early refusal). The failing test is a defect of the Coder's turn: the Coder fixes it in a short turn (the test sets its own stdin), and the Grapher files part 2 after that.",
+    "parent": "BlockNode:00EB2MZ8A0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2RPET8001",
+    "@type": "BlockNode",
+    "title": "**Verified, coder Turn 4: the failing test was a race, not the parent's stdin (correction of my diagnosis)**",
+    "text": "**Verified, coder Turn 4: the failing test was a race, not the parent's stdin (correction of my diagnosis)**: The Coder found the cause of the intermittent failure: `runBinary` wrote the case's stdin to the child through a pipe, and `update` with no path prints its usage and exits before it reads stdin, so when the child exited first the write got EPIPE (about one run in ten, under any stdin). My diagnosis, that the test depended on the parent's stdin, was wrong: `< /dev/null` only happened to show it. The fix passes the input as a temporary file used as the child's stdin and gives the other spawns an explicit `input: ''`.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2RPET8002",
+      "BlockNode:00EB2RPET8003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2RPET8002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2RPET8002:props:StringProp:00EB2RPEV0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2RPET8002:props:StringProp:00EB2RPEV0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**My checks**",
+    "text": "**My checks**: 15 runs of `--suite client` with stdin on `/dev/null`: 15 passed; the full `npm run verify` with cargo on the PATH: commit 1731/1731, processes 28/28, caches 13/13, client 116/116; `tsc --noEmit` clean on core and cli. Part 2 (24 files staged since part 1 was filed) is verified.",
+    "parent": "BlockNode:00EB2RPET8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2RPET8003",
+    "@type": "BlockNode",
+    "title": "**Next**",
+    "text": "**Next**: the Grapher files part 2 and the fix, and records that link breakage on a write is covered by a Rust unit test only (no insert or update makes it on a scratch service); the shim on the user's `~/.local/bin/aperas` is still the user's to install.",
+    "parent": "BlockNode:00EB2RPET8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SCSK0001",
+    "@type": "BlockNode",
+    "title": "**The writes `insert` and `update`**",
+    "text": "**The writes `insert` and `update`**: Built (2026-12-15, part 2). Both read the markdown from standard input and print what the Node CLI prints, with the same argument rules (`--base`, `--after`, `--before`, `--flush`, `--reload` and `--text-only`), the same usage lines on standard error with status 1, and `[aperas] Failed: <message>` with status 1 for a refusal.",
+    "parent": "BlockNode:00E9EEM3DG00E",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2SCSK0002",
+      "BlockNode:00EB2SCSK0003",
+      "BlockNode:00EB2SCSK0004",
+      "BlockNode:00EB2SCSK0005",
+      "BlockNode:00EB2SCSK0006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2SCSK0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2SCSK0002:props:StringProp:00EB2SCSK0007",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2SCSK0002:props:StringProp:00EB2SCSK0008",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Standard input**",
+    "text": "**Standard input**: Built (2026-12-15). An `insert` with nothing piped is a move, as in the Node CLI, and an `update` with nothing piped is refused with \"No markdown was piped to stdin\". An `update` run with a terminal on standard input waits for it to end, as the Node CLI does, because that CLI has no terminal check.",
+    "parent": "BlockNode:00EB2SCSK0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SCSK0003",
+    "@type": "BlockNode",
+    "title": "**The notes on standard error**",
+    "text": "**The notes on standard error**: Built (2026-12-15). After a write the client prints the standing conflict and link warning, then the link breakage the write made, then the thread-size note, in that order, which is the Node CLI's order. When the call carries `--flush`, the standing conditions are those of the flush's answer, which is what the Node CLI's single call leaves.",
+    "parent": "BlockNode:00EB2SCSK0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SCSK0004",
+    "@type": "BlockNode",
+    "title": "**A refused flush**",
+    "text": "**A refused flush**: Built (2026-12-15). When the flush after a write is refused, the write stays applied in memory, as in the Node CLI, and the client prints only `[aperas] Failed: Refusing to flush: ...` with status 1.",
+    "parent": "BlockNode:00EB2SCSK0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SCSK0005",
+    "@type": "BlockNode",
+    "title": "**The test of the writes**",
+    "text": "**The test of the writes**: Built (2026-12-15). The extended golden file holds 64 cases recorded from the Node CLI on a scratch service, with a thread cap of 3 so that the thread-size note fires. A run that does not record compares the client's stdout, stderr and exit status with the file for the cases the client runs, and runs every other case on the Node CLI. A write cannot be run twice on one state, so for the writes the Node side is the recorded file and not a live run.",
+    "parent": "BlockNode:00EB2SCSK0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SCSK0006",
+    "@type": "BlockNode",
+    "title": "**What the test does not cover**",
+    "text": "**What the test does not cover**: Built (2026-12-15). The link breakage a write makes is covered by a Rust unit test (`note_lines` in `service.rs`) only, since no insert or update makes it on a scratch service.",
+    "parent": "BlockNode:00EB2SCSK0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SFZH0001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2SFZH0001:links:Link:00EB2SFZJR000",
+        "@type": "Link",
+        "target": "BlockNode:00EB2SCSK0001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2SFZH0001:links:Link:00EB2SFZJR000:props:StringProp:00EB2SFZJR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "291"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB2SFZH0001:links:Link:00EB2SFZJR002",
+        "@type": "Link",
+        "target": "BlockNode:00EB2A3Q6R001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2SFZH0001:links:Link:00EB2SFZJR002:props:StringProp:00EB2SFZJR003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "364"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB2SFZH0001:links:Link:00EB2SFZJR004",
+        "@type": "Link",
+        "target": "BlockNode:00EB2G1DX8004",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2SFZH0001:links:Link:00EB2SFZJR004:props:StringProp:00EB2SFZJR005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "432"
+          }
+        ]
+      }
+    ],
+    "title": "**Built**",
+    "text": "**Built**: Done (2026-12-15), the coder's Turns 3 and 4, verified by the orchestrator and staged, not committed. `insert` and `update` run in the client, byte-equal with the Node CLI on 64 recorded cases, `--reload` and `--flush` are the client's own, and the `storedShape` check is in. See [The writes `insert` and `update`](aperas://id/BlockNode:00EB2SCSK0001), [`--flush` and `--reload`](aperas://id/BlockNode:00EB2A3Q6R001) and [What the `ping` check compares](aperas://id/BlockNode:00EB2G1DX8004).",
+    "parent": "BlockNode:00EB2A66DG006",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2SFZH0002",
+      "BlockNode:00EB2SFZH8000",
+      "BlockNode:00EB2SFZH8001",
+      "BlockNode:00EB2SFZH8002"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2SFZH0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2SFZH0002:props:StringProp:00EB2SFZJ8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2SFZH0002:props:StringProp:00EB2SFZJ8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Checks**",
+    "text": "**Checks**: `npm run verify` with cargo on the `PATH` passes, with `commit` 1,731 of 1,731 in 47.5 s of 60, `processes` 28 of 28 in 21.6 s of 30, `caches` 13 of 13 and the `client` suite 116 of 116 in 2.9 s of 60, and `cargo test` passes its 20 tests. `tsc --noEmit` is clean on core and cli. The extended golden test is `extendedGolden.test.ts` with `extendedGolden.golden.json`, and a test pins the client's `STORED_SHAPE` to the core's.",
+    "parent": "BlockNode:00EB2SFZH0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SFZH8000",
+    "@type": "BlockNode",
+    "title": "**Times**",
+    "text": "**Times**: Medians of five on a scratch service, through the shim against the Node CLI: `insert` 9.2 ms against 156 ms, `update` 8.5 ms against 153 ms, `show` 7.7 ms against 156 ms and `tree` 9.6 ms against 152 ms. On the real service, read only: `show` 7.4 ms against 151 ms and `tree` 10.0 ms against 155 ms. The times include the `date` calls and the shell of the shim, and the aim of 12 ms is met for every hot verb.",
+    "parent": "BlockNode:00EB2SFZH0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SFZH8001",
+    "@type": "BlockNode",
+    "title": "**A flaky test, fixed**",
+    "text": "**A flaky test, fixed**: One test of the `client` suite failed in about one run in ten under any form of standard input. The cause was a race in the test's own pipe to the binary, and the fix gives the binary a file as standard input. Fifteen runs of the suite after the fix passed, the orchestrator's, and 25, the coder's.",
+    "parent": "BlockNode:00EB2SFZH0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SFZH8002",
+    "@type": "BlockNode",
+    "title": "**Left**",
+    "text": "**Left**: The Coder ran `refresh:built` after its checks and the real service was not restarted. The shim on `~/.local/bin/aperas` runs the client only after the user installs `.built/aperas.built` over it, and a Mac runs on Node until a Mac binary is built there.",
+    "parent": "BlockNode:00EB2SFZH0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SJEN8001",
+    "@type": "BlockNode",
+    "title": "**Step 5: the Rust client built**",
+    "text": "**Step 5: the Rust client built**: 2026-12-15. The Rust client serves the seven hot verbs `tree`, `show`, `unfold`, `resolve`, `path`, `insert` and `update` with output byte-equal to the Node CLI's, in about 10 ms against about 150 ms, and it was built and verified but not committed.",
+    "parent": "BlockNode:00CDDVCKCG003",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2SJEN8002",
+      "BlockNode:00EB2SJEN8003",
+      "BlockNode:00EB2SJEN8004",
+      "BlockNode:00EB2SJEN8005",
+      "BlockNode:00EB2SJEN8006",
+      "BlockNode:00EB2SJEN8007"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2SJEN8002",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2SJEN8002:links:Link:00EB2SJEQG000",
+        "@type": "Link",
+        "target": "BlockNode:00EB2SCSK0001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2SJEN8002:links:Link:00EB2SJEQG000:props:StringProp:00EB2SJEQG001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "274"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB2SJEN8002:links:Link:00EB2SJEQG002",
+        "@type": "Link",
+        "target": "BlockNode:00EB2A3Q6R001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2SJEN8002:links:Link:00EB2SJEQG002:props:StringProp:00EB2SJEQG003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "350"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00EB2SJEN8002:props:StringProp:00EB2SJEQ8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2SJEN8002:props:StringProp:00EB2SJEQ8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**What part 2 added**",
+    "text": "**What part 2 added**: `insert` and `update` with the stderr notes in the Node CLI's order, `--reload` and `--flush` as the client's own flags, the `storedShape` check of the `ping` answer, and a test that reads 64 cases recorded from the Node CLI on a scratch service. See [The writes `insert` and `update`](aperas://id/BlockNode:00EB2SCSK0001) and [`--flush` and `--reload`](aperas://id/BlockNode:00EB2A3Q6R001).",
+    "parent": "BlockNode:00EB2SJEN8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SJEN8003",
+    "@type": "BlockNode",
+    "title": "**Times against the Node baseline**",
+    "text": "**Times against the Node baseline**: Medians of five through the shim. On a scratch service `insert` took 9.2 ms against 156 ms, `update` 8.5 ms against 153 ms, `show` 7.7 ms against 156 ms and `tree` 9.6 ms against 152 ms. On the real service, read only, `show` took 7.4 ms against 151 ms and `tree` 10.0 ms against 155 ms, so the aim of 12 ms is met.",
+    "parent": "BlockNode:00EB2SJEN8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SJEN8004",
+    "@type": "BlockNode",
+    "title": "**Checks**",
+    "text": "**Checks**: `commit` 1,731 of 1,731 in 47.5 s, `processes` 28 of 28 in 21.6 s, `caches` 13 of 13, the `client` suite 116 of 116 in 2.9 s and `tsc --noEmit` clean.",
+    "parent": "BlockNode:00EB2SJEN8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SJEN8005",
+    "@type": "BlockNode",
+    "title": "**A flaky test**",
+    "text": "**A flaky test**: One test of the `client` suite failed in about one run in ten, from a race in its own pipe to the binary. It was fixed in the same step, and the first diagnosis, that the test depended on the parent's standard input, was wrong.",
+    "parent": "BlockNode:00EB2SJEN8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SJEN8006",
+    "@type": "BlockNode",
+    "title": "**Left**",
+    "text": "**Left**: The user's install of `.built/aperas.built` over `~/.local/bin/aperas`, a restart of the real service onto the built copy, and a build of the client on a Mac, which a Mac runs without until it exists.",
+    "parent": "BlockNode:00EB2SJEN8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SJEN8007",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2SJEN8007:links:Link:00EB2SJEQG004",
+        "@type": "Link",
+        "target": "BlockNode:00E9EEX20R009",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2SJEN8007:links:Link:00EB2SJEQG004:props:StringProp:00EB2SJEQG005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "24"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB2SJEN8007:links:Link:00EB2SJEQG006",
+        "@type": "Link",
+        "target": "BlockNode:00EB2A66DG006",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2SJEN8007:links:Link:00EB2SJEQG006:props:StringProp:00EB2SJEQG007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "83"
+          }
+        ]
+      }
+    ],
+    "title": "**Step 5 in the plan**",
+    "text": "**Step 5 in the plan**: [The thin client](aperas://id/BlockNode:00E9EEX20R009) and [Part 2, the writes and the extended file](aperas://id/BlockNode:00EB2A66DG006).",
+    "parent": "BlockNode:00EB2SJEN8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SMYPR001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2SMYPR001:links:Link:00EB2SMYPR002",
+        "@type": "Link",
+        "target": "BlockNode:00EB2A66DG006",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2SMYPR001:links:Link:00EB2SMYPR002:props:StringProp:00EB2SMYPR003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "299"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved (2026-12-15) by part 2 of the Rust client. Each case of `extendedGolden.golden.json` records stdout, stderr and the exit status, with `[aperas] Failed: <message>` and 1 for a refusal and the usage lines for a bad call, and the test compares all three with the client's. See [Part 2, the writes and the extended file](aperas://id/BlockNode:00EB2A66DG006).",
+    "parent": "BlockNode:00EB2ACKEG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SN14G001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2SN14G001:links:Link:00EB2SN14G002",
+        "@type": "Link",
+        "target": "BlockNode:00EB2A66DG006",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2SN14G001:links:Link:00EB2SN14G002:props:StringProp:00EB2SN14G003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "248"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved (2026-12-15) by part 2 of the Rust client. The extended golden file has `show` cases for a list item with props, for text that needs escaping and for a tombstoned node, and the client keeps the key order of the answer. See [Part 2, the writes and the extended file](aperas://id/BlockNode:00EB2A66DG006).",
+    "parent": "BlockNode:00EB2ACKEG009",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SN2B0001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2SN2B0001:links:Link:00EB2SN2BG000",
+        "@type": "Link",
+        "target": "BlockNode:00EB2A3Q6R001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2SN2B0001:links:Link:00EB2SN2BG000:props:StringProp:00EB2SN2BG001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "261"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved (2026-12-15) by part 2 of the Rust client. The extended golden file has cases that run a verb with `--flush`, with `--reload` and with both, and two that pin a flush that is refused after a write and a second flush that is refused. See [`--flush` and `--reload`](aperas://id/BlockNode:00EB2A3Q6R001).",
+    "parent": "BlockNode:00EB2ACKEG00D",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SP6M0001",
+    "@type": "BlockNode",
+    "title": "**The link breakage of a write is tested by a unit test only**",
+    "text": "**The link breakage of a write is tested by a unit test only**: Open (2026-12-15), low. The extended golden file has no case for the link breakage a write makes, so a change to that note in the Node CLI would not fail the golden test.",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2SP6M0002",
+      "BlockNode:00EB2SP6M0003",
+      "BlockNode:00EB2SP6M0004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2SP6M0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2SP6M0002:props:StringProp:00EB2SP6M0005",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2SP6M0002:props:StringProp:00EB2SP6M0006",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: No insert or update makes a broken link on a scratch service, so the note cannot be recorded from the Node CLI. The client's lines for it are tested by a Rust unit test, `note_lines` in `service.rs`, that is not compared with the Node CLI.",
+    "parent": "BlockNode:00EB2SP6M0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SP6M0003",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: A case that makes the service report link breakage on a write, if a way is found, and otherwise the unit test stays as the only cover.",
+    "parent": "BlockNode:00EB2SP6M0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SP6M0004",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's Turn 3 of rust-client (part 2 of step 5), in the note on the extended golden test.",
+    "parent": "BlockNode:00EB2SP6M0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SQW88001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2SQW88001:links:Link:00EB2SQW8G000",
+        "@type": "Link",
+        "target": "BlockNode:00EB2SP6M0001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2SQW88001:links:Link:00EB2SQW8G000:props:StringProp:00EB2SQW8G001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "328"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved in part (2026-12-15) by part 2 of the Rust client. The extended golden file has write cases that fire the thread-size and conflict notes, and the standing conditions with `--flush`. The link breakage a write makes has no case, since no insert or update makes it on a scratch service, and it is filed as [the link breakage of a write is tested by a unit test only](aperas://id/BlockNode:00EB2SP6M0001). Not known: whether the file has read cases that print the three notes of a read, which the Coder's report does not name.",
+    "parent": "BlockNode:00EB2ACKEG005",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SQXH8001",
+    "@type": "BlockNode",
+    "title": "**A test of the `client` suite failed in about one run in ten**",
+    "text": "**A test of the `client` suite failed in about one run in ten**: Resolved (2026-12-15). The case `update with no path prints the usage` of `extendedGolden.test.ts` failed with `spawnSync .../aperas-client EPIPE`, under every form of standard input.",
+    "parent": "BlockNode:00CF1WZ4JG00J",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2SQXH8002",
+      "BlockNode:00EB2SQXH8003",
+      "BlockNode:00EB2SQXH8004",
+      "BlockNode:00EB2SQXH8005",
+      "BlockNode:00EB2SQXH8006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2SQXH8002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2SQXH8002:props:StringProp:00EB2SQXHG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2SQXH8002:props:StringProp:00EB2SQXHG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Cause**",
+    "text": "**Cause**: The helper `runBinary` gave the binary the case's text as `input`, which `spawnSync` writes to a pipe. For `update` with no path the client prints the usage and exits before it reads standard input, and when the child closed its end before the parent wrote, the write failed with EPIPE. The golden text was unaffected. The first diagnosis, that the test depended on the parent's standard input, was wrong: `< /dev/null` had only happened to show the failure.",
+    "parent": "BlockNode:00EB2SQXH8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SQXH8003",
+    "@type": "BlockNode",
+    "title": "**Fix**",
+    "text": "**Fix**: In `extendedGolden.test.ts` the input goes to a temporary file that is the child's standard input, so no pipe is left to break. `readGolden.test.ts` and `clientShim.test.ts` pass `input: ''`, so their children have an explicit empty standard input too. The golden file is unchanged and no file of the build changed.",
+    "parent": "BlockNode:00EB2SQXH8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SQXH8004",
+    "@type": "BlockNode",
+    "title": "**Runs**",
+    "text": "**Runs**: 24 runs of `--suite client` (8 each under `</dev/null`, with no redirect and with `<&-`) and 1 under a pipe passed 116 of 116, where the loop before the fix failed 2 in about 20. The orchestrator's 15 runs under `/dev/null` passed, and the full `npm run verify` and `tsc` pass.",
+    "parent": "BlockNode:00EB2SQXH8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SQXH8005",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EB2SQXH8005:links:Link:00EB2SQXHR000",
+        "@type": "Link",
+        "target": "BlockNode:00EASQQJJG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2SQXH8005:links:Link:00EB2SQXHR000:props:StringProp:00EB2SQXHR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "13"
+          }
+        ]
+      }
+    ],
+    "title": "**Related**",
+    "text": "**Related**: [A commit test fails in some full runs of `verify`](aperas://id/BlockNode:00EASQQJJG001), the earlier flaky test of `runner/suites.test.ts`, stays open and is a separate case.",
+    "parent": "BlockNode:00EB2SQXH8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2SQXH8006",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's Turn 4 of rust-client, step 5 of the scale topic, 2026-12-15.",
+    "parent": "BlockNode:00EB2SQXH8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2TA55G001",
+    "@type": "BlockNode",
+    "title": "**Step 5 filed; the Grapher's questions decided (the Orchestrator, 2026-12-15)**",
+    "text": "**Step 5 filed; the Grapher's questions decided (the Orchestrator, 2026-12-15)**: The Grapher filed part 2 and the EPIPE fix and marked step 5 built (design: the writes and the shim rule; plan: Built under part 2, the Mac note; history: \"Step 5: the Rust client built\"; issues: the golden-file gaps resolved, link breakage covered by a Rust unit test only filed; the dashboard of this discussion). It recorded that the 15 clean runs were mine and the Coder's 24 plus 1 are its own.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EB2TA55G002",
+      "BlockNode:00EB2TA55G003",
+      "BlockNode:00EB2TA55G004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EB2TA55G002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EB2TA55G002:props:StringProp:00EB2TA568000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EB2TA55G002:props:StringProp:00EB2TA568001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Front matter counts**",
+    "text": "**Front matter counts**: the `description` lines of `issues/core.md` and `issues/packaging.md` carry counts of open and resolved issues that go stale with every filing; no tool edits front matter, so they stay as they are, and the counts should leave the descriptions the next time a Grapher turn touches them (a design decision for the document form, not for this step).",
+    "parent": "BlockNode:00EB2TA55G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2TA55G003",
+    "@type": "BlockNode",
+    "title": "**Read notes**",
+    "text": "**Read notes**: whether the golden file has read cases that print stderr notes stays open; the stderr-notes issue is closed for writes only.",
+    "parent": "BlockNode:00EB2TA55G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EB2TA55G004",
+    "@type": "BlockNode",
+    "title": "**State**",
+    "text": "**State**: steps 1 to 5 are built; step 4 is committed and live; step 5 (parts 1 and 2) is staged, not committed; the log (step 6) is next, and its design (write-through only with an appending log, one per graph) wants the user's go before a survey.",
+    "parent": "BlockNode:00EB2TA55G001",
     "type": "listItem",
     "children": []
   }
