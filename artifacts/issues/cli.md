@@ -68,6 +68,44 @@ Seven are open: the runtime prefix of `aperas check-links`, a misplaced insert a
   - **Wanted**: <a name='id/BlockNode:00EAS3KTB0004' class='aperas-anchor aperas-id'></a> `zoom` on a link either refuses with a message or roots the view on the link's target, and it never leaves a view that `tree` cannot render.
   - **Closing condition**: <a name='id/BlockNode:00EAS3KTB0005' class='aperas-anchor aperas-id'></a> A test zooms a view onto a link id and then renders the view with `tree --view`, and neither call throws. The golden file of the CLI's text has no case for it.
   - **Source**: <a name='id/BlockNode:00EAS3KTB0006' class='aperas-anchor aperas-id'></a> The coder's Turn 4 of http-api-v1 (part 3), 2026-12-14, a friction entry of its Report; the reproduction is the first line of the Symptom.
+- **A move into an empty parent has no anchor**: <a name='id/BlockNode:00EBW5NBSR001' class='aperas-anchor aperas-id'></a> Found 2026-12-12 by the grapher's turn of scale-document, not fixed.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBW5NBSR002' class='aperas-anchor aperas-id'></a> `aperas insert <node> --after <anchor>` and `--before <anchor>` are the only way to move a node, and both take the new parent from the anchor's parent. A parent with no children has no anchor, so a node cannot be moved into it.
+  - **Workaround**: <a name='id/BlockNode:00EBW5NBSR003' class='aperas-anchor aperas-id'></a> Insert a temporary placeholder child with a pipe, move the node after it, and tombstone the placeholder, which stays behind as a tombstone.
+  - **Wanted**: <a name='id/BlockNode:00EBW5NBSR004' class='aperas-anchor aperas-id'></a> A move names the parent, for example a flag that places the node as the first or last child of a given parent.
+  - **Closing condition**: <a name='id/BlockNode:00EBW5NBSR005' class='aperas-anchor aperas-id'></a> A test moves a block into a parent with no children, with no placeholder and no tombstone left behind.
+  - **Source**: <a name='id/BlockNode:00EBW5NBSR006' class='aperas-anchor aperas-id'></a> A friction entry of the grapher's turn of the task scale-document, 2026-12-12.
+- **`aperas backlinks` takes one id**: <a name='id/BlockNode:00EBX2ZTJ0001' class='aperas-anchor aperas-id'></a> Found 2026-12-16 by the second pass that folded the threads, not fixed.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBX2ZTJ0002' class='aperas-anchor aperas-id'></a> The command takes a single id and prints the links that target it. A fold has to find every link into every block of a task, so the pass called it once per block and made 258 calls.
+  - **Wanted**: <a name='id/BlockNode:00EBX2ZTJ0003' class='aperas-anchor aperas-id'></a> A form that takes a list of ids, or a subtree root and so every block under it, and prints each link with the id of the block it targets.
+  - **Closing condition**: <a name='id/BlockNode:00EBX2ZTJ0004' class='aperas-anchor aperas-id'></a> A test names a subtree and gets every link into any of its blocks from one call.
+  - **Source**: <a name='id/BlockNode:00EBX2ZTJ0005' class='aperas-anchor aperas-id'></a> The second fold pass of the threads, 2026-12-16.
+- **A write reports `1 changed` without naming the link**: <a name='id/BlockNode:00EBX2ZTM0001' class='aperas-anchor aperas-id'></a> Found 2026-12-16 by the second pass that folded the threads, not fixed.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBX2ZTM0002' class='aperas-anchor aperas-id'></a> The line `Links: N resolved, N dangling, N changed.` that `insert` and `update` print says how many links were changed, and not which ones. After an insert that rewrote a link, the writer cannot tell from the output whether the change was the one it meant.
+  - **Wanted**: <a name='id/BlockNode:00EBX2ZTM0003' class='aperas-anchor aperas-id'></a> The line names each changed link, with its old and new target, or a flag prints them.
+  - **Closing condition**: <a name='id/BlockNode:00EBX2ZTM0004' class='aperas-anchor aperas-id'></a> A test inserts a block whose link is rewritten and finds the link named in the output.
+  - **Source**: <a name='id/BlockNode:00EBX2ZTM0005' class='aperas-anchor aperas-id'></a> The second fold pass of the threads, 2026-12-16.
+- **The thread-size warning still says to prune**: <a name='id/BlockNode:00EBX2ZTP0001' class='aperas-anchor aperas-id'></a> Found 2026-12-16 by the second pass that folded the threads, not fixed.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBX2ZTP0002' class='aperas-anchor aperas-id'></a> When a thread passes its cap, the service warns `THREAD SIZE: ... prune finished tasks whose content has been promoted`. Since skills v4.13 the fold is the way a thread shrinks and the prune is a fallback, so the warning sends the reader to the fallback.
+  - **Wanted**: <a name='id/BlockNode:00EBX2ZTP0003' class='aperas-anchor aperas-id'></a> The warning tells the reader to fold the finished tasks, and keeps the prune as the second step.
+  - **Closing condition**: <a name='id/BlockNode:00EBX2ZTP0004' class='aperas-anchor aperas-id'></a> The test of the warning text names the fold, and the golden text file is updated with it.
+  - **Source**: <a name='id/BlockNode:00EBX2ZTP0005' class='aperas-anchor aperas-id'></a> The second fold pass of the threads, 2026-12-16. The text is in `cliLines.ts`.
+
+- **No command lists a block's links by target layer**: <a name='id/BlockNode:00EBX73GWR000' class='aperas-anchor aperas-id'></a> Found 2026-12-16 by the third pass that folded the threads, not fixed.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBX73GWR001' class='aperas-anchor aperas-id'></a> A fold must tell the links that point into the content graph from those that stay inside the threads, and no verb prints a block's links with the layer of their targets. The design-links task of the grapher thread (Turns 1 and 2) read the mirror with a script to get them.
+  - **Wanted**: <a name='id/BlockNode:00EBX73GWR002' class='aperas-anchor aperas-id'></a> A form of `show` or `backlinks`, or a verb of its own, that lists the outgoing links of a block or subtree with the layer (content, threads, views) of each target.
+  - **Closing condition**: <a name='id/BlockNode:00EBX73GWR003' class='aperas-anchor aperas-id'></a> A test names a subtree and gets each link with its target layer from one call, without reading the mirror.
+  - **Source**: <a name='id/BlockNode:00EBX73GWR004' class='aperas-anchor aperas-id'></a> The third fold pass of the threads, 2026-12-16, a friction entry of the grapher's turn on design-links.
+- **No command makes content in a second mirror**: <a name='id/BlockNode:00EBX73GWR005' class='aperas-anchor aperas-id'></a> Found 2026-12-16 by the third pass that folded the threads, not fixed.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBX73GWR006' class='aperas-anchor aperas-id'></a> There is no way to build graph content in a mirror other than the project's own. The result-shapes-survey task of the coder thread ingested files in a second project and copied its `Apeiron` directory in by hand.
+  - **Wanted**: <a name='id/BlockNode:00EBX73GWR007' class='aperas-anchor aperas-id'></a> A command, or a flag on `ingest` and the write verbs, that targets another project or mirror and leaves the project's own graph untouched.
+  - **Closing condition**: <a name='id/BlockNode:00EBX73GWR008' class='aperas-anchor aperas-id'></a> A test builds content in a second mirror through the CLI and finds the project's own mirror unchanged.
+  - **Source**: <a name='id/BlockNode:00EBX73GWR009' class='aperas-anchor aperas-id'></a> The third fold pass of the threads, 2026-12-16, a friction entry of the coder's turn on result-shapes-survey.
 
 ## Sub-Parts <a name='id/BlockNode:00CF2AEAX0004' class='aperas-anchor aperas-id'></a>
 

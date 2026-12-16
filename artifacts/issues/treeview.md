@@ -20,20 +20,12 @@ description: Three open: a tombstone leak on thread removal, a tombstoned child 
   
   - **Visibility**: <a name='id/BlockNode:00E80JN0KR002' class='aperas-anchor aperas-id'></a> `tree` and `unfold` hide it correctly, since both filter tombstoned nodes at render time. `aperas show` on the parent exposes the stale reference, and a bare anchor-less `insert` after it would have needed a live anchor.
   - **Related**: <a name='id/BlockNode:00E80JN0KR003' class='aperas-anchor aperas-id'></a> Possibly [the tracked-mirror tombstone leak above](#id/BlockNode:00CRCGRGJR002), as a different symptom of the same area of the code.
-- **Full text of a subtree**: <a name='id/BlockNode:00CVMY43DR001' class='aperas-anchor aperas-id'></a> No command prints the full text of a node's descendants in one call. Reading a Report, a Freeflow section or any subtree whose children carry the content therefore takes a loop of `aperas show --text` over the ids that `tree` lists, or one `unfold` per parent. Filed 2026-10-02.
+- **`tree --detail long` has no filter for the Report subtrees**: <a name='id/BlockNode:00EBX2ZTRG001' class='aperas-anchor aperas-id'></a> Found 2026-12-16 by the second pass that folded the threads, not fixed.
   
-  - **Current commands**: <a name='id/BlockNode:00E80JN350002' class='aperas-anchor aperas-id'></a> Each one prints less than the full text of a subtree.
-    
-    - **`aperas show <ref> --text`**: <a name='id/BlockNode:00E80JN350003' class='aperas-anchor aperas-id'></a> Prints one node's exact stored text.
-    - **`aperas unfold <ref>`**: <a name='id/BlockNode:00E80JN358000' class='aperas-anchor aperas-id'></a> The read-only peek prints the text of the target, of each immediate child and of each link target. It prints them in full since the rendering fix, but only that one level.
-    - **`aperas tree`**: <a name='id/BlockNode:00E80JN358001' class='aperas-anchor aperas-id'></a> Prints titles only. `aperas tree --view <view>` adds text only for nodes the view has unfolded, one `unfold` call per node.
-  - **Cost**: <a name='id/BlockNode:00E80JN358002' class='aperas-anchor aperas-id'></a> Observed twice in the v4.3 skill task. The grapher's Turn 1 and 2 Reports needed 51 `show --text` calls to read one long Report, and the filing sweep over five Freeflow headings needed about 95. That is roughly 15 seconds per 30 calls, each one a separate process start.
-  - **Titles**: <a name='id/BlockNode:00E80JN358003' class='aperas-anchor aperas-id'></a> `tree`'s title-only output does not help choose what to read. A bullet whose lead-in is too long to become a title is listed by its block id, as the lead-in title issue in `issues/linking.md` records.
-  - **Proposed fix**: <a name='id/BlockNode:00E80JN358004' class='aperas-anchor aperas-id'></a> A depth flag on the read-only `unfold` peek, as `tree` already has `--depth`. It would print each descendant's id and full text down to that depth.
-  
-  - **Seen again**: <a name='id/BlockNode:00D7V5DRZ8001' class='aperas-anchor aperas-id'></a> 2026-10-21, by the coder in piece 8 of Batch 11, looking for the entry "Brief — piece 8" of a Report. `aperas show` of the Report gave its children as bare ids and no titles, so the coder searched the raw store with `grep` instead. The entry did not exist, since the Ask cited the wrong Report, so the cost was the detour.
-    
-    - **Refused path**: <a name='id/BlockNode:00E80JN5V0002' class='aperas-anchor aperas-id'></a> `aperas tree .threads/grapher.md#id/BlockNode:...` was refused ("isn't a tracked artifact/folder path"), while `aperas tree BlockNode:<id>` worked.
+  - **Symptom**: <a name='id/BlockNode:00EBX2ZTRG002' class='aperas-anchor aperas-id'></a> `aperas tree <ref> --detail long` prints every node of the subtree. A fold reads the Report of each turn and skips the Ask and the Work, but a task read whole prints the Work subturns too, which are the largest part of a turn.
+  - **Wanted**: <a name='id/BlockNode:00EBX2ZTRG003' class='aperas-anchor aperas-id'></a> A way to print only some subtrees of a turn, for example a flag that names the lead-in terms to keep (`Report`) or to leave out (`Work`).
+  - **Closing condition**: <a name='id/BlockNode:00EBX2ZTRG004' class='aperas-anchor aperas-id'></a> A test reads a task whole with the filter and gets the Reports and none of the Work subturns.
+  - **Source**: <a name='id/BlockNode:00EBX2ZTRG005' class='aperas-anchor aperas-id'></a> The second fold pass of the threads, 2026-12-16.
 
 ## Pending Tasks <a name='id/BlockNode:00CE1GW638009' class='aperas-anchor aperas-id'></a>
 
@@ -54,6 +46,21 @@ See [Task Breakdown](../planning/treeview.md#id/BlockNode:00CE1GW7CG003) for the
     - **Fix**: <a name='id/BlockNode:00D1BB9VE8003' class='aperas-anchor aperas-id'></a> The function now skips an href that contains `#id/`. A `path#slug` href is still baked, so the webapp can navigate it.
       
       - **Checks**: <a name='id/BlockNode:00E80JQYH0002' class='aperas-anchor aperas-id'></a> The coder reported a new standalone script that passes, and fails when the line is toggled off. Commit `0a7a226` carries a check of the single-anchor rendering, `checkSingleAnchorRendering` in `verifyLinkRefusals.ts`, which is step 13 of `verify.ts` and also run by `tests/links/refusals.test.ts`. The rendering is not otherwise checked in this record.
+- **Full text of a subtree**: <a name='id/BlockNode:00CVMY43DR001' class='aperas-anchor aperas-id'></a> No command prints the full text of a node's descendants in one call. Reading a Report, a Freeflow section or any subtree whose children carry the content therefore takes a loop of `aperas show --text` over the ids that `tree` lists, or one `unfold` per parent. Filed 2026-10-02.
+  
+  - **Current commands**: <a name='id/BlockNode:00E80JN350002' class='aperas-anchor aperas-id'></a> Each one prints less than the full text of a subtree.
+    
+    - **`aperas show <ref> --text`**: <a name='id/BlockNode:00E80JN350003' class='aperas-anchor aperas-id'></a> Prints one node's exact stored text.
+    - **`aperas unfold <ref>`**: <a name='id/BlockNode:00E80JN358000' class='aperas-anchor aperas-id'></a> The read-only peek prints the text of the target, of each immediate child and of each link target. It prints them in full since the rendering fix, but only that one level.
+    - **`aperas tree`**: <a name='id/BlockNode:00E80JN358001' class='aperas-anchor aperas-id'></a> Prints titles only. `aperas tree --view <view>` adds text only for nodes the view has unfolded, one `unfold` call per node.
+  - **Cost**: <a name='id/BlockNode:00E80JN358002' class='aperas-anchor aperas-id'></a> Observed twice in the v4.3 skill task. The grapher's Turn 1 and 2 Reports needed 51 `show --text` calls to read one long Report, and the filing sweep over five Freeflow headings needed about 95. That is roughly 15 seconds per 30 calls, each one a separate process start.
+  - **Titles**: <a name='id/BlockNode:00E80JN358003' class='aperas-anchor aperas-id'></a> `tree`'s title-only output does not help choose what to read. A bullet whose lead-in is too long to become a title is listed by its block id, as the lead-in title issue in `issues/linking.md` records.
+  - **Proposed fix**: <a name='id/BlockNode:00E80JN358004' class='aperas-anchor aperas-id'></a> A depth flag on the read-only `unfold` peek, as `tree` already has `--depth`. It would print each descendant's id and full text down to that depth.
+  
+  - **Seen again**: <a name='id/BlockNode:00D7V5DRZ8001' class='aperas-anchor aperas-id'></a> 2026-10-21, by the coder in piece 8 of Batch 11, looking for the entry "Brief — piece 8" of a Report. `aperas show` of the Report gave its children as bare ids and no titles, so the coder searched the raw store with `grep` instead. The entry did not exist, since the Ask cited the wrong Report, so the cost was the detour.
+    
+    - **Refused path**: <a name='id/BlockNode:00E80JN5V0002' class='aperas-anchor aperas-id'></a> `aperas tree .threads/grapher.md#id/BlockNode:...` was refused ("isn't a tracked artifact/folder path"), while `aperas tree BlockNode:<id>` worked.
+  - **Resolution**: <a name='id/BlockNode:00EBWMKFXG001' class='aperas-anchor aperas-id'></a> Settled and implemented on 2026-12-16 as `aperas tree <ref> --detail long`, which prints the full text of every node of the subtree in one call, instead of the depth flag on `unfold` that the proposal named. [The design](../design/treeview.md#id/BlockNode:00EBWMHB60001) states the verb and the flag, and [the history entry](../history/treeview.md#id/BlockNode:00EBWMJDER001) records the change. The real service shows it after `npm run refresh:built` and a restart.
 
 - **`Profile` and viewcone zoom**: <a name='id/BlockNode:00CE1GW63800C' class='aperas-anchor aperas-id'></a> Both `Profile`/`kg:profile` and the fix of upward-pointing links in viewcone zoom are fully implemented, as [History](../history/treeview.md#id/BlockNode:00CE1GW8T8003) records.
 - **List after a heading**: <a name='id/BlockNode:00CE1GW638008' class='aperas-anchor aperas-id'></a> A `List` isn't consumed by a preceding `Heading` the way a single paragraph already is.
@@ -85,6 +92,7 @@ See [Task Breakdown](../planning/treeview.md#id/BlockNode:00CE1GW7CG003) for the
   - **`aperas fold`**: <a name='id/BlockNode:00E80JYJ08002' class='aperas-anchor aperas-id'></a> Its own no-`--view` case isn't resolved by this. Folding presupposes some view's state to collapse, so a peek-equivalent doesn't obviously apply.
   - **Resolution**: <a name='id/BlockNode:00E80JYJ08003' class='aperas-anchor aperas-id'></a> `kgUnfold.ts` now distinguishes the outright absence of the `--view` flag from the flag present with no name following it. Absence is a peek: `runUnfold` is given `view: null`, with no `resolveTreeView` or `ensureDefaultView` call at all. The flag with no name keeps the bootstrap-and-mutate default-view behavior.
   - **Verification**: <a name='id/BlockNode:00E80JYJ08004' class='aperas-anchor aperas-id'></a> Live. A bare `aperas unfold` on an already-unfolded ref left the default view's `unfolds` count unchanged (43 -> 43), while `--view default` on a fresh ref still grew it (43 -> 44).
+  - Promoted to [Bare unfold](../design/treeview.md#id/BlockNode:00E89BSF8R004)
 - **Raw single-node inspection**: <a name='id/BlockNode:00CE1GW638006' class='aperas-anchor aperas-id'></a> No command offers it. `aperas tree` and `aperas backlinks --text` only ever show a rendered preview, the title and a truncated, anchor-stripped abstract. That is right for browsing, but not for verifying a stored field is exactly what is about to be pushed back via `aperas update` or `aperas insert`, or for reading a field no command shows at all (`props`, `tombstonedAt`).
   
   - **Other routes**: <a name='id/BlockNode:00E80JYM90002' class='aperas-anchor aperas-id'></a> `aperas project --dry-run` reconstructs real markdown, but only at the whole-artifact level. Before this, the only way to see a node's exact stored state was a direct read of `BlockNode.jsonld` or `ArtifactNode.jsonld`, outside the CLI entirely.

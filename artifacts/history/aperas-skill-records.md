@@ -5659,6 +5659,179 @@ Status: **v4.13.0** — On-demand reference manual for advanced graph mutations,
 
 Supersedes: <a name='id/BlockNode:00EBW1Y7WG00V' class='aperas-anchor aperas-id'></a> [v4.12 Status line](#id/BlockNode:00EBTEN7G0008)
 
+## v4.13.1 additions — delta on the v4 snapshot <a name='id/BlockNode:00EBWBM2C0001' class='aperas-anchor aperas-id'></a>
+
+### aperas — added units, v4.13.1 <a name='id/BlockNode:00EBWBM2C0002' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.13.1** — Base skill for all Aperas roles.
+```
+
+```
+**The fold keeps the gradient**: When a task's threads are folded at its finishing turn, every link into the task from the content graph is repointed to the extracted destination before the blocks go, and the origin gets an up link in place of the old one. Links between tasks folded in the same pass need no repointing, and a link from a task that stays into a folded one is repointed to the stub or its destination. The stub left in the thread keeps the task heading with one list item under it (what was extracted, links to the destinations, the `Transcript` paths), and a turn that yielded a lesson keeps its Turn heading as a sub-stub linked to the lesson; the stub unfolds into the destinations.
+```
+
+Supersedes: <a name='id/BlockNode:00EBWBM2C0005' class='aperas-anchor aperas-id'></a> [v4.13 Status line](#id/BlockNode:00EBW1Y7WG003), [v4.13 gradient bullet](#id/BlockNode:00EBW1Y7WG006)
+
+### aperas-coder — added units, v4.13.1 <a name='id/BlockNode:00EBWBM2C0006' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.13.1** — Coder role skill.
+```
+
+Supersedes: <a name='id/BlockNode:00EBWBM2C0008' class='aperas-anchor aperas-id'></a> [v4.13 Status line](#id/BlockNode:00EBW1Y7WG008)
+
+### aperas-grapher — added units, v4.13.1 <a name='id/BlockNode:00EBWBM2C0009' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.13.1** — Grapher role skill.
+```
+
+```
+**The stub is not uniform**: The stub keeps the task heading with one list item under it: what was extracted, links to the destinations, and the `Transcript` paths. A turn that yielded a lesson keeps its Turn heading as a sub-stub, linked to the lesson. A chain of topics that yields nothing leaves no stub at all. Topics that yield something together fold into one stub. The stub unfolds into what was extracted.
+```
+
+```
+**Scope**: Fold the finished task only, never the current one. The other tasks of its topic do not block the fold: only the task being folded must be finished.
+```
+
+```
+**Links between threads**: Links between tasks folded in the same pass need no repointing. A link from a task that stays into a folded one (the coder thread links into the grapher thread and the reverse) is repointed to the stub or its destination before the blocks go.
+```
+
+Supersedes: <a name='id/BlockNode:00EBWBM2C000E' class='aperas-anchor aperas-id'></a> [v4.13 Status line](#id/BlockNode:00EBW1Y7WG00A), [v4.13 stub unit](#id/BlockNode:00EBW1Y7WG00F), [v4.13 Scope unit](#id/BlockNode:00EBW1Y7WG00G)
+
+### aperas-orchestrator — added units, v4.13.1 <a name='id/BlockNode:00EBWBM2C000F' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.13.1** — Orchestrator role skill.
+```
+
+```
+Dispatch `aperas-grapher` for the finishing turn (promoting recurring patterns to `concepts.md` and settled outcomes to design and history, folding the task's Grapher and Coder threads into the graph (the other tasks of the topic do not block it; only the task being folded must be finished), dashboard update, link checks, staging).
+```
+
+Supersedes: <a name='id/BlockNode:00EBWBM2C000J' class='aperas-anchor aperas-id'></a> [v4.13 Status line](#id/BlockNode:00EBW1Y7WG00P), [v4.13 finishing-turn dispatch](#id/BlockNode:00EBW1Y7WG00R)
+
+### aperas/references/mechanics — added units, v4.13.1 <a name='id/BlockNode:00EBWBM2C000K' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.13.1** — On-demand reference manual for advanced graph mutations, AST parsing rules, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.
+```
+
+Supersedes: <a name='id/BlockNode:00EBWBM2C000N' class='aperas-anchor aperas-id'></a> [v4.13 Status line](#id/BlockNode:00EBW1Y7WG00T)
+
+## v4.14.0 additions — delta on the v4 snapshot <a name='id/BlockNode:00EBX2ASQ0000' class='aperas-anchor aperas-id'></a>
+
+### aperas — added units, v4.14.0 <a name='id/BlockNode:00EBX2ASQ0001' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.14.0** — Base skill for all Aperas roles.
+```
+
+```
+**The fold keeps the gradient**: When a task's threads are folded at its finishing turn, every link into the task from the content graph is repointed to the extracted destination before the blocks go, and the origin gets an up link in place of the old one. Links between tasks folded in the same pass need no repointing, and a link from a task that stays into a folded one is repointed to the stub or its destination. The stub left in the thread keeps the task heading with one list item under it (what was extracted, links to the destinations, the `Transcript` paths), and a turn that yielded a lesson keeps its Turn heading as a sub-stub linked to the lesson; the stub unfolds into the destinations.
+```
+
+```
+| Operation | Command Pattern | Key Rule / Note |
+|---|---|---|
+| **Peek / View** | `aperas unfold <ref> [--view <n>]` / `tree` | Peek node or render structured view lens |
+| **Read a Subtree** | `aperas tree <ref> --detail long [--depth <n>]` | Full text of every node of the subtree in one call, against `unfold` (one level) and `show --text` (one node); `--detail short` is the default; a link prints as title and id and is not followed |
+| **Inspect State** | `aperas show <ref> [--text]` / `backlinks` | Exact stored text, full record, or dependents |
+| **Insert Turn** | `cat turn.md \| aperas insert <id> --after <a>`| Pipes markdown AST subtree after anchor child |
+| **Zoom View** | `aperas zoom <id> --view <name>` | Re-roots view onto current Ask or Report |
+| **Update Node** | `echo "text" \| aperas update <id> [--text-only]`| `--text-only` preserves kids; bare tombstones |
+| **Insert / Reposition**| `aperas insert <par> [--after <sib>]` | Bullet `- ` inserts; no body and `< /dev/null` moves node; never `< /dev/null` on an insert with a body or pipe (it replaces the pipe, so the CLI takes it for a move) |
+| **Sweep / Service** | `aperas check-links` / `service status` | Sweeps internal links (about 2.4 s; every write already reports link breakage itself, so the sweep is the net, run by the Grapher at its finishing turn; it reports nothing on a clean graph, so a finding is new); reads the service without touching it (a restart is the user's to approve) |
+| **Flush** | `aperas flush` | Syncs every written graph to its mirror; once before `git add`, before a `grep` of the mirror, and at the end of a turn, after the last write (the Report and its zoom) |
+| **Link** | `[title](aperas://id/<ID>)` | The stored form of an internal reference, with `<ID>` the full `Kind:snowflake` id (`BlockNode:00E5…`); write it through `insert` and `update` and read it with `show --text` |
+| **Version** | `aperas --version` | Prints the version of the CLI and does not touch the service |
+```
+
+```
+aperas unfold <ref> [--view <name>]                          # Peek node or unfold into view
+aperas tree --view <name>                                    # Render structured lens of view
+aperas tree <ref> --detail long [--depth <n>]                # Full text of a whole subtree in one call
+cat turn.md | aperas insert <turn-id> --after <ask>  # Insert Work + Report tree
+aperas zoom <id> --view <name>                       # Re-root view onto Ask/Report
+echo "text" | aperas update <id> --text-only         # Update node (preserves kids)
+echo "- text" | aperas insert <par> --after <sib>    # Insert list item (needs bullet)
+aperas insert <id> --after <sib> < /dev/null         # Move node, no body (a move reads stdin to its end; a harness can leave it open). Move only: never on an insert with a body or pipe, because the redirect replaces the pipe and the CLI takes it for a move
+aperas check-links [--repair]                                # Sweep / repair link integrity
+```
+
+Supersedes: <a name='id/BlockNode:00EBX2ASQ0006' class='aperas-anchor aperas-id'></a> [v4.13.1 Status line](#id/BlockNode:00EBWBM2C0003), [v4.13.1 gradient bullet](#id/BlockNode:00EBWBM2C0004), [v4.11 Quick Syntax table](#id/BlockNode:00E9EC0VPR006), [v4.11 Common Command Patterns](#id/BlockNode:00E9EC0VPR007)
+
+### aperas-coder — added units, v4.14.0 <a name='id/BlockNode:00EBX2ASQ0007' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.14.0** — Coder role skill.
+```
+
+```
+Recover context from earlier turns in `.threads/coder.md` if continuing an active task; read a turn or a task whole with `aperas tree <id> --detail long [--depth <n>]` (full text of every node of the subtree in one call), never a whole thread.
+```
+
+Supersedes: <a name='id/BlockNode:00EBX2ASQ000A' class='aperas-anchor aperas-id'></a> [v4.13.1 Status line](#id/BlockNode:00EBWBM2C0007), [v4.4 coder recover-context unit](#id/BlockNode:00CV2CFX78019)
+
+### aperas-grapher — added units, v4.14.0 <a name='id/BlockNode:00EBX2ASQ000B' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.14.0** — Grapher role skill.
+```
+
+```
+**Fold**: After Promote and before Check Links, fold the task's threads into the graph. Only the Grapher folds, and it folds both `.threads/grapher.md` and `.threads/coder.md`. The fold replaces the prune as the way a thread shrinks. Read each turn and write little: the work is mostly reading. Read a task whole with `aperas tree <task-id> --detail long` (one call prints the full text of every node of the subtree; add `--depth <n>` to limit it) before extracting, and never print a whole thread. The design is `design/aperas-skill.md`, *Folding*.
+```
+
+```
+Unfold content: `aperas unfold <ref>` (one level); read a whole subtree with `aperas tree <ref> --detail long [--depth <n>]`, and one node's exact text with `aperas show <ref> --text`.
+```
+
+Supersedes: <a name='id/BlockNode:00EBX2ASQ000F' class='aperas-anchor aperas-id'></a> [v4.13.1 Status line](#id/BlockNode:00EBWBM2C000A), [v4.13 Fold unit](#id/BlockNode:00EBW1Y7WG00D), [v4 Unfold content unit](#id/BlockNode:00CS1593NR009)
+
+### aperas/references/mechanics — added units, v4.14.0 <a name='id/BlockNode:00EBX2ASQ000G' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.14.0** — On-demand reference manual for advanced graph mutations, AST parsing rules, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.
+```
+
+```
+Preview commands (`tree`, `unfold`, `backlinks`) display truncated abstracts (`aperas tree <ref> --detail long` prints the full text of a whole subtree). To inspect exact stored state:
+```
+
+```
+aperas show <ref>          # Full record: props, tombstonedAt, parent, children, links, text
+aperas show <ref> --text   # Exact stored text only, undecorated
+```
+
+```
+To edit safely: dump `aperas show <ref> --text > edit.txt`, modify what is needed, and `cat edit.txt | aperas update <ref>`.
+```
+
+```
+`aperas tree <ref> --detail long [--depth <n>]` prints the full text of every node of the subtree under `<ref>` in one call (`--depth n` limits how many levels). It is for reading a whole subtree, where `aperas unfold <ref>` shows one level and `aperas show <ref> --text` one node.
+```
+
+```
+**`--detail`**: `short` is the default (the abstracts of the other `tree` renders); `long` is the only other value, and any other value is refused.
+```
+
+```
+**Links**: A link prints as its title and id and is not followed into its target.
+```
+
+```
+**HTTP API**: The `tree` op takes `detail` as well.
+```
+
+```
+**Design**: `design/treeview.md`, *Rendering*, "Text of a subtree".
+```
+
+Supersedes: <a name='id/BlockNode:00EBX2ASQ000R' class='aperas-anchor aperas-id'></a> [v4.13.1 Status line](#id/BlockNode:00EBWBM2C000M), [v4.11 Raw Node State unit](#id/BlockNode:00E9EC0VPR014)
+
 ## references/mechanics.md — units recorded by hand <a name='id/BlockNode:00E89DRTC8000' class='aperas-anchor aperas-id'></a>
 
 `skill_drift.py` reads the references of the base skill together with the four `SKILL.md` files, so the units of `aperas/references/mechanics.md` are recorded in the skill deltas like those of a `SKILL.md`, from the v4.10 delta on. This section holds no record any more.

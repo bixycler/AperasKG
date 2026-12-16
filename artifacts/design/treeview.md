@@ -78,6 +78,15 @@ How a view renders: the tiers of a node, the rules of a link, folding, canonical
 
 **Full text**: <a name='id/BlockNode:00CRA8JPFR001' class='aperas-anchor aperas-id'></a> `abstract` in the tiers above is the node's complete stored text, and `aperas tree` and `aperas unfold` never truncate it, at any tier. Only `aperas backlinks --text` still returns a preview line capped in length.
 
+**Text of a subtree**: <a name='id/BlockNode:00EBWMHB60001' class='aperas-anchor aperas-id'></a> `aperas tree <ref> --detail long` prints the full stored text of every node the render shows, after its title (`title  ║  text`), where the plain render prints the title alone.
+
+- **Values**: <a name='id/BlockNode:00EBWMHB60002' class='aperas-anchor aperas-id'></a> `short` is the default and `long` is the only other value. Any other value, or the flag with no value, is refused with a message naming the two.
+- **Links**: <a name='id/BlockNode:00EBWMHB60003' class='aperas-anchor aperas-id'></a> A link in the text is not followed. It prints as its title and its id, as it does in every other render.
+- **Text**: <a name='id/BlockNode:00EBWMHB60004' class='aperas-anchor aperas-id'></a> The text is raw and may span several lines, with the same full text that the tiers above print and no cap.
+- **With a view**: <a name='id/BlockNode:00EBWMHB60005' class='aperas-anchor aperas-id'></a> `--detail long` combines with `--view`. It adds the text and changes no choice of which nodes, links or folds the view shows.
+- **Depth**: <a name='id/BlockNode:00EBWMHB60006' class='aperas-anchor aperas-id'></a> `--depth n` bounds the render as it does without the flag.
+- **HTTP API**: <a name='id/BlockNode:00EBWMHB60007' class='aperas-anchor aperas-id'></a> The `tree` op takes the same as a `detail` field, `long` or `short`, and the Rust client forwards `--detail`.
+
 **Link rules**: <a name='id/BlockNode:00CE1GW4YG004' class='aperas-anchor aperas-id'></a> A `Link`'s rendering is layered on the tier its owner earns, and it applies only when the owner is genuinely unfolded. Nothing here is stored: it is computed fresh at render time from the current `unfolds` set and the structure of the graph.
 
 - **Rule a**: <a name='id/BlockNode:00E89BNR98002' class='aperas-anchor aperas-id'></a> The link is merely listed, its owner unfolded and the link itself not. It shows the target's `{title, abstract}` as a flat preview and never recurses.
