@@ -5496,6 +5496,51 @@ Supersedes: [# RIGHT: an insert with a body takes the…](#id/BlockNode:00E8KPTJ
 Supersedes: [echo "updated text" | aperas update <ite…](#id/BlockNode:00E8KPZSN0002)
 Supersedes: [cat <temp-file>.md | aperas update <id> …](#id/BlockNode:00E8KPZSN0005)
 
+### The bare `aperas` as the Rust binary — added and superseded units, v4.11 <a name='id/BlockNode:00EBSVEYR0001' class='aperas-anchor aperas-id'></a>
+
+```
+**Everywhere else**: The bare `aperas` applies, and so it does in this repository, where it is the Rust binary that talks to the built copy of the service (the `aperas-src` command runs the checkout's source; see *Working on the Aperas checkout* in [`references/mechanics.md`](references/mechanics.md)).
+```
+
+```
+**The caller's directory**: A command starts from the caller's directory (`APERAS_CWD` when set, else the working directory) and walks up to the nearest `aperas.config.json`, which is the project. The bare `aperas` (a Rust binary) and the `aperas-src` shim keep the directory they were called from, and no recipe sets `APERAS_APEIRON_ROOT` or `APERAS_ARTIFACTS_ROOT`.
+```
+
+```
+Before handing a code change back, and at Step 7, run `npm run verify`, which runs the `commit`, `graphops`, `processes`, `caches` and `client` suites in that order, each against its own budget; the reporter prints a warning once a run is past its suite's budget. `npm run verify:processes` runs the `processes` suite alone.
+```
+
+```
+**Verify before handing back**: Run `npm run verify` (from `monorepo/`) before handing a code change back; it runs the `commit`, `graphops`, `processes`, `caches` and `client` suites in that order (each against its own budget), and the reporter prints a warning once a run is past its suite's budget. If a suite passes its budget, stop and report to the user with a `**Question — <topic>**`: the suite has outgrown its budget and needs a split. `npm run verify -- --suite demand` runs the corpus checks on a copy of the real mirror and takes more than a minute, with no budget and no warning; run it only when the user asks for it.
+```
+
+```
+**For Code/Engine changes**: Execute `npm run verify` from `monorepo/`, which runs the `commit`, `graphops`, `processes`, `caches` and `client` suites in that order, each against its own budget; the reporter prints a warning once a run is past its suite's budget.
+If a suite passes its budget, stop and report to the user: the suite has outgrown its budget and needs a split. Do not keep waiting.
+`npm run verify -- --suite demand` runs the corpus checks on a copy of the real mirror and takes more than a minute, with no budget and no warning; run it only when the user asks for it.
+```
+
+```
+**Two commands**: The bare `aperas` is a Rust binary (installed at `~/.local/bin/aperas`, a link to `monorepo/.built/current/aperas`) that talks to the service, and the service runs the built copy (with `refresh:built` it is the code the real service runs), and `aperas-src` is the shim of the source, which runs `monorepo/packages/cli/src/aperas.ts` through `tsx` so that every edit is live on the next command. Both keep the caller's directory in `APERAS_CWD`. Use `aperas-src` to try a recipe against the code under change, in a scratch project (`aperas init` in a new directory, with its own `httpPort` and `runtimeDir` turned on in its config, so that its service does not meet the real one).
+```
+
+```
+**The workflow of a change**: Verify with `npm run verify` (the `commit`, `graphops`, `processes`, `caches` and `client` suites, in that order), then `npm run refresh:built` in `monorepo/` to build the change into the built copy, then `aperas service restart`, which the user approves. A refresh whose build or smoke test fails changes nothing, and it never changes the running service, which holds its bundle open.
+```
+
+```
+**Prefix**: Where the host exports a `LD_LIBRARY_PATH` of its own libraries, a bare `npm` or `node` call fails with an OpenSSL error; run them as `env -u LD_LIBRARY_PATH npm ...`. The bare `aperas` needs no prefix, and the `aperas-src` shim sets it itself.
+```
+
+Supersedes: <a name='id/BlockNode:00EBSVEYR000A' class='aperas-anchor aperas-id'></a> [dropped unit](#id/BlockNode:00E5KGFK9800C)
+Supersedes: [dropped unit](#id/BlockNode:00E5KGFK9800D)
+Supersedes: [dropped unit](#id/BlockNode:00E5KGFK9801A)
+Supersedes: [dropped unit](#id/BlockNode:00E5KGFK9801R)
+Supersedes: [dropped unit](#id/BlockNode:00E5KGFK9804A)
+Supersedes: [dropped unit](#id/BlockNode:00E8KPTJPR00G)
+Supersedes: [dropped unit](#id/BlockNode:00E8KPTJPR00H)
+Supersedes: [dropped unit](#id/BlockNode:00E8KPTJPR00J)
+
 ## references/mechanics.md — units recorded by hand <a name='id/BlockNode:00E89DRTC8000' class='aperas-anchor aperas-id'></a>
 
 `skill_drift.py` reads the references of the base skill together with the four `SKILL.md` files, so the units of `aperas/references/mechanics.md` are recorded in the skill deltas like those of a `SKILL.md`, from the v4.10 delta on. This section holds no record any more.

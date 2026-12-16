@@ -264,11 +264,79 @@ description: Ten open, among them the HTTP path that bypasses the queue, the mis
   - **Closing condition**: <a name='id/BlockNode:00EBATKAW800P' class='aperas-anchor aperas-id'></a> The golden-only mode is built, or the migration ends and the two files go to the historical suite.
   - **Source**: <a name='id/BlockNode:00EBATKAW800Q' class='aperas-anchor aperas-id'></a> The Coder's Report of Turn 8 of `rust-migration`, 2026-12-15, and the orchestrator's decision.
 
+- **The web client's thread links stop at the stray rule**: <a name='id/BlockNode:00EBM8N868001' class='aperas-anchor aperas-id'></a> Resolved (2026-12-16). The web client sends every call to the project-level route, so a link into a thread document opens in the page.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBM8N868002' class='aperas-anchor aperas-id'></a> `packages/web/src/apiFetch.ts` sends every call to `graphs/<default graph>/<op>`. A per-graph route now rejects an argument that resolves to another graph, including the alias `.threads/` and the id of a thread node, so the page cannot follow a link into a thread document.
+  - **Wanted**: <a name='id/BlockNode:00EBM8N868003' class='aperas-anchor aperas-id'></a> The page calls the project-level twins, which must be in the browser scope, with the stray rule left as it is for API callers.
+  - **Closing condition**: <a name='id/BlockNode:00EBM8N868004' class='aperas-anchor aperas-id'></a> A link into a thread document opens in the page, and a test or a browser check shows it. File this issue as resolved when the Coder's report says so.
+  - **Source**: <a name='id/BlockNode:00EBM8N868005' class='aperas-anchor aperas-id'></a> The Coder's Turn 1 of `rust-rebuild`, the question about the web client under the stray rule, and the orchestrator's call that the page moves to the twins.
+  - **Resolution**: <a name='id/BlockNode:00EBMBAKDG001' class='aperas-anchor aperas-id'></a> Resolved (2026-12-16) by the Coder's turn after phase 1, verified by the orchestrator, who read the diff of `apiFetch.ts` and `App.tsx`. The web client sends every call to the project-level route and no longer to `graphs/<default graph>/<op>`, and the stray rule is unchanged for API callers. The page is tested from the `commit` suite of the cli package, because the web package has none; see [the web package has no test runner](#id/BlockNode:00EBMBCFF0001).
+- **The commit suite is at 46 s of its 60 s budget on `main`**: <a name='id/BlockNode:00EBM8N868006' class='aperas-anchor aperas-id'></a> Resolved (2026-12-16). The `graphops` suite is ported, and `commit` runs at 32.4 s of 60.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBM8N86G000' class='aperas-anchor aperas-id'></a> With the cases of phase 1 the `commit` suite takes 46.0 s of its 60 s, and the budget is only 14 s away. `main` holds the suites `commit`, `processes` and `caches`.
+  - **Wanted**: <a name='id/BlockNode:00EBM8N86G001' class='aperas-anchor aperas-id'></a> The split of `graphops` and `client` that `rust-bak` made, ported to `main`, so that each suite stays inside its budget.
+  - **Closing condition**: <a name='id/BlockNode:00EBM8N86G002' class='aperas-anchor aperas-id'></a> `npm run verify` is green with `commit` well inside 60 s, and the split suites are named in the verify list.
+  - **Source**: <a name='id/BlockNode:00EBM8N86G003' class='aperas-anchor aperas-id'></a> The orchestrator's verification of phase 1 of the rebuild, and the Coder's friction note on the verify list.
+  - **Resolution**: <a name='id/BlockNode:00EBMBAKHR001' class='aperas-anchor aperas-id'></a> Resolved (2026-12-16) by the split of `rust-bak` ported to `main`, verified by the orchestrator with `npm run verify`. The `graphops` suite is ported with 45 files and a budget of 60 s, and it ran 448 of 448 cases in 15.2 s. `commit` ran 1303 of 1303 in 32.4 s of 60, `processes` 28 of 28 in 21.2 s of 30 and `caches` 13 of 13 in 14.3 s of 25. The suites `client` and `compare` come with the Rust client, and they are not on `main` yet.
+- **The web package has no test runner**: <a name='id/BlockNode:00EBMBCFF0001' class='aperas-anchor aperas-id'></a> Open (2026-12-16). Its client is tested from the `commit` suite of the cli package, and the package's own type check does not pass.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBMBCFF0002' class='aperas-anchor aperas-id'></a> `packages/web` has no test runner, so `apiFetch.ts` and the page are tested only through `webClient.test.ts` in the cli package. `tsc -p packages/web/tsconfig.app.json` reports `window` not found at `apiFetch.ts(25,16)`, and it does so on `HEAD` as well, so the fix after phase 1 did not cause it.
+  - **Wanted**: <a name='id/BlockNode:00EBMBCFF0003' class='aperas-anchor aperas-id'></a> A runner in the web package for the page's own code, and a type check that passes, or a recorded reason that the package is checked from the cli package.
+  - **Closing condition**: <a name='id/BlockNode:00EBMBCFF0004' class='aperas-anchor aperas-id'></a> `tsc -p packages/web/tsconfig.app.json` reports nothing, and the web client has a test that does not live in the cli package, or the decision to keep it there is recorded in the design.
+  - **Source**: <a name='id/BlockNode:00EBMBCFF0005' class='aperas-anchor aperas-id'></a> The Coder's report on the two fixes after phase 1, and the orchestrator's verification of it.
+
+- **The client's cache of the identity does not see a config change without a restart**: <a name='id/BlockNode:00EBSA0N38001' class='aperas-anchor aperas-id'></a> The client caches the pairs, the stored shape and the operations, which it gets from `aperas service status --client-identity`, against the pid and `startedAt` of the service lock.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBSA0N38002' class='aperas-anchor aperas-id'></a> A change of the config that moves the pairs (a graph added or a path changed) leaves the cache as it was while the service keeps running. The handshake then sends the old pairs and the service refuses, or accepts a stale set, until a `service` verb or a refusal drops the cache.
+  - **Cause**: <a name='id/BlockNode:00EBSA0N38003' class='aperas-anchor aperas-id'></a> The cache key is the lock alone, and the lock does not change when the config does. The earlier Node client's identity was also fixed per process, so the gap is old, but the cache now lives across calls.
+  - **Wanted**: <a name='id/BlockNode:00EBSA0N38004' class='aperas-anchor aperas-id'></a> A key that changes with the config, for example the modification time of `aperas.config.json` added to the pid and `startedAt`.
+  - **Closing condition**: <a name='id/BlockNode:00EBSA0N38005' class='aperas-anchor aperas-id'></a> A live test changes the config of a running scratch service, and the next call sends the new pairs or refuses with the service's reason.
+  - **Source**: <a name='id/BlockNode:00EBSA0N38006' class='aperas-anchor aperas-id'></a> The Coder's Report of Turn 6 of the Rust rebuild (2026-12-16), Decision 2.
+- **The write verbs and the prompt flows are not compared byte for byte with the Node CLI**: <a name='id/BlockNode:00EBSA0N38007' class='aperas-anchor aperas-id'></a> The live test of the Rust client checks `insert`, `update`, `remove`, `revive`, `retype`, `fold`, `zoom`, `profile`, `project`, `track` and `ingest` by what they print (a regular expression) and by the file left on disk.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBSA0N38008' class='aperas-anchor aperas-id'></a> A difference of a byte in the output, the error text or the exit status of a write verb is not found. The 17 read-only calls and usage errors are compared byte for byte.
+  - **Wanted**: <a name='id/BlockNode:00EBSA0N38009' class='aperas-anchor aperas-id'></a> The comparison harness of `rust-bak` (`liveCompare.ts`, which puts a state back between two runs) comes over, and these cases join the suites.
+  - **Closing condition**: <a name='id/BlockNode:00EBSA0N3800A' class='aperas-anchor aperas-id'></a> Each write verb and each prompt flow has a case compared byte for byte, in the comparison suite of phase 4.
+  - **Source**: <a name='id/BlockNode:00EBSA0N3800B' class='aperas-anchor aperas-id'></a> The Coder's Report of Turn 5 of the Rust rebuild (2026-12-16), the third Question, with the decision that `liveCompare.ts` comes over in phase 4.
+  - **Resolution**: <a name='id/BlockNode:00EBSVV5T8001' class='aperas-anchor aperas-id'></a> Resolved (2026-12-16) by phase 4. The `compare` suite (`--suite compare`, 656 cases in 6 files, with the state put back between the two runs by `support/liveCompare.ts`) compares every write verb, `project` and the prompts of `project`, `track` and `ingest` byte for byte on standard output, standard error, the exit status, the files and the graph after. The differences that stay are accepted as pairs with their reasons. See [Built, phase 4](../planning/packaging.md#id/BlockNode:00EBSVSWAR001).
+- **The npm package ships no client binary**: <a name='id/BlockNode:00EBSVRTQ8001' class='aperas-anchor aperas-id'></a> `build.mjs` and `DIST_FILES` ship `aperas.js` as the `bin` of the npm package and no Rust binary, so a project that installs the package gets the Node CLI as its bare `aperas`.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBSVRTQ8002' class='aperas-anchor aperas-id'></a> The bare `aperas` of an npm install is `aperas.js`, which runs every verb itself, while on this machine it is the Rust binary. The two behave alike by the `compare` suite, but the install of the client is not part of the package.
+  - **Cause**: <a name='id/BlockNode:00EBSVRTQ8003' class='aperas-anchor aperas-id'></a> The client is built by `refresh:built` for the one machine. Shipping it needs a binary per platform, and a choice between a package per platform and one that builds with cargo on install.
+  - **Wanted**: <a name='id/BlockNode:00EBSVRTQ8004' class='aperas-anchor aperas-id'></a> A decision on the shape, then the package carries the client and its `bin` points at it.
+  - **Closing condition**: <a name='id/BlockNode:00EBSVRTQ8005' class='aperas-anchor aperas-id'></a> `npm install -g` of the built package on a clean machine puts the Rust binary first on the path and `aperas --version` runs it.
+  - **Source**: <a name='id/BlockNode:00EBSVRTQ8006' class='aperas-anchor aperas-id'></a> The Coder's Report of Turn 7 of the Rust rebuild (2026-12-16), the second Question, decided by the orchestrator as a later phase.
+
 ## Pending Tasks <a name='id/BlockNode:00CDDVC8N0006' class='aperas-anchor aperas-id'></a>
 
 None.
 
 ## Resolved <a name='id/BlockNode:00CDDVC8N0007' class='aperas-anchor aperas-id'></a>
+
+- **`show --text` prints a large text as one `console.log` call per line**: <a name='id/BlockNode:00EBMJX50G001' class='aperas-anchor aperas-id'></a> The Node `show --text` wrote the text with `process.stdout.write` and now prints the lines of the service's answer with `console.log`.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBMJX50G002' class='aperas-anchor aperas-id'></a> The bytes are the same and the golden passes, but a very large text is one call per line.
+  - **Wanted**: <a name='id/BlockNode:00EBMJX50G003' class='aperas-anchor aperas-id'></a> One write of the joined text. Fixed in the next turn (the orchestrator's call, 2026-12-16).
+  - **Source**: <a name='id/BlockNode:00EBMJX50G004' class='aperas-anchor aperas-id'></a> The Coder's report of the first turn of phase 2 of the Rust CLI (2026-12-16).
+  - **Resolution**: <a name='id/BlockNode:00EBMV4ZHR001' class='aperas-anchor aperas-id'></a> Resolved (2026-12-16), second turn of phase 2. The Node `show --text` writes the text of the service's answer in one write, and the golden cases pass.
+- **The replay test replaces every id by `<id>`**: <a name='id/BlockNode:00EBMJX50G005' class='aperas-anchor aperas-id'></a> The golden file numbers ids by first appearance over all 102 cases, so a replay of the 83 cases of the 15 verbs cannot reproduce `<idN>` as recorded.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBMJX50G006' class='aperas-anchor aperas-id'></a> The replay test of the lines compares with every id replaced on both sides, so a wrong id is not caught, only a wrong shape of ids.
+  - **Wanted**: <a name='id/BlockNode:00EBMJX50G007' class='aperas-anchor aperas-id'></a> The ids renumbered by first appearance over the cases that run, on both sides, so that a wrong id is caught. Fixed in the next turn (the orchestrator's call, 2026-12-16).
+  - **Source**: <a name='id/BlockNode:00EBMJX50G008' class='aperas-anchor aperas-id'></a> The Coder's report of the first turn of phase 2 of the Rust CLI (2026-12-16).
+  - **Resolution**: <a name='id/BlockNode:00EBMV4ZM0001' class='aperas-anchor aperas-id'></a> Resolved (2026-12-16), second turn of phase 2. The replay renumbers the ids by first appearance over the cases that run, on both sides, so a wrong id is caught. The orchestrator verified it with `npm run verify` (commit 1416 of 1416).
+- **The project-level twin of `track` with no paths answered 500**: <a name='id/BlockNode:00EBMV8QE8001' class='aperas-anchor aperas-id'></a> A request for the project-level twin of `track` without a list of paths failed.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBMV8QE8002' class='aperas-anchor aperas-id'></a> `runTrack` got `undefined` for the paths and the service answered 500.
+  - **Resolution**: <a name='id/BlockNode:00EBMV8QE8003' class='aperas-anchor aperas-id'></a> Resolved (2026-12-16), second turn of phase 2. `runTrack` defaults the paths to `[]`, and the sweep test covers the request.
+  - **Source**: <a name='id/BlockNode:00EBMV8QE8004' class='aperas-anchor aperas-id'></a> The Coder's report of the second turn of phase 2 of the Rust CLI (2026-12-16), found while building the lines of `track`.
+- **`tsc --noEmit -p packages/cli` reports an error in `packages/web/src/apiFetch.ts`**: <a name='id/BlockNode:00EBMV8QBR001' class='aperas-anchor aperas-id'></a> The type check of the CLI package fails at `packages/web/src/apiFetch.ts(25,16)`, on the name `window`.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBMV8QBR002' class='aperas-anchor aperas-id'></a> `webClient.test.ts` imports that file, so the type check of the CLI package reaches it and reports the name `window`. The check was clean before the web fix.
+  - **Wanted**: <a name='id/BlockNode:00EBMV8QBR003' class='aperas-anchor aperas-id'></a> A clean `tsc --noEmit -p packages/cli`. It is to be fixed in the turn of the Rust client.
+  - **Closing condition**: <a name='id/BlockNode:00EBMV8QBR004' class='aperas-anchor aperas-id'></a> `tsc --noEmit -p packages/cli` reports no error.
+  - **Resolution**: <a name='id/BlockNode:00EBSA0MWG001' class='aperas-anchor aperas-id'></a> Resolved (2026-12-16), turn of the Rust client (phase 3). `pageInfo` reads the page object through `globalThis.window?.__APERAS__` and the `declare global { interface Window }` block is gone, since nothing else read `window.__APERAS__`. `tsc --noEmit -p packages/cli` and `tsc --noEmit -p packages/web/tsconfig.app.json` report no error.
+  - **Source**: <a name='id/BlockNode:00EBMV8QBR005' class='aperas-anchor aperas-id'></a> The orchestrator's verification of the second turn of phase 2 of the Rust CLI (2026-12-16).
 
 - **Usage lines of the commands**: <a name='id/BlockNode:00CDWQ0V88002' class='aperas-anchor aperas-id'></a> Each command's own `--help` usage line prints `aperas <verb>` instead of `kg:X --`, and so does its fallback for a missing required argument. The rewrite covers all 18 `kgX.ts` files.
 
