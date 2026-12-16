@@ -3963,7 +3963,9 @@
       "BlockNode:00EBMBCFF0001",
       "BlockNode:00EBSA0N38001",
       "BlockNode:00EBSA0N38007",
-      "BlockNode:00EBSVRTQ8001"
+      "BlockNode:00EBSVRTQ8001",
+      "BlockNode:00EBTYVE4R001",
+      "BlockNode:00EBTYVE4R007"
     ]
   },
   {
@@ -4156,7 +4158,8 @@
       "BlockNode:00EB5C6WX8001",
       "BlockNode:00EBGM37W8001",
       "BlockNode:00EBSAB860001",
-      "BlockNode:00EBSW2CAG001"
+      "BlockNode:00EBSW2CAG001",
+      "BlockNode:00EBTEVPN0001"
     ]
   },
   {
@@ -72273,6 +72276,7 @@
       "BlockNode:00EAJ5GMDG001",
       "BlockNode:00EBSVZ9EG001",
       "BlockNode:00EBSVZ9EG005",
+      "BlockNode:00EBTYY17R001",
       "BlockNode:00D92HTDZG001",
       "BlockNode:00D76D48C8001"
     ]
@@ -183120,6 +183124,7 @@
       "BlockNode:00E5KGFK98001",
       "BlockNode:00E8KPJJE8001",
       "BlockNode:00E8TFRMC8001",
+      "BlockNode:00EBTEN7FR001",
       "BlockNode:00E89DRTC8000"
     ]
   },
@@ -284954,7 +284959,8 @@
       "BlockNode:00EBMTVYS8001",
       "BlockNode:00EBN20FK0001",
       "BlockNode:00EBPP55AG001",
-      "BlockNode:00EBS1JXER001"
+      "BlockNode:00EBS1JXER001",
+      "BlockNode:00EBTA4PFR001"
     ]
   },
   {
@@ -316156,16 +316162,29 @@
         "target": "BlockNode:00EBGKSTH0001",
         "props": [
           {
-            "@id": "BlockNode:00EB2A3Q6R000:links:Link:00EBGZJ6NG002:props:StringProp:00EBGZJ6NG003",
+            "@id": "BlockNode:00EB2A3Q6R000:links:Link:00EBGZJ6NG002:props:StringProp:00EBTZ0AY8000",
             "@type": "StringProp",
             "key": "position",
-            "value": "93"
+            "value": "89"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EB2A3Q6R000:links:Link:00EBTZ0AY8001",
+        "@type": "Link",
+        "target": "BlockNode:00EBSVXMZR004",
+        "props": [
+          {
+            "@id": "BlockNode:00EB2A3Q6R000:links:Link:00EBTZ0AY8001:props:StringProp:00EBTZ0AY8002",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "503"
           }
         ]
       }
     ],
     "title": "**Release**",
-    "text": "**Release**: Decided (2026-12-15, the user), and rewritten on 2026-12-16 to the decisions of [The Rust CLI as the one entry](aperas://id/BlockNode:00EBGKSTH0001). Changed: the build holds the Rust binary installed as `aperas` beside `aperas.js`, and `aperas.js` is now there for the child process of the six Node verbs, not for a shim's fallback. Unchanged: for now the client is built only into `.built/current/` for the machine it runs on, per-platform packages wait until the client works, and Windows stays out.",
+    "text": "**Release**: Decided (2026-12-15, the user), rewritten on 2026-12-16 to the decisions of [The Rust CLI as the one entry](aperas://id/BlockNode:00EBGKSTH0001), and extended the same day by the user's delivery decision. The build holds the Rust binary installed as `aperas` beside `aperas.js`, and `aperas.js` is there for the child process of the six Node verbs. The local build goes into `.built/current/` for the machine it runs on, the npm release has one package per platform for Linux x64 only (see [The npm package](aperas://id/BlockNode:00EBSVXMZR004)), and Windows stays out.",
     "parent": "BlockNode:00E9EEM3DG00E",
     "type": "listItem",
     "children": []
@@ -326980,6 +326999,8 @@
       "BlockNode:00EBMVBKG0001",
       "BlockNode:00EBSAA7E0001",
       "BlockNode:00EBSVSWAR001",
+      "BlockNode:00EBTETQCR001",
+      "BlockNode:00EBTZ2A0R001",
       "BlockNode:00EBGM11G8003"
     ]
   },
@@ -327081,21 +327102,34 @@
         ]
       },
       {
-        "@id": "BlockNode:00EBGM11G8003:links:Link:00EBSVV5X8002",
+        "@id": "BlockNode:00EBGM11G8003:links:Link:00EBTZ3FH8000",
         "@type": "Link",
-        "target": "BlockNode:00EBSVRTQ8001",
+        "target": "BlockNode:00EBTYVE4R001",
         "props": [
           {
-            "@id": "BlockNode:00EBGM11G8003:links:Link:00EBSVV5X8002:props:StringProp:00EBSVV5X8003",
+            "@id": "BlockNode:00EBGM11G8003:links:Link:00EBTZ3FH8000:props:StringProp:00EBTZ3FH8001",
             "@type": "StringProp",
             "key": "position",
-            "value": "326"
+            "value": "378"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EBGM11G8003:links:Link:00EBTZ3FH8002",
+        "@type": "Link",
+        "target": "BlockNode:00EBTYVE4R007",
+        "props": [
+          {
+            "@id": "BlockNode:00EBGM11G8003:links:Link:00EBTZ3FH8002:props:StringProp:00EBTZ3FH8003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "454"
           }
         ]
       }
     ],
     "title": "**Left**",
-    "text": "**Left**: The commits of the work of Part 4 (everything is staged, nothing committed); the Mac checks ([On a Mac](aperas://id/BlockNode:00EB2G4GBR001)); step 6; a test runner for the web package; path links and profiles for several graphs; moving the Node CLI's tests to a historical suite; and the client in the npm package ([the issue](aperas://id/BlockNode:00EBSVRTQ8001)). Whether the config validation leaves the client, and a recount of the repeated groups, stay open. The output formats as ready-made lines and the routing of the file verbs are settled (2026-12-16, the user).",
+    "text": "**Left**: The commits of the work of Part 4 (everything is staged, nothing committed); the Mac checks ([On a Mac](aperas://id/BlockNode:00EB2G4GBR001)); step 6; a test runner for the web package; path links and profiles for several graphs; moving the Node CLI's tests to a historical suite; and, for the npm package, the platforms other than Linux x64 and the registry install ([the packages of the other platforms](aperas://id/BlockNode:00EBTYVE4R001), [the registry install](aperas://id/BlockNode:00EBTYVE4R007)). Whether the config validation leaves the client, and a recount of the repeated groups, stay open. The output formats as ready-made lines and the routing of the file verbs are settled (2026-12-16, the user).",
     "parent": "BlockNode:00EBGKZ780001",
     "type": "listItem",
     "children": []
@@ -331061,7 +331095,8 @@
       "BlockNode:00EBSVRTQ8003",
       "BlockNode:00EBSVRTQ8004",
       "BlockNode:00EBSVRTQ8005",
-      "BlockNode:00EBSVRTQ8006"
+      "BlockNode:00EBSVRTQ8006",
+      "BlockNode:00EBTYVE0G001"
     ]
   },
   {
@@ -331260,10 +331295,23 @@
             "value": "17"
           }
         ]
+      },
+      {
+        "@id": "BlockNode:00EBSVSWAR00A:links:Link:00EBTZ3FK8000",
+        "@type": "Link",
+        "target": "BlockNode:00EBTZ2A0R001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBSVSWAR00A:links:Link:00EBTZ3FK8000:props:StringProp:00EBTZ3FK8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "122"
+          }
+        ]
       }
     ],
     "title": "**Open issues**",
-    "text": "**Open issues**: [The npm package ships no client binary](aperas://id/BlockNode:00EBSVRTQ8001).",
+    "text": "**Open issues**: [The npm package ships no client binary](aperas://id/BlockNode:00EBSVRTQ8001), resolved for Linux x64 in [Built, phase 6](aperas://id/BlockNode:00EBTZ2A0R001).",
     "parent": "BlockNode:00EBSVSWAR001",
     "type": "listItem",
     "children": []
@@ -331356,19 +331404,54 @@
         "target": "BlockNode:00EBSVRTQ8001",
         "props": [
           {
-            "@id": "BlockNode:00EBSVXMZR004:links:Link:00EBSVXN08001:props:StringProp:00EBSVXN08002",
+            "@id": "BlockNode:00EBSVXMZR004:links:Link:00EBSVXN08001:props:StringProp:00EBTYX0GG000",
             "@type": "StringProp",
             "key": "position",
-            "value": "97"
+            "value": "192"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EBSVXMZR004:links:Link:00EBTYX0GG001",
+        "@type": "Link",
+        "target": "BlockNode:00EBTYVE4R001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBSVXMZR004:links:Link:00EBTYX0GG001:props:StringProp:00EBTYX0GR000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "317"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EBSVXMZR004:links:Link:00EBTYX0GR001",
+        "@type": "Link",
+        "target": "BlockNode:00EBTYVE4R007",
+        "props": [
+          {
+            "@id": "BlockNode:00EBSVXMZR004:links:Link:00EBTYX0GR001:props:StringProp:00EBTYX0GR002",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "410"
           }
         ]
       }
     ],
     "title": "**The npm package**",
-    "text": "**The npm package**: It ships `aperas.js` as its `bin` and no client binary until a later phase ([the issue](aperas://id/BlockNode:00EBSVRTQ8001)).",
+    "text": "**The npm package**: Built and verified (2026-12-16): the Rust client is delivered in the npm package for Linux x64, as two packages made by `npm run pack:release -- --out <dir>`. It resolves [the issue](aperas://id/BlockNode:00EBSVRTQ8001) for that platform. The other platforms and the registry install are open in [The packages of the other platforms are not built](aperas://id/BlockNode:00EBTYVE4R001) and [The registry install and the order of publishing are not proved](aperas://id/BlockNode:00EBTYVE4R007).",
     "parent": "BlockNode:00EBSVXMZR001",
     "type": "listItem",
-    "children": []
+    "children": [
+      "BlockNode:00EBTZ0AT0001",
+      "BlockNode:00EBTZ0AT0002",
+      "BlockNode:00EBTZ0AT0003",
+      "BlockNode:00EBTZ0AT0004",
+      "BlockNode:00EBTZ0AT0005",
+      "BlockNode:00EBTZ0AT0006",
+      "BlockNode:00EBTZ0AT0007",
+      "BlockNode:00EBTZ0AT0008"
+    ]
   },
   {
     "@id": "BlockNode:00EBSVZ9EG001",
@@ -331625,10 +331708,36 @@
             "value": "133"
           }
         ]
+      },
+      {
+        "@id": "BlockNode:00EBSW2CAG006:links:Link:00EBTZ4XD8000",
+        "@type": "Link",
+        "target": "BlockNode:00EBTEVPN0001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBSW2CAG006:links:Link:00EBTZ4XD8000:props:StringProp:00EBTZ4XD8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "240"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EBSW2CAG006:links:Link:00EBTZ4XD8002",
+        "@type": "Link",
+        "target": "BlockNode:00EBTYVE4R001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBSW2CAG006:links:Link:00EBTZ4XD8002:props:StringProp:00EBTZ4XD8003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "334"
+          }
+        ]
       }
     ],
     "title": "**Issues**",
-    "text": "**Issues**: [The write verbs and the prompt flows were not compared byte for byte](aperas://id/BlockNode:00EBSA0N38007) is resolved; [the npm package ships no client binary](aperas://id/BlockNode:00EBSVRTQ8001) is open.",
+    "text": "**Issues**: [The write verbs and the prompt flows were not compared byte for byte](aperas://id/BlockNode:00EBSA0N38007) is resolved; [the npm package ships no client binary](aperas://id/BlockNode:00EBSVRTQ8001) is resolved for Linux x64 by [the release 0.5.0](aperas://id/BlockNode:00EBTEVPN0001), and the other platforms are open in [The packages of the other platforms are not built](aperas://id/BlockNode:00EBTYVE4R001).",
     "parent": "BlockNode:00EBSW2CAG001",
     "type": "listItem",
     "children": []
@@ -331639,6 +331748,1059 @@
     "title": "**Skills**",
     "text": "**Skills**: The four skill files no longer call the bare `aperas` a shim, and the eight edited units are recorded under v4.11.",
     "parent": "BlockNode:00EBSW2CAG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTA4PFR001",
+    "@type": "BlockNode",
+    "title": "**Commits, dashboard and release (user, 2026-12-16)**",
+    "text": "**Commits, dashboard and release (user, 2026-12-16)**: The user asked to commit both repos, update the dashboard with the cleanup and performance of the Rust CLI, then update the skills to a new version and release it.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBTA4PFR002",
+      "BlockNode:00EBTA4PFR003",
+      "BlockNode:00EBTA4PFR004",
+      "BlockNode:00EBTECVN0001",
+      "BlockNode:00EBTECVN0003",
+      "BlockNode:00EBTM0D68001",
+      "BlockNode:00EBTM0D68002"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBTA4PFR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBTA4PFR002:props:StringProp:00EBTA4PGG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBTA4PFR002:props:StringProp:00EBTA4PGG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Committed**",
+    "text": "**Committed**: the code repository `3083a7e` and `AperasKG` `e82c6ae` (both trees clean afterwards).",
+    "parent": "BlockNode:00EBTA4PFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTA4PFR003",
+    "@type": "BlockNode",
+    "title": "**Dashboard**",
+    "text": "**Dashboard**: new section 2a, version `1797405841-8fec`. Measured on this host, ten-run averages through the installed binary on the live service: `tree` 2.6 ms against 153 ms on Node, `show` 2.0 against 149, `flush` 2.0 against 151, `check-links` 1.8 against 154, `--version` 0.8 against 137 (about 60x to 170x); the first call after a service start pays about 160 ms once; a bare Node start is 66 ms. My first reading of the loop was ten times too high (a wrong divisor) and I corrected it from single runs before publishing.",
+    "parent": "BlockNode:00EBTA4PFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTA4PFR004",
+    "@type": "BlockNode",
+    "title": "**Decisions (user)**",
+    "text": "**Decisions (user)**: the version is 0.5.0 and the skills go from 4.11.0 to 4.12.0; the release is a local commit and the tag `v0.5.0` only, with no push and no `npm publish` (the npm package ships no client binary yet).",
+    "parent": "BlockNode:00EBTA4PFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTECVN0001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBTECVN0001:props:StringProp:00EBTECVN8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBTECVN0001:props:StringProp:00EBTECVNR000",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Release prep result (Turn 9, verified by me, 2026-12-16)**",
+    "text": "**Release prep result (Turn 9, verified by me, 2026-12-16)**: 16 files staged (versions 0.5.0 in the package, lock, crate files; `CHANGELOG.md` has `## 0.5.0 - 2026-12-16` under an empty `## Unreleased`; the README's \"shim\" section is now \"The two commands\"; the five skills' Status lines are v4.12.0). I ran all six suites: commit 1416, graphops 448, processes 28, caches 13, client 52, compare 656, inside their budgets; `check-links` clean; `skill_drift.py` names the five Status lines and four top-matter additions, to be recorded by the Grapher.",
+    "parent": "BlockNode:00EBTA4PFR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBTECVN0002"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBTECVN0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBTECVN0002:props:StringProp:00EBTECVNR001",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBTECVN0002:props:StringProp:00EBTECVNR002",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Decided by me (non-design)**",
+    "text": "**Decided by me (non-design)**: the npm package keeps shipping the Node bundle only, as decided before; the Rust binary stays under the repository-only part of the changelog until the open issue is built.",
+    "parent": "BlockNode:00EBTECVN0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTECVN0003",
+    "@type": "BlockNode",
+    "title": "**Question of the user (2026-12-16)**",
+    "text": "**Question of the user (2026-12-16)**: \"You said the shim is gone, so what do you and subagents use?\" Answer: the shim that went is the verb-choosing script of the built copy. Everyone uses the bare `aperas`, now the Rust binary (`~/.local/bin/aperas` is a symbolic link to `.built/current/aperas`). `aperas-src` stays: a two-line shell script that runs the checkout's source with `tsx` (it is a launcher, kept for running source and for tests); `aperas-dev` does the same for the `rust-bak` checkout.",
+    "parent": "BlockNode:00EBTA4PFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTEN7FR001",
+    "@type": "BlockNode",
+    "title": "## v4.12 additions — delta on the v4 snapshot",
+    "parent": "BlockNode:00E80TYAE8001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBTEN7FR002",
+      "BlockNode:00EBTEN7G0001",
+      "BlockNode:00EBTEN7G0004",
+      "BlockNode:00EBTEN7G0007"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBTEN7FR002",
+    "@type": "BlockNode",
+    "title": "### aperas — added units, v4.12",
+    "parent": "BlockNode:00EBTEN7FR001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBTEN7FR003",
+      "BlockNode:00EBTEN7G0000"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBTEN7FR003",
+    "@type": "BlockNode",
+    "title": "00EBTEN7FR003",
+    "text": "```\nStatus: **v4.12.0** — Base skill for all Aperas roles.\n```",
+    "parent": "BlockNode:00EBTEN7FR002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTEN7G0000",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBTEN7G0000:links:Link:00EBTEN7G8000",
+        "@type": "Link",
+        "target": "BlockNode:00E8THB95R002",
+        "props": [
+          {
+            "@id": "BlockNode:00EBTEN7G0000:links:Link:00EBTEN7G8000:props:StringProp:00EBTEN7G8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.11 Status line](aperas://id/BlockNode:00E8THB95R002)",
+    "parent": "BlockNode:00EBTEN7FR002",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTEN7G0001",
+    "@type": "BlockNode",
+    "title": "### aperas-grapher — added units, v4.12",
+    "parent": "BlockNode:00EBTEN7FR001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBTEN7G0002",
+      "BlockNode:00EBTEN7G0003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBTEN7G0002",
+    "@type": "BlockNode",
+    "title": "00EBTEN7G0002",
+    "text": "```\nStatus: **v4.12.0** — Grapher role skill.\n```",
+    "parent": "BlockNode:00EBTEN7G0001",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTEN7G0003",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBTEN7G0003:links:Link:00EBTEN7G8002",
+        "@type": "Link",
+        "target": "BlockNode:00E8THB95R005",
+        "props": [
+          {
+            "@id": "BlockNode:00EBTEN7G0003:links:Link:00EBTEN7G8002:props:StringProp:00EBTEN7G8003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.11 Status line](aperas://id/BlockNode:00E8THB95R005)",
+    "parent": "BlockNode:00EBTEN7G0001",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTEN7G0004",
+    "@type": "BlockNode",
+    "title": "### aperas-orchestrator — added units, v4.12",
+    "parent": "BlockNode:00EBTEN7FR001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBTEN7G0005",
+      "BlockNode:00EBTEN7G0006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBTEN7G0005",
+    "@type": "BlockNode",
+    "title": "00EBTEN7G0005",
+    "text": "```\nStatus: **v4.12.0** — Orchestrator role skill.\n```",
+    "parent": "BlockNode:00EBTEN7G0004",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTEN7G0006",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBTEN7G0006:links:Link:00EBTEN7G8004",
+        "@type": "Link",
+        "target": "BlockNode:00E8TFRMC8003",
+        "props": [
+          {
+            "@id": "BlockNode:00EBTEN7G0006:links:Link:00EBTEN7G8004:props:StringProp:00EBTEN7G8005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.11 Status line](aperas://id/BlockNode:00E8TFRMC8003)",
+    "parent": "BlockNode:00EBTEN7G0004",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTEN7G0007",
+    "@type": "BlockNode",
+    "title": "### aperas/references/mechanics — added units, v4.12",
+    "parent": "BlockNode:00EBTEN7FR001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBTEN7G0008",
+      "BlockNode:00EBTEN7G0009"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBTEN7G0008",
+    "@type": "BlockNode",
+    "title": "00EBTEN7G0008",
+    "text": "```\nStatus: **v4.12.0** — On-demand reference manual for advanced graph mutations, AST parsing rules, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.\n```",
+    "parent": "BlockNode:00EBTEN7G0007",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTEN7G0009",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBTEN7G0009:links:Link:00EBTEN7G8006",
+        "@type": "Link",
+        "target": "BlockNode:00E8THB95R008",
+        "props": [
+          {
+            "@id": "BlockNode:00EBTEN7G0009:links:Link:00EBTEN7G8006:props:StringProp:00EBTEN7G8007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.11 Status line](aperas://id/BlockNode:00E8THB95R008)",
+    "parent": "BlockNode:00EBTEN7G0007",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTETQCR001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBTETQCR001:links:Link:00EBTZ4X6R000",
+        "@type": "Link",
+        "target": "BlockNode:00EBTZ2A0R001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBTETQCR001:links:Link:00EBTZ4X6R000:props:StringProp:00EBTZ4X6R001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "343"
+          }
+        ]
+      }
+    ],
+    "title": "**Built, phase 5: the release 0.5.0 and skills 4.12.0**",
+    "text": "**Built, phase 5: the release 0.5.0 and skills 4.12.0**: Done (2026-12-16), the coder's Turn 9, verified by the orchestrator and staged, not committed. It holds the version bumps, the changelog and the READMEs. It described the Rust binary under the repository part of the changelog, because the npm package then shipped only the Node bundle; [phase 6](aperas://id/BlockNode:00EBTZ2A0R001) added the binary to the package.",
+    "parent": "BlockNode:00EBGKZ780001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTEVPN0001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBTEVPN0001:links:Link:00EBTEVPN8000",
+        "@type": "Link",
+        "target": "BlockNode:00EBTETQCR001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBTEVPN0001:links:Link:00EBTEVPN8000:props:StringProp:00EBTEVPN8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "293"
+          }
+        ]
+      }
+    ],
+    "title": "**The release 0.5.0 and skills 4.12.0**",
+    "text": "**The release 0.5.0 and skills 4.12.0**: Prepared (2026-12-16) as a local commit and tag only, not published to npm. The release holds the version bumps, the changelog and the READMEs, and the skills 4.12.0 are a version bump over the Rust-binary text already in earlier commits. Described in [Built, phase 5](aperas://id/BlockNode:00EBTETQCR001). The release also holds the Rust client for Linux x64, added the same day.",
+    "parent": "BlockNode:00CDDVCKCG003",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBTZ4XB0001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBTM0D68001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBTM0D68001:props:StringProp:00EBTM0D6R000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBTM0D68001:props:StringProp:00EBTM0D6R001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Refresh and restart (user's yes, 2026-12-16)**",
+    "text": "**Refresh and restart (user's yes, 2026-12-16)**: `npm run refresh:built` made the build of 2026-12-16T07:46:37Z (source 3f744b243bdf) and `aperas service restart` runs it (pid 3742290); the bare `aperas` reports 0.5.0 and `check-links` is clean.",
+    "parent": "BlockNode:00EBTA4PFR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTM0D68002",
+    "@type": "BlockNode",
+    "title": "**Delivery of the Rust CLI (user, 2026-12-16)**",
+    "text": "**Delivery of the Rust CLI (user, 2026-12-16)**: \"Let's discuss how to deliver the Rust CLI, without it the version 0.5 is meaningless.\" The tag `v0.5.0` and the release commit are local and unpushed, so they can move until the delivery is built. Discussion open; no decision yet.",
+    "parent": "BlockNode:00EBTA4PFR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBTQT8DG001",
+      "BlockNode:00EBTY0K9R001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBTQT8DG001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBTQT8DG001:props:StringProp:00EBTQT8E8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBTQT8DG001:props:StringProp:00EBTQT8E8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Delivery decision (user, 2026-12-16)**",
+    "text": "**Delivery decision (user, 2026-12-16)**: Per-platform packages, Linux x64 only for now, built by a script, and added directly to 0.5.0 (the tag `v0.5.0` and the release commit are local, so they move to include it).",
+    "parent": "BlockNode:00EBTM0D68002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBTQT8DG002",
+      "BlockNode:00EBTQT8DG003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBTQT8DG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBTQT8DG002:props:StringProp:00EBTQT8E8002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBTQT8DG002:props:StringProp:00EBTQT8E8003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Shape (my proposal, accepted)**",
+    "text": "**Shape (my proposal, accepted)**: the main package `aperas` keeps the Node bundle and the web assets; a package per platform holds only the binary and is listed under `optionalDependencies`; a `postinstall` puts the binary where npm's command link points so a call does not pay a Node start; without scripts a Node launcher is the fallback; the binary finds `aperas.js` beside itself or one directory up in `dist/`.",
+    "parent": "BlockNode:00EBTQT8DG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTQT8DG003",
+    "@type": "BlockNode",
+    "title": "**Decided by me (non-design)**",
+    "text": "**Decided by me (non-design)**: the platform package is named `aperas-linux-x64` (unscoped, because a scope needs an organisation); the name is one constant.",
+    "parent": "BlockNode:00EBTQT8DG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTY0K9R001",
+    "@type": "BlockNode",
+    "title": "**Delivery result (Turn 10, verified by me, 2026-12-16)**",
+    "text": "**Delivery result (Turn 10, verified by me, 2026-12-16)**: The Rust CLI is delivered in the npm package for Linux x64 as two tarballs, built by `npm run pack:release -- --out <dir>`.",
+    "parent": "BlockNode:00EBTM0D68002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBTY0K9R002",
+      "BlockNode:00EBTY0K9R003",
+      "BlockNode:00EBTY0K9R004",
+      "BlockNode:00EBTY0K9R005"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBTY0K9R002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBTY0K9R002:props:StringProp:00EBTY0KAG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBTY0K9R002:props:StringProp:00EBTY0KAG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Checks**",
+    "text": "**Checks**: commit 1417/1417, graphops 448, processes 28, caches 13, client 52, release 7 (10.9 s, its own suite, also in `demand`), compare 656; `tsc` clean; `skill_drift.py` exits 0.",
+    "parent": "BlockNode:00EBTY0K9R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTY0K9R003",
+    "@type": "BlockNode",
+    "title": "**What it holds**",
+    "text": "**What it holds**: `aperas-linux-x64-0.5.0.tgz` 295,584 bytes (the binary); `aperas-0.5.0.tgz` 2,696,041 bytes (the bundle, webapp, skills, agents in `dist/`, a Node launcher `bin/aperas` and a `postinstall` that swaps it for the binary). Without scripts the launcher works and `tree` equals the binary's byte for byte (149 ms against 155 ms for the first call).",
+    "parent": "BlockNode:00EBTY0K9R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTY0K9R004",
+    "@type": "BlockNode",
+    "title": "**Not delivered**",
+    "text": "**Not delivered**: other platforms, CI, `npm publish`, and a registry install (only local tarballs were tried).",
+    "parent": "BlockNode:00EBTY0K9R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTY0K9R005",
+    "@type": "BlockNode",
+    "title": "**Decided by me (non-design)**",
+    "text": "**Decided by me (non-design)**: `npm run build:aperas` stays as a payload-only preview; its output is not publishable and the package README says so.",
+    "parent": "BlockNode:00EBTY0K9R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTYVE0G001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBTYVE0G001:links:Link:00EBTYVE18000",
+        "@type": "Link",
+        "target": "BlockNode:00EBSVXMZR004",
+        "props": [
+          {
+            "@id": "BlockNode:00EBTYVE0G001:links:Link:00EBTYVE18000:props:StringProp:00EBTYVE1G000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "372"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved for Linux x64 (2026-12-16) by the delivery of the client in two npm packages, `aperas` and `aperas-linux-x64`, made by `npm run pack:release -- --out <dir>`. Both tarballs installed into a scratch prefix put the binary first and `aperas --version` ran it, and with `--ignore-scripts` the launcher ran the Node CLI with the same `tree` output. See [The npm package](aperas://id/BlockNode:00EBSVXMZR004); the platforms and the registry install that are not delivered are filed below.",
+    "parent": "BlockNode:00EBSVRTQ8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTYVE4R001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBTYVE4R001:props:StringProp:00EBTYVE50000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBTYVE4R001:props:StringProp:00EBTYVE50001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "00EBTYVE4R001",
+    "text": "**The packages of the other platforms are not built**",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBTYVE4R002",
+      "BlockNode:00EBTYVE4R003",
+      "BlockNode:00EBTYVE4R004",
+      "BlockNode:00EBTYVE4R005",
+      "BlockNode:00EBTYVE4R006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBTYVE4R002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBTYVE4R002:props:StringProp:00EBTYVE58000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBTYVE4R002:props:StringProp:00EBTYVE58001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: Only `aperas-linux-x64` exists, because `PLATFORMS` in `buildPlan.mjs` names one platform. An install on macOS (arm64 or x64), Linux arm64 or Windows gets the launcher, which runs the Node CLI, and never the binary.",
+    "parent": "BlockNode:00EBTYVE4R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTYVE4R003",
+    "@type": "BlockNode",
+    "title": "**Cause**",
+    "text": "**Cause**: The client is built by cargo for the machine it runs on, and no machine or job builds and tests the other targets.",
+    "parent": "BlockNode:00EBTYVE4R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTYVE4R004",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: A CI job that builds and tests the binary of each platform, one entry in `PLATFORMS` and one package per platform, published at the same version. A decision on Windows, whose command needs a `.cmd` form of the launcher.",
+    "parent": "BlockNode:00EBTYVE4R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTYVE4R005",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: `npm install -g aperas` on each platform puts the binary first on the path and `aperas --version` runs it.",
+    "parent": "BlockNode:00EBTYVE4R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTYVE4R006",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The delivery decision of the user (2026-12-16: Linux x64 only for now) and the list of what was not delivered in the Coder's Report of Turn 10 of the Rust rebuild.",
+    "parent": "BlockNode:00EBTYVE4R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTYVE4R007",
+    "@type": "BlockNode",
+    "title": "00EBTYVE4R007",
+    "text": "**The registry install and the order of publishing are not proved**",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBTYVE4R008",
+      "BlockNode:00EBTYVE4R009",
+      "BlockNode:00EBTYVE4R00A",
+      "BlockNode:00EBTYVE4R00B",
+      "BlockNode:00EBTYVE4R00C"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBTYVE4R008",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBTYVE4R008:props:StringProp:00EBTYVE58002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBTYVE4R008:props:StringProp:00EBTYVE58003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: The delivery was proved by installing the two local tarballs into a scratch prefix. No install from the registry has run, and nothing has been published.",
+    "parent": "BlockNode:00EBTYVE4R007",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTYVE4R009",
+    "@type": "BlockNode",
+    "title": "**Cause**",
+    "text": "**Cause**: A local install names both tarballs, so it does not show that npm pulls `aperas-linux-x64` as an optional dependency of `aperas` from the registry. The platform package must be published before the main package, or with it, at the same version.",
+    "parent": "BlockNode:00EBTYVE4R007",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTYVE4R00A",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: The order of publishing written down and run, the platform package first, then a registry install on a clean machine.",
+    "parent": "BlockNode:00EBTYVE4R007",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTYVE4R00B",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: `npm install -g aperas` from the registry on a clean Linux x64 machine puts the binary first on the path and `aperas --version` runs it.",
+    "parent": "BlockNode:00EBTYVE4R007",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTYVE4R00C",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's Report of Turn 10 of the Rust rebuild (2026-12-16), the list of what was not delivered.",
+    "parent": "BlockNode:00EBTYVE4R007",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTYY17R001",
+    "@type": "BlockNode",
+    "title": "**`release`**",
+    "text": "**`release`**: The tests of the release packages: the client and the payload are built, packed into the two tarballs, installed into scratch prefixes with `npm install -g --prefix`, and the installed command is run. It has a budget of 90 s at concurrency 2 *(built, measured; 7 cases in 10.9 s of 90, the orchestrator, 2026-12-16)*.",
+    "parent": "BlockNode:00D1D5F64000K",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBTYY17R002",
+      "BlockNode:00EBTYY180000"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBTYY17R002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBTYY17R002:props:StringProp:00EBTYY18G000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBTYY17R002:props:StringProp:00EBTYY18G001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Members**",
+    "text": "**Members**: The file `release/package.test.ts`. It runs against a scratch service, scratch prefixes, a scratch home and a scratch npm cache, and a machine with no cargo skips it.",
+    "parent": "BlockNode:00EBTYY17R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTYY180000",
+    "@type": "BlockNode",
+    "title": "**Outside a bare `verify`**",
+    "text": "**Outside a bare `verify`**: It is not in the suites that `npm run verify` runs, because it builds the client and the webapp. The `demand` suite includes it, and `npm run verify -- --suite release` runs it alone, when the packaging, the launcher, the `postinstall` or the client's lookup of the bundle changes.",
+    "parent": "BlockNode:00EBTYY17R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ0AT0001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBTZ0AT0001:props:StringProp:00EBTZ0ATG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBTZ0AT0001:props:StringProp:00EBTZ0ATG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The two packages**",
+    "text": "**The two packages**: `aperas` holds the Node bundle, the webapp, the skills and the agent definitions in `dist/`, with the launcher `bin/aperas` and `install.js`. `aperas-linux-x64` holds the binary only, and `aperas` lists it under `optionalDependencies` at the same version.",
+    "parent": "BlockNode:00EBSVXMZR004",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ0AT0002",
+    "@type": "BlockNode",
+    "title": "**The platforms**",
+    "text": "**The platforms**: `PLATFORMS` in `buildPlan.mjs` is the one place that names them, each as an operating system, a processor and a Rust target. The package of a platform is named `aperas-<os>-<cpu>`, unscoped because a scope needs an organisation.",
+    "parent": "BlockNode:00EBSVXMZR004",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ0AT0003",
+    "@type": "BlockNode",
+    "title": "**The command**",
+    "text": "**The command**: `bin/aperas` of the main package is the launcher, which runs the Node CLI. The `postinstall` (`install.js`) replaces it with the binary of the installed platform package by a rename, so that a link already made keeps working, and it never fails an install.",
+    "parent": "BlockNode:00EBSVXMZR004",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ0AT0004",
+    "@type": "BlockNode",
+    "title": "**Without scripts**",
+    "text": "**Without scripts**: With `--ignore-scripts`, or with no platform package for the machine, the launcher stays and the Node CLI runs with the same output. The `tree` output equals the binary's byte for byte.",
+    "parent": "BlockNode:00EBSVXMZR004",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ0AT0005",
+    "@type": "BlockNode",
+    "title": "**The lookup of the bundle**",
+    "text": "**The lookup of the bundle**: The binary looks for `aperas.js` beside itself, then in `../dist/`, which is the layout of the package. The child process of the six Node verbs runs from there.",
+    "parent": "BlockNode:00EBSVXMZR004",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ0AT0006",
+    "@type": "BlockNode",
+    "title": "**The pack script**",
+    "text": "**The pack script**: `npm run pack:release -- --out <dir>` builds the client and the payload with the webapp and writes the two tarballs. The tarballs are what is published.",
+    "parent": "BlockNode:00EBSVXMZR004",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ0AT0007",
+    "@type": "BlockNode",
+    "title": "**`build:aperas`**",
+    "text": "**`build:aperas`**: A payload-only preview that writes `packages/cli/dist/`. That directory is not publishable, because the payload of the package lives in `dist/` of the main package.",
+    "parent": "BlockNode:00EBSVXMZR004",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ0AT0008",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBTZ0AT0008:links:Link:00EBTZ0ATR000",
+        "@type": "Link",
+        "target": "BlockNode:00EBTYY17R001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBTZ0AT0008:links:Link:00EBTZ0ATR000:props:StringProp:00EBTZ0ATR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "230"
+          }
+        ]
+      }
+    ],
+    "title": "**The test**",
+    "text": "**The test**: The `release` suite packs the two tarballs and installs them into scratch prefixes in three ways: both packages, both with `--ignore-scripts`, and the main package alone. It runs the installed command each time. See [`release`](aperas://id/BlockNode:00EBTYY17R001).",
+    "parent": "BlockNode:00EBSVXMZR004",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ2A0R001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBTZ2A0R001:links:Link:00EBTZ2A18000",
+        "@type": "Link",
+        "target": "BlockNode:00EBSVXMZR004",
+        "props": [
+          {
+            "@id": "BlockNode:00EBTZ2A0R001:links:Link:00EBTZ2A18000:props:StringProp:00EBTZ2A18001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "258"
+          }
+        ]
+      }
+    ],
+    "title": "**Built, phase 6: the client in the npm package**",
+    "text": "**Built, phase 6: the client in the npm package**: Done (2026-12-16), the coder's Turn 10, verified by the orchestrator and staged, not committed. The Rust client is delivered in the npm package for Linux x64 as two packages, added to 0.5.0. The shape is in [The npm package](aperas://id/BlockNode:00EBSVXMZR004).",
+    "parent": "BlockNode:00EBGKZ780001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBTZ2A0R002",
+      "BlockNode:00EBTZ2A0R003",
+      "BlockNode:00EBTZ2A0R004",
+      "BlockNode:00EBTZ2A0R005",
+      "BlockNode:00EBTZ2A0R006",
+      "BlockNode:00EBTZ2A0R007",
+      "BlockNode:00EBTZ2A0R008",
+      "BlockNode:00EBTZ2A0R009"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBTZ2A0R002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBTZ2A0R002:props:StringProp:00EBTZ2A10000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBTZ2A0R002:props:StringProp:00EBTZ2A10001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Built**",
+    "text": "**Built**: `PLATFORMS` and `platformPackageName` in `buildPlan.mjs`, the payload step in `payload.mjs`, the pack script `packRelease.mjs` (`npm run pack:release -- --out <dir>`), the launcher `npm/launcher.mjs`, the `postinstall` `npm/install.js`, the lookup of `aperas.js` beside the binary then in `../dist/` in `node.rs`, and `build:aperas` kept as a payload-only preview. The tests are `release/package.test.ts` and the `release` suite, in `demand`.",
+    "parent": "BlockNode:00EBTZ2A0R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ2A0R003",
+    "@type": "BlockNode",
+    "title": "**The tarballs**",
+    "text": "**The tarballs**: `aperas-linux-x64-0.5.0.tgz` is 295,584 bytes (the binary, the licence and the manifest). `aperas-0.5.0.tgz` is 2,696,041 bytes (185 files: the launcher, `install.js`, `dist/` with the bundle, the webapp, the skills and the agents, and the documents).",
+    "parent": "BlockNode:00EBTZ2A0R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ2A0R004",
+    "@type": "BlockNode",
+    "title": "**Proof**",
+    "text": "**Proof**: Both tarballs installed with `npm install -g` into a scratch prefix in 0.6 s, and the installed command is the binary. With `--ignore-scripts` (0.5 s) it is the launcher, and `tree` equals the binary's byte for byte. The first `tree` took 155 ms through the binary and 149 ms through the launcher, and `service status` through `../dist/aperas.js` took 152 ms.",
+    "parent": "BlockNode:00EBTZ2A0R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ2A0R005",
+    "@type": "BlockNode",
+    "title": "**Checks**",
+    "text": "**Checks**: `commit` 1417/1417, `graphops` 448, `processes` 28, `caches` 13, `client` 52, `release` 7 (10.9 s of 90, outside a bare `verify`), `compare` 656; `tsc` is clean and `skill_drift.py` exits 0 (the orchestrator, 2026-12-16).",
+    "parent": "BlockNode:00EBTZ2A0R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ2A0R006",
+    "@type": "BlockNode",
+    "title": "**Decided by the user**",
+    "text": "**Decided by the user**: One package per platform, Linux x64 only for now, built by a script, and added directly to 0.5.0.",
+    "parent": "BlockNode:00EBTZ2A0R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ2A0R007",
+    "@type": "BlockNode",
+    "title": "**Decided by the orchestrator**",
+    "text": "**Decided by the orchestrator**: The platform package is `aperas-linux-x64`, unscoped, and its name is one constant. `build:aperas` stays as a payload-only preview.",
+    "parent": "BlockNode:00EBTZ2A0R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ2A0R008",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBTZ2A0R008:links:Link:00EBTZ2A18002",
+        "@type": "Link",
+        "target": "BlockNode:00EBTYVE4R001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBTZ2A0R008:links:Link:00EBTZ2A18002:props:StringProp:00EBTZ2A18003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "17"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EBTZ2A0R008:links:Link:00EBTZ2A18004",
+        "@type": "Link",
+        "target": "BlockNode:00EBTYVE4R007",
+        "props": [
+          {
+            "@id": "BlockNode:00EBTZ2A0R008:links:Link:00EBTZ2A18004:props:StringProp:00EBTZ2A18005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "110"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EBTZ2A0R008:links:Link:00EBTZ2A18006",
+        "@type": "Link",
+        "target": "BlockNode:00EBSVRTQ8001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBTZ2A0R008:links:Link:00EBTZ2A18006:props:StringProp:00EBTZ2A18007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "214"
+          }
+        ]
+      }
+    ],
+    "title": "**Open issues**",
+    "text": "**Open issues**: [The packages of the other platforms are not built](aperas://id/BlockNode:00EBTYVE4R001) and [The registry install and the order of publishing are not proved](aperas://id/BlockNode:00EBTYVE4R007). [The npm package ships no client binary](aperas://id/BlockNode:00EBSVRTQ8001) is resolved for Linux x64.",
+    "parent": "BlockNode:00EBTZ2A0R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ2A0R009",
+    "@type": "BlockNode",
+    "title": "**Left**",
+    "text": "**Left**: The CI builds for the other platforms, the first publish and a registry install, as the two issues say.",
+    "parent": "BlockNode:00EBTZ2A0R001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBTZ4XB0001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBTZ4XB0001:links:Link:00EBTZ4XB0004",
+        "@type": "Link",
+        "target": "BlockNode:00EBTZ2A0R001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBTZ4XB0001:links:Link:00EBTZ4XB0004:props:StringProp:00EBTZ4XB0005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "380"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EBTZ4XB0001:links:Link:00EBTZ4XB0006",
+        "@type": "Link",
+        "target": "BlockNode:00EBTYVE4R001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBTZ4XB0001:links:Link:00EBTZ4XB0006:props:StringProp:00EBTZ4XB0007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "470"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00EBTZ4XB0001:props:StringProp:00EBTZ4XB0002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBTZ4XB0001:props:StringProp:00EBTZ4XB0003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The client in the npm package**",
+    "text": "**The client in the npm package**: The release holds the binary for Linux x64 as a second package, `aperas-linux-x64`, beside `aperas` (2026-12-16, the user's decision; the tag and the release commit are local, so they move to include it). The binary is put in place by the `postinstall`, and with no scripts the Node launcher runs the Node CLI with the same output. Described in [Built, phase 6](aperas://id/BlockNode:00EBTZ2A0R001); the platforms not delivered are in [The packages of the other platforms are not built](aperas://id/BlockNode:00EBTYVE4R001).",
+    "parent": "BlockNode:00EBTEVPN0001",
     "type": "listItem",
     "children": []
   }

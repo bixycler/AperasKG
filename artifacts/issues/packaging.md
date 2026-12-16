@@ -306,6 +306,22 @@ description: Ten open, among them the HTTP path that bypasses the queue, the mis
   - **Wanted**: <a name='id/BlockNode:00EBSVRTQ8004' class='aperas-anchor aperas-id'></a> A decision on the shape, then the package carries the client and its `bin` points at it.
   - **Closing condition**: <a name='id/BlockNode:00EBSVRTQ8005' class='aperas-anchor aperas-id'></a> `npm install -g` of the built package on a clean machine puts the Rust binary first on the path and `aperas --version` runs it.
   - **Source**: <a name='id/BlockNode:00EBSVRTQ8006' class='aperas-anchor aperas-id'></a> The Coder's Report of Turn 7 of the Rust rebuild (2026-12-16), the second Question, decided by the orchestrator as a later phase.
+  - **Resolution**: <a name='id/BlockNode:00EBTYVE0G001' class='aperas-anchor aperas-id'></a> Resolved for Linux x64 (2026-12-16) by the delivery of the client in two npm packages, `aperas` and `aperas-linux-x64`, made by `npm run pack:release -- --out <dir>`. Both tarballs installed into a scratch prefix put the binary first and `aperas --version` ran it, and with `--ignore-scripts` the launcher ran the Node CLI with the same `tree` output. See [The npm package](../design/packaging.md#id/BlockNode:00EBSVXMZR004); the platforms and the registry install that are not delivered are filed below.
+
+- **The packages of the other platforms are not built**
+  
+  - **Symptom**: <a name='id/BlockNode:00EBTYVE4R002' class='aperas-anchor aperas-id'></a> Only `aperas-linux-x64` exists, because `PLATFORMS` in `buildPlan.mjs` names one platform. An install on macOS (arm64 or x64), Linux arm64 or Windows gets the launcher, which runs the Node CLI, and never the binary.
+  - **Cause**: <a name='id/BlockNode:00EBTYVE4R003' class='aperas-anchor aperas-id'></a> The client is built by cargo for the machine it runs on, and no machine or job builds and tests the other targets.
+  - **Wanted**: <a name='id/BlockNode:00EBTYVE4R004' class='aperas-anchor aperas-id'></a> A CI job that builds and tests the binary of each platform, one entry in `PLATFORMS` and one package per platform, published at the same version. A decision on Windows, whose command needs a `.cmd` form of the launcher.
+  - **Closing condition**: <a name='id/BlockNode:00EBTYVE4R005' class='aperas-anchor aperas-id'></a> `npm install -g aperas` on each platform puts the binary first on the path and `aperas --version` runs it.
+  - **Source**: <a name='id/BlockNode:00EBTYVE4R006' class='aperas-anchor aperas-id'></a> The delivery decision of the user (2026-12-16: Linux x64 only for now) and the list of what was not delivered in the Coder's Report of Turn 10 of the Rust rebuild.
+- **The registry install and the order of publishing are not proved**
+  
+  - **Symptom**: <a name='id/BlockNode:00EBTYVE4R008' class='aperas-anchor aperas-id'></a> The delivery was proved by installing the two local tarballs into a scratch prefix. No install from the registry has run, and nothing has been published.
+  - **Cause**: <a name='id/BlockNode:00EBTYVE4R009' class='aperas-anchor aperas-id'></a> A local install names both tarballs, so it does not show that npm pulls `aperas-linux-x64` as an optional dependency of `aperas` from the registry. The platform package must be published before the main package, or with it, at the same version.
+  - **Wanted**: <a name='id/BlockNode:00EBTYVE4R00A' class='aperas-anchor aperas-id'></a> The order of publishing written down and run, the platform package first, then a registry install on a clean machine.
+  - **Closing condition**: <a name='id/BlockNode:00EBTYVE4R00B' class='aperas-anchor aperas-id'></a> `npm install -g aperas` from the registry on a clean Linux x64 machine puts the binary first on the path and `aperas --version` runs it.
+  - **Source**: <a name='id/BlockNode:00EBTYVE4R00C' class='aperas-anchor aperas-id'></a> The Coder's Report of Turn 10 of the Rust rebuild (2026-12-16), the list of what was not delivered.
 
 ## Pending Tasks <a name='id/BlockNode:00CDDVC8N0006' class='aperas-anchor aperas-id'></a>
 

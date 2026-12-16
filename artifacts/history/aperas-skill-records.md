@@ -5541,6 +5541,40 @@ Supersedes: [dropped unit](#id/BlockNode:00E8KPTJPR00G)
 Supersedes: [dropped unit](#id/BlockNode:00E8KPTJPR00H)
 Supersedes: [dropped unit](#id/BlockNode:00E8KPTJPR00J)
 
+## v4.12 additions — delta on the v4 snapshot <a name='id/BlockNode:00EBTEN7FR001' class='aperas-anchor aperas-id'></a>
+
+### aperas — added units, v4.12 <a name='id/BlockNode:00EBTEN7FR002' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.12.0** — Base skill for all Aperas roles.
+```
+
+Supersedes: <a name='id/BlockNode:00EBTEN7G0000' class='aperas-anchor aperas-id'></a> [v4.11 Status line](#id/BlockNode:00E8THB95R002)
+
+### aperas-grapher — added units, v4.12 <a name='id/BlockNode:00EBTEN7G0001' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.12.0** — Grapher role skill.
+```
+
+Supersedes: <a name='id/BlockNode:00EBTEN7G0003' class='aperas-anchor aperas-id'></a> [v4.11 Status line](#id/BlockNode:00E8THB95R005)
+
+### aperas-orchestrator — added units, v4.12 <a name='id/BlockNode:00EBTEN7G0004' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.12.0** — Orchestrator role skill.
+```
+
+Supersedes: <a name='id/BlockNode:00EBTEN7G0006' class='aperas-anchor aperas-id'></a> [v4.11 Status line](#id/BlockNode:00E8TFRMC8003)
+
+### aperas/references/mechanics — added units, v4.12 <a name='id/BlockNode:00EBTEN7G0007' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.12.0** — On-demand reference manual for advanced graph mutations, AST parsing rules, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.
+```
+
+Supersedes: <a name='id/BlockNode:00EBTEN7G0009' class='aperas-anchor aperas-id'></a> [v4.11 Status line](#id/BlockNode:00E8THB95R008)
+
 ## references/mechanics.md — units recorded by hand <a name='id/BlockNode:00E89DRTC8000' class='aperas-anchor aperas-id'></a>
 
 `skill_drift.py` reads the references of the base skill together with the four `SKILL.md` files, so the units of `aperas/references/mechanics.md` are recorded in the skill deltas like those of a `SKILL.md`, from the v4.10 delta on. This section holds no record any more.
