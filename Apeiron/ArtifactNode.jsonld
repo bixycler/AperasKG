@@ -813,11 +813,11 @@
     "children": [
       "BlockNode:00CEA5MHD8001"
     ],
-    "fileHash": "871bbce079dafc549bdefab5008fa83c9beae5c5ef4a9bcf237872af8824c574",
+    "fileHash": "7eff199ce7a68bfcc9abef7e70abcafc84c15e0c35f43d2e879c42a2c657bf9e",
     "lastTrackedAt": "2026-09-22T08:08:49.651Z",
-    "ingestedHash": "871bbce079dafc549bdefab5008fa83c9beae5c5ef4a9bcf237872af8824c574",
-    "lastIngestedAt": "2026-12-13T13:36:19.830Z",
-    "projectedHash": "871bbce079dafc549bdefab5008fa83c9beae5c5ef4a9bcf237872af8824c574"
+    "ingestedHash": "7eff199ce7a68bfcc9abef7e70abcafc84c15e0c35f43d2e879c42a2c657bf9e",
+    "lastIngestedAt": "2026-12-16T09:27:22.135Z",
+    "projectedHash": "7eff199ce7a68bfcc9abef7e70abcafc84c15e0c35f43d2e879c42a2c657bf9e"
   },
   {
     "@id": "ArtifactNode:00CEA5Y4Y8000",
@@ -836,11 +836,11 @@
     "children": [
       "BlockNode:00CEA5Y5J8001"
     ],
-    "fileHash": "054403b8fe0a11261cfaddeeeeb135d7cec49d55542f6a3e737bcc8448690da4",
+    "fileHash": "98be69870edb3f4a454bfbba4bf57777c564d22feeba2e9c6912a6e028f3a212",
     "lastTrackedAt": "2026-09-22T05:31:16.879Z",
-    "ingestedHash": "054403b8fe0a11261cfaddeeeeb135d7cec49d55542f6a3e737bcc8448690da4",
-    "lastIngestedAt": "2026-12-13T06:17:04.260Z",
-    "projectedHash": "054403b8fe0a11261cfaddeeeeb135d7cec49d55542f6a3e737bcc8448690da4"
+    "ingestedHash": "98be69870edb3f4a454bfbba4bf57777c564d22feeba2e9c6912a6e028f3a212",
+    "lastIngestedAt": "2026-12-16T09:24:47.515Z",
+    "projectedHash": "98be69870edb3f4a454bfbba4bf57777c564d22feeba2e9c6912a6e028f3a212"
   },
   {
     "@id": "ArtifactNode:00CF1WZ3S0000",
@@ -1315,11 +1315,11 @@
     "children": [
       "BlockNode:00E80TYAE8001"
     ],
-    "fileHash": "b00831023a86917622fc2ef45af7ba714936e2edb96228f3b5f3baa8b4701e62",
+    "fileHash": "1be60c51a62fd6c6eed07830aeac3aa9d39826f3ab8e36cb38aac3a75757788c",
     "lastTrackedAt": "2026-12-10T09:53:36.039Z",
-    "ingestedHash": "b00831023a86917622fc2ef45af7ba714936e2edb96228f3b5f3baa8b4701e62",
-    "lastIngestedAt": "2026-12-16T07:35:38.183Z",
-    "projectedHash": "b00831023a86917622fc2ef45af7ba714936e2edb96228f3b5f3baa8b4701e62"
+    "ingestedHash": "1be60c51a62fd6c6eed07830aeac3aa9d39826f3ab8e36cb38aac3a75757788c",
+    "lastIngestedAt": "2026-12-16T09:27:22.493Z",
+    "projectedHash": "1be60c51a62fd6c6eed07830aeac3aa9d39826f3ab8e36cb38aac3a75757788c"
   },
   {
     "@id": "ArtifactNode:00E9BE7N1G000",
@@ -1338,11 +1338,11 @@
     "children": [
       "BlockNode:00E9BE7NA0001"
     ],
-    "fileHash": "c5e6cac7286a75cbd061e04261d426a5be94b18201a150f2fc6ff01b1824cc26",
+    "fileHash": "4705447d8da45dc065e1f7054e5e52d9262045c7ed9300c56da4265900a184aa",
     "lastTrackedAt": "2026-12-12T11:31:45.414Z",
-    "ingestedHash": "c5e6cac7286a75cbd061e04261d426a5be94b18201a150f2fc6ff01b1824cc26",
-    "lastIngestedAt": "2026-12-15T13:56:46.966Z",
-    "projectedHash": "c5e6cac7286a75cbd061e04261d426a5be94b18201a150f2fc6ff01b1824cc26"
+    "ingestedHash": "4705447d8da45dc065e1f7054e5e52d9262045c7ed9300c56da4265900a184aa",
+    "lastIngestedAt": "2026-12-16T09:24:47.847Z",
+    "projectedHash": "4705447d8da45dc065e1f7054e5e52d9262045c7ed9300c56da4265900a184aa"
   },
   {
     "@id": "ArtifactNode:00E9DFN7VG000",
@@ -1366,5 +1366,28 @@
     "ingestedHash": "92f729cf7d4cc563260dfdce82169337a5725f562e0117f7d35fabab06990938",
     "lastIngestedAt": "2026-12-15T03:15:09.679Z",
     "projectedHash": "92f729cf7d4cc563260dfdce82169337a5725f562e0117f7d35fabab06990938"
+  },
+  {
+    "@id": "ArtifactNode:00EBW0CE88000",
+    "@type": "ArtifactNode",
+    "props": [
+      {
+        "@id": "ArtifactNode:00EBW0CE88000:props:StringProp:00EBW0CEGR001",
+        "@type": "StringProp",
+        "key": "description",
+        "value": "The concept map shared across every concern: vocabulary, patterns and lessons promoted up from discussion and from the threads."
+      }
+    ],
+    "title": "concepts.md",
+    "text": "The vocabulary and relationships the work keeps reusing, promoted up from discussion and from the agent threads, as [the Concepts Doc](aperas://id/BlockNode:00CR3XH5DG000) describes. Recurring patterns are filed as sections of their own, and lessons go under `Lessons`.",
+    "parent": "FolderNode:00CDBYV47G000",
+    "children": [
+      "BlockNode:00EBW0CEFR001"
+    ],
+    "fileHash": "d6f6ecb877f2cc216891fec439e627597be0363fbcae57d5cd7a57484482f881",
+    "lastTrackedAt": "2026-12-16T09:23:48.642Z",
+    "ingestedHash": "d6f6ecb877f2cc216891fec439e627597be0363fbcae57d5cd7a57484482f881",
+    "lastIngestedAt": "2026-12-16T09:24:17.337Z",
+    "projectedHash": "d6f6ecb877f2cc216891fec439e627597be0363fbcae57d5cd7a57484482f881"
   }
 ]

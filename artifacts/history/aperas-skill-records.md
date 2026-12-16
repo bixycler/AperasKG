@@ -5575,6 +5575,90 @@ Status: **v4.12.0** — On-demand reference manual for advanced graph mutations,
 
 Supersedes: <a name='id/BlockNode:00EBTEN7G0009' class='aperas-anchor aperas-id'></a> [v4.11 Status line](#id/BlockNode:00E8THB95R008)
 
+## v4.13 additions — delta on the v4 snapshot <a name='id/BlockNode:00EBW1Y7WG001' class='aperas-anchor aperas-id'></a>
+
+### aperas — added units, v4.13 <a name='id/BlockNode:00EBW1Y7WG002' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.13.0** — Base skill for all Aperas roles.
+```
+
+Supersedes: <a name='id/BlockNode:00EBW1Y7WG004' class='aperas-anchor aperas-id'></a> [v4.12 Status line](#id/BlockNode:00EBTEN7FR003)
+
+```
+**Finishing Turn**: Repeat steps 6–8 as needed, then Grapher executes the finishing turn (recurring patterns to `concepts.md`, settled outcomes to design and history, then the fold of the task's two threads into the graph, which replaces the prune as the way a thread shrinks).
+```
+
+```
+**The fold keeps the gradient**: When a task's threads are folded at its finishing turn, every link into the task from the content graph is repointed to the extracted destination before the blocks go, and the origin gets an up link in place of the old one. The stub left in the thread links up to the destinations and the stub unfolds into them.
+```
+
+### aperas-coder — added units, v4.13 <a name='id/BlockNode:00EBW1Y7WG007' class='aperas-anchor aperas-id'></a>
+
+```
+**Your thread is folded, not kept**: At the task's finishing turn the Grapher folds your thread into the graph. An own-mistake `**Friction — <topic>**` is read as a lesson and goes to `concepts.md`, so state it plainly with its cause.
+```
+
+### aperas-grapher — added units, v4.13 <a name='id/BlockNode:00EBW1Y7WG009' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.13.0** — Grapher role skill.
+```
+
+Supersedes: <a name='id/BlockNode:00EBW1Y7WG00B' class='aperas-anchor aperas-id'></a> [v4.12 Status line](#id/BlockNode:00EBTEN7G0002)
+
+```
+**Lessons**: A lesson from the task goes to `Lessons` > `From Aperas` in `artifacts/concepts.md` (`ArtifactNode:00EBW0CE88000`). A role's own-mistake Friction is a lesson and not an issue, because it names no defect in the tool.
+```
+
+```
+**Fold**: After Promote and before Check Links, fold the task's threads into the graph. Only the Grapher folds, and it folds both `.threads/grapher.md` and `.threads/coder.md`. The fold replaces the prune as the way a thread shrinks. Read each turn and write little: the work is mostly reading. The design is `design/aperas-skill.md`, *Folding*.
+```
+
+```
+**Extract first**: Extract each turn's lasting content into its destination (design, history, issues, `concepts.md`) when it is missing, then repoint every link into the task's blocks from the content graph (`aperas backlinks <id> --text` lists them) to the destination before the blocks go. The cited blocks are not kept in place, and the origin gets an up link instead, which also keeps the citation direction.
+```
+
+```
+**The stub is not uniform**: A turn that yields a lesson folds up into a sub-stub of its own, linked to the lesson. A chain of topics that yields nothing leaves no stub at all. Topics that yield something together fold into one stub. The stub unfolds into what was extracted.
+```
+
+```
+**Scope**: Fold the finished task only, never the current one.
+```
+
+```
+**Backlog**: Tasks already in the threads fold in order of size, small first, in separate passes: tasks of 100 blocks or fewer first, and each very large task a pass of its own over several turns.
+```
+
+### Prune, now a fallback — added and superseded units, v4.13 <a name='id/BlockNode:00EBW1Y7WG00J' class='aperas-anchor aperas-id'></a>
+
+```
+**Prune (fallback)**: The fold is the way a thread shrinks. When a thread warned of reaching its size cap and nothing in it is foldable, tombstone finished tasks with `aperas remove`.
+```
+
+Supersedes: <a name='id/BlockNode:00EBW1Y7WG00M' class='aperas-anchor aperas-id'></a> [v4 Prune unit](#id/BlockNode:00E5KGFK98028)
+
+### aperas-orchestrator — added units, v4.13 <a name='id/BlockNode:00EBW1Y7WG00N' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.13.0** — Orchestrator role skill.
+```
+
+Supersedes: <a name='id/BlockNode:00EBW1Y7WG00Q' class='aperas-anchor aperas-id'></a> [v4.12 Status line](#id/BlockNode:00EBTEN7G0005)
+
+```
+Dispatch `aperas-grapher` for the finishing turn (promoting recurring patterns to `concepts.md` and settled outcomes to design and history, folding the task's Grapher and Coder threads into the graph, dashboard update, link checks, staging).
+```
+
+### aperas/references/mechanics — added units, v4.13 <a name='id/BlockNode:00EBW1Y7WG00S' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.13.0** — On-demand reference manual for advanced graph mutations, AST parsing rules, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.
+```
+
+Supersedes: <a name='id/BlockNode:00EBW1Y7WG00V' class='aperas-anchor aperas-id'></a> [v4.12 Status line](#id/BlockNode:00EBTEN7G0008)
+
 ## references/mechanics.md — units recorded by hand <a name='id/BlockNode:00E89DRTC8000' class='aperas-anchor aperas-id'></a>
 
 `skill_drift.py` reads the references of the base skill together with the four `SKILL.md` files, so the units of `aperas/references/mechanics.md` are recorded in the skill deltas like those of a `SKILL.md`, from the v4.10 delta on. This section holds no record any more.

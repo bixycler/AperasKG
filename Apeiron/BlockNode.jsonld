@@ -12313,7 +12313,8 @@
       "BlockNode:00D6HK42K0001",
       "BlockNode:00E8KRJDMR001",
       "BlockNode:00E8KQE20G001",
-      "BlockNode:00E8TFYPRG001"
+      "BlockNode:00E8TFYPRG001",
+      "BlockNode:00EBW20EKG001"
     ]
   },
   {
@@ -31793,7 +31794,8 @@
       "BlockNode:00E89SVGD0003",
       "BlockNode:00E89SVGD0004",
       "BlockNode:00E89SVGD0005",
-      "BlockNode:00CR3X3N08005"
+      "BlockNode:00CR3X3N08005",
+      "BlockNode:00EBW0G8ZG001"
     ]
   },
   {
@@ -183125,6 +183127,7 @@
       "BlockNode:00E8KPJJE8001",
       "BlockNode:00E8TFRMC8001",
       "BlockNode:00EBTEN7FR001",
+      "BlockNode:00EBW1Y7WG001",
       "BlockNode:00E89DRTC8000"
     ]
   },
@@ -202454,8 +202457,23 @@
   {
     "@id": "BlockNode:00E89SVBPR006",
     "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00E89SVBPR006:links:Link:00EBW0J8R8000",
+        "@type": "Link",
+        "target": "BlockNode:00EBW0G8ZG001",
+        "props": [
+          {
+            "@id": "BlockNode:00E89SVBPR006:links:Link:00EBW0J8R8000:props:StringProp:00EBW0J8R8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "344"
+          }
+        ]
+      }
+    ],
     "title": "**Promotions**",
-    "text": "**Promotions**: The coder's findings reach the formal graph only through the grapher. It promotes a finding that is a defect or a gap to an `issues/` entry in the Filing Turn that records it. Promotions of recurring patterns to `concepts.md` and of settled outcomes to design and history happen in each task's finishing step.",
+    "text": "**Promotions**: The coder's findings reach the formal graph only through the grapher. It promotes a finding that is a defect or a gap to an `issues/` entry in the Filing Turn that records it. Promotions of recurring patterns to `concepts.md` and of settled outcomes to design and history happen in each task's finishing step, together with its [fold](aperas://id/BlockNode:00EBW0G8ZG001) of the thread.",
     "parent": "BlockNode:00CR3X3N08001",
     "type": "listItem",
     "children": []
@@ -284960,7 +284978,8 @@
       "BlockNode:00EBN20FK0001",
       "BlockNode:00EBPP55AG001",
       "BlockNode:00EBS1JXER001",
-      "BlockNode:00EBTA4PFR001"
+      "BlockNode:00EBTA4PFR001",
+      "BlockNode:00EBVMXNAR001"
     ]
   },
   {
@@ -332801,6 +332820,1124 @@
     "title": "**The client in the npm package**",
     "text": "**The client in the npm package**: The release holds the binary for Linux x64 as a second package, `aperas-linux-x64`, beside `aperas` (2026-12-16, the user's decision; the tag and the release commit are local, so they move to include it). The binary is put in place by the `postinstall`, and with no scripts the Node launcher runs the Node CLI with the same output. Described in [Built, phase 6](aperas://id/BlockNode:00EBTZ2A0R001); the platforms not delivered are in [The packages of the other platforms are not built](aperas://id/BlockNode:00EBTYVE4R001).",
     "parent": "BlockNode:00EBTEVPN0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBVMXNAR001",
+    "@type": "BlockNode",
+    "title": "**Folding the threads (user, 2026-12-16)**",
+    "text": "**Folding the threads (user, 2026-12-16)**: The threads are huge, and the user wants each finished task folded up into the graph. Folding is the Aperas op that pairs with unfolding: the base is folded into the apex, and the stub left in the thread unfolds back into what was extracted.",
+    "parent": "BlockNode:00E9B94GKR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBVMXNAR002",
+      "BlockNode:00EBVMXNAR003",
+      "BlockNode:00EBVMXNAR004",
+      "BlockNode:00EBVMXNAR005",
+      "BlockNode:00EBVMXNAR006",
+      "BlockNode:00EBVMXNAR007",
+      "BlockNode:00EBVV42ZR001",
+      "BlockNode:00EBVV42ZR005",
+      "BlockNode:00EBW008M0001",
+      "BlockNode:00EBW0NEZR001",
+      "BlockNode:00EBW1J1K8001",
+      "BlockNode:00EBW27MXG001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBVMXNAR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBVMXNAR002:props:StringProp:00EBVMXNB8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBVMXNAR002:props:StringProp:00EBVMXNB8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Reading**",
+    "text": "**Reading**: The work is mostly reading each turn, and little writing.",
+    "parent": "BlockNode:00EBVMXNAR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBVMXNAR003",
+    "@type": "BlockNode",
+    "title": "**Existing finishing turn**",
+    "text": "**Existing finishing turn**: It promotes the Freeflow's finished content (patterns to `concepts.md`, outcomes to design and history) and prunes only on a size warning, by tombstone. It does not read the thread turns, so folding is a new step.",
+    "parent": "BlockNode:00EBVMXNAR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBVMXNAR004",
+    "@type": "BlockNode",
+    "title": "**Destinations**",
+    "text": "**Destinations**: Recurring patterns to `concepts.md`; open defects and gaps to `issues/`; settled outcomes to design and history; lessons to a dedicated section of the shared concepts graph, `Lessons` > `From Aperas`, an unbounded tree of lessons.",
+    "parent": "BlockNode:00EBVMXNAR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBVMXNAR005",
+    "@type": "BlockNode",
+    "title": "**Stub**",
+    "text": "**Stub**: The folded task stays in the thread as a stub that links to what was extracted.",
+    "parent": "BlockNode:00EBVMXNAR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBVMXNAR006",
+    "@type": "BlockNode",
+    "title": "**When**",
+    "text": "**When**: At each task's finishing turn, from now on. The skills are to be updated for it.",
+    "parent": "BlockNode:00EBVMXNAR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBVMXNAR007",
+    "@type": "BlockNode",
+    "title": "**Both threads**",
+    "text": "**Both threads**: The Grapher and Coder threads are folded alike.",
+    "parent": "BlockNode:00EBVMXNAR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBVV42ZR001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBVV42ZR001:props:StringProp:00EBVV4308000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBVV42ZR001:props:StringProp:00EBVV4308001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Not uniform (user, 2026-12-16)**",
+    "text": "**Not uniform (user, 2026-12-16)**: What stays in the thread depends on what is extracted, and the user corrected my reading that the existing finishing turn already promoted from the threads (it prunes, and promotes from the Freeflow only).",
+    "parent": "BlockNode:00EBVMXNAR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBVV42ZR002",
+      "BlockNode:00EBVV42ZR003",
+      "BlockNode:00EBVV42ZR004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBVV42ZR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBVV42ZR002:props:StringProp:00EBVV4308002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBVV42ZR002:props:StringProp:00EBVV4308003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**A turn that yields a lesson**",
+    "text": "**A turn that yields a lesson**: Folds up into a sub-stub of its own.",
+    "parent": "BlockNode:00EBVV42ZR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBVV42ZR003",
+    "@type": "BlockNode",
+    "title": "**A chain of topics that yields nothing**",
+    "text": "**A chain of topics that yields nothing**: Leaves no stub at all.",
+    "parent": "BlockNode:00EBVV42ZR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBVV42ZR004",
+    "@type": "BlockNode",
+    "title": "**Topics that yield something together**",
+    "text": "**Topics that yield something together**: Fold into the same stub.",
+    "parent": "BlockNode:00EBVV42ZR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBVV42ZR005",
+    "@type": "BlockNode",
+    "title": "**Backlog survey**",
+    "text": "**Backlog survey**: The user asked for a Grapher survey of both threads while the design is discussed.",
+    "parent": "BlockNode:00EBVMXNAR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW008M0001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBW008M0001:links:Link:00EBW008N0002",
+        "@type": "Link",
+        "target": "BlockNode:00EBVW2DR8000",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW008M0001:links:Link:00EBW008N0002:props:StringProp:00EBW008N0003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "80"
+          }
+        ]
+      }
+    ],
+    "title": "**Survey answers and go (user, 2026-12-16)**",
+    "text": "**Survey answers and go (user, 2026-12-16)**: The user read the backlog survey ([Report](aperas://id/BlockNode:00EBVW2DR8000)) and said yes to all of the following.",
+    "parent": "BlockNode:00EBVMXNAR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBW008M0002",
+      "BlockNode:00EBW008M0003",
+      "BlockNode:00EBW008M0004",
+      "BlockNode:00EBW008M0005",
+      "BlockNode:00EBW008M0006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW008M0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBW008M0002:props:StringProp:00EBW008N0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBW008M0002:props:StringProp:00EBW008N0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Order**",
+    "text": "**Order**: The 154 small tasks (100 blocks or fewer) fold first; the large ones (`batch-3-engine-module`, `graph-rewrite`) are separate multi-turn passes.",
+    "parent": "BlockNode:00EBW008M0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW008M0003",
+    "@type": "BlockNode",
+    "title": "**Down links**",
+    "text": "**Down links**: When a task folds, the 113 links from the content graph into thread blocks are repointed to the extracted destinations, which the Grapher extracts first when they are missing. The cited blocks are not kept in place.",
+    "parent": "BlockNode:00EBW008M0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW008M0004",
+    "@type": "BlockNode",
+    "title": "**Own-mistake Frictions**",
+    "text": "**Own-mistake Frictions**: They fold into `Lessons` > `From Aperas`.",
+    "parent": "BlockNode:00EBW008M0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW008M0005",
+    "@type": "BlockNode",
+    "title": "**`concepts.md`**",
+    "text": "**`concepts.md`**: It does not exist (the design names it, the skills promote to it, and nobody created it). It is created with the section `Lessons` > `From Aperas`.",
+    "parent": "BlockNode:00EBW008M0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW008M0006",
+    "@type": "BlockNode",
+    "title": "**Skills**",
+    "text": "**Skills**: Updated for the fold step in the finishing turn, and for the creation of `concepts.md`.",
+    "parent": "BlockNode:00EBW008M0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW0CEFR001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBW0CEFR001:links:Link:00EBW0J8NR000",
+        "@type": "Link",
+        "target": "BlockNode:00CR3XH5DG000",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW0CEFR001:links:Link:00EBW0J8NR000:props:StringProp:00EBW0J8NR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "116"
+          }
+        ]
+      }
+    ],
+    "title": "# Concepts",
+    "text": "The vocabulary and relationships the work keeps reusing, promoted up from discussion and from the agent threads, as [the Concepts Doc](aperas://id/BlockNode:00CR3XH5DG000) describes. Recurring patterns are filed as sections of their own, and lessons go under `Lessons`.",
+    "parent": "ArtifactNode:00EBW0CE88000",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBW0CEFR002"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW0CEFR002",
+    "@type": "BlockNode",
+    "title": "## Lessons",
+    "text": "A lesson is something a task taught that a later task should not have to learn again. The tree under each heading has no fixed depth and no size limit, and a lesson is a list item with a short lead-in term and the lesson after the colon.",
+    "parent": "BlockNode:00EBW0CEFR001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBW0CEFR003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW0CEFR003",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBW0CEFR003:links:Link:00EBW0J8K0000",
+        "@type": "Link",
+        "target": "BlockNode:00EBW0G8ZG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW0CEFR003:links:Link:00EBW0J8K0000:props:StringProp:00EBW0J8K0001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "106"
+          }
+        ]
+      }
+    ],
+    "title": "### From Aperas",
+    "text": "Lessons from working on Aperas itself, folded up from the Grapher and Coder threads when a task finishes ([Folding](aperas://id/BlockNode:00EBW0G8ZG001)).",
+    "parent": "BlockNode:00EBW0CEFR002",
+    "type": "heading",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW0G8ZG001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBW0G8ZG001:props:StringProp:00EBW0G90G000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBW0G8ZG001:props:StringProp:00EBW0G90G001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Folding**",
+    "text": "**Folding**: A fold extracts a finished task's lasting content from its thread into the graph and leaves a stub in its place. Folding pairs with unfolding: the base is folded into the apex, and the stub unfolds back into what was extracted. The work is mostly reading each turn and little writing.",
+    "parent": "BlockNode:00CR3X3N08004",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBW0G8ZG002",
+      "BlockNode:00EBW0G8ZR000",
+      "BlockNode:00EBW0G8ZR001",
+      "BlockNode:00EBW0G8ZR005",
+      "BlockNode:00EBW0G8ZR006",
+      "BlockNode:00EBW0G8ZR007"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW0G8ZG002",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBW0G8ZG002:links:Link:00EBW0G90R000",
+        "@type": "Link",
+        "target": "ArtifactNode:00EBW0CE88000",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW0G8ZG002:links:Link:00EBW0G90R000:props:StringProp:00EBW0G90R001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "43"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00EBW0G8ZG002:props:StringProp:00EBW0G90G002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBW0G8ZG002:props:StringProp:00EBW0G90G003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Destinations**",
+    "text": "**Destinations**: Recurring patterns go to [`concepts.md`](aperas://id/ArtifactNode:00EBW0CE88000), open defects and gaps to `issues/`, and settled outcomes to design and history. Lessons go to `Lessons` > `From Aperas` in `concepts.md`, an unbounded tree.",
+    "parent": "BlockNode:00EBW0G8ZG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW0G8ZR000",
+    "@type": "BlockNode",
+    "title": "**Lessons**",
+    "text": "**Lessons**: A lesson comes from the turns of a task, including a Friction that records the role's own mistake. Such a Friction is a lesson and not an issue, because it names no defect in the tool.",
+    "parent": "BlockNode:00EBW0G8ZG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW0G8ZR001",
+    "@type": "BlockNode",
+    "title": "**Stub**",
+    "text": "**Stub**: The folded task stays in the thread as a stub that links to what was extracted, and the stub unfolds into those destinations. What stays is not uniform, and it depends on what each part of the task yielded.",
+    "parent": "BlockNode:00EBW0G8ZG001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBW0G8ZR002",
+      "BlockNode:00EBW0G8ZR003",
+      "BlockNode:00EBW0G8ZR004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW0G8ZR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBW0G8ZR002:props:StringProp:00EBW0G90G004",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBW0G8ZR002:props:StringProp:00EBW0G90G005",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**A turn that yields a lesson**",
+    "text": "**A turn that yields a lesson**: It folds up into a sub-stub of its own, linked to the lesson.",
+    "parent": "BlockNode:00EBW0G8ZR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW0G8ZR003",
+    "@type": "BlockNode",
+    "title": "**A chain of topics that yields nothing**",
+    "text": "**A chain of topics that yields nothing**: It leaves no stub at all.",
+    "parent": "BlockNode:00EBW0G8ZR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW0G8ZR004",
+    "@type": "BlockNode",
+    "title": "**Topics that yield something together**",
+    "text": "**Topics that yield something together**: They fold into one stub.",
+    "parent": "BlockNode:00EBW0G8ZR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW0G8ZR005",
+    "@type": "BlockNode",
+    "title": "**When**",
+    "text": "**When**: A fold happens at each task's finishing turn. The Grapher thread and the Coder thread are folded alike, and the Grapher does both.",
+    "parent": "BlockNode:00EBW0G8ZG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW0G8ZR006",
+    "@type": "BlockNode",
+    "title": "**Links into the task**",
+    "text": "**Links into the task**: Before a task's blocks go, every link into them from the content graph is repointed to the extracted destination, which the Grapher extracts first when it is missing. The cited blocks are not kept in place, and the origin gets an up link instead, which also keeps the citation direction.",
+    "parent": "BlockNode:00EBW0G8ZG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW0G8ZR007",
+    "@type": "BlockNode",
+    "title": "**Backlog**",
+    "text": "**Backlog**: Tasks already in the threads fold in the order of size, small tasks first, in separate passes. The tasks of 100 blocks or fewer go first, and each very large task is a pass of its own over several turns.",
+    "parent": "BlockNode:00EBW0G8ZG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW0NEZR001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBW0NEZR001:links:Link:00EBW0NF08000",
+        "@type": "Link",
+        "target": "BlockNode:00EBW0G8ZG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW0NEZR001:links:Link:00EBW0NF08000:props:StringProp:00EBW0NF08001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "23"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EBW0NEZR001:links:Link:00EBW0NF08002",
+        "@type": "Link",
+        "target": "BlockNode:00EBW0CEFR002",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW0NEZR001:links:Link:00EBW0NF08002:props:StringProp:00EBW0NF08003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "139"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EBW0NEZR001:links:Link:00EBW0NF08004",
+        "@type": "Link",
+        "target": "BlockNode:00EBW0CEFR003",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW0NEZR001:links:Link:00EBW0NF08004:props:StringProp:00EBW0NF08005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "188"
+          }
+        ]
+      }
+    ],
+    "title": "**Filed**",
+    "text": "**Filed**: Promoted to [Folding](aperas://id/BlockNode:00EBW0G8ZG001) in the design of the Aperas skill, and `concepts.md` is created with [Lessons](aperas://id/BlockNode:00EBW0CEFR002) > [From Aperas](aperas://id/BlockNode:00EBW0CEFR003). The survey's four Questions are answered in the section above.",
+    "parent": "BlockNode:00EBVMXNAR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1J1K8001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBW1J1K8001:links:Link:00EBW1J1KR002",
+        "@type": "Link",
+        "target": "BlockNode:00EBW1CTD8006",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW1J1K8001:links:Link:00EBW1J1KR002:props:StringProp:00EBW1J1KR003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "83"
+          }
+        ]
+      }
+    ],
+    "title": "**Skills edited and verified (orchestrator, 2026-12-16)**",
+    "text": "**Skills edited and verified (orchestrator, 2026-12-16)**: The Coder's skill edit ([Report](aperas://id/BlockNode:00EBW1CTD8006)) was checked against the diff.",
+    "parent": "BlockNode:00EBVMXNAR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBW1J1K8002",
+      "BlockNode:00EBW1J1K8003",
+      "BlockNode:00EBW1J1K8004",
+      "BlockNode:00EBW1J1KG000"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW1J1K8002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBW1J1K8002:props:StringProp:00EBW1J1KR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBW1J1K8002:props:StringProp:00EBW1J1KR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Diff**",
+    "text": "**Diff**: Five files, 19 insertions and 11 deletions, all under `skills/`, each at v4.13.0; the agent definitions repeat no finishing-turn text, so they are unchanged.",
+    "parent": "BlockNode:00EBW1J1K8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1J1K8003",
+    "@type": "BlockNode",
+    "title": "**Grapher finishing turn**",
+    "text": "**Grapher finishing turn**: A new step 2, Fold, sits between Promote and Check Links; the old Prune is now step 6, the fallback for a thread over its cap with nothing foldable.",
+    "parent": "BlockNode:00EBW1J1K8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1J1K8004",
+    "@type": "BlockNode",
+    "title": "**Checks**",
+    "text": "**Checks**: `aperas check-links` is clean over 35,205 blocks; `skill_drift.py` fails with 25 findings naming the edited units, as expected until the Grapher records the v4.13.0 delta.",
+    "parent": "BlockNode:00EBW1J1K8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1J1KG000",
+    "@type": "BlockNode",
+    "title": "**Next**",
+    "text": "**Next**: The Grapher records the delta, then the session reloads the skills.",
+    "parent": "BlockNode:00EBW1J1K8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG001",
+    "@type": "BlockNode",
+    "title": "## v4.13 additions — delta on the v4 snapshot",
+    "parent": "BlockNode:00E80TYAE8001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBW1Y7WG002",
+      "BlockNode:00EBW1Y7WG007",
+      "BlockNode:00EBW1Y7WG009",
+      "BlockNode:00EBW1Y7WG00J",
+      "BlockNode:00EBW1Y7WG00N",
+      "BlockNode:00EBW1Y7WG00S"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG002",
+    "@type": "BlockNode",
+    "title": "### aperas — added units, v4.13",
+    "parent": "BlockNode:00EBW1Y7WG001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBW1Y7WG003",
+      "BlockNode:00EBW1Y7WG004",
+      "BlockNode:00EBW1Y7WG005",
+      "BlockNode:00EBW1Y7WG006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG003",
+    "@type": "BlockNode",
+    "title": "00EBW1Y7WG003",
+    "text": "```\nStatus: **v4.13.0** — Base skill for all Aperas roles.\n```",
+    "parent": "BlockNode:00EBW1Y7WG002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG004",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBW1Y7WG004:links:Link:00EBW1Y7XG000",
+        "@type": "Link",
+        "target": "BlockNode:00EBTEN7FR003",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW1Y7WG004:links:Link:00EBW1Y7XG000:props:StringProp:00EBW1Y7XG001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.12 Status line](aperas://id/BlockNode:00EBTEN7FR003)",
+    "parent": "BlockNode:00EBW1Y7WG002",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG005",
+    "@type": "BlockNode",
+    "title": "00EBW1Y7WG005",
+    "text": "```\n**Finishing Turn**: Repeat steps 6–8 as needed, then Grapher executes the finishing turn (recurring patterns to `concepts.md`, settled outcomes to design and history, then the fold of the task's two threads into the graph, which replaces the prune as the way a thread shrinks).\n```",
+    "parent": "BlockNode:00EBW1Y7WG002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG006",
+    "@type": "BlockNode",
+    "title": "00EBW1Y7WG006",
+    "text": "```\n**The fold keeps the gradient**: When a task's threads are folded at its finishing turn, every link into the task from the content graph is repointed to the extracted destination before the blocks go, and the origin gets an up link in place of the old one. The stub left in the thread links up to the destinations and the stub unfolds into them.\n```",
+    "parent": "BlockNode:00EBW1Y7WG002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG007",
+    "@type": "BlockNode",
+    "title": "### aperas-coder — added units, v4.13",
+    "parent": "BlockNode:00EBW1Y7WG001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBW1Y7WG008"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG008",
+    "@type": "BlockNode",
+    "title": "00EBW1Y7WG008",
+    "text": "```\n**Your thread is folded, not kept**: At the task's finishing turn the Grapher folds your thread into the graph. An own-mistake `**Friction — <topic>**` is read as a lesson and goes to `concepts.md`, so state it plainly with its cause.\n```",
+    "parent": "BlockNode:00EBW1Y7WG007",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG009",
+    "@type": "BlockNode",
+    "title": "### aperas-grapher — added units, v4.13",
+    "parent": "BlockNode:00EBW1Y7WG001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBW1Y7WG00A",
+      "BlockNode:00EBW1Y7WG00B",
+      "BlockNode:00EBW1Y7WG00C",
+      "BlockNode:00EBW1Y7WG00D",
+      "BlockNode:00EBW1Y7WG00E",
+      "BlockNode:00EBW1Y7WG00F",
+      "BlockNode:00EBW1Y7WG00G",
+      "BlockNode:00EBW1Y7WG00H"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00A",
+    "@type": "BlockNode",
+    "title": "00EBW1Y7WG00A",
+    "text": "```\nStatus: **v4.13.0** — Grapher role skill.\n```",
+    "parent": "BlockNode:00EBW1Y7WG009",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00B",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBW1Y7WG00B:links:Link:00EBW1Y7XG002",
+        "@type": "Link",
+        "target": "BlockNode:00EBTEN7G0002",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW1Y7WG00B:links:Link:00EBW1Y7XG002:props:StringProp:00EBW1Y7XG003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.12 Status line](aperas://id/BlockNode:00EBTEN7G0002)",
+    "parent": "BlockNode:00EBW1Y7WG009",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00C",
+    "@type": "BlockNode",
+    "title": "00EBW1Y7WG00C",
+    "text": "```\n**Lessons**: A lesson from the task goes to `Lessons` > `From Aperas` in `artifacts/concepts.md` (`ArtifactNode:00EBW0CE88000`). A role's own-mistake Friction is a lesson and not an issue, because it names no defect in the tool.\n```",
+    "parent": "BlockNode:00EBW1Y7WG009",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00D",
+    "@type": "BlockNode",
+    "title": "00EBW1Y7WG00D",
+    "text": "```\n**Fold**: After Promote and before Check Links, fold the task's threads into the graph. Only the Grapher folds, and it folds both `.threads/grapher.md` and `.threads/coder.md`. The fold replaces the prune as the way a thread shrinks. Read each turn and write little: the work is mostly reading. The design is `design/aperas-skill.md`, *Folding*.\n```",
+    "parent": "BlockNode:00EBW1Y7WG009",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00E",
+    "@type": "BlockNode",
+    "title": "00EBW1Y7WG00E",
+    "text": "```\n**Extract first**: Extract each turn's lasting content into its destination (design, history, issues, `concepts.md`) when it is missing, then repoint every link into the task's blocks from the content graph (`aperas backlinks <id> --text` lists them) to the destination before the blocks go. The cited blocks are not kept in place, and the origin gets an up link instead, which also keeps the citation direction.\n```",
+    "parent": "BlockNode:00EBW1Y7WG009",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00F",
+    "@type": "BlockNode",
+    "title": "00EBW1Y7WG00F",
+    "text": "```\n**The stub is not uniform**: A turn that yields a lesson folds up into a sub-stub of its own, linked to the lesson. A chain of topics that yields nothing leaves no stub at all. Topics that yield something together fold into one stub. The stub unfolds into what was extracted.\n```",
+    "parent": "BlockNode:00EBW1Y7WG009",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00G",
+    "@type": "BlockNode",
+    "title": "00EBW1Y7WG00G",
+    "text": "```\n**Scope**: Fold the finished task only, never the current one.\n```",
+    "parent": "BlockNode:00EBW1Y7WG009",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00H",
+    "@type": "BlockNode",
+    "title": "00EBW1Y7WG00H",
+    "text": "```\n**Backlog**: Tasks already in the threads fold in order of size, small first, in separate passes: tasks of 100 blocks or fewer first, and each very large task a pass of its own over several turns.\n```",
+    "parent": "BlockNode:00EBW1Y7WG009",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00J",
+    "@type": "BlockNode",
+    "title": "### Prune, now a fallback — added and superseded units, v4.13",
+    "parent": "BlockNode:00EBW1Y7WG001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBW1Y7WG00K",
+      "BlockNode:00EBW1Y7WG00M"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00K",
+    "@type": "BlockNode",
+    "title": "00EBW1Y7WG00K",
+    "text": "```\n**Prune (fallback)**: The fold is the way a thread shrinks. When a thread warned of reaching its size cap and nothing in it is foldable, tombstone finished tasks with `aperas remove`.\n```",
+    "parent": "BlockNode:00EBW1Y7WG00J",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00M",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBW1Y7WG00M:links:Link:00EBW1Y7XG004",
+        "@type": "Link",
+        "target": "BlockNode:00E5KGFK98028",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW1Y7WG00M:links:Link:00EBW1Y7XG004:props:StringProp:00EBW1Y7XG005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4 Prune unit](aperas://id/BlockNode:00E5KGFK98028)",
+    "parent": "BlockNode:00EBW1Y7WG00J",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00N",
+    "@type": "BlockNode",
+    "title": "### aperas-orchestrator — added units, v4.13",
+    "parent": "BlockNode:00EBW1Y7WG001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBW1Y7WG00P",
+      "BlockNode:00EBW1Y7WG00Q",
+      "BlockNode:00EBW1Y7WG00R"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00P",
+    "@type": "BlockNode",
+    "title": "00EBW1Y7WG00P",
+    "text": "```\nStatus: **v4.13.0** — Orchestrator role skill.\n```",
+    "parent": "BlockNode:00EBW1Y7WG00N",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00Q",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBW1Y7WG00Q:links:Link:00EBW1Y7XG006",
+        "@type": "Link",
+        "target": "BlockNode:00EBTEN7G0005",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW1Y7WG00Q:links:Link:00EBW1Y7XG006:props:StringProp:00EBW1Y7XG007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.12 Status line](aperas://id/BlockNode:00EBTEN7G0005)",
+    "parent": "BlockNode:00EBW1Y7WG00N",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00R",
+    "@type": "BlockNode",
+    "title": "00EBW1Y7WG00R",
+    "text": "```\nDispatch `aperas-grapher` for the finishing turn (promoting recurring patterns to `concepts.md` and settled outcomes to design and history, folding the task's Grapher and Coder threads into the graph, dashboard update, link checks, staging).\n```",
+    "parent": "BlockNode:00EBW1Y7WG00N",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00S",
+    "@type": "BlockNode",
+    "title": "### aperas/references/mechanics — added units, v4.13",
+    "parent": "BlockNode:00EBW1Y7WG001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBW1Y7WG00T",
+      "BlockNode:00EBW1Y7WG00V"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00T",
+    "@type": "BlockNode",
+    "title": "00EBW1Y7WG00T",
+    "text": "```\nStatus: **v4.13.0** — On-demand reference manual for advanced graph mutations, AST parsing rules, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.\n```",
+    "parent": "BlockNode:00EBW1Y7WG00S",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW1Y7WG00V",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBW1Y7WG00V:links:Link:00EBW1Y7XG008",
+        "@type": "Link",
+        "target": "BlockNode:00EBTEN7G0008",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW1Y7WG00V:links:Link:00EBW1Y7XG008:props:StringProp:00EBW1Y7XG009",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.12 Status line](aperas://id/BlockNode:00EBTEN7G0008)",
+    "parent": "BlockNode:00EBW1Y7WG00S",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW20EKG001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBW20EKG001:links:Link:00EBW20EM0000",
+        "@type": "Link",
+        "target": "BlockNode:00EBW1Y7WG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW20EKG001:links:Link:00EBW20EM0000:props:StringProp:00EBW20EM0001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "171"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EBW20EKG001:links:Link:00EBW20EM0002",
+        "@type": "Link",
+        "target": "BlockNode:00EBW0G8ZG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW20EKG001:links:Link:00EBW20EM0002:props:StringProp:00EBW20EM0003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "246"
+          }
+        ]
+      }
+    ],
+    "title": "**v4.13**",
+    "text": "**v4.13**: The finishing turn folds the finished task's Grapher and Coder threads into the graph, and the fold replaces the prune as the way a thread shrinks. Recorded as [the v4.13 delta](aperas://id/BlockNode:00EBW1Y7WG001), with the design in [Folding](aperas://id/BlockNode:00EBW0G8ZG001).",
+    "parent": "BlockNode:00CEA5MHD8004",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EBW20EKG002",
+      "BlockNode:00EBW20EKR000",
+      "BlockNode:00EBW20EKR001",
+      "BlockNode:00EBW20EKR002"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW20EKG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBW20EKG002:props:StringProp:00EBW20EKR003",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBW20EKG002:props:StringProp:00EBW20EKR004",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Fold**",
+    "text": "**Fold**: The Grapher extracts each turn's lasting content to design, history, issues or `concepts.md`, repoints every link into the task from the content graph, and leaves a stub that unfolds into what was extracted. The stub is not uniform: a turn that yields a lesson gets a sub-stub linked to it, and a chain of topics that yields nothing leaves none.",
+    "parent": "BlockNode:00EBW20EKG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW20EKR000",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBW20EKR000:links:Link:00EBW20EM0004",
+        "@type": "Link",
+        "target": "BlockNode:00EBW0CEFR003",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW20EKR000:links:Link:00EBW20EM0004:props:StringProp:00EBW20EM0005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "155"
+          }
+        ]
+      }
+    ],
+    "title": "**`concepts.md`**",
+    "text": "**`concepts.md`**: Created with `Lessons` > `From Aperas` as the home of lessons, and an own-mistake Friction is read as a lesson and not as an issue. See [From Aperas](aperas://id/BlockNode:00EBW0CEFR003).",
+    "parent": "BlockNode:00EBW20EKG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW20EKR001",
+    "@type": "BlockNode",
+    "title": "**Prune**",
+    "text": "**Prune**: Kept as the fallback for a thread that warned of its size cap with nothing foldable in it.",
+    "parent": "BlockNode:00EBW20EKG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW20EKR002",
+    "@type": "BlockNode",
+    "title": "**Open**",
+    "text": "**Open**: No thread has been folded yet, and the backlog is folded small tasks first.",
+    "parent": "BlockNode:00EBW20EKG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW27MXG001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBW27MXG001:links:Link:00EBW27MY8000",
+        "@type": "Link",
+        "target": "BlockNode:00EBW0G8ZG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW27MXG001:links:Link:00EBW27MY8000:props:StringProp:00EBW27MY8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "59"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EBW27MXG001:links:Link:00EBW27MY8002",
+        "@type": "Link",
+        "target": "ArtifactNode:00EBW0CE88000",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW27MXG001:links:Link:00EBW27MY8002:props:StringProp:00EBW27MY8003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "124"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EBW27MXG001:links:Link:00EBW27MY8004",
+        "@type": "Link",
+        "target": "BlockNode:00EBW1Y7WG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW27MXG001:links:Link:00EBW27MY8004:props:StringProp:00EBW27MY8005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "192"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EBW27MXG001:links:Link:00EBW27MY8006",
+        "@type": "Link",
+        "target": "BlockNode:00EBW20EKG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW27MXG001:links:Link:00EBW27MY8006:props:StringProp:00EBW27MY8007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "247"
+          }
+        ]
+      }
+    ],
+    "title": "**Filed (orchestrator, 2026-12-16)**",
+    "text": "**Filed (orchestrator, 2026-12-16)**: The fold is filed in [Folding](aperas://id/BlockNode:00EBW0G8ZG001) in the design, in [`concepts.md`](aperas://id/ArtifactNode:00EBW0CE88000), and in the [v4.13 delta](aperas://id/BlockNode:00EBW1Y7WG001) and [milestone](aperas://id/BlockNode:00EBW20EKG001) of the skills' history.",
+    "parent": "BlockNode:00EBVMXNAR001",
     "type": "listItem",
     "children": []
   }
