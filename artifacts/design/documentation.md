@@ -55,21 +55,21 @@ artifacts/
 
 ### Document-Level Skeletons <a name='id/BlockNode:00CDD68E8000H' class='aperas-anchor aperas-id'></a>
 
-To ensure uniformity across the corpus, each concern document should follow a strict top-level heading structure. Standardizing these paths (e.g., `design/crud.md/Data-Model`) allows the agent to reliably address them.
+To ensure uniformity across the corpus, each concern document follows one structure: a single `#` title and its fixed sections as `##` headings beneath it. Standardizing these paths (e.g., `design/crud.md/Data-Model`) allows the agent to reliably address them.
 
 - **Design Docs**: <a name='id/BlockNode:00CDD68E8000J' class='aperas-anchor aperas-id'></a> `design/*.md` holds only normative, current-state architectural facts, with no "I think we should...".
   
-  - **`# Context`**: <a name='id/BlockNode:00CDD68E8000K' class='aperas-anchor aperas-id'></a> A factual index of this concern's discussion, issue, planning and history docs. It holds one link per doc with a brief, non-argumentative summary, saying what exists and not why. Rationale, rejected alternatives and narrative stay in the linked Discussion doc, never inline here.
-  - **Other sections**: <a name='id/BlockNode:00CDD68E8000M' class='aperas-anchor aperas-id'></a> `# Architecture`, `# Topology`, `# Workflows`.
+  - **`## Context`**: <a name='id/BlockNode:00CDD68E8000K' class='aperas-anchor aperas-id'></a> A factual index of this concern's discussion, issue, planning and history docs. It holds one link per doc with a brief, non-argumentative summary, saying what exists and not why. Rationale, rejected alternatives and narrative stay in the linked Discussion doc, never inline here.
+  - **Other sections**: <a name='id/BlockNode:00CDD68E8000M' class='aperas-anchor aperas-id'></a> `## Architecture`, `## Topology`, `## Workflows`.
 - **Issue Docs**: <a name='id/BlockNode:00CDD68E8000N' class='aperas-anchor aperas-id'></a> `issues/*.md` holds actionable, resolvable nodes.
   
-  - **Sections**: <a name='id/BlockNode:00CDD68E8000P' class='aperas-anchor aperas-id'></a> `# Open Issues`, `# Pending Tasks`, `# Resolved`.
+  - **Sections**: <a name='id/BlockNode:00CDD68E8000P' class='aperas-anchor aperas-id'></a> `## Open Issues`, `## Pending Tasks`, `## Resolved`.
 - **Planning Docs**: <a name='id/BlockNode:00CDD68E8000Q' class='aperas-anchor aperas-id'></a> `planning/*.md` holds actionable steps and plans for implementation.
   
-  - **Sections**: <a name='id/BlockNode:00CDD68E8000R' class='aperas-anchor aperas-id'></a> `# Implementation Plan`, `# Task Breakdown`, `# Verification Plan`.
+  - **Sections**: <a name='id/BlockNode:00CDD68E8000R' class='aperas-anchor aperas-id'></a> `## Implementation Plan`, `## Task Breakdown`, `## Verification Plan`.
 - **History Docs**: <a name='id/BlockNode:00CDD68E88000' class='aperas-anchor aperas-id'></a> `history/*.md` holds chronological or state-based facts.
   
-  - **Sections**: <a name='id/BlockNode:00CDD68E88001' class='aperas-anchor aperas-id'></a> `# Current Status`, `# Milestones`.
+  - **Sections**: <a name='id/BlockNode:00CDD68E88001' class='aperas-anchor aperas-id'></a> `## Current Status`, `## Milestones`.
 
 ## Workflows <a name='id/BlockNode:00CDD68E88002' class='aperas-anchor aperas-id'></a>
 

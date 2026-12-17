@@ -3054,7 +3054,7 @@
     "@id": "BlockNode:00CDD68E8000H",
     "@type": "BlockNode",
     "title": "### Document-Level Skeletons",
-    "text": "To ensure uniformity across the corpus, each concern document should follow a strict top-level heading structure. Standardizing these paths (e.g., `design/crud.md/Data-Model`) allows the agent to reliably address them.",
+    "text": "To ensure uniformity across the corpus, each concern document follows one structure: a single `#` title and its fixed sections as `##` headings beneath it. Standardizing these paths (e.g., `design/crud.md/Data-Model`) allows the agent to reliably address them.",
     "parent": "BlockNode:00CDD68E8000E",
     "type": "heading",
     "children": [
@@ -3107,8 +3107,8 @@
         "value": "1"
       }
     ],
-    "title": "**`# Context`**",
-    "text": "**`# Context`**: A factual index of this concern's discussion, issue, planning and history docs. It holds one link per doc with a brief, non-argumentative summary, saying what exists and not why. Rationale, rejected alternatives and narrative stay in the linked Discussion doc, never inline here.",
+    "title": "**`## Context`**",
+    "text": "**`## Context`**: A factual index of this concern's discussion, issue, planning and history docs. It holds one link per doc with a brief, non-argumentative summary, saying what exists and not why. Rationale, rejected alternatives and narrative stay in the linked Discussion doc, never inline here.",
     "parent": "BlockNode:00CDD68E8000J",
     "type": "listItem",
     "children": []
@@ -3117,7 +3117,7 @@
     "@id": "BlockNode:00CDD68E8000M",
     "@type": "BlockNode",
     "title": "**Other sections**",
-    "text": "**Other sections**: `# Architecture`, `# Topology`, `# Workflows`.",
+    "text": "**Other sections**: `## Architecture`, `## Topology`, `## Workflows`.",
     "parent": "BlockNode:00CDD68E8000J",
     "type": "listItem",
     "children": []
@@ -3151,7 +3151,7 @@
       }
     ],
     "title": "**Sections**",
-    "text": "**Sections**: `# Open Issues`, `# Pending Tasks`, `# Resolved`.",
+    "text": "**Sections**: `## Open Issues`, `## Pending Tasks`, `## Resolved`.",
     "parent": "BlockNode:00CDD68E8000N",
     "type": "listItem",
     "children": []
@@ -3185,7 +3185,7 @@
       }
     ],
     "title": "**Sections**",
-    "text": "**Sections**: `# Implementation Plan`, `# Task Breakdown`, `# Verification Plan`.",
+    "text": "**Sections**: `## Implementation Plan`, `## Task Breakdown`, `## Verification Plan`.",
     "parent": "BlockNode:00CDD68E8000Q",
     "type": "listItem",
     "children": []
@@ -3219,7 +3219,7 @@
       }
     ],
     "title": "**Sections**",
-    "text": "**Sections**: `# Current Status`, `# Milestones`.",
+    "text": "**Sections**: `## Current Status`, `## Milestones`.",
     "parent": "BlockNode:00CDD68E88000",
     "type": "listItem",
     "children": []
@@ -3492,11 +3492,10 @@
     "parent": "BlockNode:00CDD68FE0001",
     "type": "heading",
     "children": [
-      "BlockNode:00ECKS4H6G001",
       "BlockNode:00ECKS4H6R002",
       "BlockNode:00ECKS4H6R006",
       "BlockNode:00ECKS4H6R00A",
-      "BlockNode:00ECKS4H6R00E"
+      "BlockNode:00ECMVWFRG001"
     ]
   },
   {
@@ -3515,7 +3514,9 @@
     "parent": "BlockNode:00CDD68FE0001",
     "type": "heading",
     "children": [
-      "BlockNode:00CDD68FE0006"
+      "BlockNode:00CDD68FE0006",
+      "BlockNode:00ECKS4H6G001",
+      "BlockNode:00ECKS4H6R00E"
     ]
   },
   {
@@ -333310,7 +333311,8 @@
       "BlockNode:00ECK2S8QR001",
       "BlockNode:00ECK2S8QR002",
       "BlockNode:00ECK2S8QR003",
-      "BlockNode:00ECKSABMR001"
+      "BlockNode:00ECKSABMR001",
+      "BlockNode:00ECMVZZPR001"
     ]
   },
   {
@@ -337810,16 +337812,6 @@
     "children": []
   },
   {
-    "@id": "BlockNode:00EBZD22T0001",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-16T13:21:50.352Z",
-    "title": "00EBZD22T0001",
-    "text": "Promoted to [The line survey of that client](aperas://id/BlockNode:00EBZD18HG001).",
-    "formerParent": "BlockNode:00EBE6NKKG001",
-    "type": "listItem",
-    "children": []
-  },
-  {
     "@id": "BlockNode:00EBZD4H60001",
     "@type": "BlockNode",
     "props": [
@@ -338259,7 +338251,11 @@
       "BlockNode:00ECKNNTV0001",
       "BlockNode:00ECKPFGC0001",
       "BlockNode:00ECKQQ3KR001",
-      "BlockNode:00ECKRKSZ8001"
+      "BlockNode:00ECKRKSZ8001",
+      "BlockNode:00ECKXQ8FG001",
+      "BlockNode:00ECKZJGH8001",
+      "BlockNode:00ECMTCR88001",
+      "BlockNode:00ECMV0BTR001"
     ]
   },
   {
@@ -342235,6 +342231,7 @@
     "children": [
       "BlockNode:00ECKRX250008",
       "BlockNode:00ECKRX250009",
+      "BlockNode:00ECMVP650001",
       "BlockNode:00ECKRX25000A"
     ]
   },
@@ -342272,10 +342269,23 @@
             "value": "12"
           }
         ]
+      },
+      {
+        "@id": "BlockNode:00ECKRX25000A:links:Link:00ECMVP63R000",
+        "@type": "Link",
+        "target": "BlockNode:00EBW1Y7WG00C",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKRX25000A:links:Link:00ECMVP63R000:props:StringProp:00ECMVP63R001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "63"
+          }
+        ]
       }
     ],
     "title": "Supersedes",
-    "text": "Supersedes: [v4.15 unit](aperas://id/BlockNode:00ECKKB8D000K)",
+    "text": "Supersedes: [v4.15 unit](aperas://id/BlockNode:00ECKKB8D000K), [v4.15 unit](aperas://id/BlockNode:00EBW1Y7WG00C)",
     "parent": "BlockNode:00ECKRX250007",
     "type": "paragraph",
     "children": []
@@ -342371,7 +342381,6 @@
       "BlockNode:00ECKRX25000Y",
       "BlockNode:00ECKRX25G000",
       "BlockNode:00ECKRX25G001",
-      "BlockNode:00ECKRX25G002",
       "BlockNode:00ECKRX25G003",
       "BlockNode:00ECKRX25G004",
       "BlockNode:00ECKRX25G005",
@@ -342572,7 +342581,7 @@
     "@id": "BlockNode:00ECKRX25G001",
     "@type": "BlockNode",
     "title": "00ECKRX25G001",
-    "text": "```\nA fourth slot, `## Checkpoints`, is named by the design of Aperas but not yet defined; do not rely on it.\n```",
+    "text": "```\n`## Checkpoints` (optional): a third fixed slot after `## Settled`, a home for what is concern-shaped enough to deserve a fixed place; it is used for a task's progress notes.\n```",
     "parent": "BlockNode:00ECKRX25000F",
     "type": "code",
     "children": []
@@ -342580,9 +342589,10 @@
   {
     "@id": "BlockNode:00ECKRX25G002",
     "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T14:21:02.820Z",
     "title": "00ECKRX25G002",
     "text": "```\n**concepts**: One map for the whole project, `concepts.md`, with `# Concepts` and a `## Lessons` heading under it, each lesson or recurring pattern a lead-in item. Recurring patterns and lessons are filed here. A project names its own sub-sections under `## Lessons`; the Aperas repository uses one called `From Aperas`, which is its own and not a convention to copy.\n```",
-    "parent": "BlockNode:00ECKRX25000F",
+    "formerParent": "BlockNode:00ECKRX25000F",
     "type": "code",
     "children": []
   },
@@ -342590,7 +342600,7 @@
     "@id": "BlockNode:00ECKRX25G003",
     "@type": "BlockNode",
     "title": "00ECKRX25G003",
-    "text": "```\n**archive**: A place for superseded documents that are kept and not deleted. It is not yet defined by the design, so treat it as a convention to settle in your project, not a rule.\n```",
+    "text": "```\n**archive**: Superseded documents, kept for history rather than deleted.\n```",
     "parent": "BlockNode:00ECKRX25000F",
     "type": "code",
     "children": []
@@ -343031,7 +343041,7 @@
     "@id": "BlockNode:00ECKRX25G01M",
     "@type": "BlockNode",
     "title": "00ECKRX25G01M",
-    "text": "```\n`design/<topic>.md`, `issues/<topic>.md` and `history/<topic>.md` as decisions are settled and defects found, each created when it first has something to hold; `planning/<topic>.md` when a plan is worth keeping across sessions; `concepts.md` when the first lesson recurs.\n```",
+    "text": "```\n`design/<topic>.md`, `issues/<topic>.md` and `history/<topic>.md` as decisions are settled and defects found, each created when it first has something to hold; `planning/<topic>.md` when a plan is worth keeping across sessions.\n```",
     "parent": "BlockNode:00ECKRX25000F",
     "type": "code",
     "children": []
@@ -343114,10 +343124,10 @@
         "target": "BlockNode:00CDD68E8000H",
         "props": [
           {
-            "@id": "BlockNode:00ECKS4H6G001:links:Link:00ECKS4H78004:props:StringProp:00ECKS4H78005",
+            "@id": "BlockNode:00ECKS4H6G001:links:Link:00ECKS4H78004:props:StringProp:00ECMVSVY0000",
             "@type": "StringProp",
             "key": "position",
-            "value": "111"
+            "value": "68"
           }
         ]
       }
@@ -343137,13 +343147,12 @@
       }
     ],
     "title": "**Heading depth of the fixed sections**",
-    "text": "**Heading depth of the fixed sections**: Open, found 2026-12-17 while writing the documentation reference. The [Document-Level Skeletons](aperas://id/BlockNode:00CDD68E8000H) of the design write the fixed sections of a document as `#`, and the real documents write them as `##` under one `#` title.",
-    "parent": "BlockNode:00CDD68FE0002",
+    "text": "**Heading depth of the fixed sections**: Resolved (2026-12-17). The [Document-Level Skeletons](aperas://id/BlockNode:00CDD68E8000H) of the design wrote the fixed sections of a document as `#`, and the real documents write them as `##` under one `#` title.",
+    "parent": "BlockNode:00CDD68FE0004",
     "type": "listItem",
     "children": [
       "BlockNode:00ECKS4H6G002",
-      "BlockNode:00ECKS4H6R000",
-      "BlockNode:00ECKS4H6R001"
+      "BlockNode:00ECKS4H6R000"
     ]
   },
   {
@@ -343172,8 +343181,36 @@
   {
     "@id": "BlockNode:00ECKS4H6R000",
     "@type": "BlockNode",
-    "title": "**Decision**",
-    "text": "**Decision**: Not decided. Either the design text moves to `##`, or the documents move to `#`.",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKS4H6R000:links:Link:00ECMVSW00002",
+        "@type": "Link",
+        "target": "BlockNode:00CDD68E8000H",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKS4H6R000:links:Link:00ECMVSW00002:props:StringProp:00ECMVSW00003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "124"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKS4H6R000:links:Link:00ECMVSW00004",
+        "@type": "Link",
+        "target": "BlockNode:00ECKS4HE8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKS4H6R000:links:Link:00ECMVSW00004:props:StringProp:00ECMVSW00005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "277"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolution**",
+    "text": "**Resolution**: The design now states one `#` title and the fixed sections as `##`, as the real documents have them, in the [Document-Level Skeletons](aperas://id/BlockNode:00CDD68E8000H) and its section lists. The documentation reference of the skills says the same once. See [the v4.16.0 milestone](aperas://id/BlockNode:00ECKS4HE8001).",
     "parent": "BlockNode:00ECKS4H6G001",
     "type": "listItem",
     "children": []
@@ -343181,9 +343218,10 @@
   {
     "@id": "BlockNode:00ECKS4H6R001",
     "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T14:21:25.897Z",
     "title": "**Closing condition**",
     "text": "**Closing condition**: The design and the documents state the same depth, and the documentation reference of the skills says so once.",
-    "parent": "BlockNode:00ECKS4H6G001",
+    "formerParent": "BlockNode:00ECKS4H6G001",
     "type": "listItem",
     "children": []
   },
@@ -343233,7 +343271,7 @@
       }
     ],
     "title": "**Symptom**",
-    "text": "**Symptom**: The documentation reference of the skills tells the reader not to rely on it, and no real discussion document uses it.",
+    "text": "**Symptom**: The design names the slot and defines nothing about it, and no real discussion document uses it. The documentation reference of the skills now states what the user ruled and relies on no more.",
     "parent": "BlockNode:00ECKS4H6R002",
     "type": "listItem",
     "children": []
@@ -343242,7 +343280,7 @@
     "@id": "BlockNode:00ECKS4H6R004",
     "@type": "BlockNode",
     "title": "**Decision**",
-    "text": "**Decision**: Not decided. The slot is either defined (content, writer, when) or dropped from the design.",
+    "text": "**Decision**: Not decided in the design. The user stated that `## Checkpoints` is a third fixed slot of a discussion, after `## Settled`, used for a task's progress notes; the reference of the skills says so, and the design has still to be changed to say it.",
     "parent": "BlockNode:00ECKS4H6R002",
     "type": "listItem",
     "children": []
@@ -343302,7 +343340,7 @@
       }
     ],
     "title": "**Symptom**",
-    "text": "**Symptom**: The reference can only say that superseded documents are kept there. What qualifies a document, who moves it and how its links are repointed are written nowhere.",
+    "text": "**Symptom**: The skills say what the README of `archive/` says, that superseded documents are kept there for history and not deleted. What qualifies a document, who moves it and how its links are repointed are written nowhere.",
     "parent": "BlockNode:00ECKS4H6R006",
     "type": "listItem",
     "children": []
@@ -343311,7 +343349,7 @@
     "@id": "BlockNode:00ECKS4H6R008",
     "@type": "BlockNode",
     "title": "**Decision**",
-    "text": "**Decision**: Not decided.",
+    "text": "**Decision**: Not decided in the design. The user stated that `archive/` holds superseded documents kept for history, as its README says; the reference of the skills says so, and the design has still to list it among the concerns.",
     "parent": "BlockNode:00ECKS4H6R006",
     "type": "listItem",
     "children": []
@@ -343398,13 +343436,12 @@
       }
     ],
     "title": "**`concepts.md` holds lessons only**",
-    "text": "**`concepts.md` holds lessons only**: Open, found 2026-12-17. The [Concepts Doc](aperas://id/BlockNode:00CR3XH5DG000) of the design says recurring patterns are filed there as sections, and the file holds `Lessons` > `From Aperas` and nothing else.",
-    "parent": "BlockNode:00CDD68FE0002",
+    "text": "**`concepts.md` holds lessons only**: Withdrawn (2026-12-17). The [Concepts Doc](aperas://id/BlockNode:00CR3XH5DG000) of the design says recurring patterns are filed there as sections, and the file holds `Lessons` > `From Aperas` and nothing else.",
+    "parent": "BlockNode:00CDD68FE0004",
     "type": "listItem",
     "children": [
       "BlockNode:00ECKS4H6R00F",
-      "BlockNode:00ECKS4H6R00G",
-      "BlockNode:00ECKS4H6R00H"
+      "BlockNode:00ECKS4H6R00G"
     ]
   },
   {
@@ -343425,7 +343462,7 @@
       }
     ],
     "title": "**Symptom**",
-    "text": "**Symptom**: The reference of the skills says lessons go there and has no real pattern section to show. It is also open whether a user project's lessons belong under `Lessons`, since `From Aperas` is this repository's.",
+    "text": "**Symptom**: The reference of the skills said lessons go there and had no real pattern section to show, and it was open whether a user project's lessons belong under `Lessons`, since `From Aperas` is this repository's.",
     "parent": "BlockNode:00ECKS4H6R00E",
     "type": "listItem",
     "children": []
@@ -343433,8 +343470,23 @@
   {
     "@id": "BlockNode:00ECKS4H6R00G",
     "@type": "BlockNode",
-    "title": "**Decision**",
-    "text": "**Decision**: Not decided.",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKS4H6R00G:links:Link:00ECMVY8JR000",
+        "@type": "Link",
+        "target": "BlockNode:00ECMVWFRG001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKS4H6R00G:links:Link:00ECMVY8JR000:props:StringProp:00ECMVY8JR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "205"
+          }
+        ]
+      }
+    ],
+    "title": "**Reason**",
+    "text": "**Reason**: The issue read the concept map as a file of lessons. The user ruled that it holds more than lessons and is bound to a subject across projects, and that its graph is a task of its own, filed as [`concepts.md` moves to its own graph](aperas://id/BlockNode:00ECMVWFRG001).",
     "parent": "BlockNode:00ECKS4H6R00E",
     "type": "listItem",
     "children": []
@@ -343442,9 +343494,10 @@
   {
     "@id": "BlockNode:00ECKS4H6R00H",
     "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T14:21:43.888Z",
     "title": "**Closing condition**",
     "text": "**Closing condition**: The design says what the file holds beyond lessons and where a user project's lessons go, or `concepts.md` is renamed to match what it holds.",
-    "parent": "BlockNode:00ECKS4H6R00E",
+    "formerParent": "BlockNode:00ECKS4H6R00E",
     "type": "listItem",
     "children": []
   },
@@ -343458,10 +343511,10 @@
         "target": "BlockNode:00ECKRX250001",
         "props": [
           {
-            "@id": "BlockNode:00ECKS4HE8001:links:Link:00ECKS4HEG000:props:StringProp:00ECKS4HEG001",
+            "@id": "BlockNode:00ECKS4HE8001:links:Link:00ECKS4HEG000:props:StringProp:00ECMVR0H8000",
             "@type": "StringProp",
             "key": "position",
-            "value": "460"
+            "value": "505"
           }
         ]
       },
@@ -343471,16 +343524,16 @@
         "target": "BlockNode:00CDD68FE0002",
         "props": [
           {
-            "@id": "BlockNode:00ECKS4HE8001:links:Link:00ECKS4HEG002:props:StringProp:00ECKS4HEG003",
+            "@id": "BlockNode:00ECKS4HE8001:links:Link:00ECKS4HEG002:props:StringProp:00ECMVR0H8001",
             "@type": "StringProp",
             "key": "position",
-            "value": "575"
+            "value": "1007"
           }
         ]
       }
     ],
     "title": "**v4.16.0**",
-    "text": "**v4.16.0**: The skills carry a reference for how a project's documents are laid out, `skills/aperas/references/documentation.md`: the concerns and their fixed headings, the gradient and why a citation goes up, the Freeflow and its promotions, one task in order with its fold, and a suggested start for a new project. The three role skills and the base skill point to it, and `references/mechanics.md` and the five `Status:` lines moved to 4.16.0. Recorded as [the v4.16.0 delta](aperas://id/BlockNode:00ECKRX250001). The five points it found open in the design are filed in [the documentation issues](aperas://id/BlockNode:00CDD68FE0002).",
+    "text": "**v4.16.0**: The skills carry a reference for how a project's documents are laid out, `skills/aperas/references/documentation.md`: the concerns and their fixed headings (a `#` title and its fixed sections as `##`), the gradient and why a citation goes up, the Freeflow and its promotions, one task in order with its fold, and a suggested start for a new project. The three role skills and the base skill point to it, and `references/mechanics.md` and the five `Status:` lines moved to 4.16.0. Recorded as [the v4.16.0 delta](aperas://id/BlockNode:00ECKRX250001). Corrected the same day to the user's rulings: the reference no longer describes the concept map and states `## Checkpoints` (a third fixed slot of a discussion, after `## Settled`, for a task's progress notes) and `archive/` (superseded documents kept for history); the lesson line of the Grapher skill names no node of this repository and sends a lesson to `Lessons` under `From <project>`. The points it found open in the design are filed in [the documentation issues](aperas://id/BlockNode:00CDD68FE0002).",
     "parent": "BlockNode:00CEA5MHD8004",
     "type": "listItem",
     "children": []
@@ -343495,16 +343548,16 @@
         "target": "BlockNode:00ECKS4HE8001",
         "props": [
           {
-            "@id": "BlockNode:00ECKS5NVG001:links:Link:00ECKS5NVR000:props:StringProp:00ECKS5NVR001",
+            "@id": "BlockNode:00ECKS5NVG001:links:Link:00ECKS5NVR000:props:StringProp:00ECMVR0MR000",
             "@type": "StringProp",
             "key": "position",
-            "value": "225"
+            "value": "491"
           }
         ]
       }
     ],
     "title": "**Documentation reference and skills 4.16.0**",
-    "text": "**Documentation reference and skills 4.16.0**: The release 0.5.2 carries `references/documentation.md` and the skills at 4.16.0, and its tarballs were rebuilt after that change, so `aperas-0.5.2.tgz` ships the reference. See [the v4.16.0 milestone](aperas://id/BlockNode:00ECKS4HE8001).",
+    "text": "**Documentation reference and skills 4.16.0**: The release 0.5.2 carries `references/documentation.md` and the skills at 4.16.0, and its tarballs were rebuilt after that change, so `aperas-0.5.2.tgz` ships the reference. They were rebuilt again after the corrections to the user's rulings (the reference without the concept map, `## Checkpoints` and `archive/` stated, the lesson line of the Grapher skill general), and the shipped files hold no `From Aperas` and no `ArtifactNode:` id. See [the v4.16.0 milestone](aperas://id/BlockNode:00ECKS4HE8001).",
     "parent": "BlockNode:00ECKMNX00001",
     "type": "listItem",
     "children": []
@@ -343514,6 +343567,273 @@
     "@type": "BlockNode",
     "title": "**A delta is built from the checker's own units**",
     "text": "**A delta is built from the checker's own units**: The drift report cuts every unit to 100 characters, so copying a delta from the report loses text. Read the units with the checker's own functions (`file_units`, `recorded_roots`) and write each one whole, one per block, with the `Supersedes:` line of the unit it replaces. A superseded unit of 40 characters or fewer, such as the Status line of a short skill, is skipped by the added side and still needs its own `Supersedes:` block, or the dropped side reports it.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKXQ8FG001",
+    "@type": "BlockNode",
+    "title": "**The user's corrections on the documentation reference**",
+    "text": "**The user's corrections on the documentation reference**: Three corrections and an answer to three open points of the reference, as the user gave them.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKXQ8FG002",
+      "BlockNode:00ECKXQ8FG003",
+      "BlockNode:00ECKXQ8FG004",
+      "BlockNode:00ECKXQ8FG005"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKXQ8FG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKXQ8FG002:props:StringProp:00ECKXQ8FR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKXQ8FG002:props:StringProp:00ECKXQ8FR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The heading depth**",
+    "text": "**The heading depth**: The design's `#` for the fixed sections was a mistake; `##` under one `#` title is right, and the design is corrected.",
+    "parent": "BlockNode:00ECKXQ8FG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKXQ8FG003",
+    "@type": "BlockNode",
+    "title": "**What `concepts.md` is bound to**",
+    "text": "**What `concepts.md` is bound to**: The concept map is bound to a subject (a human or an agent) that works across projects, not to one project; it is shared between projects. Its lessons are therefore filed by where they came from (`Lessons` > `From Aperas` holds what the subject learned in the Aperas project), and it holds everything a subject can have (vocabulary, relationships, patterns, lessons), the lessons being only its first part. The issue \"`concepts.md` holds lessons only\" is withdrawn.",
+    "parent": "BlockNode:00ECKXQ8FG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKXQ8FG004",
+    "@type": "BlockNode",
+    "title": "**`## Checkpoints` and `archive/`**",
+    "text": "**`## Checkpoints` and `archive/`**: `## Checkpoints` is a third fixed slot of a discussion after Open Questions and Settled, used once for the progress notes of a task (`discussion/archive-migration.md`); `artifacts/archive/` holds superseded documents kept for history, as its README says.",
+    "parent": "BlockNode:00ECKXQ8FG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKXQ8FG005",
+    "@type": "BlockNode",
+    "title": "**Open**",
+    "text": "**Open**: Where a user's concept map lives for a project that installs Aperas, and how the project reaches it, is not recorded in the design; the reference must not invent it.",
+    "parent": "BlockNode:00ECKXQ8FG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKZJGH8001",
+    "@type": "BlockNode",
+    "title": "**The user's ruling on the concept map in the skills**",
+    "text": "**The user's ruling on the concept map in the skills**: The way a subject's concept map is reached from a project is still open and will evolve through practice; the Aperas lessons are the first experience and no design exists yet. The skills leave the concept map out until it is settled.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKZJGH8002",
+      "BlockNode:00ECKZJGH8003",
+      "BlockNode:00ECKZJGH8004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKZJGH8002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKZJGH8002:props:StringProp:00ECKZJGHR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKZJGH8002:props:StringProp:00ECKZJGHR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The reference**",
+    "text": "**The reference**: `references/documentation.md` drops its description of `concepts.md` (what it holds, `Lessons`, `From Aperas`) and does not say where a map lives or how a project reaches it. What the skills already say about promoting lessons at the finishing turn stays as it is.",
+    "parent": "BlockNode:00ECKZJGH8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKZJGH8003",
+    "@type": "BlockNode",
+    "title": "**The two other points**",
+    "text": "**The two other points**: `## Checkpoints` and `archive/` are stated as the design and the archive README state them (a fixed slot used for a task's progress notes; superseded documents kept for history), not as undefined.",
+    "parent": "BlockNode:00ECKZJGH8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKZJGH8004",
+    "@type": "BlockNode",
+    "title": "**The graph**",
+    "text": "**The graph**: The design's `#` is corrected to `##` and its issue resolved; the issue \"`concepts.md` holds lessons only\" is withdrawn; the issues for `## Checkpoints`, `archive/` and the order of first documents stay open.",
+    "parent": "BlockNode:00ECKZJGH8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECMTCR88001",
+    "@type": "BlockNode",
+    "title": "**The user's rulings on the lesson wording and the concept map's graph**",
+    "text": "**The user's rulings on the lesson wording and the concept map's graph**: The user remembered that the skills already incorporate the extraction of lessons from threads, and that `concepts.md` was made yesterday as a node of the `AperasKG` tree, in a quick move while remote, and not as an artifact of a dedicated graph. The sharing of graphs between projects is not designed yet.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECMTCR88002",
+      "BlockNode:00ECMTCR88003",
+      "BlockNode:00ECMTCR88004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECMTCR88002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECMTCR88002:props:StringProp:00ECMTCR8R000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECMTCR88002:props:StringProp:00ECMTCR8R001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The Grapher skill's line**",
+    "text": "**The Grapher skill's line**: Reword it to be more general: a lesson goes to `Lessons` in the concept map under the heading of the project it came from, with no id of this repository's own node in it.",
+    "parent": "BlockNode:00ECMTCR88001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECMTCR88003",
+    "@type": "BlockNode",
+    "title": "**The dedicated graph**",
+    "text": "**The dedicated graph**: Move `concepts.md` to a dedicated graph `concepts.aperas.prj`, independent of the sharing mechanism. Where the graph lives, how its nodes and the links into them move, and what the move does to the config (`default` with two content graphs), the skills' paths and the running service are not settled; a survey comes before any edit.",
+    "parent": "BlockNode:00ECMTCR88001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECMTCR88004",
+    "@type": "BlockNode",
+    "title": "**Release**",
+    "text": "**Release**: The wording change belongs to 0.5.2 (a skills edit, with the delta of 4.16.0 updated and the tarballs rebuilt); the move of the graph is a task of its own after the 0.5.2 publication unless the user says otherwise.",
+    "parent": "BlockNode:00ECMTCR88001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECMV0BTR001",
+    "@type": "BlockNode",
+    "title": "**The orchestrator's verification of the corrected reference and the reworded line**",
+    "text": "**The orchestrator's verification of the corrected reference and the reworded line**: The Grapher skill's line 105 now says a lesson goes to `Lessons` in the concept map `concepts.md` under `From <project>` (created when missing), with no `ArtifactNode` id and no path; the reference has no concept map, `## Checkpoints` is an optional slot for a task's progress notes and `archive/` holds superseded documents kept for history. `skill_drift.py` fails as expected (4 added and 4 dropped units: the Lessons line and three reference units), `aperas check-links` is clean, the release suite passed 7 of 7, and the rebuilt `aperas-0.5.2.tgz` has the new line and no `ArtifactNode:`. Nothing is committed; the version stays 0.5.2.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECMVP650001",
+    "@type": "BlockNode",
+    "title": "00ECMVP650001",
+    "text": "```\n**Lessons**: A lesson from the task goes to `Lessons` in the concept map `concepts.md`, under the heading of the project it came from (`From <project>`, created when missing). A role's own-mistake Friction is a lesson and not an issue, because it names no defect in the tool.\n```",
+    "parent": "BlockNode:00ECKRX250007",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECMVWFRG001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECMVWFRG001:props:StringProp:00ECMVWFRR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECMVWFRG001:props:StringProp:00ECMVWFRR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**`concepts.md` moves to its own graph**",
+    "text": "**`concepts.md` moves to its own graph**: Open, filed 2026-12-17. The user ruled that the concept map moves to a dedicated graph, `concepts.aperas.prj`, independent of any sharing mechanism. `concepts.md` is now a node of the `AperasKG` tree, made there as a quick move.",
+    "parent": "BlockNode:00CDD68FE0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECMVWFRG002",
+      "BlockNode:00ECMVWFRG003",
+      "BlockNode:00ECMVWFRG004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECMVWFRG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECMVWFRG002:props:StringProp:00ECMVWFRR002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECMVWFRG002:props:StringProp:00ECMVWFRR003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: The concept map is bound to a subject across projects, and it sits in the content graph of one project. Where the graph lives, how its nodes and the links into them move, what the `default` of the config names once there are two content graphs, which paths the skills use and the restart of the service that a new graph needs are not settled.",
+    "parent": "BlockNode:00ECMVWFRG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECMVWFRG003",
+    "@type": "BlockNode",
+    "title": "**Decision**",
+    "text": "**Decision**: Not decided, and this entry decides none of them. A survey of the graph and the code comes first.",
+    "parent": "BlockNode:00ECMVWFRG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECMVWFRG004",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: The concept map is a graph of its own, every link into it is repointed, and the skills name where it is.",
+    "parent": "BlockNode:00ECMVWFRG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECMVZZPR001",
+    "@type": "BlockNode",
+    "title": "**A text that ships to every project names nothing of this repository's own**",
+    "text": "**A text that ships to every project names nothing of this repository's own**: A reference written from this repository's graph carried `From Aperas`, a concept map and the id of one `ArtifactNode`, which a user project does not have. The text of a shipped skill is general, and what only this repository has stays in its own graph; read the real documents before writing a rule from a design, since the design gave `#` where the documents use `##`.",
     "parent": "BlockNode:00EBW0CEFR003",
     "type": "listItem",
     "children": []
