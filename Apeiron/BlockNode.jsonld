@@ -3965,7 +3965,9 @@
       "BlockNode:00EBSA0N38007",
       "BlockNode:00EBSVRTQ8001",
       "BlockNode:00EBTYVE4R001",
-      "BlockNode:00EBTYVE4R007"
+      "BlockNode:00EBTYVE4R007",
+      "BlockNode:00ECJ2MBBR001",
+      "BlockNode:00ECJB7GY8001"
     ]
   },
   {
@@ -3985,6 +3987,7 @@
     "type": "heading",
     "children": [
       "BlockNode:00EBMJX50G001",
+      "BlockNode:00ECJ6PCWR001",
       "BlockNode:00EBMJX50G005",
       "BlockNode:00EBMV8QE8001",
       "BlockNode:00EBMV8QBR001",
@@ -4159,7 +4162,8 @@
       "BlockNode:00EBGM37W8001",
       "BlockNode:00EBSAB860001",
       "BlockNode:00EBSW2CAG001",
-      "BlockNode:00EBTEVPN0001"
+      "BlockNode:00EBTEVPN0001",
+      "BlockNode:00ECJ6RG1G001"
     ]
   },
   {
@@ -27295,7 +27299,8 @@
       "BlockNode:00E90HA36G001",
       "BlockNode:00E90HA6QR001",
       "BlockNode:00E90HAAK8001",
-      "BlockNode:00E90HADQR001"
+      "BlockNode:00E90HADQR001",
+      "BlockNode:00ECJ144YR001"
     ]
   },
   {
@@ -31177,7 +31182,7 @@
     "@id": "BlockNode:00CP9QR9PG001",
     "@type": "BlockNode",
     "title": "`aperas` shipped for real",
-    "text": "`aperas` shipped for real: it is published on the public npm registry (`0.1.2` through `0.4.0`, `npm publish` from `packages/cli/dist/`), so anyone can `npm install -g aperas` and need not build the bundle locally. Its versioning follows its own scheme, not semver-as-changelog. The package is dedicated to the public domain under The Unlicense (`Unlicense`), with the root `LICENSE` file bundled into `dist/LICENSE` and declared in the package manifest.",
+    "text": "`aperas` shipped for real: it is published on the public npm registry (`0.1.2` through `0.5.0`), so anyone can `npm install -g aperas` and need not build the bundle locally. Up to `0.4.0` the package was published with `npm publish` from `packages/cli/dist/`, and the two packages of `0.5.0` were made by `npm run pack:release`. Its versioning follows its own scheme, not semver-as-changelog. The package is dedicated to the public domain under The Unlicense (`Unlicense`), with the root `LICENSE` file bundled into `dist/LICENSE` and declared in the package manifest.",
     "parent": "BlockNode:00CDW3R42G001",
     "type": "paragraph",
     "children": [
@@ -218709,7 +218714,7 @@
     "@id": "BlockNode:00E8NN8X4G004",
     "@type": "BlockNode",
     "title": "**The latest release**",
-    "text": "**The latest release**: `aperas@0.4.0`, built in `monorepo/packages/cli/dist` and tagged `v0.4.0` with its notice.",
+    "text": "**The latest release**: `aperas@0.5.0`, two packages made by `npm run pack:release`, `aperas` and `aperas-linux-x64`, both on the registry. `0.5.1` is the release to be published next: the HTTP API section of the package README, `openapi.yaml` in the package and the changelog entry.",
     "parent": "BlockNode:00CP9QR9PG001",
     "type": "listItem",
     "children": []
@@ -219686,7 +219691,7 @@
     "@id": "BlockNode:00E8NNGX80003",
     "@type": "BlockNode",
     "title": "**What the package ships**",
-    "text": "**What the package ships**: The files of the package are `aperas.js`, `web`, `skills`, `agents`, `README.md`, `LICENSE` and `CHANGELOG.md`. It does not ship `monorepo/scripts`, so a user of the package finds no script on disk.",
+    "text": "**What the package ships**: The files of the package are `aperas.js`, `web`, `skills`, `agents`, `openapi.yaml` (from 0.5.1), `README.md`, `LICENSE` and `CHANGELOG.md`. It does not ship `monorepo/scripts`, so a user of the package finds no script on disk.",
     "parent": "BlockNode:00DD3G9YW8001",
     "type": "listItem",
     "children": []
@@ -332202,16 +332207,16 @@
         "target": "BlockNode:00EBTETQCR001",
         "props": [
           {
-            "@id": "BlockNode:00EBTEVPN0001:links:Link:00EBTEVPN8000:props:StringProp:00EBTEVPN8001",
+            "@id": "BlockNode:00EBTEVPN0001:links:Link:00EBTEVPN8000:props:StringProp:00ECJ6N038000",
             "@type": "StringProp",
             "key": "position",
-            "value": "293"
+            "value": "400"
           }
         ]
       }
     ],
     "title": "**The release 0.5.0 and skills 4.12.0**",
-    "text": "**The release 0.5.0 and skills 4.12.0**: Prepared (2026-12-16) as a local commit and tag only, not published to npm. The release holds the version bumps, the changelog and the READMEs, and the skills 4.12.0 are a version bump over the Rust-binary text already in earlier commits. Described in [Built, phase 5](aperas://id/BlockNode:00EBTETQCR001). The release also holds the Rust client for Linux x64, added the same day.",
+    "text": "**The release 0.5.0 and skills 4.12.0**: Prepared (2026-12-16) as a local commit and tag, and then published to npm: both packages, `aperas` and `aperas-linux-x64`, are on the registry (confirmed by the user on 2026-12-17). The release holds the version bumps, the changelog and the READMEs, and the skills 4.12.0 are a version bump over the Rust-binary text already in earlier commits. Described in [Built, phase 5](aperas://id/BlockNode:00EBTETQCR001). The release also holds the Rust client for Linux x64, added the same day.",
     "parent": "BlockNode:00CDDVCKCG003",
     "type": "listItem",
     "children": [
@@ -332505,6 +332510,21 @@
   {
     "@id": "BlockNode:00EBTYVE4R008",
     "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBTYVE4R008:links:Link:00ECJ6Q4V0000",
+        "@type": "Link",
+        "target": "BlockNode:00ECJ6PCWR001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBTYVE4R008:links:Link:00ECJ6Q4V0000:props:StringProp:00ECJ6Q4V0001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "245"
+          }
+        ]
+      }
+    ],
     "props": [
       {
         "@id": "BlockNode:00EBTYVE4R008:props:StringProp:00EBTYVE58002",
@@ -332520,7 +332540,7 @@
       }
     ],
     "title": "**Symptom**",
-    "text": "**Symptom**: The delivery was proved by installing the two local tarballs into a scratch prefix. No install from the registry has run, and nothing has been published.",
+    "text": "**Symptom**: The delivery was proved by installing the two local tarballs into a scratch prefix. Both 0.5.0 packages are now on the registry, and the first registry install, on a real project, ran and found a gap of linking the binary, filed as [The README does not say which copy of the binary to link](aperas://id/BlockNode:00ECJ6PCWR001). No install from the registry on a clean machine has run.",
     "parent": "BlockNode:00EBTYVE4R007",
     "type": "listItem",
     "children": []
@@ -338177,6 +338197,707 @@
     "title": "**Closed on 2026-12-16**",
     "text": "**Closed on 2026-12-16**: The topic is closed. Its build steps 1 to 5 are done, and the log (step 6) is not built; it comes in a later batch, in the order of [the work before the first integration](aperas://id/BlockNode:00E9ZGEVP0001). What stays open is listed under Open and in the issues named under State on 2026-12-15.",
     "parent": "BlockNode:00E9BE7NA0002",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ144YR001",
+    "@type": "BlockNode",
+    "title": "### HTTP API user docs and release 0.5.1",
+    "parent": "BlockNode:00CJ5ET5Z8005",
+    "type": "heading",
+    "children": [
+      "BlockNode:00ECJ1550G001",
+      "BlockNode:00ECJ1TFA0001",
+      "BlockNode:00ECJ2DTGR001",
+      "BlockNode:00ECJ2PST8001",
+      "BlockNode:00ECJ6AC5G001",
+      "BlockNode:00ECJ6AC5G005",
+      "BlockNode:00ECJ9MSR8001",
+      "BlockNode:00ECJAXHP0001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECJ1550G001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECJ1550G001:props:StringProp:00ECJ1550G005",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECJ1550G001:props:StringProp:00ECJ1550G006",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**2026-12-17, the user**",
+    "text": "**2026-12-17, the user**: After publishing 0.5.0 (both packages on the registry), the user asked where `APERAS_HTTP_SECRET` and the HTTP API are documented for a user, and then told the orchestrator to add the docs and release v0.5.1.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECJ1550G002",
+      "BlockNode:00ECJ1550G003",
+      "BlockNode:00ECJ1550G004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECJ1550G002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECJ1550G002:props:StringProp:00ECJ1550G007",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECJ1550G002:props:StringProp:00ECJ1550G008",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Finding**",
+    "text": "**Finding**: The variable is written only in the design docs of the graph and in a code comment. The README does not mention the HTTP API, `openapi.yaml` is not in the npm package, and its `bearer` scheme does not say how the secret is set.",
+    "parent": "BlockNode:00ECJ1550G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ1550G003",
+    "@type": "BlockNode",
+    "title": "**Decision**",
+    "text": "**Decision**: Add three things for a user: a README section on the HTTP API (port, secret by config key and variable, bind address, the two scopes, a `curl` example), `openapi.yaml` in the npm package with the secret described in its `bearer` scheme, and a `CHANGELOG.md` entry; then version 0.5.1.",
+    "parent": "BlockNode:00ECJ1550G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ1550G004",
+    "@type": "BlockNode",
+    "title": "**Release step**",
+    "text": "**Release step**: The agents prepare the version, the tarballs and the staged changes; `git commit`, the tag and `npm publish` stay with the user, who holds the npm login.",
+    "parent": "BlockNode:00ECJ1550G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ1TFA0001",
+    "@type": "BlockNode",
+    "title": "**Answers to the Grapher's survey**",
+    "text": "**Answers to the Grapher's survey**: The orchestrator settled the three questions of the Report from the user's request, which asked for docs \"for the user to use\".",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECJ1TFA0002",
+      "BlockNode:00ECJ1TFA0003",
+      "BlockNode:00ECJ1TFA0004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECJ1TFA0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECJ1TFA0002:props:StringProp:00ECJ1TFA8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECJ1TFA0002:props:StringProp:00ECJ1TFA8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**What ships**",
+    "text": "**What ships**: The README section and the changelog entry ship (both files are in the package already) and `openapi.yaml` is added to the package, so an installed user holds all three.",
+    "parent": "BlockNode:00ECJ1TFA0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ1TFA0003",
+    "@type": "BlockNode",
+    "title": "**0.5.1 and the design**",
+    "text": "**0.5.1 and the design**: 0.5.1 ships `openapi.yaml`; the design records it in \"What the package ships\" in the Filing Turn after the change.",
+    "parent": "BlockNode:00ECJ1TFA0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ1TFA0004",
+    "@type": "BlockNode",
+    "title": "**Stale records**",
+    "text": "**Stale records**: The Grapher corrects \"The latest release\", its parent item, the 0.5.0 history item and the registry-install issue at the Filing Turn after the release is prepared, and not before, since the registry state is the user's to confirm after publishing.",
+    "parent": "BlockNode:00ECJ1TFA0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ2DTGR001",
+    "@type": "BlockNode",
+    "title": "**Answers to the Coder's survey**",
+    "text": "**Answers to the Coder's survey**: The orchestrator settled the three questions of the Report from the user's request.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECJ2DTGR002",
+      "BlockNode:00ECJ2DTGR003",
+      "BlockNode:00ECJ2DTGR004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECJ2DTGR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECJ2DTGR002:props:StringProp:00ECJ2DTH0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECJ2DTGR002:props:StringProp:00ECJ2DTH0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Which README**",
+    "text": "**Which README**: The package README (`monorepo/packages/cli/README.md`), the one an installed user reads, gets the API section between \"The service\" and \"Upgrading\". The root README, written for a checkout, gets only a short pointer to it.",
+    "parent": "BlockNode:00ECJ2DTGR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ2DTGR003",
+    "@type": "BlockNode",
+    "title": "**`servers` of `openapi.yaml`**",
+    "text": "**`servers` of `openapi.yaml`**: The shipped file names the default port 2736 in place of `\"0\"`, because a user reads it as the port to call.",
+    "parent": "BlockNode:00ECJ2DTGR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ2DTGR004",
+    "@type": "BlockNode",
+    "title": "**The 0.5.0 changelog line**",
+    "text": "**The 0.5.0 changelog line**: The stale \"not published yet\" line is corrected in 0.5.1, since both packages are on the registry.",
+    "parent": "BlockNode:00ECJ2DTGR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ2MBBR001",
+    "@type": "BlockNode",
+    "title": "**A version bump is eight hand edits and the pack check covers four of them**",
+    "text": "**A version bump is eight hand edits and the pack check covers four of them**: No script bumps the version, and the check of `packRelease.mjs` does not see `core` or `web`.",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECJ2MBBR002",
+      "BlockNode:00ECJ2MBBR003",
+      "BlockNode:00ECJ2MBBR004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECJ2MBBR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECJ2MBBR002:props:StringProp:00ECJ2MBC0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECJ2MBBR002:props:StringProp:00ECJ2MBC0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: A bump of the package version is edited by hand in `monorepo/package.json`, `packages/{cli,core,client,web}/package.json`, `packages/client/Cargo.toml`, `packages/client/Cargo.lock` and five lines of `monorepo/package-lock.json`, plus the `CHANGELOG.md` heading and the `README.md` comment `# aperas <version>`. `cargo build --release --locked` fails when `Cargo.lock` is out of step with `Cargo.toml`, so that edit cannot be skipped. The `oneVersion` check of `packRelease.mjs` compares only `monorepo/package.json`, `cli`, `client` and `Cargo.toml`, so `core` and `web` can differ and still pack.",
+    "parent": "BlockNode:00ECJ2MBBR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ2MBBR003",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: A script that sets the version in every file above in one call, and `oneVersion` extended to `core`, `web` and the lockfile.",
+    "parent": "BlockNode:00ECJ2MBBR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ2MBBR004",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The Coder's survey of the 0.5.1 task, recorded in the Freeflow of `discussion/packaging.md` under \"HTTP API user docs and release 0.5.1\".",
+    "parent": "BlockNode:00ECJ2MBBR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ2PST8001",
+    "@type": "BlockNode",
+    "title": "**The Coder's survey of the package**",
+    "text": "**The Coder's survey of the package**: The Coder mapped what ships, where the version is set and how the secret and the bind are read; the work for 0.5.1 is five edits plus a bump.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECJ2PST8002",
+      "BlockNode:00ECJ2PSTG000",
+      "BlockNode:00ECJ2PSTG001",
+      "BlockNode:00ECJ2PSTG002",
+      "BlockNode:00ECJ2PSTG003",
+      "BlockNode:00ECJ2PSTG004",
+      "BlockNode:00ECJ2PSTG005",
+      "BlockNode:00ECJ2PSTG006",
+      "BlockNode:00ECJ2PSTG007"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECJ2PST8002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECJ2PST8002:props:StringProp:00ECJ2PSTR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECJ2PST8002:props:StringProp:00ECJ2PSTR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**What ships**",
+    "text": "**What ships**: `monorepo/packages/cli/openapi.yaml` (33 paths, `info.version: v1`) is read by one place only, `src/tests/service/openApiPaths.test.ts`, which pins the paths and methods and the `flush` and `reload` body properties of each route. Three lists carry the file names of the package: `DIST_FILES` in `buildPlan.mjs`, `PACKAGE_FILES` (the `files` of the main `package.json`) and the copies of `payload.mjs`. `packRelease.mjs` copies every `PACKAGE_FILES` name that is not `bin`, `install.js` or `dist` to the package root and needs no change.",
+    "parent": "BlockNode:00ECJ2PST8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ2PSTG000",
+    "@type": "BlockNode",
+    "title": "**Edits to ship `openapi.yaml`**",
+    "text": "**Edits to ship `openapi.yaml`**: Add `'openapi.yaml'` to `DIST_FILES` and to `PACKAGE_FILES`, add one `cpSync` line in `payload.mjs` beside the README copy, update the two tests that spell the lists out (`buildPlan.test.ts` line 48 and `package.test.ts` line 86), and update the header comment of `payload.mjs` and the design list \"What the package ships\". A new document file at the package root follows the same path, and a section of `README.md` or `CHANGELOG.md` needs no code change. The 0.5.0 tarballs were 2,696,041 bytes, and the size of the yaml is not measured.",
+    "parent": "BlockNode:00ECJ2PST8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ2PSTG001",
+    "@type": "BlockNode",
+    "title": "**Where 0.5.0 is set**",
+    "text": "**Where 0.5.0 is set**: Seven version files (`monorepo/package.json`, the four `packages/*/package.json`, `Cargo.toml`, `Cargo.lock`) and five lines of `monorepo/package-lock.json`, which has no entry for `packages/client`. In prose, `README.md` line 71 holds `# aperas 0.5.0` and `CHANGELOG.md` line 8 holds `## 0.5.0 - 2026-12-16`, under an empty `## Unreleased`. No test hard-codes the current version.",
+    "parent": "BlockNode:00ECJ2PST8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ2PSTG002",
+    "@type": "BlockNode",
+    "title": "**The secret**",
+    "text": "**The secret**: `APERAS_HTTP_SECRET`, when set and non-empty, wins over the config's `httpSecret`, which wins over none (`graphConfig.ts` lines 653-657). The settings report `{ via, source, settable: false, secret: true, isSet }` and never the value. With no secret, no Bearer credential is accepted at all.",
+    "parent": "BlockNode:00ECJ2PST8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ2PSTG003",
+    "@type": "BlockNode",
+    "title": "**The bind and the scopes**",
+    "text": "**The bind and the scopes**: `httpBind` is `APERAS_HTTP_BIND` over the config over `127.0.0.1`; a non-IP environment value is ignored and a non-IP config value is an error. `httpPort` defaults to 2736. The unix socket (mode 0600) holds the backend scope with no credential. TCP with `Authorization: Bearer <secret>` is the backend scope and skips the `Host` and `Origin` checks. TCP with `X-Aperas-Token` is the browser scope: eight operations, 403 `forbidden` outside them, and `settings`, `batch`, `handshake`, the catalog and `ping` are the backend scope's alone. A TCP call with no valid credential is 401 `unauthorized` after the `Host` and `Origin` checks.",
+    "parent": "BlockNode:00ECJ2PST8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ2PSTG004",
+    "@type": "BlockNode",
+    "title": "**README and CHANGELOG shape**",
+    "text": "**README and CHANGELOG shape**: The package README (179 lines) has its place for an HTTP API section between \"The service\" and \"Upgrading\"; the root README (297 lines) is for the checkout and mentions the version only at line 71. The CHANGELOG has an intro line, an empty `## Unreleased`, then the 0.5.0 section with a preamble and `### For a user of the package` in bold lead-in bullets wrapped near 105 columns; its \"not published yet\" line is stale.",
+    "parent": "BlockNode:00ECJ2PST8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ2PSTG005",
+    "@type": "BlockNode",
+    "title": "**Open point, the `servers` entry**",
+    "text": "**Open point, the `servers` entry**: The `servers` entry of the file said `http://127.0.0.1:{port}` with the default `\"0\"`, which a reader takes for a real port; the answers above settle it as 2736.",
+    "parent": "BlockNode:00ECJ2PST8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ2PSTG006",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECJ2PSTG006:links:Link:00ECJ2PSV0000",
+        "@type": "Link",
+        "target": "BlockNode:00ECJ2MBBR001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECJ2PSTG006:links:Link:00ECJ2PSV0000:props:StringProp:00ECJ2PSV0001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "34"
+          }
+        ]
+      }
+    ],
+    "title": "**Open point, the version bump**",
+    "text": "**Open point, the version bump**: [A version bump is eight hand edits and the pack check covers four of them](aperas://id/BlockNode:00ECJ2MBBR001) was filed to `issues/packaging.md`. The Coder's one friction (a first reading of the lockfile that counted six places, corrected to five) is not a tool gap.",
+    "parent": "BlockNode:00ECJ2PST8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ2PSTG007",
+    "@type": "BlockNode",
+    "title": "**Stale records, not yet corrected**",
+    "text": "**Stale records, not yet corrected**: The \"not published yet\" line of the 0.5.0 changelog and the records named in \"Answers to the Grapher's survey\" wait for the Filing Turn after the release is prepared.",
+    "parent": "BlockNode:00ECJ2PST8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ6AC5G001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECJ6AC5G001:props:StringProp:00ECJ6AC5R000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECJ6AC5G001:props:StringProp:00ECJ6AC5R001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Verification of the change (orchestrator)**",
+    "text": "**Verification of the change (orchestrator)**: The diff, the tests and the tarballs were checked directly.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECJ6AC5G002",
+      "BlockNode:00ECJ6AC5G003",
+      "BlockNode:00ECJ6AC5G004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECJ6AC5G002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECJ6AC5G002:props:StringProp:00ECJ6AC5R002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECJ6AC5G002:props:StringProp:00ECJ6AC5R003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Diff**",
+    "text": "**Diff**: 16 files staged, +75/-23: the README section, the root pointer, the `0.5.1` changelog entry, `openapi.yaml` in `DIST_FILES`, `PACKAGE_FILES` and `payload.mjs`, the two list tests, and the version in the `package.json` files, the crate, both lockfiles. The README text matches the code the survey read.",
+    "parent": "BlockNode:00ECJ6AC5G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ6AC5G003",
+    "@type": "BlockNode",
+    "title": "**Tests**",
+    "text": "**Tests**: `npm run verify` exit 0, commit 1426, graphops 450, processes 28, caches 13, client 54, all inside their budgets (the orchestrator's own run).",
+    "parent": "BlockNode:00ECJ6AC5G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ6AC5G004",
+    "@type": "BlockNode",
+    "title": "**Tarballs**",
+    "text": "**Tarballs**: `~/aperas-release-0.5.1/aperas-0.5.1.tgz` lists `package/openapi.yaml`, `package/README.md` and `package/CHANGELOG.md`; `aperas-linux-x64-0.5.1.tgz` holds the binary only. Neither is published, committed or tagged.",
+    "parent": "BlockNode:00ECJ6AC5G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ6AC5G005",
+    "@type": "BlockNode",
+    "title": "**A gap the user hit installing 0.5.0**",
+    "text": "**A gap the user hit installing 0.5.0**: Linking the binary of `node_modules/aperas-linux-x64/bin/aperas` fails with \"The Node CLI ... was not found; it belongs beside this program\", because only `node_modules/aperas/bin/aperas` has `../dist/aperas.js`. No document says which copy to link, and the 0.5.0 install on a real project (WeKnora) is the first registry install seen.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ6PCWR001",
+    "@type": "BlockNode",
+    "title": "00ECJ6PCWR001",
+    "text": "**The README does not say which copy of the binary to link**",
+    "parent": "BlockNode:00CDDVC8N0007",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECJ6PCWR002",
+      "BlockNode:00ECJ6PCWR003",
+      "BlockNode:00ECJ6PCWR004",
+      "BlockNode:00ECJ6PCWR005",
+      "BlockNode:00ECJB8THG001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECJ6PCWR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECJ6PCWR002:props:StringProp:00ECJ6PCX0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECJ6PCWR002:props:StringProp:00ECJ6PCX0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: A user who installed 0.5.0 from the registry linked `node_modules/aperas-linux-x64/bin/aperas` and the program refused with \"The Node CLI ... was not found; it belongs beside this program\". Only `node_modules/aperas/bin/aperas` has `../dist/aperas.js`, and the platform package's copy has no `aperas.js` beside it or at `../dist/`.",
+    "parent": "BlockNode:00ECJ6PCWR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ6PCWR003",
+    "@type": "BlockNode",
+    "title": "**Cause**",
+    "text": "**Cause**: The package README and the changelog do not say which of the two installed copies of the binary to put on the path, and the platform package holds the binary alone.",
+    "parent": "BlockNode:00ECJ6PCWR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ6PCWR004",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: The package README names the copy to link (`node_modules/aperas/bin/aperas`), or the platform package's binary finds the Node CLI of the main package; a user then needs no guess.",
+    "parent": "BlockNode:00ECJ6PCWR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ6PCWR005",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The first registry install, of 0.5.0 on a real project (2026-12-17), reported by the user.",
+    "parent": "BlockNode:00ECJ6PCWR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ6RG1G001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECJ6RG1G001:links:Link:00ECJ6RG28000",
+        "@type": "Link",
+        "target": "BlockNode:00EBSVXMZR004",
+        "props": [
+          {
+            "@id": "BlockNode:00ECJ6RG1G001:links:Link:00ECJ6RG28000:props:StringProp:00ECJ6RG28001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "730"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECJ6RG1G001:links:Link:00ECJB8TS8002",
+        "@type": "Link",
+        "target": "BlockNode:00ECJ6PCWR001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECJ6RG1G001:links:Link:00ECJB8TS8002:props:StringProp:00ECJB8TS8003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "953"
+          }
+        ]
+      }
+    ],
+    "title": "**The release 0.5.1 and the HTTP API docs**",
+    "text": "**The release 0.5.1 and the HTTP API docs**: Prepared (2026-12-17), not yet committed, tagged or published. It adds the HTTP API section of the package README (port, the secret by config key and variable, the bind address, the two scopes, a `curl` example), a short pointer in the root README, `openapi.yaml` in the npm package with the secret described in its `bearer` scheme and the default port 2736 in `servers`, and the `0.5.1` changelog entry, which also corrects the 0.5.0 \"not published yet\" line. The code change is `openapi.yaml` in `DIST_FILES`, `PACKAGE_FILES` and `payload.mjs`, with the two list tests; `npm run verify` and the `release` suite pass, and the packed `aperas-0.5.1.tgz` holds the file. The docs follow [The npm package](aperas://id/BlockNode:00EBSVXMZR004). The README names the copy of the binary to link, `node_modules/aperas/bin/aperas`, and says that the platform package's copy has no Node CLI beside it, which resolves [The README does not say which copy of the binary to link](aperas://id/BlockNode:00ECJ6PCWR001).",
+    "parent": "BlockNode:00CDDVCKCG003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ9MSR8001",
+    "@type": "BlockNode",
+    "title": "**The user's go for the link gap and the release**",
+    "text": "**The user's go for the link gap and the release**: \"Update README then commit and release.\" The gap goes into 0.5.1.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECJ9MSR8002",
+      "BlockNode:00ECJ9MSR8003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECJ9MSR8002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECJ9MSR8002:props:StringProp:00ECJ9MSRG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECJ9MSR8002:props:StringProp:00ECJ9MSRG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Scope**",
+    "text": "**Scope**: One README line (and the same sentence at the install step of the package README) names `node_modules/aperas/bin/aperas` as the copy of the binary to link, and says why: `aperas.js` is beside it, in `../dist/`. The 0.5.1 tarballs are rebuilt afterwards.",
+    "parent": "BlockNode:00ECJ9MSR8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJ9MSR8003",
+    "@type": "BlockNode",
+    "title": "**Release**",
+    "text": "**Release**: The user told the orchestrator to commit and release. The commits and the tag are made here; the publish uses the user's npm login and goes only if `npm whoami` answers, else it stays with the user.",
+    "parent": "BlockNode:00ECJ9MSR8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJAXHP0001",
+    "@type": "BlockNode",
+    "title": "**Verification of the README line (orchestrator)**",
+    "text": "**Verification of the README line (orchestrator)**: The staged diff (16 files, +83/-23) adds the paragraph to the Install section of the package README and one bullet to the 0.5.1 changelog, and each statement matches `node.rs`. The Coder's `npm run verify` output shows commit 1426, graphops 450, processes 28, caches 13 and client 54 all passed, and the rebuilt `aperas-0.5.1.tgz` holds the paragraph. Nothing is committed, tagged or published yet.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJB7GY8001",
+    "@type": "BlockNode",
+    "title": "**The platform package's binary does not find the Node CLI of the main package**",
+    "text": "**The platform package's binary does not find the Node CLI of the main package**: A user who links `node_modules/aperas-linux-x64/bin/aperas` gets a refusal, and only the README tells the user to link the other copy.",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECJB7GY8002",
+      "BlockNode:00ECJB7GY8003",
+      "BlockNode:00ECJB7GY8004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECJB7GY8002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECJB7GY8002:props:StringProp:00ECJB7GYR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECJB7GY8002:props:StringProp:00ECJB7GYR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: The program refuses with \"The Node CLI ... was not found; it belongs beside this program\", because `node.rs` looks for `aperas.js` beside the binary, then at `../dist/aperas.js`, and the platform package's copy has neither.",
+    "parent": "BlockNode:00ECJB7GY8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJB7GY8003",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: The platform package's binary finds the `aperas.js` of the main package (for example by a path from the main package), so that either installed copy works.",
+    "parent": "BlockNode:00ECJB7GY8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJB7GY8004",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECJB7GY8004:links:Link:00ECJB7GYR002",
+        "@type": "Link",
+        "target": "BlockNode:00ECJ6PCWR001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECJB7GY8004:links:Link:00ECJB7GYR002:props:StringProp:00ECJB7GYR003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "29"
+          }
+        ]
+      }
+    ],
+    "title": "**Source**",
+    "text": "**Source**: The remainder of [The README does not say which copy of the binary to link](aperas://id/BlockNode:00ECJ6PCWR001), left open when the README fix of 0.5.1 resolved the other option.",
+    "parent": "BlockNode:00ECJB7GY8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJB8THG001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECJB8THG001:links:Link:00ECJB8THR000",
+        "@type": "Link",
+        "target": "BlockNode:00ECJB7GY8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECJB8THG001:links:Link:00ECJB8THR000:props:StringProp:00ECJB8THR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "396"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved (2026-12-17), in 0.5.1. The package README names the copy to link, `node_modules/aperas/bin/aperas` (also `node_modules/.bin/aperas`), and says that the copy inside `node_modules/aperas-linux-x64/` has no Node CLI beside it; the 0.5.1 changelog has a bullet for it. The other option of Wanted, a platform binary that finds the Node CLI of the main package, stays open as [The platform package's binary does not find the Node CLI of the main package](aperas://id/BlockNode:00ECJB7GY8001).",
+    "parent": "BlockNode:00ECJ6PCWR001",
     "type": "listItem",
     "children": []
   }
