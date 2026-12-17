@@ -642,6 +642,7 @@
       "BlockNode:00E5AA7210015",
       "BlockNode:00E5AA721001A",
       "BlockNode:00E7D19S9G001",
+      "BlockNode:00ECK2XWGR001",
       "BlockNode:00E7D19S9G006",
       "BlockNode:00E7D19S9G00B",
       "BlockNode:00E9XX4ZK8001",
@@ -3967,7 +3968,9 @@
       "BlockNode:00EBTYVE4R001",
       "BlockNode:00EBTYVE4R007",
       "BlockNode:00ECJ2MBBR001",
-      "BlockNode:00ECJB7GY8001"
+      "BlockNode:00ECJB7GY8001",
+      "BlockNode:00ECKC6ZRR007",
+      "BlockNode:00ECKMDFF8001"
     ]
   },
   {
@@ -3988,6 +3991,8 @@
     "children": [
       "BlockNode:00EBMJX50G001",
       "BlockNode:00ECJ6PCWR001",
+      "BlockNode:00ECKC6ZRR001",
+      "BlockNode:00ECKC6ZRR008",
       "BlockNode:00EBMJX50G005",
       "BlockNode:00EBMV8QE8001",
       "BlockNode:00EBMV8QBR001",
@@ -4163,7 +4168,8 @@
       "BlockNode:00EBSAB860001",
       "BlockNode:00EBSW2CAG001",
       "BlockNode:00EBTEVPN0001",
-      "BlockNode:00ECJ6RG1G001"
+      "BlockNode:00ECJ6RG1G001",
+      "BlockNode:00ECKMNX00001"
     ]
   },
   {
@@ -10963,7 +10969,8 @@
       "BlockNode:00CVK45ZQ0001",
       "BlockNode:00CVKEK84G001",
       "BlockNode:00CVKQDJ2G001",
-      "BlockNode:00D0V83SF8001"
+      "BlockNode:00D0V83SF8001",
+      "BlockNode:00ECJQRS00001"
     ]
   },
   {
@@ -11837,7 +11844,8 @@
       "BlockNode:00E9EC95AR001",
       "BlockNode:00EB5B4GK0001",
       "BlockNode:00EBZF5HDR001",
-      "BlockNode:00EBZAYKX8001"
+      "BlockNode:00EBZAYKX8001",
+      "BlockNode:00ECK4MJ38001"
     ]
   },
   {
@@ -11954,6 +11962,7 @@
     "type": "heading",
     "children": [
       "BlockNode:00CEA5KW4G003",
+      "BlockNode:00ECKC6ZYR001",
       "BlockNode:00CEA5KW4G004",
       "BlockNode:00CEA5KW4G005",
       "BlockNode:00CEA5KW4G006",
@@ -12327,7 +12336,8 @@
       "BlockNode:00EBW20EKG001",
       "BlockNode:00EBWBPPB8001",
       "BlockNode:00EBX2T3YR000",
-      "BlockNode:00EBZAZX88001"
+      "BlockNode:00EBZAZX88001",
+      "BlockNode:00ECKMMZGG001"
     ]
   },
   {
@@ -14957,6 +14967,7 @@
       "BlockNode:00E5KHCW88001",
       "BlockNode:00E7B5PQS8000",
       "BlockNode:00E7FNQ69R000",
+      "BlockNode:00ECK2XWP0001",
       "BlockNode:00E87N3DZ0001",
       "BlockNode:00E8ME7860001",
       "BlockNode:00E8ME7860006",
@@ -15883,7 +15894,8 @@
       "BlockNode:00EBX73GWR005",
       "BlockNode:00EBZF5H88001",
       "BlockNode:00EBZAYKSG001",
-      "BlockNode:00EBZAYKSG006"
+      "BlockNode:00EBZAYKSG006",
+      "BlockNode:00ECKNZ1Z0001"
     ]
   },
   {
@@ -173585,12 +173597,12 @@
     "@type": "BlockNode",
     "links": [
       {
-        "@id": "BlockNode:00E7CJ2W8R001:links:Link:00E7CJ2Y4G002",
+        "@id": "BlockNode:00E7CJ2W8R001:links:Link:00ECK302TR000",
         "@type": "Link",
-        "target": "BlockNode:00E7CHWEH800A",
+        "target": "BlockNode:00E7D1FCH0001",
         "props": [
           {
-            "@id": "BlockNode:00E7CJ2W8R001:links:Link:00E7CJ2Y4G002:props:StringProp:00E7CJ2Y4G003",
+            "@id": "BlockNode:00E7CJ2W8R001:links:Link:00ECK302TR000:props:StringProp:00ECK302TR001",
             "@type": "StringProp",
             "key": "position",
             "value": "143"
@@ -173599,7 +173611,7 @@
       }
     ],
     "title": "**Verified (the orchestrator, 2026-12-09), the coder's map of piece 0 of Batch 20**",
-    "text": "**Verified (the orchestrator, 2026-12-09), the coder's map of piece 0 of Batch 20**: no source file is changed and no service was started; the [Report](aperas://id/BlockNode:00E7CHWEH800A) finds that the write-side check can read a delete from the tombstone and the citers' kept Links, but not a citer with no stored Link, a name or path form made resolvable in a distant block, or a move that changes how a relative form resolves.",
+    "text": "**Verified (the orchestrator, 2026-12-09), the coder's map of piece 0 of Batch 20**: no source file is changed and no service was started; the [Report](aperas://id/BlockNode:00E7D1FCH0001) finds that the write-side check can read a delete from the tombstone and the citers' kept Links, but not a citer with no stored Link, a name or path form made resolvable in a distant block, or a move that changes how a relative form resolves.",
     "parent": "BlockNode:00E90AEZ58001",
     "type": "listItem",
     "children": [
@@ -173688,19 +173700,6 @@
     "@type": "BlockNode",
     "links": [
       {
-        "@id": "BlockNode:00E7D0WR40001:links:Link:00E7D0WT3R002",
-        "@type": "Link",
-        "target": "BlockNode:00E7D0P7R0006",
-        "props": [
-          {
-            "@id": "BlockNode:00E7D0WR40001:links:Link:00E7D0WT3R002:props:StringProp:00E7D0WT3R003",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "116"
-          }
-        ]
-      },
-      {
         "@id": "BlockNode:00E7D0WR40001:links:Link:00E7D0WT3R004",
         "@type": "Link",
         "target": "BlockNode:00E7CXTN3R001",
@@ -173712,10 +173711,23 @@
             "value": "172"
           }
         ]
+      },
+      {
+        "@id": "BlockNode:00E7D0WR40001:links:Link:00ECK30340000",
+        "@type": "Link",
+        "target": "BlockNode:00E7D1FCH0001",
+        "props": [
+          {
+            "@id": "BlockNode:00E7D0WR40001:links:Link:00ECK30340000:props:StringProp:00ECK30340001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "116"
+          }
+        ]
       }
     ],
     "title": "**Verified and decided (the orchestrator, 2026-12-09), the second map of Batch 20**",
-    "text": "**Verified and decided (the orchestrator, 2026-12-09), the second map of Batch 20**: no source file is changed; the [Report](aperas://id/BlockNode:00E7D0P7R0006) bears out [the user's reading](aperas://id/BlockNode:00E7CXTN3R001) that the canonical id form removes the distant effect of a move for every stored Link: every resolvable form becomes an id with a stored Link, a name form and an `aperas://tree/` form always get a placeholder and a Link, and of 19,247 live blocks only 9 hold a text form with no Link (eight `#fragment` anchors that name no node, one path to a file outside the graph), none of which can go dead by a delete.",
+    "text": "**Verified and decided (the orchestrator, 2026-12-09), the second map of Batch 20**: no source file is changed; the [Report](aperas://id/BlockNode:00E7D1FCH0001) bears out [the user's reading](aperas://id/BlockNode:00E7CXTN3R001) that the canonical id form removes the distant effect of a move for every stored Link: every resolvable form becomes an id with a stored Link, a name form and an `aperas://tree/` form always get a placeholder and a Link, and of 19,247 live blocks only 9 hold a text form with no Link (eight `#fragment` anchors that name no node, one path to a file outside the graph), none of which can go dead by a delete.",
     "parent": "BlockNode:00E90AEZ58001",
     "type": "listItem",
     "children": [
@@ -174407,12 +174419,12 @@
     "@type": "BlockNode",
     "links": [
       {
-        "@id": "BlockNode:00E7EKGDZ8001:links:Link:00E7EKGG08002",
+        "@id": "BlockNode:00E7EKGDZ8001:links:Link:00ECK303AR002",
         "@type": "Link",
-        "target": "BlockNode:00E7EJC7VG006",
+        "target": "BlockNode:00E7EMDWQG001",
         "props": [
           {
-            "@id": "BlockNode:00E7EKGDZ8001:links:Link:00E7EKGG08002:props:StringProp:00E7EKGG08003",
+            "@id": "BlockNode:00E7EKGDZ8001:links:Link:00ECK303AR002:props:StringProp:00ECK303AR003",
             "@type": "StringProp",
             "key": "position",
             "value": "372"
@@ -174421,7 +174433,7 @@
       }
     ],
     "title": "**Verified and decided (the orchestrator, 2026-12-09), the coder's Turn 3 of Batch 20**",
-    "text": "**Verified and decided (the orchestrator, 2026-12-09), the coder's Turn 3 of Batch 20**: the diff is 11 files under `monorepo/packages` (708 insertions, 179 deletions), staged and not committed; I ran `npm run verify` twice: `commit` 1366 of 1366 in 32.5 s of 60 and `processes` 25 of 25 in 19.6 s of 30; `tsc --noEmit` on `packages/cli` and `packages/core` is clean. The [Report](aperas://id/BlockNode:00E7EJC7VG006) gives the sweep down from 5.2 to 2.3 s, `check-links` 5.5 to 2.4 s, startup sweep 5.6 to 2.6 s, thread writes 2.8 to 0.46 s (the check itself 0.1 ms).",
+    "text": "**Verified and decided (the orchestrator, 2026-12-09), the coder's Turn 3 of Batch 20**: the diff is 11 files under `monorepo/packages` (708 insertions, 179 deletions), staged and not committed; I ran `npm run verify` twice: `commit` 1366 of 1366 in 32.5 s of 60 and `processes` 25 of 25 in 19.6 s of 30; `tsc --noEmit` on `packages/cli` and `packages/core` is clean. The [Report](aperas://id/BlockNode:00E7EMDWQG001) gives the sweep down from 5.2 to 2.3 s, `check-links` 5.5 to 2.4 s, startup sweep 5.6 to 2.6 s, thread writes 2.8 to 0.46 s (the check itself 0.1 ms).",
     "parent": "BlockNode:00E90AEZ58001",
     "type": "listItem",
     "children": [
@@ -175434,12 +175446,12 @@
     "@type": "BlockNode",
     "links": [
       {
-        "@id": "BlockNode:00E7EYZ4K8001:links:Link:00E7EYZ6QG000",
+        "@id": "BlockNode:00E7EYZ4K8001:links:Link:00ECK303J0000",
         "@type": "Link",
-        "target": "BlockNode:00E7EY4M4R009",
+        "target": "BlockNode:00E7EZD088001",
         "props": [
           {
-            "@id": "BlockNode:00E7EYZ4K8001:links:Link:00E7EYZ6QG000:props:StringProp:00E7EYZ6QG001",
+            "@id": "BlockNode:00E7EYZ4K8001:links:Link:00ECK303J0000:props:StringProp:00ECK303J0001",
             "@type": "StringProp",
             "key": "position",
             "value": "497"
@@ -175448,7 +175460,7 @@
       }
     ],
     "title": "**Verified and decided (the orchestrator, 2026-12-09), the coder's instrumentation**",
-    "text": "**Verified and decided (the orchestrator, 2026-12-09), the coder's instrumentation**: staged and not committed (the staged code now totals 24 files, 1436 insertions and 207 deletions with Batch 20); I ran `npm run verify`: `commit` 1376 of 1376 in 35.2 s of 60, `processes` 28 of 28 in 26.6 s of 30 (it was 19.6 s before; close to its budget); `tsc --noEmit` on `packages/cli` and `packages/core` is clean; `~/.cache/aperas` does not exist after the run, so no test leaks into the real cache. The [Report](aperas://id/BlockNode:00E7EY4M4R009) gives the account of operations, flushes and passes, `perf.jsonl` (about 85 bytes a line) and `perf-summary.jsonl`, and a cost of 0.02 µs per added call with the detail log off and 1.25 µs on.",
+    "text": "**Verified and decided (the orchestrator, 2026-12-09), the coder's instrumentation**: staged and not committed (the staged code now totals 24 files, 1436 insertions and 207 deletions with Batch 20); I ran `npm run verify`: `commit` 1376 of 1376 in 35.2 s of 60, `processes` 28 of 28 in 26.6 s of 30 (it was 19.6 s before; close to its budget); `tsc --noEmit` on `packages/cli` and `packages/core` is clean; `~/.cache/aperas` does not exist after the run, so no test leaks into the real cache. The [Report](aperas://id/BlockNode:00E7EZD088001) gives the account of operations, flushes and passes, `perf.jsonl` (about 85 bytes a line) and `perf-summary.jsonl`, and a cost of 0.02 µs per added call with the detail log off and 1.25 µs on.",
     "parent": "BlockNode:00E90AEZ58001",
     "type": "listItem",
     "children": [
@@ -183159,6 +183171,7 @@
       "BlockNode:00EBWBM2C0001",
       "BlockNode:00EBX2ASQ0000",
       "BlockNode:00EBZAQ61G001",
+      "BlockNode:00ECKKB8D0001",
       "BlockNode:00E89DRTC8000"
     ]
   },
@@ -215115,7 +215128,9 @@
     "text": "**Paths**: A path without a graph means the default graph (see [Addressing](aperas://id/BlockNode:00D5AYBPWR001)), a path equal to or under `.threads` is in the threads graph, and the address `aperas://<graph id>/<path>` names any other content mirror. A path is relative to the files folder of its graph (the `artifacts` of its record in the config), and no disk path or absolute path names a graph.",
     "parent": "BlockNode:00DB6BBH28001",
     "type": "listItem",
-    "children": []
+    "children": [
+      "BlockNode:00ECKC2ZF0001"
+    ]
   },
   {
     "@id": "BlockNode:00E8NEFXJ8001",
@@ -218714,7 +218729,7 @@
     "@id": "BlockNode:00E8NN8X4G004",
     "@type": "BlockNode",
     "title": "**The latest release**",
-    "text": "**The latest release**: `aperas@0.5.0`, two packages made by `npm run pack:release`, `aperas` and `aperas-linux-x64`, both on the registry. `0.5.1` is the release to be published next: the HTTP API section of the package README, `openapi.yaml` in the package and the changelog entry.",
+    "text": "**The latest release**: `aperas@0.5.1`, two packages made by `npm run pack:release`, `aperas` and `aperas-linux-x64`, both on the registry. `0.5.2` is committed and tagged `v0.5.2` in the code repository, with its tarballs not yet published, and is the release to publish next: it carries the content of 0.5.1 (the HTTP API section of the package README, `openapi.yaml` in the package) and adds the documentation routes, the refusal of a projection path, the help line and skills 4.15.0.",
     "parent": "BlockNode:00CP9QR9PG001",
     "type": "listItem",
     "children": []
@@ -303880,6 +303895,9 @@
       "BlockNode:00EAKEF0G0001",
       "BlockNode:00EA1Z9CG000G",
       "BlockNode:00EA1Z9CG000H",
+      "BlockNode:00ECKC2ZD8001",
+      "BlockNode:00ECKM8KHG001",
+      "BlockNode:00ECKM8KHR001",
       "BlockNode:00EA1Z9CG000J"
     ]
   },
@@ -333271,12 +333289,19 @@
       "BlockNode:00EBX91R20004",
       "BlockNode:00EBX91R20005",
       "BlockNode:00EBZAYKN0001",
+      "BlockNode:00ECKMS9X8001",
+      "BlockNode:00ECKMS9X8002",
       "BlockNode:00EBZD4H60001",
       "BlockNode:00EBZD4H60002",
       "BlockNode:00EBZD4H60003",
       "BlockNode:00EBZD4H60004",
       "BlockNode:00EBZD4H60005",
-      "BlockNode:00EBZD4H60006"
+      "BlockNode:00EBZD4H60006",
+      "BlockNode:00ECK0GC1R001",
+      "BlockNode:00ECK0GBY8001",
+      "BlockNode:00ECK2S8QR001",
+      "BlockNode:00ECK2S8QR002",
+      "BlockNode:00ECK2S8QR003"
     ]
   },
   {
@@ -338214,7 +338239,15 @@
       "BlockNode:00ECJ6AC5G001",
       "BlockNode:00ECJ6AC5G005",
       "BlockNode:00ECJ9MSR8001",
-      "BlockNode:00ECJAXHP0001"
+      "BlockNode:00ECJAXHP0001",
+      "BlockNode:00ECK57TQ0001",
+      "BlockNode:00ECKAQWB8001",
+      "BlockNode:00ECKBFJTR001",
+      "BlockNode:00ECKEFYZG001",
+      "BlockNode:00ECKFS898001",
+      "BlockNode:00ECKMQNY0001",
+      "BlockNode:00ECKJMB4G001",
+      "BlockNode:00ECKNNTV0001"
     ]
   },
   {
@@ -338728,10 +338761,10 @@
         "target": "BlockNode:00EBSVXMZR004",
         "props": [
           {
-            "@id": "BlockNode:00ECJ6RG1G001:links:Link:00ECJ6RG28000:props:StringProp:00ECJ6RG28001",
+            "@id": "BlockNode:00ECJ6RG1G001:links:Link:00ECJ6RG28000:props:StringProp:00ECKNXXZ0000",
             "@type": "StringProp",
             "key": "position",
-            "value": "730"
+            "value": "691"
           }
         ]
       },
@@ -338741,16 +338774,16 @@
         "target": "BlockNode:00ECJ6PCWR001",
         "props": [
           {
-            "@id": "BlockNode:00ECJ6RG1G001:links:Link:00ECJB8TS8002:props:StringProp:00ECJB8TS8003",
+            "@id": "BlockNode:00ECJ6RG1G001:links:Link:00ECJB8TS8002:props:StringProp:00ECKNXXZ0001",
             "@type": "StringProp",
             "key": "position",
-            "value": "953"
+            "value": "914"
           }
         ]
       }
     ],
     "title": "**The release 0.5.1 and the HTTP API docs**",
-    "text": "**The release 0.5.1 and the HTTP API docs**: Prepared (2026-12-17), not yet committed, tagged or published. It adds the HTTP API section of the package README (port, the secret by config key and variable, the bind address, the two scopes, a `curl` example), a short pointer in the root README, `openapi.yaml` in the npm package with the secret described in its `bearer` scheme and the default port 2736 in `servers`, and the `0.5.1` changelog entry, which also corrects the 0.5.0 \"not published yet\" line. The code change is `openapi.yaml` in `DIST_FILES`, `PACKAGE_FILES` and `payload.mjs`, with the two list tests; `npm run verify` and the `release` suite pass, and the packed `aperas-0.5.1.tgz` holds the file. The docs follow [The npm package](aperas://id/BlockNode:00EBSVXMZR004). The README names the copy of the binary to link, `node_modules/aperas/bin/aperas`, and says that the platform package's copy has no Node CLI beside it, which resolves [The README does not say which copy of the binary to link](aperas://id/BlockNode:00ECJ6PCWR001).",
+    "text": "**The release 0.5.1 and the HTTP API docs**: Published (2026-12-17). It adds the HTTP API section of the package README (port, the secret by config key and variable, the bind address, the two scopes, a `curl` example), a short pointer in the root README, `openapi.yaml` in the npm package with the secret described in its `bearer` scheme and the default port 2736 in `servers`, and the `0.5.1` changelog entry, which also corrects the 0.5.0 \"not published yet\" line. The code change is `openapi.yaml` in `DIST_FILES`, `PACKAGE_FILES` and `payload.mjs`, with the two list tests; `npm run verify` and the `release` suite pass, and the packed `aperas-0.5.1.tgz` holds the file. The docs follow [The npm package](aperas://id/BlockNode:00EBSVXMZR004). The README names the copy of the binary to link, `node_modules/aperas/bin/aperas`, and says that the platform package's copy has no Node CLI beside it, which resolves [The README does not say which copy of the binary to link](aperas://id/BlockNode:00ECJ6PCWR001).",
     "parent": "BlockNode:00CDDVCKCG003",
     "type": "listItem",
     "children": []
@@ -338898,6 +338931,3089 @@
     "title": "**Resolution**",
     "text": "**Resolution**: Resolved (2026-12-17), in 0.5.1. The package README names the copy to link, `node_modules/aperas/bin/aperas` (also `node_modules/.bin/aperas`), and says that the copy inside `node_modules/aperas-linux-x64/` has no Node CLI beside it; the 0.5.1 changelog has a bullet for it. The other option of Wanted, a platform binary that finds the Node CLI of the main package, stays open as [The platform package's binary does not find the Node CLI of the main package](aperas://id/BlockNode:00ECJB7GY8001).",
     "parent": "BlockNode:00ECJ6PCWR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJQRS00001",
+    "@type": "BlockNode",
+    "title": "### Thread folding, resumed",
+    "parent": "BlockNode:00CE8XWZK0001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00ECJQRS2G001",
+      "BlockNode:00ECJZ2HYR001",
+      "BlockNode:00ECK19S1G001",
+      "BlockNode:00ECK1D2NR001",
+      "BlockNode:00ECK3F088001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECJQRS2G001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECJQRS2G001:props:StringProp:00ECJQRS30000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECJQRS2G001:props:StringProp:00ECJQRS30001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**2026-12-17, the user**",
+    "text": "**2026-12-17, the user**: Resumed the folding of the threads (\"Let's resume the threads folding\"), after the release 0.5.1 and its folds.",
+    "parent": "BlockNode:00ECJQRS00001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECJQRS2G002",
+      "BlockNode:00ECJQRS2G003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECJQRS2G002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECJQRS2G002:props:StringProp:00ECJQRS30002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECJQRS2G002:props:StringProp:00ECJQRS30003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**State**",
+    "text": "**State**: Each thread (`grapher.md`, `coder.md`) holds the topics `aperas skill`, `tree rendering`, `ApeironNgn service reliability`, `Promote tool gaps to issues`, `aperas resolve`, `link integrity`, `service performance`, `core engine`, `network api`, `scale`, `thread folding` and `http-docs`; the last handover named the giants `batch-3-engine-module` and `graph-rewrite` and about 150 smaller tasks as left.",
+    "parent": "BlockNode:00ECJQRS2G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJQRS2G003",
+    "@type": "BlockNode",
+    "title": "**Next step**",
+    "text": "**Next step**: The Grapher surveys the size of every unfolded task in both threads against the cap of 10000 blocks and proposes the order of the batches; no fold runs before the orchestrator has read it.",
+    "parent": "BlockNode:00ECJQRS2G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJZ2HYR001",
+    "@type": "BlockNode",
+    "title": "**The user's decision on the order of the folding**",
+    "text": "**The user's decision on the order of the folding**: Fold the small tasks first, then the middle tasks, then the giants, as the Grapher's survey proposed.",
+    "parent": "BlockNode:00ECJQRS00001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECJZ2HYR002",
+      "BlockNode:00ECJZ2HYR003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECJZ2HYR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECJZ2HYR002:props:StringProp:00ECJZ2HZ8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECJZ2HYR002:props:StringProp:00ECJZ2HZ8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Which tasks are finished**",
+    "text": "**Which tasks are finished**: The user asked whether the tasks have finishing turns. A task that has one records it as an `**Ask**` (\"Execute finishing turn\" or \"File resolution and finishing turn\") and its Report; no field marks it. A task with none of these is not shown to be finished, and the Grapher lists it back instead of folding it.",
+    "parent": "BlockNode:00ECJZ2HYR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECJZ2HYR003",
+    "@type": "BlockNode",
+    "title": "**Batches**",
+    "text": "**Batches**: About 450 blocks each, grouped by topic, with same-named tasks of the two threads folded in one turn; the first batch of the small tasks goes next.",
+    "parent": "BlockNode:00ECJZ2HYR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK0GBY8001",
+    "@type": "BlockNode",
+    "title": "**A record's shape is read from the graph, not from its projection**",
+    "text": "**A record's shape is read from the graph, not from its projection**: Copying the shape of an earlier delta entry from the projected markdown with `sed` shows the anchor tags and none of the links. Read it with `aperas tree <ref> --detail long` or `aperas show <ref> --text`.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK0GC1R001",
+    "@type": "BlockNode",
+    "title": "**A note inside a recorded delta counts as a skill unit**",
+    "text": "**A note inside a recorded delta counts as a skill unit**: A prose note placed among the units of a delta was read by `skill_drift.py` as a unit and reported as dropped. Keep notes in the Freeflow and only the units in the delta.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK19S1G001",
+    "@type": "BlockNode",
+    "title": "**The first batch and the orchestrator's answers**",
+    "text": "**The first batch and the orchestrator's answers**: The Grapher folded 11 `aperas skill` tasks (348 blocks to 27) and found that only 19 of 119 small unfolded tasks have a finishing record, so it listed back 100 tasks that state their result and never say they are finished.",
+    "parent": "BlockNode:00ECJQRS00001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECK19S1G002",
+      "BlockNode:00ECK19S1G003",
+      "BlockNode:00ECK19S1G004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECK19S1G002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECK19S1G002:props:StringProp:00ECK19S1R000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECK19S1G002:props:StringProp:00ECK19S1R001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Checks**",
+    "text": "**Checks**: The next batches check, for each Report decision, that it sits in `design/` as well as in the linked deltas, issues and milestones; the orchestrator decided this, since it costs one read per decision and keeps the fold from losing a decision.",
+    "parent": "BlockNode:00ECK19S1G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK19S1G003",
+    "@type": "BlockNode",
+    "title": "**Next batch**",
+    "text": "**Next batch**: The `core engine` tasks with a finishing record plus their partners (about 409 blocks), then the `service performance` ones (160 blocks).",
+    "parent": "BlockNode:00ECK19S1G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK19S1G004",
+    "@type": "BlockNode",
+    "title": "**The 100 tasks with no finishing record**",
+    "text": "**The 100 tasks with no finishing record**: Left for the user to decide, since it settles what counts as finished.",
+    "parent": "BlockNode:00ECK19S1G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK1D2NR001",
+    "@type": "BlockNode",
+    "title": "**The user's rulings on the finished test and the pause**",
+    "text": "**The user's rulings on the finished test and the pause**: A task is finished when it holds a finishing `**Ask**` node, a block of the graph that marks the finish; the stored fields of a node are not the graph's. The tasks with no finishing node are not folded on the strength of a Report that states a result.",
+    "parent": "BlockNode:00ECJQRS00001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECK1D2NR002",
+      "BlockNode:00ECK1D2NR003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECK1D2NR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECK1D2NR002:props:StringProp:00ECK1D2P8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECK1D2NR002:props:StringProp:00ECK1D2P8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The 100 tasks**",
+    "text": "**The 100 tasks**: They stay unfolded until a finishing node exists for each; no batch takes them.",
+    "parent": "BlockNode:00ECK1D2NR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK1D2NR003",
+    "@type": "BlockNode",
+    "title": "**The pause**",
+    "text": "**The pause**: Folding stops after the second batch (Turn 3 of `fold-resume`); no further batch is started until the user asks.",
+    "parent": "BlockNode:00ECK1D2NR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK2S8QR001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECK2S8QR001:props:StringProp:00ECK2S8R0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECK2S8QR001:props:StringProp:00ECK2S8R0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**A premise in an Ask is read in the source before the work is scoped**",
+    "text": "**A premise in an Ask is read in the source before the work is scoped**: An Ask, an issue and a survey all said that every node has a type quad, and the first measurement showed that the store has none. Check a named premise against the code before the change is scoped.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK2S8QR002",
+    "@type": "BlockNode",
+    "title": "**A `pkill -f` pattern that is in your own command kills your own shell**",
+    "text": "**A `pkill -f` pattern that is in your own command kills your own shell**: `pkill -f check_copy.mts`, in a command that also held that name, ended the shell with status 144, and it happened more than once. Stop a process by its pid.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK2S8QR003",
+    "@type": "BlockNode",
+    "title": "**A wait sent in parallel with other calls is not a wait**",
+    "text": "**A wait sent in parallel with other calls is not a wait**: Several 20-second polls went out as parallel calls and returned at the same instant. Send a wait alone, or after the call it waits for.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK2XWGR001",
+    "@type": "BlockNode",
+    "title": "**The design does not say that a malformed link target is refused**",
+    "text": "**The design does not say that a malformed link target is refused**: A stored link whose target carries the `#id/` fragment twice (`BlockNode:X#id/BlockNode:X`) is refused at a write, and the preview leaves an href that already holds `#id/` as written, but `design/linking.md` states neither. Found 2026-12-17 in the fold of the `fix-doubled-anchor-a-c-d` task, whose decisions sit in the discussion and the issues and not in the design.",
+    "parent": "BlockNode:00CDBYV5A8002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECK2XWGR002",
+      "BlockNode:00ECK2XWH0000"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECK2XWGR002",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECK2XWGR002:links:Link:00ECK2XWH8002",
+        "@type": "Link",
+        "target": "BlockNode:00E599ZN98001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECK2XWGR002:links:Link:00ECK2XWH8002:props:StringProp:00ECK2XWH8003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "13"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00ECK2XWGR002:props:StringProp:00ECK2XWH8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECK2XWGR002:props:StringProp:00ECK2XWH8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: [The stored form and the conversion](aperas://id/BlockNode:00E599ZN98001) names the one stored form and the input forms, and says an id with no node stays refused; a target of a doubled shape is not mentioned, so a reader of the design cannot tell whether a write refuses it or stores it.",
+    "parent": "BlockNode:00ECK2XWGR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK2XWH0000",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: The design states which malformed targets a write refuses and how the preview treats an href that already holds `#id/`, or records that the rewritten engine makes the question moot.",
+    "parent": "BlockNode:00ECK2XWGR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK2XWP0001",
+    "@type": "BlockNode",
+    "title": "**The design does not say how the service queues requests**",
+    "text": "**The design does not say how the service queues requests**: The investigation of the slow service found one event loop and one queue, with a ping waiting behind every request already queued, so any operation over about 0.3 s makes the next command say \"No ApeironNgn service running\". `design/core.md` leaves the service lifecycle outside its scope and `design/packaging.md` gives the status, the logs and the tombstone window but no statement of the queue or of the ping. Found 2026-12-17 in the fold of the `slow-service-investigation` tasks.",
+    "parent": "BlockNode:00CF1WZ4JG002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECK2XWP0002",
+      "BlockNode:00ECK2XWP0003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECK2XWP0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECK2XWP0002:props:StringProp:00ECK2XWP8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECK2XWP0002:props:StringProp:00ECK2XWP8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: The mechanism is in the issues of the removal stall and of the spurious \"not running\", and in the Freeflow of the investigation; no design statement says what a ping may wait for or how long.",
+    "parent": "BlockNode:00ECK2XWP0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK2XWP0003",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: The design states how the service orders requests and answers a ping, or the issue records that the rewritten service no longer queues a ping behind a slow operation.",
+    "parent": "BlockNode:00ECK2XWP0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK3F088001",
+    "@type": "BlockNode",
+    "title": "**The user's decision on the tasks with no finishing node**",
+    "text": "**The user's decision on the tasks with no finishing node**: File an open issue to judge them, and keep folding the finished tasks while the issue is open; the pause is to return to the release of v0.5.2.",
+    "parent": "BlockNode:00ECJQRS00001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECK3F088002",
+      "BlockNode:00ECK3F088003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECK3F088002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECK3F088002:props:StringProp:00ECK3F08G000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECK3F088002:props:StringProp:00ECK3F08G001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**What the issue must consider**",
+    "text": "**What the issue must consider**: Tasks interleave, as this interruption by the release of v0.5.2 shows, so a task can stop with no finishing node and still be finished, or be reopened later. The issue is about which tasks count as closed or finished, and how the graph records it.",
+    "parent": "BlockNode:00ECK3F088001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK3F088003",
+    "@type": "BlockNode",
+    "title": "**Order**",
+    "text": "**Order**: The Grapher files the issue after its running fold turn (Turn 3 of `fold-resume`) ends; the release of v0.5.2 comes next.",
+    "parent": "BlockNode:00ECK3F088001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK4MJ38001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECK4MJ38001:links:Link:00ECK4MJ3G002",
+        "@type": "Link",
+        "target": "BlockNode:00EBW0G8ZG001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECK4MJ38001:links:Link:00ECK4MJ3G002:props:StringProp:00ECK4MJ3G003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "112"
+          }
+        ]
+      }
+    ],
+    "title": "**Which tasks of the threads are closed or finished**",
+    "text": "**Which tasks of the threads are closed or finished**: Open, found 2026-12-17 while folding finished tasks. The [Folding](aperas://id/BlockNode:00EBW0G8ZG001) design folds only a finished task, and nothing in the graph or the skills says how a finished task is told from an unfinished one.",
+    "parent": "BlockNode:00CEA5KW4G002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECK4MJ38002",
+      "BlockNode:00ECK4MJ38003",
+      "BlockNode:00ECK4MJ38004",
+      "BlockNode:00ECK4MJ38005",
+      "BlockNode:00ECK4MJ38006",
+      "BlockNode:00ECK4MJ38007",
+      "BlockNode:00ECK4MJ38008"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECK4MJ38002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECK4MJ38002:props:StringProp:00ECK4MJ3G000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECK4MJ38002:props:StringProp:00ECK4MJ3G001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Problem as the user decided it**",
+    "text": "**Problem as the user decided it**: A task is finished when it holds a finishing `**Ask**` node. 100 small tasks (3,254 blocks) end on a Report that states the result and hold no finishing node, so the rule does not reach them. Tasks also interleave: an interruption such as a release can stop a task with no finishing node, and a task can be reopened later. A missing finishing node therefore does not show an unfinished task.",
+    "parent": "BlockNode:00ECK4MJ38001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK4MJ38003",
+    "@type": "BlockNode",
+    "title": "**Decision: how a task is judged closed**",
+    "text": "**Decision: how a task is judged closed**: Not decided. The user decides what shows that a task is closed.",
+    "parent": "BlockNode:00ECK4MJ38001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK4MJ38004",
+    "@type": "BlockNode",
+    "title": "**Decision: who judges it and when**",
+    "text": "**Decision: who judges it and when**: Not decided. The user decides whether the orchestrator, the grapher or the user judges, and at which turn.",
+    "parent": "BlockNode:00ECK4MJ38001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK4MJ38005",
+    "@type": "BlockNode",
+    "title": "**Decision: how the graph records it**",
+    "text": "**Decision: how the graph records it**: Not decided. The record is a block and not a stored field, and the user decides which block and where it sits.",
+    "parent": "BlockNode:00ECK4MJ38001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK4MJ38006",
+    "@type": "BlockNode",
+    "title": "**Decision: a reopened task**",
+    "text": "**Decision: a reopened task**: Not decided. The user decides what a task is that was judged closed and then gets a new turn.",
+    "parent": "BlockNode:00ECK4MJ38001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK4MJ38007",
+    "@type": "BlockNode",
+    "title": "**Decision: the open Questions of a dropped Report**",
+    "text": "**Decision: the open Questions of a dropped Report**: Not decided. A fold drops the Questions of the Reports it drops, and the user decides what happens to those that no later turn answered. The ones listed in Turn 3 of `fold-resume` are `script-exit-codes` (the proof on a reset scratch copy was never run), `batch-15-move` (whether the sampler of `Aperas.dev` no longer seeing a service of `Aperas/`, the stale comment of `core/src/artifacts.ts` line 22 and the archived copy of `runMigrateFrontmatter` are issues) and `service-instrumentation` (whether the `service` suite is split so `perfLog.test.ts` can sit in it, and the essential suite's untimed count).",
+    "parent": "BlockNode:00ECK4MJ38001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK4MJ38008",
+    "@type": "BlockNode",
+    "title": "**Meanwhile**",
+    "text": "**Meanwhile**: Finished tasks keep being folded while the issue is open, those with a finishing record, and no task without one.",
+    "parent": "BlockNode:00ECK4MJ38001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK57TQ0001",
+    "@type": "BlockNode",
+    "title": "**2026-12-17, the user: feedback of the WeKnora user on 0.5.1, for v0.5.2**",
+    "text": "**2026-12-17, the user: feedback of the WeKnora user on 0.5.1, for v0.5.2**: Two findings from the project WeKnora, passed on by the user.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECK57TQ0002",
+      "BlockNode:00ECK57TQ0003",
+      "BlockNode:00ECK57TQ0004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECK57TQ0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECK57TQ0002:props:StringProp:00ECK57TQ8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECK57TQ0002:props:StringProp:00ECK57TQ8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The docs endpoints**",
+    "text": "**The docs endpoints**: Every `/v1` path (`/v1`, `/v1/openapi.json`, `/v1/openapi.yaml`, `/v1/docs`) still answers 401. The user's reading: the OpenAPI document and the README should be served at the endpoint itself.",
+    "parent": "BlockNode:00ECK57TQ0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK57TQ0003",
+    "@type": "BlockNode",
+    "title": "**The thread file path**",
+    "text": "**The thread file path**: `aperas tree docs/graph/.threads/artifacts/grapher.md` cannot resolve the thread file. The user's reading: the skills' distinction between a projection (shadow) and a graph path does not work, and the skills may not have been updated for the multi-graph project design.",
+    "parent": "BlockNode:00ECK57TQ0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK57TQ0004",
+    "@type": "BlockNode",
+    "title": "**State**",
+    "text": "**State**: Findings only. The orchestrator investigates (Grapher and Coder surveys) and then proposes the changes, which need the user's go before any edit.",
+    "parent": "BlockNode:00ECK57TQ0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKAQWB8001",
+    "@type": "BlockNode",
+    "title": "**The user's requirement for the skills on aliases and disk paths**",
+    "text": "**The user's requirement for the skills on aliases and disk paths**: The skills must stress the distinction between an alias and a disk path, because the two are easy to confuse at a glance (`.threads/grapher.md` is an address and `.threads/artifacts/grapher.md` is a file on disk).",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKAQWB8002",
+      "BlockNode:00ECKAQWB8003",
+      "BlockNode:00ECKAQWB8004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKAQWB8002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKAQWB8002:props:StringProp:00ECKAQWC0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKAQWB8002:props:StringProp:00ECKAQWC0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The correction behind it**",
+    "text": "**The correction behind it**: The alias `.threads/` is not only for the implicit threads graph: it resolved in the scratch project whose threads graph is an explicit record. The general form is the address `aperas://<graphId>/<path>`, and the `aperas://` prefix is required (`threads.<projectId>/grapher.md` alone fails).",
+    "parent": "BlockNode:00ECKAQWB8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKAQWB8003",
+    "@type": "BlockNode",
+    "title": "**The refusal message**",
+    "text": "**The refusal message**: For a projection path it names the graph and the address, for example \"that is the projection of graph `threads.weknora.prj`; use `aperas://threads.weknora.prj/grapher.md`\", and for the threads graph also the shorthand `.threads/grapher.md`. This is the orchestrator's proposal, awaiting the user's go.",
+    "parent": "BlockNode:00ECKAQWB8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKAQWB8004",
+    "@type": "BlockNode",
+    "title": "**State**",
+    "text": "**State**: The docs routes, the refusal message and the skills text are proposed and have no go yet; no edit has been made.",
+    "parent": "BlockNode:00ECKAQWB8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKBFJTR001",
+    "@type": "BlockNode",
+    "title": "**The user's go for v0.5.2**",
+    "text": "**The user's go for v0.5.2**: \"Agree. Go ahead with them.\" The three changes proposed after the surveys are settled.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKBFJTR002",
+      "BlockNode:00ECKBFJTR003",
+      "BlockNode:00ECKBFJTR004",
+      "BlockNode:00ECKBFJTR005",
+      "BlockNode:00ECKC8120001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKBFJTR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKBFJTR002:props:StringProp:00ECKBFJV0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKBFJTR002:props:StringProp:00ECKBFJV0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Docs routes**",
+    "text": "**Docs routes**: `GET /v1/openapi.yaml` (the shipped file) and `GET /v1/docs` (the README) are served with no credential, before the auth check, with the `Host` check kept; `/v1/openapi.json` is left out because `cli` has no YAML reader. The built copy carries the two files.",
+    "parent": "BlockNode:00ECKBFJTR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKBFJTR003",
+    "@type": "BlockNode",
+    "title": "**The refusal message**",
+    "text": "**The refusal message**: A path under the artifacts folder of a graph is refused, naming the graph and the address to use (`aperas://<graphId>/<path>`, and for the threads graph also `.threads/<name>.md`); it is not resolved.",
+    "parent": "BlockNode:00ECKBFJTR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKBFJTR004",
+    "@type": "BlockNode",
+    "title": "**The skills**",
+    "text": "**The skills**: The multi-graph text is added, with the distinction between an alias and a disk path stressed (see the requirement above), and both copies of each skill stay identical.",
+    "parent": "BlockNode:00ECKBFJTR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKBFJTR005",
+    "@type": "BlockNode",
+    "title": "**Release**",
+    "text": "**Release**: Version 0.5.2 with a changelog entry and tarballs; the commits and the tag are made here once the checks pass, and the publishes stay with the user, who holds the one-time code.",
+    "parent": "BlockNode:00ECKBFJTR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC2ZD8001",
+    "@type": "BlockNode",
+    "title": "**The documentation routes**",
+    "text": "**The documentation routes**: Decided (2026-12-17, the user), built and verified in 0.5.2. `GET /v1/openapi.yaml` serves the shipped `openapi.yaml` and `GET /v1/docs` serves the README of the package, both with no credential.",
+    "parent": "BlockNode:00EA1Z9CER001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKM72ZR001",
+      "BlockNode:00ECKM72ZR002",
+      "BlockNode:00ECKM72ZR003",
+      "BlockNode:00ECKM72ZR004",
+      "BlockNode:00ECKM72ZR005"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKC2ZF0001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKC2ZF0001:props:StringProp:00ECKC2ZF8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKC2ZF0001:props:StringProp:00ECKC2ZF8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**A path under a projection folder**",
+    "text": "**A path under a projection folder**: Decided (2026-12-17, the user), built and verified in 0.5.2. A path under the artifacts folder of a graph is refused and is not resolved.",
+    "parent": "BlockNode:00E8NEFXJ8000",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKM733R001",
+      "BlockNode:00ECKM733R002",
+      "BlockNode:00ECKM733R003",
+      "BlockNode:00ECKM733R004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZRR001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKC6ZRR001:links:Link:00ECKC6ZSR002",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC2ZD8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKC6ZRR001:links:Link:00ECKC6ZSR002:props:StringProp:00ECKMBXX0000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "242"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKC6ZRR001:links:Link:00ECKMBXX0001",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC6ZRR007",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKC6ZRR001:links:Link:00ECKMBXX0001:props:StringProp:00ECKMBXX0002",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "351"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00ECKC6ZRR001:props:StringProp:00ECKC6ZS8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKC6ZRR001:props:StringProp:00ECKC6ZS8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The `/v1` documentation paths answer 401**",
+    "text": "**The `/v1` documentation paths answer 401**: Resolved (2026-12-17), in 0.5.2. With no credential, `/v1/openapi.yaml` and `/v1/docs` now answer 200; `/v1`, `/v1/openapi.json` and every other `/v1` path still answer 401, as the design has it ([the documentation routes](aperas://id/BlockNode:00ECKC2ZD8001)). The open remainder, `/v1/openapi.json`, is [its own issue](aperas://id/BlockNode:00ECKC6ZRR007).",
+    "parent": "BlockNode:00CDDVC8N0007",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKC6ZRR002",
+      "BlockNode:00ECKC6ZRR003",
+      "BlockNode:00ECKC6ZRR004",
+      "BlockNode:00ECKC6ZRR005",
+      "BlockNode:00ECKC6ZRR006",
+      "BlockNode:00ECKMBY70001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZRR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKC6ZRR002:props:StringProp:00ECKC6ZS8002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKC6ZRR002:props:StringProp:00ECKC6ZS8003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: The listener answers 401 for every `/v1/*` path without a credential. Only the static side of the webapp is credential-free, and `ping` is not.",
+    "parent": "BlockNode:00ECKC6ZRR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZRR003",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKC6ZRR003:links:Link:00ECKC6ZSR004",
+        "@type": "Link",
+        "target": "BlockNode:00EA1Z9CG000B",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKC6ZRR003:links:Link:00ECKC6ZSR004:props:StringProp:00ECKC6ZSR005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "299"
+          }
+        ]
+      }
+    ],
+    "title": "**Cause**",
+    "text": "**Cause**: `authenticate` runs before `routeOf` (`httpApi.ts`: `authenticate` l.226-237, `routeOf` l.252-270, `handleApi` l.521, `serveApi` l.590; the dispatch in `service.ts` about l.1121-1175), so no route can answer without a credential. The design had no unauthenticated path and no docs route ([Auth](aperas://id/BlockNode:00EA1Z9CG000B)), and `serveApi` fixes `content-type: application/json`.",
+    "parent": "BlockNode:00ECKC6ZRR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZRR004",
+    "@type": "BlockNode",
+    "title": "**Files**",
+    "text": "**Files**: The built copy ships neither `openapi.yaml` nor the README. The npm package holds both one level above `dist/aperas.js`, and a checkout holds `openapi.yaml` in `packages/cli/`.",
+    "parent": "BlockNode:00ECKC6ZRR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZRR005",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKC6ZRR005:links:Link:00ECKC6ZSR006",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC2ZD8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKC6ZRR005:links:Link:00ECKC6ZSR006:props:StringProp:00ECKMBY48002",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "38"
+          }
+        ]
+      }
+    ],
+    "title": "**Fix**",
+    "text": "**Fix**: Done in 0.5.2: the routes of [the documentation routes](aperas://id/BlockNode:00ECKC2ZD8001), with the two files in the built copy. The files are read beside the bundle, with a fallback one and two levels above for the npm package and the source.",
+    "parent": "BlockNode:00ECKC6ZRR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZRR006",
+    "@type": "BlockNode",
+    "title": "**Open, the test**",
+    "text": "**Open, the test**: Resolved in 0.5.2. `codePaths()` of `openApiPaths.test.ts` lists the two documentation paths, and `openapi.yaml` lists them with `security: []`.",
+    "parent": "BlockNode:00ECKC6ZRR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZRR007",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKC6ZRR007:links:Link:00ECKC6ZSR008",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC2ZD8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKC6ZRR007:links:Link:00ECKC6ZSR008:props:StringProp:00ECKC6ZSR009",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "50"
+          }
+        ]
+      }
+    ],
+    "title": "**`/v1/openapi.json` is not served**",
+    "text": "**`/v1/openapi.json` is not served**: Left out of [the documentation routes](aperas://id/BlockNode:00ECKC2ZD8001) because the file would have to be converted from YAML and `cli` has no YAML reader. Open: whether it is wanted later, and then by a reader added to `cli` or by a JSON file generated at build time.",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZRR008",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKC6ZRR008:links:Link:00ECKMEPQ0000",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC2ZF0001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKC6ZRR008:links:Link:00ECKMEPQ0000:props:StringProp:00ECKMEPQ0001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "223"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKC6ZRR008:links:Link:00ECKMEPQ0002",
+        "@type": "Link",
+        "target": "BlockNode:00ECKMDFF8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKC6ZRR008:links:Link:00ECKMEPQ0002:props:StringProp:00ECKMEPQ0003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "322"
+          }
+        ]
+      }
+    ],
+    "title": "**A projection path never resolves**",
+    "text": "**A projection path never resolves**: Resolved (2026-12-17), in 0.5.2, as a refusal. `aperas tree docs/graph/.threads/artifacts/grapher.md` is still not found as a path, and the message now names the graph and the address ([a path under a projection folder](aperas://id/BlockNode:00ECKC2ZF0001)). Resolving such a path is [a separate open issue](aperas://id/BlockNode:00ECKMDFF8001).",
+    "parent": "BlockNode:00CDDVC8N0007",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKC6ZRR009",
+      "BlockNode:00ECKC6ZRR00A",
+      "BlockNode:00ECKC6ZRR00B",
+      "BlockNode:00ECKMEPZR001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZRR009",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKC6ZRR009:props:StringProp:00ECKC6ZSR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKC6ZRR009:props:StringProp:00ECKC6ZSR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: The path of a projection resolves for no graph. Only the path relative to the files folder of a graph, `.threads/<name>`, and the two `aperas://` forms do.",
+    "parent": "BlockNode:00ECKC6ZRR008",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZRR00A",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKC6ZRR00A:links:Link:00ECKC6ZT0002",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC2ZF0001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKC6ZRR00A:links:Link:00ECKC6ZT0002:props:StringProp:00ECKC6ZT0003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "86"
+          }
+        ]
+      }
+    ],
+    "title": "**Decided**",
+    "text": "**Decided**: The path is refused with a message that names the graph and the address ([a path under a projection folder](aperas://id/BlockNode:00ECKC2ZF0001)); it is not resolved. Built in 0.5.2.",
+    "parent": "BlockNode:00ECKC6ZRR008",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZRR00B",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKC6ZRR00B:links:Link:00ECKMEPXG002",
+        "@type": "Link",
+        "target": "BlockNode:00ECKMDFF8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKC6ZRR00B:links:Link:00ECKMEPXG002:props:StringProp:00ECKMEPXG003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "33"
+          }
+        ]
+      }
+    ],
+    "title": "**Open, resolving it**",
+    "text": "**Open, resolving it**: Moved to [Resolving a projection path is open](aperas://id/BlockNode:00ECKMDFF8001), which keeps the four risks of the Coder's survey.",
+    "parent": "BlockNode:00ECKC6ZRR008",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZYR001",
+    "@type": "BlockNode",
+    "title": "**The skills describe a project with one content graph**",
+    "text": "**The skills describe a project with one content graph**: Resolved (2026-12-17), in skills 4.15.0. The skills now carry `--graph`, the graph id, `default`, an explicit threads graph at another folder and the address `aperas://<graphId>/<path>`, and they stress that an address and a path on disk are different things. Each file and line below is changed.",
+    "parent": "BlockNode:00CEA5KW4G00A",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKC6ZYR002",
+      "BlockNode:00ECKC6ZYR003",
+      "BlockNode:00ECKC6ZYR004",
+      "BlockNode:00ECKC6ZYR005",
+      "BlockNode:00ECKC6ZYR006",
+      "BlockNode:00ECKC6ZYR007",
+      "BlockNode:00ECKC6ZYR008",
+      "BlockNode:00ECKC6ZYR009",
+      "BlockNode:00ECKC6ZYR00A",
+      "BlockNode:00ECKMBYDG001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZYR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKC6ZYR002:props:StringProp:00ECKC6ZZ8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKC6ZYR002:props:StringProp:00ECKC6ZZ8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**`aperas/SKILL.md` lines 98 to 100 and `references/mechanics.md` lines 242 to 245**",
+    "text": "**`aperas/SKILL.md` lines 98 to 100 and `references/mechanics.md` lines 242 to 245**: `<apeiron>` is \"the `apeiron` path of the first record of `graphs`\". A project with several graphs has one `<apeiron>` per graph, and the first need not be the default or the one that holds the grep target.",
+    "parent": "BlockNode:00ECKC6ZYR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZYR003",
+    "@type": "BlockNode",
+    "title": "**`aperas/SKILL.md` line 155 and lines 308 to 310**",
+    "text": "**`aperas/SKILL.md` line 155 and lines 308 to 310**: The mirror and the projections of the threads graph are said to be in the project root, and \"the project's graph\" is singular. An explicit threads record puts them anywhere, `default` is never named, and nothing says that a disk path or a projection path is not an address.",
+    "parent": "BlockNode:00ECKC6ZYR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZYR004",
+    "@type": "BlockNode",
+    "title": "**`aperas/SKILL.md` lines 28 to 32 and 68**",
+    "text": "**`aperas/SKILL.md` lines 28 to 32 and 68**: \"An `artifacts/**.md` path in your hand is a node reference, not a file path\" rejects a shadow path with no mapping, for example `docs/graph/.threads/artifacts/grapher.md` to `.threads/grapher.md` or `aperas://threads.<projectId>/grapher.md`.",
+    "parent": "BlockNode:00ECKC6ZYR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZYR005",
+    "@type": "BlockNode",
+    "title": "**`aperas/SKILL.md` lines 264 to 266**",
+    "text": "**`aperas/SKILL.md` lines 264 to 266**: Staging is one `git add <apeiron> <artifacts>` of \"the project's graph\". Several graphs, and a threads graph inside another graph's folder, need one `git add` per graph, and line 266 (\"every mirror of `graphs`\") is the only multi-graph sentence.",
+    "parent": "BlockNode:00ECKC6ZYR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZYR006",
+    "@type": "BlockNode",
+    "title": "**`aperas-grapher/SKILL.md` lines 68 to 71, 116 and 146**",
+    "text": "**`aperas-grapher/SKILL.md` lines 68 to 71, 116 and 146**: `<apeiron>` and `<artifacts>` are used as one pair, and `aperas project` takes no `--graph` or address in the recipes.",
+    "parent": "BlockNode:00ECKC6ZYR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZYR007",
+    "@type": "BlockNode",
+    "title": "**`aperas-orchestrator/SKILL.md` line 29**",
+    "text": "**`aperas-orchestrator/SKILL.md` line 29**: `git add <apeiron> <artifacts>` as one pair; the `.threads/` names on lines 28 and 137 to 158 are the alias and right under every layout.",
+    "parent": "BlockNode:00ECKC6ZYR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZYR008",
+    "@type": "BlockNode",
+    "title": "**`aperas-coder/SKILL.md` lines 72 and 113 to 115**",
+    "text": "**`aperas-coder/SKILL.md` lines 72 and 113 to 115**: `<apeiron>` is \"the graph's path in aperas.config.json, here AperasKG/Apeiron\", one graph.",
+    "parent": "BlockNode:00ECKC6ZYR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZYR009",
+    "@type": "BlockNode",
+    "title": "**`aperas/references/mechanics.md`**",
+    "text": "**`aperas/references/mechanics.md`**: No `--graph`, `graphId`, `default` or `aperas://<graph id>/<path>` as a path form; line 204 names `<graph id>` for `--backup` only.",
+    "parent": "BlockNode:00ECKC6ZYR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC6ZYR00A",
+    "@type": "BlockNode",
+    "title": "**Form of the fix**",
+    "text": "**Form of the fix**: The lines are of `.agents/skills/`, and the copy in `skills/` is identical and stays identical. The version of the skills (v4.14.2 or a new minor) is the orchestrator's to name.",
+    "parent": "BlockNode:00ECKC6ZYR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKC8120001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKC8120001:links:Link:00ECKC812R000",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC2ZD8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKC8120001:links:Link:00ECKC812R000:props:StringProp:00ECKC812R001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "92"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKC8120001:links:Link:00ECKC812R002",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC2ZF0001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKC8120001:links:Link:00ECKC812R002:props:StringProp:00ECKC812R003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "157"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKC8120001:links:Link:00ECKC812R004",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC6ZRR001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKC8120001:links:Link:00ECKC812R004:props:StringProp:00ECKC812R005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "277"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKC8120001:links:Link:00ECKC812R006",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC6ZRR007",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKC8120001:links:Link:00ECKC812R006:props:StringProp:00ECKC812R007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "343"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKC8120001:links:Link:00ECKC812R008",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC6ZRR008",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKC8120001:links:Link:00ECKC812R008:props:StringProp:00ECKC812R009",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "402"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKC8120001:links:Link:00ECKC812R00A",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC6ZYR001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKC8120001:links:Link:00ECKC812R00A:props:StringProp:00ECKC812R00B",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "465"
+          }
+        ]
+      }
+    ],
+    "title": "**Filed (Grapher, 2026-12-17)**",
+    "text": "**Filed (Grapher, 2026-12-17)**: The docs routes and the refusal message are in the design ([the documentation routes](aperas://id/BlockNode:00ECKC2ZD8001), [a path under a projection folder](aperas://id/BlockNode:00ECKC2ZF0001)) as decided and not built. The gaps are issues: [the 401 on the docs paths](aperas://id/BlockNode:00ECKC6ZRR001), [`/v1/openapi.json`](aperas://id/BlockNode:00ECKC6ZRR007), [the projection path](aperas://id/BlockNode:00ECKC6ZRR008) and [the skills](aperas://id/BlockNode:00ECKC6ZYR001).",
+    "parent": "BlockNode:00ECKBFJTR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKEFYZG001",
+    "@type": "BlockNode",
+    "title": "**The user's go for a pointer to the HTTP API in the CLI help (v0.5.2)**",
+    "text": "**The user's go for a pointer to the HTTP API in the CLI help (v0.5.2)**: \"Yes, add it to 0.5.2.\" The orchestrator proposed it after the user asked whether the CLI help should introduce the HTTP API.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKEFYZG002",
+      "BlockNode:00ECKEFYZG003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKEFYZG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKEFYZG002:props:StringProp:00ECKEFYZR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKEFYZG002:props:StringProp:00ECKEFYZR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Scope**",
+    "text": "**Scope**: One line at the end of `aperas --help` and in the help of `serve` and `service` that names the HTTP API (`/v1` on the service's port), the docs route `/v1/docs` and the file `/v1/openapi.yaml`, both with no credential; `serve` also prints the docs URL beside the webapp URL when it can name the real port.",
+    "parent": "BlockNode:00ECKEFYZG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKEFYZG003",
+    "@type": "BlockNode",
+    "title": "**Tests**",
+    "text": "**Tests**: The help text is pinned by tests (the client's golden files); they change with the text.",
+    "parent": "BlockNode:00ECKEFYZG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKFS898001",
+    "@type": "BlockNode",
+    "title": "**The orchestrator's verification of the Coder's Turn 2, and its answers**",
+    "text": "**The orchestrator's verification of the Coder's Turn 2, and its answers**: The diff (32 files, +421/-42), the routes, the refusal and the skills text were read directly; `npm run verify` passed (commit 1440, graphops 450, processes 28, caches 13, client 54), the release suite 7 of 7, `check-links` clean, and `skill_drift.py` fails as expected with 39 findings until the Grapher records the delta of 4.15.0.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKFS898002",
+      "BlockNode:00ECKFS898003",
+      "BlockNode:00ECKFS898004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKFS898002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKFS898002:props:StringProp:00ECKFS89G000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKFS898002:props:StringProp:00ECKFS89G001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The caller header**",
+    "text": "**The caller header**: `X-Aperas-Caller-Directory` stays: it is sent only over the unix socket by the Rust client, an addition that keeps `v1`, and it only words a refusal. It is recorded in the design (the Grapher's Filing Turn), and a direct HTTP caller or `batch` gets the old message.",
+    "parent": "BlockNode:00ECKFS898001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKFS898003",
+    "@type": "BlockNode",
+    "title": "**Relative arguments inside a projection folder**",
+    "text": "**Relative arguments inside a projection folder**: The reading of the Coder stays: `design/x.md` read from inside `artifacts/` is a graph path as written and is not refused; only an absolute argument is.",
+    "parent": "BlockNode:00ECKFS898001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKFS898004",
+    "@type": "BlockNode",
+    "title": "**The explicit threads graph**",
+    "text": "**The explicit threads graph**: It is covered by a unit test only; a test against a real service with an explicit threads record is added in Turn 3 if it is cheap.",
+    "parent": "BlockNode:00ECKFS898001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKJMB4G001",
+    "@type": "BlockNode",
+    "title": "**The orchestrator's verification of the Coder's Turn 3 (v0.5.2)**",
+    "text": "**The orchestrator's verification of the Coder's Turn 3 (v0.5.2)**: The staged diff is 38 files, +552/-44. `npm run verify` passed (commit 1447, graphops 450, processes 28, caches 13, client 54) and the release suite 7 of 7. `aperas-src --help` ends with the HTTP API line after a blank line, the rebuilt `aperas-0.5.2.tgz` carries version 0.5.2 and the `/v1/docs` text, and the Coder's real-service test for an explicit threads graph passed. Nothing is committed, tagged or published.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR001",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "## v4.15.0 additions — delta on the v4 snapshot",
+    "formerParent": "BlockNode:00E80TYAE8001",
+    "type": "heading",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR002",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "### aperas — added units, v4.15.0",
+    "formerParent": "BlockNode:00ECKK85CR001",
+    "type": "heading",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR003",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR003",
+    "text": "````\nStatus: **v4.15.0** — Base skill for all Aperas roles.\n````",
+    "formerParent": "BlockNode:00ECKK85CR002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR004",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR004",
+    "text": "````\n**An address is not a path on disk**: A command takes an address or a path inside a graph, never a file of a projection or of a mirror. Side by side:\n````",
+    "formerParent": "BlockNode:00ECKK85CR002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR005",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR005",
+    "text": "````\n| Takes a command | Is a file on disk, which no command takes |\n|---|---|\n| `.threads/grapher.md` (the alias of the threads graph) | `.threads/artifacts/grapher.md` |\n| `aperas://threads.<projectId>/grapher.md` | `docs/graph/.threads/artifacts/grapher.md` (a threads graph that a record of `graphs` puts elsewhere) |\n| `aperas://<graphId>/design/core.md`, or `design/core.md` for the default graph | `AperasKG/artifacts/design/core.md` |\n````",
+    "formerParent": "BlockNode:00ECKK85CR002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR006",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR006",
+    "text": "````\nThe prefix `aperas://` is part of the address and is required. Never pass an `artifacts/` path to a command, whether it came from a listing, an error message or a mirror: take the part under the graph's `artifacts` folder and name it by its address (`aperas://<graphId>/<that part>`; for the threads graph `.threads/<that part>` too). When a command is given such a path it refuses and names the address.\n````",
+    "formerParent": "BlockNode:00ECKK85CR002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR007",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR007",
+    "text": "````\n> [!CRITICAL]\n> **NEVER START WITH** file-reading tools (`view_file`, `cat`, `head`, `grep_search`) on any path under `artifacts/` before inspecting the graph via `aperas`.\n> An `artifacts/**.md` path in your hand is a **node reference**, not a file path: name the node by its address (see *An address is not a path on disk* in Philosophy).\n````",
+    "formerParent": "BlockNode:00ECKK85CR002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR008",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR008",
+    "text": "````\n`<apeiron>` is the `apeiron` path of the record of the graph you mean in `graphs` of `aperas.config.json` (the config's own directory is the base of the path; a project has one record for each graph, so pick the one that holds the target: the graph named by `--graph <id>`, the `graph` field of the HTTP API or the `aperas://<graphId>/` of an address, the graph the config's `default` names for a bare path, or the threads graph, whose mirror is `.threads/Apeiron` unless a record of the id `threads.<projectId>` puts it elsewhere). A graph's id is the `graphId` of the `aperas.graph.json` in its apeiron folder, else `tree`. Where there is no config entry to read, the standard layout is `AperasKG/Apeiron`. `-C3` context is essential to capture the `@id` line and surrounding fields (which vary in position).\n````",
+    "formerParent": "BlockNode:00ECKK85CR002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR009",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR009",
+    "text": "````\n> [!IMPORTANT]\n> **`.threads/` is a graph path, not a local directory**:\n> `.threads/` is a graph node path in the project's threads graph (`threads.<projectId>`), an alias that every command takes whatever the layout. By default its mirror is `.threads/Apeiron/` and its projections are `.threads/artifacts/`, both in the project root and Git-ignored (the entries `aperas init` writes to `.gitignore`); a record of `graphs` with the id `threads.<projectId>` overrides that place (for example `docs/graph/.threads/`), and then the files are there and the alias stays the same.\n> Never run `ls .threads/` or `cat .threads/...` for a thread. Access threads strictly through graph commands (`aperas tree .threads/grapher.md`, `aperas show .threads/grapher.md`).\n````",
+    "formerParent": "BlockNode:00ECKK85CR002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00A",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR00A",
+    "text": "````\nGraph mutations, one `git add <apeiron> <artifacts>` for the pair of each graph written (the pair of its record in `graphs` of `aperas.config.json`; the threads graph's pair too when it is tracked, since by default it is Git-ignored) when the graph is in the project's repository, and in this repository `git -C AperasKG add -u`, since `AperasKG/` is a repository of its own.\n````",
+    "formerParent": "BlockNode:00ECKK85CR002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00B",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR00B",
+    "text": "````\n**The project**: `aperas.config.json`, found by the walk-up from the caller's directory, names the project (`projectId`) and its graphs (`graphs`, each `{ \"apeiron\": ..., \"artifacts\": ... }`, paths relative to the config; `default` names the graph a bare path means, and is required with several content graphs). The threads graph (`.threads/`) and the views graph (`.views/`) of the project are the folders beside the config unless a record of `graphs` with the id `threads.<projectId>` or `views.<projectId>` puts them elsewhere.\n````",
+    "formerParent": "BlockNode:00ECKK85CR002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00C",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR00C",
+    "text": "````\n**Resolution Rule**: CLI paths resolve inside a graph, never against `$CWD` or the code root (`aperas project discussion/foo.md` is correct). A bare path means the default graph (or the graph `--graph <id>` names); a path of the threads graph starts at `.threads/`; a path of another graph is the address `aperas://<graphId>/<path>`. A path under an `artifacts/` folder on disk is none of these and is refused with the address that names it.\n````",
+    "formerParent": "BlockNode:00ECKK85CR002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00D",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.14 unit](aperas://id/BlockNode:00EBZAQ61R000), [v4.14 unit](aperas://id/BlockNode:00E5KGFK9800J), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPG006), [v4.14 unit](aperas://id/BlockNode:00E5KGFK9800Y), [v4.14 unit](aperas://id/BlockNode:00E5KGFK98012)",
+    "formerParent": "BlockNode:00ECKK85CR002",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00E",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "### aperas-coder — added units, v4.15.0",
+    "formerParent": "BlockNode:00ECKK85CR001",
+    "type": "heading",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00F",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR00F",
+    "text": "````\nStatus: **v4.15.0** — Coder role skill.\n````",
+    "formerParent": "BlockNode:00ECKK85CR00E",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00G",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR00G",
+    "text": "````\n# 1. Sync the mirror, then grep the raw store for the relevant filename or symbol (<apeiron> is the apeiron path of the record of the graph you mean in `graphs` of aperas.config.json, here AperasKG/Apeiron; each graph has its own pair):\naperas flush\ngrep -n -C3 '<filename.ts>' <apeiron>/BlockNode.jsonld\n\n# 2. Unfold matching nodes:\naperas unfold <id>\n\n# 3. Follow forward links up to the governing design tier:\naperas unfold <design-block-id>\n````",
+    "formerParent": "BlockNode:00ECKK85CR00E",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00H",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.14 unit](aperas://id/BlockNode:00EBZAQ61R003), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPR009)",
+    "formerParent": "BlockNode:00ECKK85CR00E",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00J",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "### aperas-grapher — added units, v4.15.0",
+    "formerParent": "BlockNode:00ECKK85CR001",
+    "type": "heading",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00K",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR00K",
+    "text": "````\nStatus: **v4.15.0** — Grapher role skill.\n````",
+    "formerParent": "BlockNode:00ECKK85CR00J",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00M",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR00M",
+    "text": "````\nRun `aperas flush` once, then stage verified graph mutations, one `<apeiron>` and `<artifacts>` pair for each graph written (the pair of its record in `graphs` of `aperas.config.json`; the threads graph's pair is `.threads/Apeiron` and `.threads/artifacts` unless a record puts it elsewhere):\n````",
+    "formerParent": "BlockNode:00ECKK85CR00J",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00N",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR00N",
+    "text": "````\n5. **Project & Stage**: Project modified docs (`aperas project <path>`) run `aperas flush` once, and stage the pair of each graph written (`<apeiron>` and `<artifacts>`, or `AperasKG/` in this repository). `aperas project` takes the path inside the graph (`aperas project <path>`, `--graph <id>` for a graph that is not the default, or the address `aperas://<graphId>/<path>`), never a file of a projection.\n````",
+    "formerParent": "BlockNode:00ECKK85CR00J",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00P",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR00P",
+    "text": "````\nFlush once with `aperas flush`, then stage the pair of the graph written: `git add <apeiron> <artifacts>/<path>` (or `git -C AperasKG add <path>` in this repository)\n````",
+    "formerParent": "BlockNode:00ECKK85CR00J",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00Q",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.14 unit](aperas://id/BlockNode:00EBZAQ61R006), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPR00A), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPR00C), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPR00G)",
+    "formerParent": "BlockNode:00ECKK85CR00J",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00R",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "### aperas-orchestrator — added units, v4.15.0",
+    "formerParent": "BlockNode:00ECKK85CR001",
+    "type": "heading",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00S",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR00S",
+    "text": "````\nStatus: **v4.15.0** — Orchestrator role skill.\n````",
+    "formerParent": "BlockNode:00ECKK85CR00R",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00T",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR00T",
+    "text": "````\nStage each write in the project's graph as it lands, after one `aperas flush` (a write reaches the mirror on a timer, so `git add` before a flush stages the old mirror): `git add <apeiron> <artifacts>` for the pair of each graph written (the paths of its record in `graphs` of `aperas.config.json`) when the graph is in the project's repository, and `git add AperasKG/` in this repository, where the graph is a repository of its own.\n````",
+    "formerParent": "BlockNode:00ECKK85CR00R",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00V",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.14 unit](aperas://id/BlockNode:00EBZAQ61R009)",
+    "formerParent": "BlockNode:00ECKK85CR00R",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00W",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "### aperas/references/mechanics — added units, v4.15.0",
+    "formerParent": "BlockNode:00ECKK85CR001",
+    "type": "heading",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00X",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR00X",
+    "text": "````\nStatus: **v4.15.0** — On-demand reference manual for advanced graph mutations, AST parsing rules, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.\n````",
+    "formerParent": "BlockNode:00ECKK85CR00W",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00Y",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "00ECKK85CR00Y",
+    "text": "````\nGrep the JSON-LD mirror directly for fast, untruncated content search, where `<apeiron>` is the `apeiron` path of the record of the graph you mean in the `graphs` of `aperas.config.json` (here `AperasKG/Apeiron`; the threads graph's is `.threads/Apeiron` unless a record of the id `threads.<projectId>` puts it elsewhere, and each graph has its own `<apeiron>` and `<artifacts>` pair):\n````",
+    "formerParent": "BlockNode:00ECKK85CR00W",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKK85CR00Z",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-17T12:53:03.140Z",
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.14 unit](aperas://id/BlockNode:00EBZAQ61R00D), [v4.14 unit](aperas://id/BlockNode:00E8KPTJPR00R), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPR018)",
+    "formerParent": "BlockNode:00ECKK85CR00W",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D0001",
+    "@type": "BlockNode",
+    "title": "## v4.15.0 additions — delta on the v4 snapshot",
+    "parent": "BlockNode:00E80TYAE8001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00ECKKB8D0002",
+      "BlockNode:00ECKKB8D000E",
+      "BlockNode:00ECKKB8D000J",
+      "BlockNode:00ECKKB8D000R",
+      "BlockNode:00ECKKB8D000W"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D0002",
+    "@type": "BlockNode",
+    "title": "### aperas — added units, v4.15.0",
+    "parent": "BlockNode:00ECKKB8D0001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00ECKKB8D0003",
+      "BlockNode:00ECKKB8D0004",
+      "BlockNode:00ECKKB8D0005",
+      "BlockNode:00ECKKB8D0006",
+      "BlockNode:00ECKKB8D0007",
+      "BlockNode:00ECKKB8D0008",
+      "BlockNode:00ECKKB8D0009",
+      "BlockNode:00ECKKB8D000A",
+      "BlockNode:00ECKKB8D000B",
+      "BlockNode:00ECKKB8D000C",
+      "BlockNode:00ECKKB8D000D",
+      "BlockNode:00ECKKJFMR001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D0003",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D0003",
+    "text": "```\nStatus: **v4.15.0** — Base skill for all Aperas roles.\n```",
+    "parent": "BlockNode:00ECKKB8D0002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D0004",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D0004",
+    "text": "```\n**An address is not a path on disk**: A command takes an address or a path inside a graph, never a file of a projection or of a mirror. Side by side:\n```",
+    "parent": "BlockNode:00ECKKB8D0002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D0005",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D0005",
+    "text": "```\n| Takes a command | Is a file on disk, which no command takes |\n|---|---|\n| `.threads/grapher.md` (the alias of the threads graph) | `.threads/artifacts/grapher.md` |\n| `aperas://threads.<projectId>/grapher.md` | `docs/graph/.threads/artifacts/grapher.md` (a threads graph that a record of `graphs` puts elsewhere) |\n| `aperas://<graphId>/design/core.md`, or `design/core.md` for the default graph | `AperasKG/artifacts/design/core.md` |\n```",
+    "parent": "BlockNode:00ECKKB8D0002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D0006",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D0006",
+    "text": "```\nThe prefix `aperas://` is part of the address and is required. Never pass an `artifacts/` path to a command, whether it came from a listing, an error message or a mirror: take the part under the graph's `artifacts` folder and name it by its address (`aperas://<graphId>/<that part>`; for the threads graph `.threads/<that part>` too). When a command is given such a path it refuses and names the address.\n```",
+    "parent": "BlockNode:00ECKKB8D0002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D0007",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D0007",
+    "text": "```\n> [!CRITICAL]\n> **NEVER START WITH** file-reading tools (`view_file`, `cat`, `head`, `grep_search`) on any path under `artifacts/` before inspecting the graph via `aperas`.\n> An `artifacts/**.md` path in your hand is a **node reference**, not a file path: name the node by its address (see *An address is not a path on disk* in Philosophy).\n```",
+    "parent": "BlockNode:00ECKKB8D0002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D0008",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D0008",
+    "text": "```\n`<apeiron>` is the `apeiron` path of the record of the graph you mean in `graphs` of `aperas.config.json` (the config's own directory is the base of the path; a project has one record for each graph, so pick the one that holds the target: the graph named by `--graph <id>`, the `graph` field of the HTTP API or the `aperas://<graphId>/` of an address, the graph the config's `default` names for a bare path, or the threads graph, whose mirror is `.threads/Apeiron` unless a record of the id `threads.<projectId>` puts it elsewhere). A graph's id is the `graphId` of the `aperas.graph.json` in its apeiron folder, else `tree`. Where there is no config entry to read, the standard layout is `AperasKG/Apeiron`. `-C3` context is essential to capture the `@id` line and surrounding fields (which vary in position).\n```",
+    "parent": "BlockNode:00ECKKB8D0002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D0009",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D0009",
+    "text": "```\n> [!IMPORTANT]\n> **`.threads/` is a graph path, not a local directory**:\n> `.threads/` is a graph node path in the project's threads graph (`threads.<projectId>`), an alias that every command takes whatever the layout. By default its mirror is `.threads/Apeiron/` and its projections are `.threads/artifacts/`, both in the project root and Git-ignored (the entries `aperas init` writes to `.gitignore`); a record of `graphs` with the id `threads.<projectId>` overrides that place (for example `docs/graph/.threads/`), and then the files are there and the alias stays the same.\n> Never run `ls .threads/` or `cat .threads/...` for a thread. Access threads strictly through graph commands (`aperas tree .threads/grapher.md`, `aperas show .threads/grapher.md`).\n```",
+    "parent": "BlockNode:00ECKKB8D0002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000A",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D000A",
+    "text": "```\nGraph mutations, one `git add <apeiron> <artifacts>` for the pair of each graph written (the pair of its record in `graphs` of `aperas.config.json`; the threads graph's pair too when it is tracked, since by default it is Git-ignored) when the graph is in the project's repository, and in this repository `git -C AperasKG add -u`, since `AperasKG/` is a repository of its own.\n```",
+    "parent": "BlockNode:00ECKKB8D0002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000B",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D000B",
+    "text": "```\n**The project**: `aperas.config.json`, found by the walk-up from the caller's directory, names the project (`projectId`) and its graphs (`graphs`, each `{ \"apeiron\": ..., \"artifacts\": ... }`, paths relative to the config; `default` names the graph a bare path means, and is required with several content graphs). The threads graph (`.threads/`) and the views graph (`.views/`) of the project are the folders beside the config unless a record of `graphs` with the id `threads.<projectId>` or `views.<projectId>` puts them elsewhere.\n```",
+    "parent": "BlockNode:00ECKKB8D0002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000C",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D000C",
+    "text": "```\n**Resolution Rule**: CLI paths resolve inside a graph, never against `$CWD` or the code root (`aperas project discussion/foo.md` is correct). A bare path means the default graph (or the graph `--graph <id>` names); a path of the threads graph starts at `.threads/`; a path of another graph is the address `aperas://<graphId>/<path>`. A path under an `artifacts/` folder on disk is none of these and is refused with the address that names it.\n```",
+    "parent": "BlockNode:00ECKKB8D0002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000D",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKKB8D000D:links:Link:00ECKKB8E0000",
+        "@type": "Link",
+        "target": "BlockNode:00EBZAQ61R000",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKKB8D000D:links:Link:00ECKKB8E0000:props:StringProp:00ECKKB8E0001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKKB8D000D:links:Link:00ECKKB8E0002",
+        "@type": "Link",
+        "target": "BlockNode:00E5KGFK9800J",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKKB8D000D:links:Link:00ECKKB8E0002:props:StringProp:00ECKKB8E0003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "63"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKKB8D000D:links:Link:00ECKKB8E0004",
+        "@type": "Link",
+        "target": "BlockNode:00E9EC0VPG006",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKKB8D000D:links:Link:00ECKKB8E0004:props:StringProp:00ECKKB8E0005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "114"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKKB8D000D:links:Link:00ECKKB8E0006",
+        "@type": "Link",
+        "target": "BlockNode:00E5KGFK9800Y",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKKB8D000D:links:Link:00ECKKB8E0006:props:StringProp:00ECKKB8E0007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "165"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKKB8D000D:links:Link:00ECKKB8E0008",
+        "@type": "Link",
+        "target": "BlockNode:00E5KGFK98012",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKKB8D000D:links:Link:00ECKKB8E0008:props:StringProp:00ECKKB8E0009",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "216"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.14 unit](aperas://id/BlockNode:00EBZAQ61R000), [v4.14 unit](aperas://id/BlockNode:00E5KGFK9800J), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPG006), [v4.14 unit](aperas://id/BlockNode:00E5KGFK9800Y), [v4.14 unit](aperas://id/BlockNode:00E5KGFK98012)",
+    "parent": "BlockNode:00ECKKB8D0002",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000E",
+    "@type": "BlockNode",
+    "title": "### aperas-coder — added units, v4.15.0",
+    "parent": "BlockNode:00ECKKB8D0001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00ECKKB8D000F",
+      "BlockNode:00ECKKB8D000G",
+      "BlockNode:00ECKKB8D000H"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000F",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D000F",
+    "text": "```\nStatus: **v4.15.0** — Coder role skill.\n```",
+    "parent": "BlockNode:00ECKKB8D000E",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000G",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D000G",
+    "text": "```\n# 1. Sync the mirror, then grep the raw store for the relevant filename or symbol (<apeiron> is the apeiron path of the record of the graph you mean in `graphs` of aperas.config.json, here AperasKG/Apeiron; each graph has its own pair):\naperas flush\ngrep -n -C3 '<filename.ts>' <apeiron>/BlockNode.jsonld\n\n# 2. Unfold matching nodes:\naperas unfold <id>\n\n# 3. Follow forward links up to the governing design tier:\naperas unfold <design-block-id>\n```",
+    "parent": "BlockNode:00ECKKB8D000E",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000H",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKKB8D000H:links:Link:00ECKKB8E000A",
+        "@type": "Link",
+        "target": "BlockNode:00EBZAQ61R003",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKKB8D000H:links:Link:00ECKKB8E000A:props:StringProp:00ECKKB8E000B",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKKB8D000H:links:Link:00ECKKB8E000C",
+        "@type": "Link",
+        "target": "BlockNode:00E9EC0VPR009",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKKB8D000H:links:Link:00ECKKB8E000C:props:StringProp:00ECKKB8E000D",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "63"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.14 unit](aperas://id/BlockNode:00EBZAQ61R003), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPR009)",
+    "parent": "BlockNode:00ECKKB8D000E",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000J",
+    "@type": "BlockNode",
+    "title": "### aperas-grapher — added units, v4.15.0",
+    "parent": "BlockNode:00ECKKB8D0001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00ECKKB8D000K",
+      "BlockNode:00ECKKB8D000M",
+      "BlockNode:00ECKKB8D000N",
+      "BlockNode:00ECKKB8D000P",
+      "BlockNode:00ECKKB8D000Q",
+      "BlockNode:00ECKKJFR8001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000K",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D000K",
+    "text": "```\nStatus: **v4.15.0** — Grapher role skill.\n```",
+    "parent": "BlockNode:00ECKKB8D000J",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000M",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D000M",
+    "text": "```\nRun `aperas flush` once, then stage verified graph mutations, one `<apeiron>` and `<artifacts>` pair for each graph written (the pair of its record in `graphs` of `aperas.config.json`; the threads graph's pair is `.threads/Apeiron` and `.threads/artifacts` unless a record puts it elsewhere):\n```",
+    "parent": "BlockNode:00ECKKB8D000J",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000N",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D000N",
+    "text": "```\n5. **Project & Stage**: Project modified docs (`aperas project <path>`) run `aperas flush` once, and stage the pair of each graph written (`<apeiron>` and `<artifacts>`, or `AperasKG/` in this repository). `aperas project` takes the path inside the graph (`aperas project <path>`, `--graph <id>` for a graph that is not the default, or the address `aperas://<graphId>/<path>`), never a file of a projection.\n```",
+    "parent": "BlockNode:00ECKKB8D000J",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000P",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D000P",
+    "text": "```\nFlush once with `aperas flush`, then stage the pair of the graph written: `git add <apeiron> <artifacts>/<path>` (or `git -C AperasKG add <path>` in this repository)\n```",
+    "parent": "BlockNode:00ECKKB8D000J",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000Q",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKKB8D000Q:links:Link:00ECKKB8E000E",
+        "@type": "Link",
+        "target": "BlockNode:00EBZAQ61R006",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKKB8D000Q:links:Link:00ECKKB8E000E:props:StringProp:00ECKKB8E000F",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKKB8D000Q:links:Link:00ECKKB8E000G",
+        "@type": "Link",
+        "target": "BlockNode:00E9EC0VPR00A",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKKB8D000Q:links:Link:00ECKKB8E000G:props:StringProp:00ECKKB8E000H",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "63"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKKB8D000Q:links:Link:00ECKKB8E000J",
+        "@type": "Link",
+        "target": "BlockNode:00E9EC0VPR00C",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKKB8D000Q:links:Link:00ECKKB8E000J:props:StringProp:00ECKKB8E000K",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "114"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKKB8D000Q:links:Link:00ECKKB8E000M",
+        "@type": "Link",
+        "target": "BlockNode:00E9EC0VPR00G",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKKB8D000Q:links:Link:00ECKKB8E000M:props:StringProp:00ECKKB8E000N",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "165"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.14 unit](aperas://id/BlockNode:00EBZAQ61R006), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPR00A), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPR00C), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPR00G)",
+    "parent": "BlockNode:00ECKKB8D000J",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000R",
+    "@type": "BlockNode",
+    "title": "### aperas-orchestrator — added units, v4.15.0",
+    "parent": "BlockNode:00ECKKB8D0001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00ECKKB8D000S",
+      "BlockNode:00ECKKB8D000T",
+      "BlockNode:00ECKKB8D000V"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000S",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D000S",
+    "text": "```\nStatus: **v4.15.0** — Orchestrator role skill.\n```",
+    "parent": "BlockNode:00ECKKB8D000R",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000T",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D000T",
+    "text": "```\nStage each write in the project's graph as it lands, after one `aperas flush` (a write reaches the mirror on a timer, so `git add` before a flush stages the old mirror): `git add <apeiron> <artifacts>` for the pair of each graph written (the paths of its record in `graphs` of `aperas.config.json`) when the graph is in the project's repository, and `git add AperasKG/` in this repository, where the graph is a repository of its own.\n```",
+    "parent": "BlockNode:00ECKKB8D000R",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000V",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKKB8D000V:links:Link:00ECKKB8E8000",
+        "@type": "Link",
+        "target": "BlockNode:00EBZAQ61R009",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKKB8D000V:links:Link:00ECKKB8E8000:props:StringProp:00ECKKB8E8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.14 unit](aperas://id/BlockNode:00EBZAQ61R009)",
+    "parent": "BlockNode:00ECKKB8D000R",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000W",
+    "@type": "BlockNode",
+    "title": "### aperas/references/mechanics — added units, v4.15.0",
+    "parent": "BlockNode:00ECKKB8D0001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00ECKKB8D000X",
+      "BlockNode:00ECKKB8D000Y",
+      "BlockNode:00ECKKB8D000Z",
+      "BlockNode:00ECKKJFV0001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000X",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D000X",
+    "text": "```\nStatus: **v4.15.0** — On-demand reference manual for advanced graph mutations, AST parsing rules, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.\n```",
+    "parent": "BlockNode:00ECKKB8D000W",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000Y",
+    "@type": "BlockNode",
+    "title": "00ECKKB8D000Y",
+    "text": "```\nGrep the JSON-LD mirror directly for fast, untruncated content search, where `<apeiron>` is the `apeiron` path of the record of the graph you mean in the `graphs` of `aperas.config.json` (here `AperasKG/Apeiron`; the threads graph's is `.threads/Apeiron` unless a record of the id `threads.<projectId>` puts it elsewhere, and each graph has its own `<apeiron>` and `<artifacts>` pair):\n```",
+    "parent": "BlockNode:00ECKKB8D000W",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKB8D000Z",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKKB8D000Z:links:Link:00ECKKB8E8002",
+        "@type": "Link",
+        "target": "BlockNode:00EBZAQ61R00D",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKKB8D000Z:links:Link:00ECKKB8E8002:props:StringProp:00ECKKB8E8003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKKB8D000Z:links:Link:00ECKKB8E8004",
+        "@type": "Link",
+        "target": "BlockNode:00E8KPTJPR00R",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKKB8D000Z:links:Link:00ECKKB8E8004:props:StringProp:00ECKKB8E8005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "63"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKKB8D000Z:links:Link:00ECKKB8E8006",
+        "@type": "Link",
+        "target": "BlockNode:00E9EC0VPR018",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKKB8D000Z:links:Link:00ECKKB8E8006:props:StringProp:00ECKKB8E8007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "114"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.14 unit](aperas://id/BlockNode:00EBZAQ61R00D), [v4.14 unit](aperas://id/BlockNode:00E8KPTJPR00R), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPR018)",
+    "parent": "BlockNode:00ECKKB8D000W",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKJFMR001",
+    "@type": "BlockNode",
+    "title": "00ECKKJFMR001",
+    "text": "```\n- Grep a concrete symbol, filename, or error string in the raw store (run `aperas flush` first: the mirror is stale until a flush):\naperas flush\ngrep -n -C3 '<identifier>' <apeiron>/BlockNode.jsonld\n`<apeiron>` is the `apeiron` path of the record of the graph you mean in `graphs` of `aperas.config.json` (the config's own directory is the base of the path; a project has one record for each graph, so pick the one that holds the target: the graph named by `--graph <id>`, the `graph` field of the HTTP API or the `aperas://<graphId>/` of an address, the graph the config's `default` names for a bare path, or the threads graph, whose mirror is `.threads/Apeiron` unless a record of the id `threads.<projectId>` puts it elsewhere). A graph's id is the `graphId` of the `aperas.graph.json` in its apeiron folder, else `tree`. Where there is no config entry to read, the standard layout is `AperasKG/Apeiron`. `-C3` context is essential to capture the `@id` line and surrounding fields (which vary in position).\n> [!WARNING]\n> **Grep on symlinks (`git grep` and `grep -r` skip a symlinked graph)**:\n> `git grep` and standard `grep -r` (lowercase `-r`) do **not** follow symlinks. In this repository `AperasKG` is a symlink to `../AperasKG`, so they silently skip it when run from the code repo root. Always use `grep -R` (uppercase `-R`) to follow symlinks when searching across repos, or target `<apeiron>/BlockNode.jsonld` directly (here `AperasKG/Apeiron/BlockNode.jsonld`, and `../AperasKG/Apeiron/BlockNode.jsonld` from `monorepo/`).\n```",
+    "parent": "BlockNode:00ECKKB8D0002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKJFR8001",
+    "@type": "BlockNode",
+    "title": "00ECKKJFR8001",
+    "text": "```\n- Run `aperas flush` once, then stage verified graph mutations, one `<apeiron>` and `<artifacts>` pair for each graph written (the pair of its record in `graphs` of `aperas.config.json`; the threads graph's pair is `.threads/Apeiron` and `.threads/artifacts` unless a record puts it elsewhere):\naperas flush\ngit add <apeiron> <artifacts>   # the graph is in the project's repository\ngit -C AperasKG add -u          # this repository: AperasKG/ is a repository of its own\n```",
+    "parent": "BlockNode:00ECKKB8D000J",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKKJFV0001",
+    "@type": "BlockNode",
+    "title": "00ECKKJFV0001",
+    "text": "```\nGrep the JSON-LD mirror directly for fast, untruncated content search, where `<apeiron>` is the `apeiron` path of the record of the graph you mean in the `graphs` of `aperas.config.json` (here `AperasKG/Apeiron`; the threads graph's is `.threads/Apeiron` unless a record of the id `threads.<projectId>` puts it elsewhere, and each graph has its own `<apeiron>` and `<artifacts>` pair):\naperas flush   # the mirror is stale until a flush\ngrep -n -C3 '<pattern>' <apeiron>/BlockNode.jsonld\nMatches are candidate IDs. Always inspect live status via `aperas show <id>`.\n```",
+    "parent": "BlockNode:00ECKKB8D000W",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKM72ZR001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKM72ZR001:props:StringProp:00ECKM72ZR006",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKM72ZR001:props:StringProp:00ECKM72ZR007",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Before the auth check**",
+    "text": "**Before the auth check**: `handleDoc` runs before `authenticate`, with the `Host` check kept on TCP, so a bad `Host` is 400 and the socket needs none.",
+    "parent": "BlockNode:00ECKC2ZD8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKM72ZR002",
+    "@type": "BlockNode",
+    "title": "**Content types and refusals**",
+    "text": "**Content types and refusals**: `openapi.yaml` is `application/yaml; charset=utf-8` and the README is `text/markdown; charset=utf-8`. Any method but GET is 405 with `Allow: GET`, and a file that is not found is a 404 that names it.",
+    "parent": "BlockNode:00ECKC2ZD8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKM72ZR003",
+    "@type": "BlockNode",
+    "title": "**`/v1/openapi.json`**",
+    "text": "**`/v1/openapi.json`**: Not served, because `cli` has no YAML reader.",
+    "parent": "BlockNode:00ECKC2ZD8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKM72ZR004",
+    "@type": "BlockNode",
+    "title": "**Where the files are read**",
+    "text": "**Where the files are read**: Beside the bundle, then one level above it, then two above it. That finds them in the built copy and in `dist/`, in the npm package (`<pkg>/dist/aperas.js` with the files at `<pkg>/`) and in the source.",
+    "parent": "BlockNode:00ECKC2ZD8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKM72ZR005",
+    "@type": "BlockNode",
+    "title": "**In the built copy and in the file**",
+    "text": "**In the built copy and in the file**: The built copy carries the two files (`BUILT_FILES` and `refreshBuilt.mjs`), and `openapi.yaml` lists the two paths with no security requirement.",
+    "parent": "BlockNode:00ECKC2ZD8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKM733R001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKM733R001:props:StringProp:00ECKM7348000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKM733R001:props:StringProp:00ECKM7348001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The message**",
+    "text": "**The message**: \"'<arg>' is a file of the projection of graph <graphId>; name it by its address: aperas://<graphId>/<path>\", and for the threads graph it adds \" (or .threads/<path>)\".",
+    "parent": "BlockNode:00ECKC2ZF0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKM733R002",
+    "@type": "BlockNode",
+    "title": "**When it is asked**",
+    "text": "**When it is asked**: Only after an operation has failed with \"isn't a tracked artifact/folder path\" on that argument, so nothing that resolves changes.",
+    "parent": "BlockNode:00ECKC2ZF0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKM733R003",
+    "@type": "BlockNode",
+    "title": "**Which graph**",
+    "text": "**Which graph**: The argument is made absolute from the caller's directory, and the longest artifacts root that holds it names the graph. The roots are those of the default graph, of a content graph with a files folder and of the threads graph wherever its record puts it. An argument under no root keeps the old message.",
+    "parent": "BlockNode:00ECKC2ZF0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKM733R004",
+    "@type": "BlockNode",
+    "title": "**Relative arguments**",
+    "text": "**Relative arguments**: A relative argument read from inside an artifacts folder is a graph path as written and is not refused; only an absolute one is.",
+    "parent": "BlockNode:00ECKC2ZF0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKM8KHG001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKM8KHG001:links:Link:00ECKM8KJ0001",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC2ZF0001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKM8KHG001:links:Link:00ECKM8KJ0001:props:StringProp:00ECKM8KJ0002",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "305"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00ECKM8KHG001:props:StringProp:00ECKM8KHR004",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKM8KHG001:props:StringProp:00ECKM8KHR005",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The caller's directory**",
+    "text": "**The caller's directory**: Decided (2026-12-17, the user), built and verified in 0.5.2. The Rust client sends `X-Aperas-Caller-Directory`, the directory it resolved (`APERAS_CWD`, else the working directory), on each verb's call over the unix socket, and the service reads it only to word the refusal of [a path under a projection folder](aperas://id/BlockNode:00ECKC2ZF0001).",
+    "parent": "BlockNode:00EA1Z9CER001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKM8KHG002",
+      "BlockNode:00ECKM8KHR000"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKM8KHG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKM8KHG002:props:StringProp:00ECKM8KHR006",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKM8KHG002:props:StringProp:00ECKM8KHR007",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**A header and not a field**",
+    "text": "**A header and not a field**: It is no body field, so no schema or protocol changes and `v1` stays as it is.",
+    "parent": "BlockNode:00ECKM8KHG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKM8KHR000",
+    "@type": "BlockNode",
+    "title": "**Socket only**",
+    "text": "**Socket only**: The service reads it over the unix socket only. A caller of the HTTP API over TCP with no header, and `batch`, get the old message.",
+    "parent": "BlockNode:00ECKM8KHG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKM8KHR001",
+    "@type": "BlockNode",
+    "title": "**The help line**",
+    "text": "**The help line**: Decided (2026-12-17, the user), built and verified in 0.5.2. `aperas --help`, `aperas serve --help` and `aperas service --help` end, after a blank line, with \"HTTP API: /v1 on the port of the service (httpPort, default 2736); docs at /v1/docs and the OpenAPI file at /v1/openapi.yaml, both with no credential; see the README.\"",
+    "parent": "BlockNode:00EA1Z9CER001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKM8KHR002",
+      "BlockNode:00ECKM8KHR003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKM8KHR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKM8KHR002:props:StringProp:00ECKM8KHR008",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKM8KHR002:props:StringProp:00ECKM8KJ0000",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**`aperas serve`**",
+    "text": "**`aperas serve`**: It prints `HTTP API docs: http://127.0.0.1:<httpPort>/v1/docs` after the webapp URL, with the port read from the lock of the service.",
+    "parent": "BlockNode:00ECKM8KHR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKM8KHR003",
+    "@type": "BlockNode",
+    "title": "**The Rust client**",
+    "text": "**The Rust client**: It has no help of its own, since the top-level help and `--help` go to the Node CLI. A later client that prints its own help adds the line there.",
+    "parent": "BlockNode:00ECKM8KHR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMBY70001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKMBY70001:links:Link:00ECKMBY7G000",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC6ZRR007",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMBY70001:links:Link:00ECKMBY7G000:props:StringProp:00ECKMBY7G001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "426"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved (2026-12-17), in 0.5.2. `handleDoc` answers the two paths before `authenticate`; the tests pin 200 with the content types, 401 for every other `/v1` path, 400 for a bad `Host`, 405 for other methods and 404 for a missing file, and a test against a real service compares the bytes with the package files. A scratch service from the packed 0.5.2 bundle served both routes with no credential. Remainder: [`/v1/openapi.json` is not served](aperas://id/BlockNode:00ECKC6ZRR007).",
+    "parent": "BlockNode:00ECKC6ZRR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMBYDG001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKMBYDG001:links:Link:00ECKMBYDG002",
+        "@type": "Link",
+        "target": "BlockNode:00ECKKB8D0001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMBYDG001:links:Link:00ECKMBYDG002:props:StringProp:00ECKMBYDG003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "69"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved (2026-12-17), in skills 4.15.0, recorded in [the v4.15.0 delta](aperas://id/BlockNode:00ECKKB8D0001). The base skill has a block \"An address is not a path on disk\" with a table of what a command takes and of what is a file on disk, the node-reference rule points to it, `<apeiron>` is the apeiron path of the record of the graph meant, the threads folders are the default place that a record overrides, and the staging and resolution lines name each graph's pair. The grapher, orchestrator and coder skills and `references/mechanics.md` carry the same pair and the `aperas project` forms. `skills/` is the one real copy, and `.agents/skills` and `.claude/skills` are symbolic links to it.",
+    "parent": "BlockNode:00ECKC6ZYR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMDFF8001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKMDFF8001:links:Link:00ECKMDFG0000",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC2ZF0001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMDFF8001:links:Link:00ECKMDFG0000:props:StringProp:00ECKMDFG0001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "71"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolving a projection path is open**",
+    "text": "**Resolving a projection path is open**: The user chose the refusal of [a path under a projection folder](aperas://id/BlockNode:00ECKC2ZF0001), and a later wish to resolve the path reopens this.",
+    "parent": "BlockNode:00CDDVC8N0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKMDFF8002",
+      "BlockNode:00ECKMDFF8003",
+      "BlockNode:00ECKMDFF8004",
+      "BlockNode:00ECKMDFF8005",
+      "BlockNode:00ECKMDFF8006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKMDFF8002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKMDFF8002:props:StringProp:00ECKMDFFG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKMDFF8002:props:StringProp:00ECKMDFFG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Idea**",
+    "text": "**Idea**: `resolveDeepPath` could strip a prefix equal to the `artifactsRootOf` of a graph with a files folder (the longest root wins) and descend in that graph.",
+    "parent": "BlockNode:00ECKMDFF8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMDFF8003",
+    "@type": "BlockNode",
+    "title": "**Risk, a path that means two things**",
+    "text": "**Risk, a path that means two things**: A node path of the default graph whose first segments equal a root would silently mean another graph, so it would have to lose to a tracked path or be refused as ambiguous.",
+    "parent": "BlockNode:00ECKMDFF8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMDFF8004",
+    "@type": "BlockNode",
+    "title": "**Risk, the caller's directory**",
+    "text": "**Risk, the caller's directory**: The CLI sends a client directory (`APERAS_CWD`) and the HTTP routes have none, so the HTTP form could take project-relative paths only. The refusal of 0.5.2 sends the directory in `X-Aperas-Caller-Directory` over the socket only.",
+    "parent": "BlockNode:00ECKMDFF8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMDFF8005",
+    "@type": "BlockNode",
+    "title": "**Risk, two grammars**",
+    "text": "**Risk, two grammars**: `track`, `ingest` and `project` already take paths relative to the artifacts root, so the grammars would have to change together or a path would mean two things between verbs.",
+    "parent": "BlockNode:00ECKMDFF8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMDFF8006",
+    "@type": "BlockNode",
+    "title": "**Risk, the printed address**",
+    "text": "**Risk, the printed address**: `treeAddressOf` stays the canonical form.",
+    "parent": "BlockNode:00ECKMDFF8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMEPZR001",
+    "@type": "BlockNode",
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved (2026-12-17), in 0.5.2. A path under the artifacts folder of a graph is refused with \"is a file of the projection of graph <graphId>; name it by its address: aperas://<graphId>/<path>\", and for the threads graph with ` (or .threads/<path>)`. Tests cover the default graph, the second graph, an explicit threads graph at `docs/graph/.threads` (unit test and a real scratch service), the longest root, a path under no root, and the old message for a caller with no header. A scratch service from the packed bundle gave the message for a projection path of the threads graph and of the content graph.",
+    "parent": "BlockNode:00ECKC6ZRR008",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMMZGG001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKMMZGG001:links:Link:00ECKMMZGR000",
+        "@type": "Link",
+        "target": "BlockNode:00ECKKB8D0001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMMZGG001:links:Link:00ECKMMZGR000:props:StringProp:00ECKMMZGR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "476"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKMMZGG001:links:Link:00ECKMMZGR002",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC6ZYR001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMMZGG001:links:Link:00ECKMMZGR002:props:StringProp:00ECKMMZGR003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "561"
+          }
+        ]
+      }
+    ],
+    "title": "**v4.15.0**",
+    "text": "**v4.15.0**: The skills describe a project with several graphs. The base skill has a block \"An address is not a path on disk\" that sets what a command takes (`.threads/grapher.md`, `aperas://threads.<projectId>/grapher.md`, `aperas://<graphId>/<path>`) against the files on disk that no command takes (`.threads/artifacts/grapher.md`), and `<apeiron>` and `<artifacts>` become the pair of each graph, with the threads folders as a default that a record overrides. Recorded as [the v4.15.0 delta](aperas://id/BlockNode:00ECKKB8D0001), and the issue it closes is [The skills describe a project with one content graph](aperas://id/BlockNode:00ECKC6ZYR001).",
+    "parent": "BlockNode:00CEA5MHD8004",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMNX00001",
+    "@type": "BlockNode",
+    "title": "**The release 0.5.2, the documentation routes and skills 4.15.0**",
+    "text": "**The release 0.5.2, the documentation routes and skills 4.15.0**: Committed and tagged `v0.5.2` (2026-12-17), not yet published: the tarballs are made and the registry lists 0.5.1. It answers the feedback of a user who installed 0.5.0 on a project with an explicit threads graph, and carries the content of 0.5.1.",
+    "parent": "BlockNode:00CDDVCKCG003",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKMNX00002",
+      "BlockNode:00ECKMNX00003",
+      "BlockNode:00ECKMNX00004",
+      "BlockNode:00ECKMNX00005",
+      "BlockNode:00ECKMNX00006",
+      "BlockNode:00ECKMNX00007"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKMNX00002",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKMNX00002:links:Link:00ECKMNX0G002",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC2ZD8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMNX00002:links:Link:00ECKMNX0G002:props:StringProp:00ECKMNX0G003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "121"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00ECKMNX00002:props:StringProp:00ECKMNX0G000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKMNX00002:props:StringProp:00ECKMNX0G001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Documentation routes**",
+    "text": "**Documentation routes**: `GET /v1/openapi.yaml` and `GET /v1/docs` answer with no credential, before the auth check, as [the design](aperas://id/BlockNode:00ECKC2ZD8001) decided. The built copy carries `openapi.yaml` and the README.",
+    "parent": "BlockNode:00ECKMNX00001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMNX00003",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKMNX00003:links:Link:00ECKMNX0G004",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC2ZF0001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMNX00003:links:Link:00ECKMNX0G004:props:StringProp:00ECKMNX0G005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "129"
+          }
+        ]
+      }
+    ],
+    "title": "**Refusal of a projection path**",
+    "text": "**Refusal of a projection path**: A path under the artifacts folder of a graph is refused with the graph and the address to use ([the design](aperas://id/BlockNode:00ECKC2ZF0001)). The Rust client sends the caller's directory in `X-Aperas-Caller-Directory` over the socket, which words the refusal only and keeps `v1`.",
+    "parent": "BlockNode:00ECKMNX00001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMNX00004",
+    "@type": "BlockNode",
+    "title": "**The help line**",
+    "text": "**The help line**: `aperas --help`, `serve --help` and `service --help` end with a line that points to the HTTP API and its docs, and `aperas serve` prints the docs URL beside the webapp URL.",
+    "parent": "BlockNode:00ECKMNX00001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMNX00005",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKMNX00005:links:Link:00ECKMNX0G006",
+        "@type": "Link",
+        "target": "BlockNode:00ECKMMZGG001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMNX00005:links:Link:00ECKMNX0G006:props:StringProp:00ECKMNX0G007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "197"
+          }
+        ]
+      }
+    ],
+    "title": "**Skills 4.15.0**",
+    "text": "**Skills 4.15.0**: The skills name each graph's `<apeiron>` and `<artifacts>`, the explicit threads graph and the address form, and say that an address and a path on disk are different things. See [the v4.15.0 milestone](aperas://id/BlockNode:00ECKMMZGG001).",
+    "parent": "BlockNode:00ECKMNX00001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMNX00006",
+    "@type": "BlockNode",
+    "title": "**Checks**",
+    "text": "**Checks**: `npm run verify` passes (commit 1447 of 1447, graphops 450, processes 28, caches 13, client 54), the `release` suite 7 of 7, and the packed `aperas-0.5.2.tgz` holds `openapi.yaml` and the README with the help line.",
+    "parent": "BlockNode:00ECKMNX00001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMNX00007",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKMNX00007:links:Link:00ECKMNX0G008",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC6ZRR007",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMNX00007:links:Link:00ECKMNX0G008:props:StringProp:00ECKMNX0R000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "17"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKMNX00007:links:Link:00ECKMNX0R001",
+        "@type": "Link",
+        "target": "BlockNode:00ECKMDFF8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMNX00007:links:Link:00ECKMNX0R001:props:StringProp:00ECKMNX0R002",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "79"
+          }
+        ]
+      }
+    ],
+    "title": "**Not decided**",
+    "text": "**Not decided**: [`/v1/openapi.json`](aperas://id/BlockNode:00ECKC6ZRR007) and [resolving a projection path](aperas://id/BlockNode:00ECKMDFF8001) stay open issues.",
+    "parent": "BlockNode:00ECKMNX00001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMQNY0001",
+    "@type": "BlockNode",
+    "title": "**2026-12-17, the Grapher: the result of v0.5.2, filed**",
+    "text": "**2026-12-17, the Grapher: the result of v0.5.2, filed**: The three changes and the help line are built and verified, and the delta of skills 4.15.0 is recorded.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKMQNY0002",
+      "BlockNode:00ECKMQNY0003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKMQNY0002",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ0000",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC2ZD8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ0000:props:StringProp:00ECKMQNZ0001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "14"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ0002",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC2ZF0001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ0002:props:StringProp:00ECKMQNZ0003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "79"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ0004",
+        "@type": "Link",
+        "target": "BlockNode:00ECKM8KHG001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ0004:props:StringProp:00ECKMQNZ0005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "152"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ0006",
+        "@type": "Link",
+        "target": "BlockNode:00ECKM8KHR001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ0006:props:StringProp:00ECKMQNZ0007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "218"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ0008",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC6ZRR001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ0008:props:StringProp:00ECKMQNZ0009",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "286"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ000A",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC6ZRR008",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ000A:props:StringProp:00ECKMQNZ000B",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "352"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ000C",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC6ZYR001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ000C:props:StringProp:00ECKMQNZ000D",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "415"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ000E",
+        "@type": "Link",
+        "target": "BlockNode:00ECKC6ZRR007",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ000E:props:StringProp:00ECKMQNZ000F",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "494"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ000G",
+        "@type": "Link",
+        "target": "BlockNode:00ECKMDFF8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ000G:props:StringProp:00ECKMQNZ000H",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "556"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ000J",
+        "@type": "Link",
+        "target": "BlockNode:00ECKMNX00001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ000J:props:StringProp:00ECKMQNZ000K",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "634"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ000M",
+        "@type": "Link",
+        "target": "BlockNode:00ECKMMZGG001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKMQNY0002:links:Link:00ECKMQNZ000M:props:StringProp:00ECKMQNZ000N",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "695"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00ECKMQNY0002:props:StringProp:00ECKMQNYR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKMQNY0002:props:StringProp:00ECKMQNYR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Promoted**",
+    "text": "**Promoted**: [The documentation routes](aperas://id/BlockNode:00ECKC2ZD8001), [a path under a projection folder](aperas://id/BlockNode:00ECKC2ZF0001), [the caller's directory](aperas://id/BlockNode:00ECKM8KHG001) and [the help line](aperas://id/BlockNode:00ECKM8KHR001) in the design; [the 401 on the docs paths](aperas://id/BlockNode:00ECKC6ZRR001), [the projection path](aperas://id/BlockNode:00ECKC6ZRR008) and [the skills](aperas://id/BlockNode:00ECKC6ZYR001) resolved in the issues, with [`/v1/openapi.json`](aperas://id/BlockNode:00ECKC6ZRR007) and [resolving a projection path](aperas://id/BlockNode:00ECKMDFF8001) left open; [the release 0.5.2](aperas://id/BlockNode:00ECKMNX00001) and [the v4.15.0 milestone](aperas://id/BlockNode:00ECKMMZGG001) in the history.",
+    "parent": "BlockNode:00ECKMQNY0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMQNY0003",
+    "@type": "BlockNode",
+    "title": "**Own mistakes of the Coder**",
+    "text": "**Own mistakes of the Coder**: A scripted insert matched the first `import ` of a file, which was inside a comment, and a `grep` read a projection of the graph instead of asking the graph. Both are lessons.",
+    "parent": "BlockNode:00ECKMQNY0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMS9X8001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKMS9X8001:props:StringProp:00ECKMS9XG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKMS9X8001:props:StringProp:00ECKMS9XG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Read the file before choosing where to insert into it**",
+    "text": "**Read the file before choosing where to insert into it**: A scripted insert of an `import` into `aperas.ts` matched the first `import ` of the file, which stood inside a comment, and split the comment. Reading the diff before any run caught it. Find an insertion point by reading the header of the file, never by a text search that a comment can match.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMS9X8002",
+    "@type": "BlockNode",
+    "title": "**Ask the graph, never a projection**",
+    "text": "**Ask the graph, never a projection**: While reading a history entry the Coder ran `grep` on the projected `history/aperas-skill.md` and read the result through `aperas tree` only afterwards. A projection can be stale and carries injected anchors, so the first read of any graph text is a graph command, and a `grep` belongs on the mirror after a flush.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKNNTV0001",
+    "@type": "BlockNode",
+    "title": "**Release state after the commit of 0.5.2 (orchestrator)**",
+    "text": "**Release state after the commit of 0.5.2 (orchestrator)**: The registry lists `aperas` and `aperas-linux-x64` at 0.5.1, so 0.5.1 is published; 0.5.2 is committed and tagged `v0.5.2` in the code repository and its tarballs are in `~/aperas-release-0.5.2`, not published. The Grapher's wording \"0.5.0 is on the registry\" in \"The latest release\" is stale and is corrected next.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKNNTV0002",
+      "BlockNode:00ECKNNTV0003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKNNTV0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKNNTV0002:props:StringProp:00ECKNNTVG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKNNTV0002:props:StringProp:00ECKNNTVG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The skills text in the design**",
+    "text": "**The skills text in the design**: It stays out of `design/aperas-skill.md`; the 4.15.0 delta in the skill records holds it, as 4.14.1 did.",
+    "parent": "BlockNode:00ECKNNTV0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKNNTV0003",
+    "@type": "BlockNode",
+    "title": "**Text search gap**",
+    "text": "**Text search gap**: The CLI has no text-search verb (`aperas search` is unknown); it is filed as a tool gap.",
+    "parent": "BlockNode:00ECKNNTV0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKNZ1Z0001",
+    "@type": "BlockNode",
+    "title": "**No text-search verb**",
+    "text": "**No text-search verb**: Found 2026-12-17 in the release of 0.5.2, not fixed.",
+    "parent": "BlockNode:00CF2AEAX0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKNZ1Z0002",
+      "BlockNode:00ECKNZ1Z0003",
+      "BlockNode:00ECKNZ1Z0004",
+      "BlockNode:00ECKNZ1Z0005"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKNZ1Z0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKNZ1Z0002:props:StringProp:00ECKNZ1Z8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKNZ1Z0002:props:StringProp:00ECKNZ1Z8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: `aperas search` is an unknown command, and no other verb finds a block by its text. An agent that has a phrase and no id greps the mirror JSON (`<apeiron>/BlockNode.jsonld`) by script after a flush, which reads a stale file and returns raw records and not the tree position.",
+    "parent": "BlockNode:00ECKNZ1Z0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKNZ1Z0003",
+    "@type": "BlockNode",
+    "title": "**Wanted**",
+    "text": "**Wanted**: A verb that takes a text (or pattern) and an optional graph or subtree, and prints each matching block with its id, kind and path in the tree.",
+    "parent": "BlockNode:00ECKNZ1Z0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKNZ1Z0004",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: A test searches for a phrase of a live block and gets its id and path from one call, with no flush and no mirror read.",
+    "parent": "BlockNode:00ECKNZ1Z0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKNZ1Z0005",
+    "@type": "BlockNode",
+    "title": "**Source**",
+    "text": "**Source**: The release of 0.5.2, 2026-12-17, where `aperas search` was tried and refused as an unknown command.",
+    "parent": "BlockNode:00ECKNZ1Z0001",
     "type": "listItem",
     "children": []
   }

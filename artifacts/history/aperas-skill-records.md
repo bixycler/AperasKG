@@ -5789,7 +5789,19 @@ Status: **v4.14.0** — Grapher role skill.
 Unfold content: `aperas unfold <ref>` (one level); read a whole subtree with `aperas tree <ref> --detail long [--depth <n>]`, and one node's exact text with `aperas show <ref> --text`.
 ```
 
-Supersedes: <a name='id/BlockNode:00EBX2ASQ000F' class='aperas-anchor aperas-id'></a> [v4.13.1 Status line](#id/BlockNode:00EBWBM2C000A), [v4.13 Fold unit](#id/BlockNode:00EBW1Y7WG00D), [v4 Unfold content unit](#id/BlockNode:00CS1593NR009)
+```
+**The stub is not uniform**: The stub keeps the task heading with one list item under it: what was extracted, links to the destinations, and the `Transcript` paths. A turn that yielded a lesson keeps its Turn heading as a sub-stub, linked to the lesson; a task with a lesson turn and other turns gets both its task item and the sub-stub of the lesson turn. A chain of topics that yields nothing leaves no stub at all. Topics that yield something together fold into one stub. The stub unfolds into what was extracted.
+```
+
+Supersedes: <a name='id/BlockNode:00EBX2ASQ000F' class='aperas-anchor aperas-id'></a> [v4.13.1 Status line](#id/BlockNode:00EBWBM2C000A), [v4.13 Fold unit](#id/BlockNode:00EBW1Y7WG00D), [v4 Unfold content unit](#id/BlockNode:00CS1593NR009), [v4.13.1 stub unit](#id/BlockNode:00EBWBM2C000B)
+
+### aperas-orchestrator — added units, v4.14.0 <a name='id/BlockNode:00EBX6YDTR001' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.14.0** — Orchestrator role skill.
+```
+
+Supersedes: <a name='id/BlockNode:00EBX6YDTR003' class='aperas-anchor aperas-id'></a> [v4.13.1 Status line](#id/BlockNode:00EBWBM2C000G)
 
 ### aperas/references/mechanics — added units, v4.14.0 <a name='id/BlockNode:00EBX2ASQ000G' class='aperas-anchor aperas-id'></a>
 
@@ -5831,6 +5843,197 @@ To edit safely: dump `aperas show <ref> --text > edit.txt`, modify what is neede
 ```
 
 Supersedes: <a name='id/BlockNode:00EBX2ASQ000R' class='aperas-anchor aperas-id'></a> [v4.13.1 Status line](#id/BlockNode:00EBWBM2C000M), [v4.11 Raw Node State unit](#id/BlockNode:00E9EC0VPR014)
+
+## v4.14.1 additions — delta on the v4 snapshot <a name='id/BlockNode:00EBZAQ61G001' class='aperas-anchor aperas-id'></a>
+
+### aperas — added units, v4.14.1 <a name='id/BlockNode:00EBZAQ61G002' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.14.1** — Base skill for all Aperas roles.
+```
+
+Supersedes: <a name='id/BlockNode:00EBZAQ61R001' class='aperas-anchor aperas-id'></a> [v4.14.0 Status line](#id/BlockNode:00EBX2ASQ0002)
+
+### aperas-coder — added units, v4.14.1 <a name='id/BlockNode:00EBZAQ61R002' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.14.1** — Coder role skill.
+```
+
+Supersedes: <a name='id/BlockNode:00EBZAQ61R004' class='aperas-anchor aperas-id'></a> [v4.14.0 Status line](#id/BlockNode:00EBX2ASQ0008)
+
+### aperas-grapher — added units, v4.14.1 <a name='id/BlockNode:00EBZAQ61R005' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.14.1** — Grapher role skill.
+```
+
+Supersedes: <a name='id/BlockNode:00EBZAQ61R007' class='aperas-anchor aperas-id'></a> [v4.14.0 Status line](#id/BlockNode:00EBX2ASQ000C)
+
+### aperas-orchestrator — added units, v4.14.1 <a name='id/BlockNode:00EBZAQ61R008' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.14.1** — Orchestrator role skill.
+```
+
+```
+> [!IMPORTANT]
+> **Reload After a Compaction or a Skill Edit**:
+> A compaction keeps the latest loaded copy of a skill but can cut it short at the tail, and a long session holds the copy it loaded. When a compaction notice is at the top of the context, the first call of the turn is the `Skill` tool for `aperas` and `aperas-orchestrator` (the tool reads the file on disk), before any reply, read or write, and whatever the compaction summary or the harness note about invoked skills says. The same reload follows a verified skill edit.
+```
+
+Supersedes: <a name='id/BlockNode:00EBZAQ61R00B' class='aperas-anchor aperas-id'></a> [v4.14.0 Status line](#id/BlockNode:00EBX6YDTR002), [v4.13 Reload unit](#id/BlockNode:00E9ADK9E0001)
+
+### aperas/references/mechanics — added units, v4.14.1 <a name='id/BlockNode:00EBZAQ61R00C' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.14.1** — On-demand reference manual for advanced graph mutations, AST parsing rules, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.
+```
+
+Supersedes: <a name='id/BlockNode:00EBZAQ61R00E' class='aperas-anchor aperas-id'></a> [v4.14.0 Status line](#id/BlockNode:00EBX2ASQ000H)
+
+## v4.15.0 additions — delta on the v4 snapshot <a name='id/BlockNode:00ECKKB8D0001' class='aperas-anchor aperas-id'></a>
+
+### aperas — added units, v4.15.0 <a name='id/BlockNode:00ECKKB8D0002' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.15.0** — Base skill for all Aperas roles.
+```
+
+```
+**An address is not a path on disk**: A command takes an address or a path inside a graph, never a file of a projection or of a mirror. Side by side:
+```
+
+```
+| Takes a command | Is a file on disk, which no command takes |
+|---|---|
+| `.threads/grapher.md` (the alias of the threads graph) | `.threads/artifacts/grapher.md` |
+| `aperas://threads.<projectId>/grapher.md` | `docs/graph/.threads/artifacts/grapher.md` (a threads graph that a record of `graphs` puts elsewhere) |
+| `aperas://<graphId>/design/core.md`, or `design/core.md` for the default graph | `AperasKG/artifacts/design/core.md` |
+```
+
+```
+The prefix `aperas://` is part of the address and is required. Never pass an `artifacts/` path to a command, whether it came from a listing, an error message or a mirror: take the part under the graph's `artifacts` folder and name it by its address (`aperas://<graphId>/<that part>`; for the threads graph `.threads/<that part>` too). When a command is given such a path it refuses and names the address.
+```
+
+```
+> [!CRITICAL]
+> **NEVER START WITH** file-reading tools (`view_file`, `cat`, `head`, `grep_search`) on any path under `artifacts/` before inspecting the graph via `aperas`.
+> An `artifacts/**.md` path in your hand is a **node reference**, not a file path: name the node by its address (see *An address is not a path on disk* in Philosophy).
+```
+
+```
+`<apeiron>` is the `apeiron` path of the record of the graph you mean in `graphs` of `aperas.config.json` (the config's own directory is the base of the path; a project has one record for each graph, so pick the one that holds the target: the graph named by `--graph <id>`, the `graph` field of the HTTP API or the `aperas://<graphId>/` of an address, the graph the config's `default` names for a bare path, or the threads graph, whose mirror is `.threads/Apeiron` unless a record of the id `threads.<projectId>` puts it elsewhere). A graph's id is the `graphId` of the `aperas.graph.json` in its apeiron folder, else `tree`. Where there is no config entry to read, the standard layout is `AperasKG/Apeiron`. `-C3` context is essential to capture the `@id` line and surrounding fields (which vary in position).
+```
+
+```
+> [!IMPORTANT]
+> **`.threads/` is a graph path, not a local directory**:
+> `.threads/` is a graph node path in the project's threads graph (`threads.<projectId>`), an alias that every command takes whatever the layout. By default its mirror is `.threads/Apeiron/` and its projections are `.threads/artifacts/`, both in the project root and Git-ignored (the entries `aperas init` writes to `.gitignore`); a record of `graphs` with the id `threads.<projectId>` overrides that place (for example `docs/graph/.threads/`), and then the files are there and the alias stays the same.
+> Never run `ls .threads/` or `cat .threads/...` for a thread. Access threads strictly through graph commands (`aperas tree .threads/grapher.md`, `aperas show .threads/grapher.md`).
+```
+
+```
+Graph mutations, one `git add <apeiron> <artifacts>` for the pair of each graph written (the pair of its record in `graphs` of `aperas.config.json`; the threads graph's pair too when it is tracked, since by default it is Git-ignored) when the graph is in the project's repository, and in this repository `git -C AperasKG add -u`, since `AperasKG/` is a repository of its own.
+```
+
+```
+**The project**: `aperas.config.json`, found by the walk-up from the caller's directory, names the project (`projectId`) and its graphs (`graphs`, each `{ "apeiron": ..., "artifacts": ... }`, paths relative to the config; `default` names the graph a bare path means, and is required with several content graphs). The threads graph (`.threads/`) and the views graph (`.views/`) of the project are the folders beside the config unless a record of `graphs` with the id `threads.<projectId>` or `views.<projectId>` puts them elsewhere.
+```
+
+```
+**Resolution Rule**: CLI paths resolve inside a graph, never against `$CWD` or the code root (`aperas project discussion/foo.md` is correct). A bare path means the default graph (or the graph `--graph <id>` names); a path of the threads graph starts at `.threads/`; a path of another graph is the address `aperas://<graphId>/<path>`. A path under an `artifacts/` folder on disk is none of these and is refused with the address that names it.
+```
+
+Supersedes: <a name='id/BlockNode:00ECKKB8D000D' class='aperas-anchor aperas-id'></a> [v4.14 unit](#id/BlockNode:00EBZAQ61R000), [v4.14 unit](#id/BlockNode:00E5KGFK9800J), [v4.14 unit](#id/BlockNode:00E9EC0VPG006), [v4.14 unit](#id/BlockNode:00E5KGFK9800Y), [v4.14 unit](#id/BlockNode:00E5KGFK98012)
+
+```
+- Grep a concrete symbol, filename, or error string in the raw store (run `aperas flush` first: the mirror is stale until a flush):
+aperas flush
+grep -n -C3 '<identifier>' <apeiron>/BlockNode.jsonld
+`<apeiron>` is the `apeiron` path of the record of the graph you mean in `graphs` of `aperas.config.json` (the config's own directory is the base of the path; a project has one record for each graph, so pick the one that holds the target: the graph named by `--graph <id>`, the `graph` field of the HTTP API or the `aperas://<graphId>/` of an address, the graph the config's `default` names for a bare path, or the threads graph, whose mirror is `.threads/Apeiron` unless a record of the id `threads.<projectId>` puts it elsewhere). A graph's id is the `graphId` of the `aperas.graph.json` in its apeiron folder, else `tree`. Where there is no config entry to read, the standard layout is `AperasKG/Apeiron`. `-C3` context is essential to capture the `@id` line and surrounding fields (which vary in position).
+> [!WARNING]
+> **Grep on symlinks (`git grep` and `grep -r` skip a symlinked graph)**:
+> `git grep` and standard `grep -r` (lowercase `-r`) do **not** follow symlinks. In this repository `AperasKG` is a symlink to `../AperasKG`, so they silently skip it when run from the code repo root. Always use `grep -R` (uppercase `-R`) to follow symlinks when searching across repos, or target `<apeiron>/BlockNode.jsonld` directly (here `AperasKG/Apeiron/BlockNode.jsonld`, and `../AperasKG/Apeiron/BlockNode.jsonld` from `monorepo/`).
+```
+
+### aperas-coder — added units, v4.15.0 <a name='id/BlockNode:00ECKKB8D000E' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.15.0** — Coder role skill.
+```
+
+```
+# 1. Sync the mirror, then grep the raw store for the relevant filename or symbol (<apeiron> is the apeiron path of the record of the graph you mean in `graphs` of aperas.config.json, here AperasKG/Apeiron; each graph has its own pair):
+aperas flush
+grep -n -C3 '<filename.ts>' <apeiron>/BlockNode.jsonld
+
+# 2. Unfold matching nodes:
+aperas unfold <id>
+
+# 3. Follow forward links up to the governing design tier:
+aperas unfold <design-block-id>
+```
+
+Supersedes: <a name='id/BlockNode:00ECKKB8D000H' class='aperas-anchor aperas-id'></a> [v4.14 unit](#id/BlockNode:00EBZAQ61R003), [v4.14 unit](#id/BlockNode:00E9EC0VPR009)
+
+### aperas-grapher — added units, v4.15.0 <a name='id/BlockNode:00ECKKB8D000J' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.15.0** — Grapher role skill.
+```
+
+```
+Run `aperas flush` once, then stage verified graph mutations, one `<apeiron>` and `<artifacts>` pair for each graph written (the pair of its record in `graphs` of `aperas.config.json`; the threads graph's pair is `.threads/Apeiron` and `.threads/artifacts` unless a record puts it elsewhere):
+```
+
+```
+5. **Project & Stage**: Project modified docs (`aperas project <path>`) run `aperas flush` once, and stage the pair of each graph written (`<apeiron>` and `<artifacts>`, or `AperasKG/` in this repository). `aperas project` takes the path inside the graph (`aperas project <path>`, `--graph <id>` for a graph that is not the default, or the address `aperas://<graphId>/<path>`), never a file of a projection.
+```
+
+```
+Flush once with `aperas flush`, then stage the pair of the graph written: `git add <apeiron> <artifacts>/<path>` (or `git -C AperasKG add <path>` in this repository)
+```
+
+Supersedes: <a name='id/BlockNode:00ECKKB8D000Q' class='aperas-anchor aperas-id'></a> [v4.14 unit](#id/BlockNode:00EBZAQ61R006), [v4.14 unit](#id/BlockNode:00E9EC0VPR00A), [v4.14 unit](#id/BlockNode:00E9EC0VPR00C), [v4.14 unit](#id/BlockNode:00E9EC0VPR00G)
+
+```
+- Run `aperas flush` once, then stage verified graph mutations, one `<apeiron>` and `<artifacts>` pair for each graph written (the pair of its record in `graphs` of `aperas.config.json`; the threads graph's pair is `.threads/Apeiron` and `.threads/artifacts` unless a record puts it elsewhere):
+aperas flush
+git add <apeiron> <artifacts>   # the graph is in the project's repository
+git -C AperasKG add -u          # this repository: AperasKG/ is a repository of its own
+```
+
+### aperas-orchestrator — added units, v4.15.0 <a name='id/BlockNode:00ECKKB8D000R' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.15.0** — Orchestrator role skill.
+```
+
+```
+Stage each write in the project's graph as it lands, after one `aperas flush` (a write reaches the mirror on a timer, so `git add` before a flush stages the old mirror): `git add <apeiron> <artifacts>` for the pair of each graph written (the paths of its record in `graphs` of `aperas.config.json`) when the graph is in the project's repository, and `git add AperasKG/` in this repository, where the graph is a repository of its own.
+```
+
+Supersedes: <a name='id/BlockNode:00ECKKB8D000V' class='aperas-anchor aperas-id'></a> [v4.14 unit](#id/BlockNode:00EBZAQ61R009)
+
+### aperas/references/mechanics — added units, v4.15.0 <a name='id/BlockNode:00ECKKB8D000W' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.15.0** — On-demand reference manual for advanced graph mutations, AST parsing rules, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.
+```
+
+```
+Grep the JSON-LD mirror directly for fast, untruncated content search, where `<apeiron>` is the `apeiron` path of the record of the graph you mean in the `graphs` of `aperas.config.json` (here `AperasKG/Apeiron`; the threads graph's is `.threads/Apeiron` unless a record of the id `threads.<projectId>` puts it elsewhere, and each graph has its own `<apeiron>` and `<artifacts>` pair):
+```
+
+Supersedes: <a name='id/BlockNode:00ECKKB8D000Z' class='aperas-anchor aperas-id'></a> [v4.14 unit](#id/BlockNode:00EBZAQ61R00D), [v4.14 unit](#id/BlockNode:00E8KPTJPR00R), [v4.14 unit](#id/BlockNode:00E9EC0VPR018)
+
+```
+Grep the JSON-LD mirror directly for fast, untruncated content search, where `<apeiron>` is the `apeiron` path of the record of the graph you mean in the `graphs` of `aperas.config.json` (here `AperasKG/Apeiron`; the threads graph's is `.threads/Apeiron` unless a record of the id `threads.<projectId>` puts it elsewhere, and each graph has its own `<apeiron>` and `<artifacts>` pair):
+aperas flush   # the mirror is stale until a flush
+grep -n -C3 '<pattern>' <apeiron>/BlockNode.jsonld
+Matches are candidate IDs. Always inspect live status via `aperas show <id>`.
+```
 
 ## references/mechanics.md — units recorded by hand <a name='id/BlockNode:00E89DRTC8000' class='aperas-anchor aperas-id'></a>
 

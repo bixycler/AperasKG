@@ -106,6 +106,31 @@ Seven are open: the runtime prefix of `aperas check-links`, a misplaced insert a
   - **Wanted**: <a name='id/BlockNode:00EBX73GWR007' class='aperas-anchor aperas-id'></a> A command, or a flag on `ingest` and the write verbs, that targets another project or mirror and leaves the project's own graph untouched.
   - **Closing condition**: <a name='id/BlockNode:00EBX73GWR008' class='aperas-anchor aperas-id'></a> A test builds content in a second mirror through the CLI and finds the project's own mirror unchanged.
   - **Source**: <a name='id/BlockNode:00EBX73GWR009' class='aperas-anchor aperas-id'></a> The third fold pass of the threads, 2026-12-16, a friction entry of the coder's turn on result-shapes-survey.
+- **List items that start with `Supersedes` collide on slug**: <a name='id/BlockNode:00EBZF5H88001' class='aperas-anchor aperas-id'></a> Found 2026-12-16 by the fifth pass that folded the threads, not fixed. Several list items under one heading whose text starts with `Supersedes` are given the same slug path, so a write that adds them is refused as a collision.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBZF5H88002' class='aperas-anchor aperas-id'></a> The paragraphs of a skill delta that each open with a `Supersedes:` line, written under one heading, collide with each other. The workaround is a different leading word, or one wrapper block per entry.
+  - **Wanted**: <a name='id/BlockNode:00EBZF5H88003' class='aperas-anchor aperas-id'></a> Either the slug of an item is taken from more than its first word, or the refusal names the colliding sibling and the way out.
+  - **Closing condition**: <a name='id/BlockNode:00EBZF5H88004' class='aperas-anchor aperas-id'></a> A test inserts three sibling list items that start with `Supersedes: [` and finds them written, or refused with the sibling named.
+  - **Source**: <a name='id/BlockNode:00EBZF5H88005' class='aperas-anchor aperas-id'></a> The fifth fold pass of the threads, 2026-12-16, a friction entry of the grapher's turn on the folded tasks of `scale`; the exact paragraphs were not kept, so the cause is not read from the code.
+
+- **`run.mjs --case` skips the `before` of a service-suite test**: <a name='id/BlockNode:00EBZAYKSG001' class='aperas-anchor aperas-id'></a> Found 2026-12-16 in the fold of the threads, not fixed.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBZAYKSG002' class='aperas-anchor aperas-id'></a> `run.mjs --case <name>` on a test of a service suite runs that test without its `before` hook, so the test fails or passes for the wrong reason.
+  - **Wanted**: <a name='id/BlockNode:00EBZAYKSG003' class='aperas-anchor aperas-id'></a> A single case runs its suite's `before` (and `after`) as in a full run.
+  - **Closing condition**: <a name='id/BlockNode:00EBZAYKSG004' class='aperas-anchor aperas-id'></a> A test with a `before` that sets state passes under `--case`.
+  - **Source**: <a name='id/BlockNode:00EBZAYKSG005' class='aperas-anchor aperas-id'></a> The project-file-ops Coder, Turn 3, reported at the fold of the threads, 2026-12-16.
+- **`remove` of a linked block warns once per link**: <a name='id/BlockNode:00EBZAYKSG006' class='aperas-anchor aperas-id'></a> Found 2026-12-16 in the fold of the threads, not fixed.
+  
+  - **Symptom**: <a name='id/BlockNode:00EBZAYKSG007' class='aperas-anchor aperas-id'></a> A `remove` of a block that others link to prints a broken-link warning for every link, so folding a task prints about a dozen warnings that are expected because the links are repointed in the same pass.
+  - **Wanted**: <a name='id/BlockNode:00EBZAYKSG008' class='aperas-anchor aperas-id'></a> One summary line per remove that counts the links, or a flag that says the links are being repointed, so a real break is not lost among expected ones.
+  - **Closing condition**: <a name='id/BlockNode:00EBZAYKSG009' class='aperas-anchor aperas-id'></a> A test removes a block with several links and finds one line that counts them.
+  - **Source**: <a name='id/BlockNode:00EBZAYKSG00A' class='aperas-anchor aperas-id'></a> The fourth fold pass of the threads, 2026-12-16.
+- **No text-search verb**: <a name='id/BlockNode:00ECKNZ1Z0001' class='aperas-anchor aperas-id'></a> Found 2026-12-17 in the release of 0.5.2, not fixed.
+  
+  - **Symptom**: <a name='id/BlockNode:00ECKNZ1Z0002' class='aperas-anchor aperas-id'></a> `aperas search` is an unknown command, and no other verb finds a block by its text. An agent that has a phrase and no id greps the mirror JSON (`<apeiron>/BlockNode.jsonld`) by script after a flush, which reads a stale file and returns raw records and not the tree position.
+  - **Wanted**: <a name='id/BlockNode:00ECKNZ1Z0003' class='aperas-anchor aperas-id'></a> A verb that takes a text (or pattern) and an optional graph or subtree, and prints each matching block with its id, kind and path in the tree.
+  - **Closing condition**: <a name='id/BlockNode:00ECKNZ1Z0004' class='aperas-anchor aperas-id'></a> A test searches for a phrase of a live block and gets its id and path from one call, with no flush and no mirror read.
+  - **Source**: <a name='id/BlockNode:00ECKNZ1Z0005' class='aperas-anchor aperas-id'></a> The release of 0.5.2, 2026-12-17, where the stale wording was found by grepping the mirror.
 
 ## Sub-Parts <a name='id/BlockNode:00CF2AEAX0004' class='aperas-anchor aperas-id'></a>
 
