@@ -3491,7 +3491,13 @@
     "text": "None.",
     "parent": "BlockNode:00CDD68FE0001",
     "type": "heading",
-    "children": []
+    "children": [
+      "BlockNode:00ECKS4H6G001",
+      "BlockNode:00ECKS4H6R002",
+      "BlockNode:00ECKS4H6R006",
+      "BlockNode:00ECKS4H6R00A",
+      "BlockNode:00ECKS4H6R00E"
+    ]
   },
   {
     "@id": "BlockNode:00CDD68FE0003",
@@ -12337,7 +12343,8 @@
       "BlockNode:00EBWBPPB8001",
       "BlockNode:00EBX2T3YR000",
       "BlockNode:00EBZAZX88001",
-      "BlockNode:00ECKMMZGG001"
+      "BlockNode:00ECKMMZGG001",
+      "BlockNode:00ECKS4HE8001"
     ]
   },
   {
@@ -183172,6 +183179,7 @@
       "BlockNode:00EBX2ASQ0000",
       "BlockNode:00EBZAQ61G001",
       "BlockNode:00ECKKB8D0001",
+      "BlockNode:00ECKRX250001",
       "BlockNode:00E89DRTC8000"
     ]
   },
@@ -333301,7 +333309,8 @@
       "BlockNode:00ECK0GBY8001",
       "BlockNode:00ECK2S8QR001",
       "BlockNode:00ECK2S8QR002",
-      "BlockNode:00ECK2S8QR003"
+      "BlockNode:00ECK2S8QR003",
+      "BlockNode:00ECKSABMR001"
     ]
   },
   {
@@ -338247,7 +338256,10 @@
       "BlockNode:00ECKFS898001",
       "BlockNode:00ECKMQNY0001",
       "BlockNode:00ECKJMB4G001",
-      "BlockNode:00ECKNNTV0001"
+      "BlockNode:00ECKNNTV0001",
+      "BlockNode:00ECKPFGC0001",
+      "BlockNode:00ECKQQ3KR001",
+      "BlockNode:00ECKRKSZ8001"
     ]
   },
   {
@@ -341543,6 +341555,7 @@
       "BlockNode:00ECKMNX00003",
       "BlockNode:00ECKMNX00004",
       "BlockNode:00ECKMNX00005",
+      "BlockNode:00ECKS5NVG001",
       "BlockNode:00ECKMNX00006",
       "BlockNode:00ECKMNX00007"
     ]
@@ -342014,6 +342027,1494 @@
     "title": "**Source**",
     "text": "**Source**: The release of 0.5.2, 2026-12-17, where `aperas search` was tried and refused as an unknown command.",
     "parent": "BlockNode:00ECKNZ1Z0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKPFGC0001",
+    "@type": "BlockNode",
+    "title": "**The user's go for the documentation shape in the skills, in v0.5.2**",
+    "text": "**The user's go for the documentation shape in the skills, in v0.5.2**: \"Let's include the documentation-shape update in the v0.5.2.\" It came after the user pointed out that the skills name the concerns but do not teach how to organize them, the upward direction of citations, or how to work with threads and Freeflow.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKPFGC0002",
+      "BlockNode:00ECKPFGC8000"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKPFGC0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKPFGC0002:props:StringProp:00ECKPFGD8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKPFGC0002:props:StringProp:00ECKPFGD8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Scope**",
+    "text": "**Scope**: One new reference file shipped with the skills, `skills/aperas/references/documentation.md`, and a pointer from the base skill: the concerns and what each document holds, the gradient with one worked example, the form of Freeflow, the thread structure with the finishing turn and the fold in one walk-through, and how a project starts. It is written for a new user of the installed package, who holds no `design/documentation.md`.",
+    "parent": "BlockNode:00ECKPFGC0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKPFGC8000",
+    "@type": "BlockNode",
+    "title": "**Release**",
+    "text": "**Release**: 0.5.2 is committed and tagged but not pushed or published, so the change is a further commit and the local tag `v0.5.2` is moved to it; the skills version rises to 4.16.0 and the tarballs are rebuilt.",
+    "parent": "BlockNode:00ECKPFGC0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKQQ3KR001",
+    "@type": "BlockNode",
+    "title": "**The orchestrator's answers on the documentation reference**",
+    "text": "**The orchestrator's answers on the documentation reference**: The three questions of the Grapher's survey Report are settled so that the reference states only what works for a user's project.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKQQ3KR002",
+      "BlockNode:00ECKQQ3M0000",
+      "BlockNode:00ECKQQ3M0001",
+      "BlockNode:00ECKQQ3M0002"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKQQ3KR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKQQ3KR002:props:StringProp:00ECKQQ3M8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKQQ3KR002:props:StringProp:00ECKQQ3M8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Order of the first documents**",
+    "text": "**Order of the first documents**: The reference gives a suggested start (the discussion with its Freeflow first, then design, issues and history as decisions and defects appear) and says it is a suggestion, not a rule of the design.",
+    "parent": "BlockNode:00ECKQQ3KR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKQQ3M0000",
+    "@type": "BlockNode",
+    "title": "**Heading depth**",
+    "text": "**Heading depth**: The reference writes the fixed sections as `##` under one `#` title, as the real documents do. The design's `#` is an inconsistency and is filed as an open issue by the Grapher.",
+    "parent": "BlockNode:00ECKQQ3KR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKQQ3M0001",
+    "@type": "BlockNode",
+    "title": "**Lessons**",
+    "text": "**Lessons**: The reference names `concepts.md` as the destination of recurring patterns and lessons, under a `Lessons` heading; the sub-section `From Aperas` is this repository's and the reference says a project names its own.",
+    "parent": "BlockNode:00ECKQQ3KR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKQQ3M0002",
+    "@type": "BlockNode",
+    "title": "**Undecided points**",
+    "text": "**Undecided points**: `## Checkpoints` and `archive/` are named as not yet defined by the design, not described.",
+    "parent": "BlockNode:00ECKQQ3KR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRKSZ8001",
+    "@type": "BlockNode",
+    "title": "**The orchestrator's verification of the documentation reference**",
+    "text": "**The orchestrator's verification of the documentation reference**: `skills/aperas/references/documentation.md` (134 lines, five sections) was read in full: the concerns with their `##` headings, the gradient with the reason for its direction and a worked chain in generic names, the form of Freeflow and what is promoted by whom, the thread of a task through the finishing turn and fold, and a suggested start marked as a suggestion; `## Checkpoints` and `archive/` are named as not yet defined, and `From Aperas` is said to be this repository's. `skill_drift.py` fails as expected (the Status lines at v4.16.0 against a recorded v4.15.0 and 76 added units), `aperas check-links` is clean, the release suite passed 7 of 7, and `aperas-0.5.2.tgz` lists the reference. Nothing is committed; the version stays 0.5.2.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX250001",
+    "@type": "BlockNode",
+    "title": "## v4.16.0 additions — delta on the v4 snapshot",
+    "parent": "BlockNode:00E80TYAE8001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00ECKRX250002",
+      "BlockNode:00ECKRX250007",
+      "BlockNode:00ECKRX25000B",
+      "BlockNode:00ECKRX25000F",
+      "BlockNode:00ECKRX25G01N",
+      "BlockNode:00ECKRX25G01R"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKRX250002",
+    "@type": "BlockNode",
+    "title": "### aperas — added units, v4.16.0",
+    "parent": "BlockNode:00ECKRX250001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00ECKRX250003",
+      "BlockNode:00ECKRX250004",
+      "BlockNode:00ECKRX250005",
+      "BlockNode:00ECKRX250006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKRX250003",
+    "@type": "BlockNode",
+    "title": "00ECKRX250003",
+    "text": "```\nStatus: **v4.16.0** — Base skill for all Aperas roles.\n```",
+    "parent": "BlockNode:00ECKRX250002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX250004",
+    "@type": "BlockNode",
+    "title": "00ECKRX250004",
+    "text": "```\n**Content Axis**: Formless prose hardens from `discussion` Freeflow into typed concerns (`design`, `issues`, `planning`, `history`). What each concern holds, its fixed headings, the gradient between them and a suggested start for a new project are in [`references/documentation.md`](references/documentation.md).\n```",
+    "parent": "BlockNode:00ECKRX250002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX250005",
+    "@type": "BlockNode",
+    "title": "00ECKRX250005",
+    "text": "```\n`design/documentation.md` — Concern taxonomy and Freeflow document structures. A project that only installs Aperas holds no `design/`; it reads [`references/documentation.md`](references/documentation.md) instead.\n```",
+    "parent": "BlockNode:00ECKRX250002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX250006",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKRX250006:links:Link:00ECKRX26R000",
+        "@type": "Link",
+        "target": "BlockNode:00ECKKB8D0003",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKRX250006:links:Link:00ECKRX26R000:props:StringProp:00ECKRX26R001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.15 unit](aperas://id/BlockNode:00ECKKB8D0003)",
+    "parent": "BlockNode:00ECKRX250002",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX250007",
+    "@type": "BlockNode",
+    "title": "### aperas-grapher — added units, v4.16.0",
+    "parent": "BlockNode:00ECKRX250001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00ECKRX250008",
+      "BlockNode:00ECKRX250009",
+      "BlockNode:00ECKRX25000A"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKRX250008",
+    "@type": "BlockNode",
+    "title": "00ECKRX250008",
+    "text": "```\nStatus: **v4.16.0** — Grapher role skill.\n```",
+    "parent": "BlockNode:00ECKRX250007",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX250009",
+    "@type": "BlockNode",
+    "title": "00ECKRX250009",
+    "text": "```\nRecord findings into the task's `discussion` Freeflow (what each concern holds and its headings: `references/documentation.md` of the `aperas` skill).\n```",
+    "parent": "BlockNode:00ECKRX250007",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000A",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKRX25000A:links:Link:00ECKRX26R002",
+        "@type": "Link",
+        "target": "BlockNode:00ECKKB8D000K",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKRX25000A:links:Link:00ECKRX26R002:props:StringProp:00ECKRX26R003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.15 unit](aperas://id/BlockNode:00ECKKB8D000K)",
+    "parent": "BlockNode:00ECKRX250007",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000B",
+    "@type": "BlockNode",
+    "title": "### aperas-orchestrator — added units, v4.16.0",
+    "parent": "BlockNode:00ECKRX250001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00ECKRX25000C",
+      "BlockNode:00ECKRX25000D",
+      "BlockNode:00ECKRX25000E"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000C",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000C",
+    "text": "```\nStatus: **v4.16.0** — Orchestrator role skill.\n```",
+    "parent": "BlockNode:00ECKRX25000B",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000D",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000D",
+    "text": "```\nRecord user exchanges, decisions, and corrections into `discussion/<topic>.md` `## Freeflow` (what each concern holds and its headings: `references/documentation.md` of the `aperas` skill).\n```",
+    "parent": "BlockNode:00ECKRX25000B",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000E",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKRX25000E:links:Link:00ECKRX26R004",
+        "@type": "Link",
+        "target": "BlockNode:00ECKKB8D000S",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKRX25000E:links:Link:00ECKRX26R004:props:StringProp:00ECKRX26R005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKRX25000E:links:Link:00ECKRX26R006",
+        "@type": "Link",
+        "target": "BlockNode:00CS1593N0020",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKRX25000E:links:Link:00ECKRX26R006:props:StringProp:00ECKRX26R007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "63"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.15 unit](aperas://id/BlockNode:00ECKKB8D000S), [v4.15 unit](aperas://id/BlockNode:00CS1593N0020)",
+    "parent": "BlockNode:00ECKRX25000B",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000F",
+    "@type": "BlockNode",
+    "title": "### aperas/references/documentation — added units, v4.16.0",
+    "parent": "BlockNode:00ECKRX250001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00ECKRX25000G",
+      "BlockNode:00ECKRX25000H",
+      "BlockNode:00ECKRX25000J",
+      "BlockNode:00ECKRX25000K",
+      "BlockNode:00ECKRX25000M",
+      "BlockNode:00ECKRX25000N",
+      "BlockNode:00ECKRX25000P",
+      "BlockNode:00ECKRX25000Q",
+      "BlockNode:00ECKRX25000R",
+      "BlockNode:00ECKRX25000S",
+      "BlockNode:00ECKRX25000T",
+      "BlockNode:00ECKRX25000V",
+      "BlockNode:00ECKRX25000W",
+      "BlockNode:00ECKRX25000X",
+      "BlockNode:00ECKRX25000Y",
+      "BlockNode:00ECKRX25G000",
+      "BlockNode:00ECKRX25G001",
+      "BlockNode:00ECKRX25G002",
+      "BlockNode:00ECKRX25G003",
+      "BlockNode:00ECKRX25G004",
+      "BlockNode:00ECKRX25G005",
+      "BlockNode:00ECKRX25G006",
+      "BlockNode:00ECKRX25G007",
+      "BlockNode:00ECKRX25G008",
+      "BlockNode:00ECKRX25G009",
+      "BlockNode:00ECKRX25G00A",
+      "BlockNode:00ECKRX25G00B",
+      "BlockNode:00ECKRX25G00C",
+      "BlockNode:00ECKRX25G00D",
+      "BlockNode:00ECKRX25G00E",
+      "BlockNode:00ECKRX25G00F",
+      "BlockNode:00ECKRX25G00G",
+      "BlockNode:00ECKRX25G00H",
+      "BlockNode:00ECKRX25G00J",
+      "BlockNode:00ECKRX25G00K",
+      "BlockNode:00ECKRX25G00M",
+      "BlockNode:00ECKRX25G00N",
+      "BlockNode:00ECKRX25G00P",
+      "BlockNode:00ECKRX25G00Q",
+      "BlockNode:00ECKRX25G00R",
+      "BlockNode:00ECKRX25G00S",
+      "BlockNode:00ECKRX25G00T",
+      "BlockNode:00ECKRX25G00V",
+      "BlockNode:00ECKRX25G00W",
+      "BlockNode:00ECKRX25G00X",
+      "BlockNode:00ECKRX25G00Y",
+      "BlockNode:00ECKRX25G00Z",
+      "BlockNode:00ECKRX25G010",
+      "BlockNode:00ECKRX25G011",
+      "BlockNode:00ECKRX25G012",
+      "BlockNode:00ECKRX25G013",
+      "BlockNode:00ECKRX25G014",
+      "BlockNode:00ECKRX25G015",
+      "BlockNode:00ECKRX25G016",
+      "BlockNode:00ECKRX25G017",
+      "BlockNode:00ECKRX25G018",
+      "BlockNode:00ECKRX25G019",
+      "BlockNode:00ECKRX25G01A",
+      "BlockNode:00ECKRX25G01B",
+      "BlockNode:00ECKRX25G01C",
+      "BlockNode:00ECKRX25G01D",
+      "BlockNode:00ECKRX25G01E",
+      "BlockNode:00ECKRX25G01F",
+      "BlockNode:00ECKRX25G01G",
+      "BlockNode:00ECKRX25G01H",
+      "BlockNode:00ECKRX25G01J",
+      "BlockNode:00ECKRX25G01K",
+      "BlockNode:00ECKRX25G01M"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000G",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000G",
+    "text": "```\nStatus: **v4.16.0** — Reference for how a project's documents are laid out: the concerns, the gradient between them, the Freeflow, the thread of a task, and a suggested start for a new project. Read it when you write a first document, file something, or are unsure where a statement belongs.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000H",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000H",
+    "text": "```\nA document here is a node reference in the graph, not a file on disk (see *An address is not a path on disk* in the base skill). The sections below say what each document holds; the markdown under `artifacts/` is only its projection.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000J",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000J",
+    "text": "```\nEach topic has one document per concern, kept at `<concern>/<topic>.md` in the graph, and a topic spans its documents by links. Every document has one `#` title and its fixed sections as `##` headings.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000K",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000K",
+    "text": "```\n**design**: The normative current shape, never the reasoning behind it.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000M",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000M",
+    "text": "```\n`## Context`: a factual index with one link and a brief, non-argumentative summary for each discussion, issues, planning and history document of the topic.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000N",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000N",
+    "text": "```\n`## Architecture` and `## Topology`: what the thing is and how its parts relate.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000P",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000P",
+    "text": "```\nFurther `##` sections as the topic needs them (for example `## Configuration` or `## Workflows`).\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000Q",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000Q",
+    "text": "```\n`## Open Issues`, `## Pending Tasks` and `## Resolved`.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000R",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000R",
+    "text": "```\nAn entry is a list item with a bold lead-in and the sub-items `Symptom`, `Wanted`, `Closing condition` and `Source`.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000S",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000S",
+    "text": "```\nA resolved entry gains a `Fix` sub-item that links up to the history entry recording the fix.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000T",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000T",
+    "text": "```\n`## Implementation Plan`, `## Task Breakdown` and `## Verification Plan`.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000V",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000V",
+    "text": "```\n`## Current Status` and `## Milestones`; a milestone is a list item with a bold lead-in.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000W",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000W",
+    "text": "```\n**discussion**: Reasoning, rejected ideas, motivation, and the workspace of the topic. Its fixed slots, in this order:\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000X",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000X",
+    "text": "```\n`## Dashboard`: a control panel of links to the formal blocks the topic uses.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25000Y",
+    "@type": "BlockNode",
+    "title": "00ECKRX25000Y",
+    "text": "```\n`## Settled`: what was decided; an item moves here from Open Questions by a move (`aperas insert <parent> --after <sibling>` with no body), never by removing and inserting, so its links and identity survive.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G000",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G000",
+    "text": "```\n`## Freeflow`: the dated record of exchanges (section 3).\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G001",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G001",
+    "text": "```\nA fourth slot, `## Checkpoints`, is named by the design of Aperas but not yet defined; do not rely on it.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G002",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G002",
+    "text": "```\n**concepts**: One map for the whole project, `concepts.md`, with `# Concepts` and a `## Lessons` heading under it, each lesson or recurring pattern a lead-in item. Recurring patterns and lessons are filed here. A project names its own sub-sections under `## Lessons`; the Aperas repository uses one called `From Aperas`, which is its own and not a convention to copy.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G003",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G003",
+    "text": "```\n**archive**: A place for superseded documents that are kept and not deleted. It is not yet defined by the design, so treat it as a convention to settle in your project, not a rule.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G004",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G004",
+    "text": "```\n**threads**: The working memory of the agents, in the project's threads graph (Git-ignored). The least mature tier (section 4).\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G005",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G005",
+    "text": "```\nA topic is held together by links: the discussion Dashboard links to the design, issues, planning and history blocks the topic uses, and the design `## Context` links back to the other four documents. A decision crystallizes by `aperas update` into the design, planning and history documents.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G006",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G006",
+    "text": "```\ndesign ↑ issues / planning / history ↑ concepts ↑ discussion ↑ threads\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G007",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G007",
+    "text": "```\nA citation goes up or sideways, never down.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G008",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G008",
+    "text": "```\nA node carries a pointer to its parent and no list of its children. A design block that cited the discussions it came from would grow an unbounded, discretionary list of links that nobody can keep complete. The test is cardinality: a link is allowed down only when it is a single pointer without which the block would be incomplete (a design's `## Context` section, or a milestone that names one snapshot). Nothing ranks below threads, so nothing above cites into one; a thread is folded away at the end of its task (section 4) and a design that pointed into it would dangle.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G009",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G009",
+    "text": "```\nThe origin therefore carries the link, and the document above is reached by a backlink. `aperas backlinks <id> --text` shows what rests on a block.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00A",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00A",
+    "text": "```\nThe names below are generic; read each step as a link written in the node on the left, pointing at the node on the right.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00B",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00B",
+    "text": "```\nA task's **Ask** in `.threads/grapher.md` cites the Freeflow decision `discussion/<topic>.md` > `## Freeflow` > \"the user's go\". Thread to discussion, up.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00C",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00C",
+    "text": "```\nA Settled item \"graph discovery by a config file\" carries a sub-item `Promoted to Configuration` linking to the design block. Discussion to design, up, written at the origin and not in the design.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00D",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00D",
+    "text": "```\nThe design block `design/<topic>.md` > `## Configuration` cites no discussion. Its backlinks (history entries, the plan, other design blocks) are the links up that point at it.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00E",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00E",
+    "text": "```\nA resolved issue `issues/<topic>.md` > `## Resolved` > \"Missing bootstrap\" has a `Fix` sub-item linking to the history milestone `history/<topic>.md` > \"bootstrap command added\", and that milestone links to the design block. Issues to history to design, each step up or sideways.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00F",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00F",
+    "text": "```\nA link down would be the design block citing the Settled item or the Freeflow entry. It would list in the design every discussion that touched it, and folding the thread would leave a dangling child. An issue whose `Source` is a Freeflow entry names it in words and carries no link for the same reason.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00G",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00G",
+    "text": "```\nThe orchestrator records every exchange in `## Freeflow` of the topic's discussion before acting on it, in time order, citing its sources. The Grapher adds the Coder's findings there at each Filing Turn.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00H",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00H",
+    "text": "```\nA list item with a bold lead-in term and a colon, never a bold sentence.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00J",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00J",
+    "text": "```\nEvery enumeration and every lead-in part is a sub-item under a parent item that summarizes it.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00K",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00K",
+    "text": "```\nA long paragraph is allowed, but not a wall of concatenated parts; status goes after the colon.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00M",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00M",
+    "text": "```\nA table only for many small cells, with a large cell moved to its own block.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00N",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00N",
+    "text": "```\nEntries sit under a `### <topic>` heading directly below `## Freeflow`; older ones go under `### History`.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00P",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00P",
+    "text": "```\nThe `aperas-orchestrator` skill sets out the form with a before-and-after example, and the Grapher uses the same form outside the Freeflow, with paragraphs of at most three sentences.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00Q",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00Q",
+    "text": "```\nOnly the Grapher promotes. Capture raw in the Freeflow before it is understood, confirm it, then promote.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00R",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00R",
+    "text": "```\n**Defects and gaps** become `issues/` entries in the Filing Turn that records them.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00S",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00S",
+    "text": "```\n**Recurring patterns and lessons** go to `concepts.md` at the finishing turn.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00T",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00T",
+    "text": "```\n**Settled outcomes** go to design and history at the finishing turn, and the origin gets its `Promoted to` up link.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00V",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00V",
+    "text": "```\n**A Settled item** moves from Open Questions by a move.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00W",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00W",
+    "text": "```\n**Batches**: In an active design discussion, update the design document for settled decisions only and in batches, not for each answer or example.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00X",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00X",
+    "text": "```\nA task is a `### <task>` heading under a `## <topic>` heading in both `.threads/grapher.md` and `.threads/coder.md`, with a `#### Turn <n>` under it. Each turn has an **Ask**, a **Work** (a `Transcript` first subturn, then one subturn per batch of tool calls) and a **Report** (links to what changed, `Question — <topic>` and `Friction — <topic>` entries). The full structure and the recipes are in the base skill.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00Y",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00Y",
+    "text": "```\nThe orchestrator opens the task and writes the first Ask, citing the Freeflow decisions it rests on.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G00Z",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G00Z",
+    "text": "```\nThe Grapher surveys the graph and reports; the orchestrator reviews the report.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G010",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G010",
+    "text": "```\nThe Coder surveys the code and reports; the Grapher files the findings in the Freeflow and promotes defects and gaps to `issues/`.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G011",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G011",
+    "text": "```\nThe Coder changes the code and reports; the orchestrator verifies the diff and tests; the Grapher files the result and marks issues resolved. These three repeat as needed.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G012",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G012",
+    "text": "```\nEach hand-off zooms the sender's view onto the Ask or Report: the view carries the graph state and the chat only control.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G013",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G013",
+    "text": "```\nThe **finishing turn** (Grapher, last turn of the task), in this order:\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G014",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G014",
+    "text": "```\nPromote what lasts: recurring patterns and lessons to `concepts.md`, settled outcomes to design and history.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G015",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G015",
+    "text": "```\n**Fold** the task's two threads: extract the task's lasting content first, repoint every link into the task from the content graph (find them with `aperas backlinks`), then remove the blocks. Leave a stub: the task heading with one item naming what was extracted, links to the destinations and the `Transcript` paths; a turn that yielded a lesson keeps its heading as a sub-stub linked to the lesson, and a chain that yielded nothing leaves no stub. Only the Grapher folds, both threads, the finished task only.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G016",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G016",
+    "text": "```\nRun `aperas check-links`, then project and stage.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G017",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G017",
+    "text": "```\nPrune only as a fallback when a fold is not possible.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G018",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G018",
+    "text": "```\nA thread has a size cap (200 blocks by default, set by `threadSizeCap` in `aperas.config.json`) and warns on a write past it; the fold is how a thread shrinks.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G019",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G019",
+    "text": "```\nThis is a suggestion, not a rule of the design; the design sets no order for a project's first documents.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G01A",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G01A",
+    "text": "```\n**What `aperas init` writes** (`aperas init [--name <name>] [--project-id <id>]`, in the project directory):\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G01B",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G01B",
+    "text": "```\n`aperas.config.json` with `projectId` (the directory name in lowercase with hyphens, by default), `name`, `graphs`, and hint keys written with a leading `//` (rename one without the `//` to turn it on).\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G01C",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G01C",
+    "text": "```\n`Apeiron/`, the empty graph, with `aperas.graph.json` and its `.jsonld` files, and an empty `artifacts/`.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G01D",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G01D",
+    "text": "```\nThe threads graph, `.threads/Apeiron/` and `.threads/artifacts/`, with `grapher.md` and `coder.md` each holding one line (`# Grapher thread`, `# Coder thread`).\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G01E",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G01E",
+    "text": "```\nA `.gitignore` entry for `.threads/`, `.views/` and `Apeiron/.state/`.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G01F",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G01F",
+    "text": "```\nA `./aperas` wrapper, only where `node_modules/.bin/aperas` exists.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G01G",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G01G",
+    "text": "```\nNo concern document exists yet. To bring Markdown you already have into the graph, put it under `artifacts/` and run `aperas track` and `aperas ingest`.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G01H",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G01H",
+    "text": "```\n**First entries**, in the order the loop makes natural:\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G01J",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G01J",
+    "text": "```\nA `discussion/<topic>.md` for the first topic, with `## Dashboard`, `## Open Questions`, `## Settled` and `## Freeflow`, because the first Ask cites a Freeflow decision.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G01K",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G01K",
+    "text": "```\nThe first `## <topic>` and `### <task>` in the two threads, made by the orchestrator with the recipe in the base skill (*Step 1 Thread Initialization CLI Recipes*).\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G01M",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G01M",
+    "text": "```\n`design/<topic>.md`, `issues/<topic>.md` and `history/<topic>.md` as decisions are settled and defects found, each created when it first has something to hold; `planning/<topic>.md` when a plan is worth keeping across sessions; `concepts.md` when the first lesson recurs.\n```",
+    "parent": "BlockNode:00ECKRX25000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G01N",
+    "@type": "BlockNode",
+    "title": "### aperas/references/mechanics — added units, v4.16.0",
+    "parent": "BlockNode:00ECKRX250001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00ECKRX25G01P",
+      "BlockNode:00ECKRX25G01Q"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G01P",
+    "@type": "BlockNode",
+    "title": "00ECKRX25G01P",
+    "text": "```\nStatus: **v4.16.0** — On-demand reference manual for advanced graph mutations, AST parsing rules, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.\n```",
+    "parent": "BlockNode:00ECKRX25G01N",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G01Q",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKRX25G01Q:links:Link:00ECKRX26R008",
+        "@type": "Link",
+        "target": "BlockNode:00ECKKB8D000X",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKRX25G01Q:links:Link:00ECKRX26R008:props:StringProp:00ECKRX26R009",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [v4.15 unit](aperas://id/BlockNode:00ECKKB8D000X)",
+    "parent": "BlockNode:00ECKRX25G01N",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKRX25G01R",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKRX25G01R:links:Link:00ECKRX270000",
+        "@type": "Link",
+        "target": "BlockNode:00ECKKB8D000F",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKRX25G01R:links:Link:00ECKRX270000:props:StringProp:00ECKRX270001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "### aperas-coder — superseded units, v4.16.0",
+    "text": "Supersedes: [v4.15 unit](aperas://id/BlockNode:00ECKKB8D000F)",
+    "parent": "BlockNode:00ECKRX250001",
+    "type": "heading",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6G001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKS4H6G001:links:Link:00ECKS4H78004",
+        "@type": "Link",
+        "target": "BlockNode:00CDD68E8000H",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKS4H6G001:links:Link:00ECKS4H78004:props:StringProp:00ECKS4H78005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "111"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00ECKS4H6G001:props:StringProp:00ECKS4H70000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKS4H6G001:props:StringProp:00ECKS4H70001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Heading depth of the fixed sections**",
+    "text": "**Heading depth of the fixed sections**: Open, found 2026-12-17 while writing the documentation reference. The [Document-Level Skeletons](aperas://id/BlockNode:00CDD68E8000H) of the design write the fixed sections of a document as `#`, and the real documents write them as `##` under one `#` title.",
+    "parent": "BlockNode:00CDD68FE0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKS4H6G002",
+      "BlockNode:00ECKS4H6R000",
+      "BlockNode:00ECKS4H6R001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6G002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKS4H6G002:props:StringProp:00ECKS4H70002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKS4H6G002:props:StringProp:00ECKS4H70003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: `design/packaging.md`, `issues/packaging.md`, `history/packaging.md`, `planning/packaging.md`, `discussion/packaging.md` and `discussion/scale.md` all use `##`. The design text and the documents disagree, and a reader of the design builds a document the checks do not expect.",
+    "parent": "BlockNode:00ECKS4H6G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R000",
+    "@type": "BlockNode",
+    "title": "**Decision**",
+    "text": "**Decision**: Not decided. Either the design text moves to `##`, or the documents move to `#`.",
+    "parent": "BlockNode:00ECKS4H6G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R001",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: The design and the documents state the same depth, and the documentation reference of the skills says so once.",
+    "parent": "BlockNode:00ECKS4H6G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R002",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKS4H6R002:links:Link:00ECKS4H78006",
+        "@type": "Link",
+        "target": "BlockNode:00CDD68E8000H",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKS4H6R002:links:Link:00ECKS4H78006:props:StringProp:00ECKS4H78007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "75"
+          }
+        ]
+      }
+    ],
+    "title": "**`## Checkpoints` is named and not defined**",
+    "text": "**`## Checkpoints` is named and not defined**: Open, found 2026-12-17. The [Document-Level Skeletons](aperas://id/BlockNode:00CDD68E8000H) name a fourth slot of the discussion document, `## Checkpoints`, and no document defines what it holds or who writes it.",
+    "parent": "BlockNode:00CDD68FE0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKS4H6R003",
+      "BlockNode:00ECKS4H6R004",
+      "BlockNode:00ECKS4H6R005"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R003",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKS4H6R003:props:StringProp:00ECKS4H70004",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKS4H6R003:props:StringProp:00ECKS4H70005",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: The documentation reference of the skills tells the reader not to rely on it, and no real discussion document uses it.",
+    "parent": "BlockNode:00ECKS4H6R002",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R004",
+    "@type": "BlockNode",
+    "title": "**Decision**",
+    "text": "**Decision**: Not decided. The slot is either defined (content, writer, when) or dropped from the design.",
+    "parent": "BlockNode:00ECKS4H6R002",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R005",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: The design either defines `## Checkpoints` or no longer names it.",
+    "parent": "BlockNode:00ECKS4H6R002",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R006",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKS4H6R006:links:Link:00ECKS4H7G000",
+        "@type": "Link",
+        "target": "BlockNode:00CDD68E80007",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKS4H6R006:links:Link:00ECKS4H7G000:props:StringProp:00ECKS4H7G001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "109"
+          }
+        ]
+      }
+    ],
+    "title": "**`archive/` is not defined**",
+    "text": "**`archive/` is not defined**: Open, found 2026-12-17. The skills mention `archive/` once as a path, and the [Architecture](aperas://id/BlockNode:00CDD68E80007) of the design does not list it among the concerns.",
+    "parent": "BlockNode:00CDD68FE0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKS4H6R007",
+      "BlockNode:00ECKS4H6R008",
+      "BlockNode:00ECKS4H6R009"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R007",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKS4H6R007:props:StringProp:00ECKS4H70006",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKS4H6R007:props:StringProp:00ECKS4H70007",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: The reference can only say that superseded documents are kept there. What qualifies a document, who moves it and how its links are repointed are written nowhere.",
+    "parent": "BlockNode:00ECKS4H6R006",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R008",
+    "@type": "BlockNode",
+    "title": "**Decision**",
+    "text": "**Decision**: Not decided.",
+    "parent": "BlockNode:00ECKS4H6R006",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R009",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: The design defines `archive/`, or states that it is not a concern.",
+    "parent": "BlockNode:00ECKS4H6R006",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R00A",
+    "@type": "BlockNode",
+    "title": "**No rule sets the order of a project's first documents**",
+    "text": "**No rule sets the order of a project's first documents**: Open, found 2026-12-17. `aperas init` writes the config, an empty graph and the two threads, and no concern document.",
+    "parent": "BlockNode:00CDD68FE0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKS4H6R00B",
+      "BlockNode:00ECKS4H6R00C",
+      "BlockNode:00ECKS4H6R00D"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R00B",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKS4H6R00B:props:StringProp:00ECKS4H78000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKS4H6R00B:props:StringProp:00ECKS4H78001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: Neither the skills nor the design say which document comes first. The loop's first Ask cites a Freeflow decision, which suggests `discussion/<topic>.md` first, and that is a suggestion in the reference and not a rule.",
+    "parent": "BlockNode:00ECKS4H6R00A",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R00C",
+    "@type": "BlockNode",
+    "title": "**Decision**",
+    "text": "**Decision**: Not decided. The user decides whether the order is a rule or stays a suggestion.",
+    "parent": "BlockNode:00ECKS4H6R00A",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R00D",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: The design states the order, or states that none is set.",
+    "parent": "BlockNode:00ECKS4H6R00A",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R00E",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKS4H6R00E:links:Link:00ECKS4H7G002",
+        "@type": "Link",
+        "target": "BlockNode:00CR3XH5DG000",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKS4H6R00E:links:Link:00ECKS4H7G002:props:StringProp:00ECKS4H7G003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "66"
+          }
+        ]
+      }
+    ],
+    "title": "**`concepts.md` holds lessons only**",
+    "text": "**`concepts.md` holds lessons only**: Open, found 2026-12-17. The [Concepts Doc](aperas://id/BlockNode:00CR3XH5DG000) of the design says recurring patterns are filed there as sections, and the file holds `Lessons` > `From Aperas` and nothing else.",
+    "parent": "BlockNode:00CDD68FE0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECKS4H6R00F",
+      "BlockNode:00ECKS4H6R00G",
+      "BlockNode:00ECKS4H6R00H"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R00F",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKS4H6R00F:props:StringProp:00ECKS4H78002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKS4H6R00F:props:StringProp:00ECKS4H78003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: The reference of the skills says lessons go there and has no real pattern section to show. It is also open whether a user project's lessons belong under `Lessons`, since `From Aperas` is this repository's.",
+    "parent": "BlockNode:00ECKS4H6R00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R00G",
+    "@type": "BlockNode",
+    "title": "**Decision**",
+    "text": "**Decision**: Not decided.",
+    "parent": "BlockNode:00ECKS4H6R00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4H6R00H",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: The design says what the file holds beyond lessons and where a user project's lessons go, or `concepts.md` is renamed to match what it holds.",
+    "parent": "BlockNode:00ECKS4H6R00E",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS4HE8001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKS4HE8001:links:Link:00ECKS4HEG000",
+        "@type": "Link",
+        "target": "BlockNode:00ECKRX250001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKS4HE8001:links:Link:00ECKS4HEG000:props:StringProp:00ECKS4HEG001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "460"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECKS4HE8001:links:Link:00ECKS4HEG002",
+        "@type": "Link",
+        "target": "BlockNode:00CDD68FE0002",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKS4HE8001:links:Link:00ECKS4HEG002:props:StringProp:00ECKS4HEG003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "575"
+          }
+        ]
+      }
+    ],
+    "title": "**v4.16.0**",
+    "text": "**v4.16.0**: The skills carry a reference for how a project's documents are laid out, `skills/aperas/references/documentation.md`: the concerns and their fixed headings, the gradient and why a citation goes up, the Freeflow and its promotions, one task in order with its fold, and a suggested start for a new project. The three role skills and the base skill point to it, and `references/mechanics.md` and the five `Status:` lines moved to 4.16.0. Recorded as [the v4.16.0 delta](aperas://id/BlockNode:00ECKRX250001). The five points it found open in the design are filed in [the documentation issues](aperas://id/BlockNode:00CDD68FE0002).",
+    "parent": "BlockNode:00CEA5MHD8004",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKS5NVG001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECKS5NVG001:links:Link:00ECKS5NVR000",
+        "@type": "Link",
+        "target": "BlockNode:00ECKS4HE8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECKS5NVG001:links:Link:00ECKS5NVR000:props:StringProp:00ECKS5NVR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "225"
+          }
+        ]
+      }
+    ],
+    "title": "**Documentation reference and skills 4.16.0**",
+    "text": "**Documentation reference and skills 4.16.0**: The release 0.5.2 carries `references/documentation.md` and the skills at 4.16.0, and its tarballs were rebuilt after that change, so `aperas-0.5.2.tgz` ships the reference. See [the v4.16.0 milestone](aperas://id/BlockNode:00ECKS4HE8001).",
+    "parent": "BlockNode:00ECKMNX00001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKSABMR001",
+    "@type": "BlockNode",
+    "title": "**A delta is built from the checker's own units**",
+    "text": "**A delta is built from the checker's own units**: The drift report cuts every unit to 100 characters, so copying a delta from the report loses text. Read the units with the checker's own functions (`file_units`, `recorded_roots`) and write each one whole, one per block, with the `Supersedes:` line of the unit it replaces. A superseded unit of 40 characters or fewer, such as the Status line of a short skill, is skipped by the added side and still needs its own `Supersedes:` block, or the dropped side reports it.",
+    "parent": "BlockNode:00EBW0CEFR003",
     "type": "listItem",
     "children": []
   }
