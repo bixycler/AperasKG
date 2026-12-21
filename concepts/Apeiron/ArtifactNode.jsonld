@@ -1,0 +1,17 @@
+[
+  {
+    "@id": "ArtifactNode:00EEMWSDN0000",
+    "@type": "ArtifactNode",
+    "title": "concepts.md",
+    "text": "A lesson is something a task taught that a later task should not have to learn again. The tree under each heading has no fixed depth and no size limit, and a lesson is a list item with a short lead-in term and the lesson after the colon.",
+    "parent": "FolderNode:00EEMWSDN8000",
+    "children": [
+      "BlockNode:00EEMWSDQ8001"
+    ],
+    "fileHash": "70e7be6cced73941eb0dc4614064cfda1e3c7d8d748113677b4076d2d2ede60d",
+    "lastTrackedAt": "2026-12-20T16:57:30.580Z",
+    "ingestedHash": "70e7be6cced73941eb0dc4614064cfda1e3c7d8d748113677b4076d2d2ede60d",
+    "lastIngestedAt": "2026-12-20T17:08:29.999Z",
+    "projectedHash": "70e7be6cced73941eb0dc4614064cfda1e3c7d8d748113677b4076d2d2ede60d"
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "@id": "FolderNode:00EEMWSDN8000",
+    "@type": "FolderNode",
+    "title": "Artifacts",
+    "root": true,
+    "children": [
+      "ArtifactNode:00EEMWSDN0000"
+    ]
+  }
+]

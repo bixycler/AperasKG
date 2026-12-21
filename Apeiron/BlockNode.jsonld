@@ -3494,8 +3494,7 @@
     "children": [
       "BlockNode:00ECKS4H6R002",
       "BlockNode:00ECKS4H6R006",
-      "BlockNode:00ECKS4H6R00A",
-      "BlockNode:00ECMVWFRG001"
+      "BlockNode:00ECKS4H6R00A"
     ]
   },
   {
@@ -3516,7 +3515,8 @@
     "children": [
       "BlockNode:00CDD68FE0006",
       "BlockNode:00ECKS4H6G001",
-      "BlockNode:00ECKS4H6R00E"
+      "BlockNode:00ECKS4H6R00E",
+      "BlockNode:00ECMVWFRG001"
     ]
   },
   {
@@ -15309,7 +15309,9 @@
       "BlockNode:00CVQ4Z968001",
       "BlockNode:00D0W02KPG001",
       "BlockNode:00DA0M8PKR001",
-      "BlockNode:00E5JBFQEG005"
+      "BlockNode:00E5JBFQEG005",
+      "BlockNode:00ECPC3DZ0001",
+      "BlockNode:00EEN0MXNG001"
     ]
   },
   {
@@ -15903,7 +15905,10 @@
       "BlockNode:00EBZF5H88001",
       "BlockNode:00EBZAYKSG001",
       "BlockNode:00EBZAYKSG006",
-      "BlockNode:00ECKNZ1Z0001"
+      "BlockNode:00ECKNZ1Z0001",
+      "BlockNode:00ECNCGKVG001",
+      "BlockNode:00EEN0TEG0001",
+      "BlockNode:00EEN0TEG8002"
     ]
   },
   {
@@ -31934,7 +31939,7 @@
       }
     ],
     "title": "**Concepts Doc**",
-    "text": "**Concepts Doc**: `artifacts/concepts.md` is one concept map shared across every concern. It holds the vocabulary and relationships the work keeps reusing, promoted up from discussion and from agent threads. It ranks above discussion and below the formal docs.",
+    "text": "**Concepts Doc**: The document `concepts.md` of the graph `concepts.aperas.prj` (the folder `AperasKG/concepts`, addressed `aperas://concepts.aperas.prj/concepts.md`) is one concept map shared across every concern. It holds the vocabulary and relationships the work keeps reusing, promoted up from discussion and from agent threads. It ranks above discussion and below the formal docs.",
     "parent": "BlockNode:00CDD68E80007",
     "type": "listItem",
     "children": []
@@ -80843,7 +80848,8 @@
       "BlockNode:00E8N6S26R002",
       "BlockNode:00E8N6S26R003",
       "BlockNode:00E8N6S26R004",
-      "BlockNode:00E8N6S26R005"
+      "BlockNode:00E8N6S26R005",
+      "BlockNode:00ECNCDFBG001"
     ]
   },
   {
@@ -90434,16 +90440,16 @@
         "target": "BlockNode:00D5AYBPWR001",
         "props": [
           {
-            "@id": "BlockNode:00D3CHJXK8004:links:Link:00D5C13N20000:props:StringProp:00E5H1QYA0000",
+            "@id": "BlockNode:00D3CHJXK8004:links:Link:00D5C13N20000:props:StringProp:00EEMZPQ7R000",
             "@type": "StringProp",
             "key": "position",
-            "value": "421"
+            "value": "663"
           }
         ]
       }
     ],
     "title": "**Dropping a graph**",
-    "text": "**Dropping a graph**: A graph can be dropped only if no pair from the remaining graphs points into it, and on dropping it the engine removes its records from the master map and its outgoing pairs from the reverse records of the nodes that remain. The check reads across graphs (see [Reads and rules across graphs](aperas://id/BlockNode:00D5AYGHJ0001)). The views graph is never refused, since nothing points into it (see [Addressing](aperas://id/BlockNode:00D5AYBPWR001)).",
+    "text": "**Dropping a graph**: A graph can be dropped only if no pair from the remaining graphs points into it, and on dropping it the engine removes its records from the master map and its outgoing pairs from the reverse records of the nodes that remain. The check reads across graphs (see [Reads and rules across graphs](aperas://id/BlockNode:00D5AYGHJ0001)). Two content graphs that point at each other cannot be dropped one after the other while both are loaded, and the engine drops such a set together with `dropGraphs`, which `closeDb` calls when a round drops no single graph (built 2026-12-20). The views graph is never refused, since nothing points into it (see [Addressing](aperas://id/BlockNode:00D5AYBPWR001)).",
     "parent": "BlockNode:00D3CHJXK8002",
     "type": "listItem",
     "children": []
@@ -112456,7 +112462,8 @@
     "children": [
       "BlockNode:00E8N72TWG002",
       "BlockNode:00E8N72TWG003",
-      "BlockNode:00E8N72TWG004"
+      "BlockNode:00E8N72TWG004",
+      "BlockNode:00ECNCDFD8001"
     ]
   },
   {
@@ -146583,7 +146590,7 @@
       }
     ],
     "title": "**The home of subject graphs**",
-    "text": "**The home of subject graphs**: not settled. The home and the ownership of a graph bound to a subject (an agent or a human), such as the concept graph `concepts.will.me`, wait for the design of the views (see [The three views and their partitioning](aperas://id/BlockNode:00D9XV0A98001)); no concept graph has data yet.",
+    "text": "**The home of subject graphs**: not settled. The home and the ownership of a graph bound to a subject (an agent or a human), such as the concept graph `concepts.will.me`, wait for the design of the views (see [The three views and their partitioning](aperas://id/BlockNode:00D9XV0A98001)); the only concept graph with data is `concepts.aperas.prj`, bound to this project.",
     "parent": "BlockNode:00DB267YB0001",
     "type": "listItem",
     "children": []
@@ -148641,7 +148648,8 @@
       "BlockNode:00E8NEFXJ0001",
       "BlockNode:00E8NEFXJ8000",
       "BlockNode:00E8NEFXJ8001",
-      "BlockNode:00E8NEFXJ8002"
+      "BlockNode:00E8NEFXJ8002",
+      "BlockNode:00ECNCEMM8001"
     ]
   },
   {
@@ -211354,10 +211362,10 @@
         "target": "BlockNode:00DB63KR0R001",
         "props": [
           {
-            "@id": "BlockNode:00E8N72WF0002:links:Link:00E8N72WFR000:props:StringProp:00E8N72WFR001",
+            "@id": "BlockNode:00E8N72WF0002:links:Link:00E8N72WFR000:props:StringProp:00ECNCDF8R000",
             "@type": "StringProp",
             "key": "position",
-            "value": "284"
+            "value": "285"
           }
         ]
       }
@@ -211377,7 +211385,7 @@
       }
     ],
     "title": "**The threads graph**",
-    "text": "**The threads graph**: The main graph holds no reference into the threads graph. The root folder of the main graph has no `children` entry for a `.threads` folder, because the prefix `.threads` is the alias of the address of the threads graph, which has a root folder of its own (see [The address of a thread document](aperas://id/BlockNode:00DB63KR0R001)).",
+    "text": "**The threads graph**: No content graph holds a reference into the threads graph. The root folder of the main graph has no `children` entry for a `.threads` folder, because the prefix `.threads` is the alias of the address of the threads graph, which has a root folder of its own (see [The address of a thread document](aperas://id/BlockNode:00DB63KR0R001)).",
     "parent": "BlockNode:00D4KD44M8001",
     "type": "listItem",
     "children": []
@@ -212699,10 +212707,10 @@
         "target": "BlockNode:00D4KD44M8001",
         "props": [
           {
-            "@id": "BlockNode:00E8NB51FG00B:links:Link:00E8NB51HR002:props:StringProp:00E8NB51HR003",
+            "@id": "BlockNode:00E8NB51FG00B:links:Link:00E8NB51HR002:props:StringProp:00ECNCDF2G002",
             "@type": "StringProp",
             "key": "position",
-            "value": "277"
+            "value": "374"
           }
         ]
       },
@@ -212712,16 +212720,29 @@
         "target": "BlockNode:00D3CHJXK8003",
         "props": [
           {
-            "@id": "BlockNode:00E8NB51FG00B:links:Link:00E8NB51HR004:props:StringProp:00E8NB51HR005",
+            "@id": "BlockNode:00E8NB51FG00B:links:Link:00E8NB51HR004:props:StringProp:00ECNCDF2G003",
             "@type": "StringProp",
             "key": "position",
-            "value": "447"
+            "value": "810"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00E8NB51FG00B:links:Link:00ECNCDF2G000",
+        "@type": "Link",
+        "target": "BlockNode:00CEA5Y5JG00G",
+        "props": [
+          {
+            "@id": "BlockNode:00E8NB51FG00B:links:Link:00ECNCDF2G000:props:StringProp:00ECNCDF2G001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "94"
           }
         ]
       }
     ],
     "title": "**The order of the graphs**",
-    "text": "**The order of the graphs**: In the order of the linking topology (design, then issues, planning and history, then discussions, then threads, then views) the graphs are the mirrors, then the threads graph, then the views graph. A graph points only at the graphs before it (see [A reference across graphs](aperas://id/BlockNode:00D4KD44M8001)). At start the shell creates the graphs in that order and drops the engine's first graph, `default` (see [Graphs in memory](aperas://id/BlockNode:00D3CHJXK8003)).",
+    "text": "**The order of the graphs**: The graphs of a project follow the gradient of the concerns (see [Citation direction](aperas://id/BlockNode:00CEA5Y5JG00G)). Content graphs may point at each other in either direction, so the concept graph, a content graph that follows the main graph in the `graphs` list of the config, may point at the main graph and the main graph at it (see [A reference across graphs](aperas://id/BlockNode:00D4KD44M8001)). No content graph points at the threads graph or at the views graph, the threads graph points at the content graphs and at itself, and the views graph points at every graph and nothing points into it. The shell creates the content graphs in the order of the `graphs` list, then the threads graph, then the views graph, and drops the engine's first graph, `default` (see [Graphs in memory](aperas://id/BlockNode:00D3CHJXK8003)).",
     "parent": "BlockNode:00D5AYBPWR001",
     "type": "listItem",
     "children": []
@@ -214073,10 +214094,10 @@
         "target": "BlockNode:00D76B1ZTR001",
         "props": [
           {
-            "@id": "BlockNode:00E8NBNX2G002:links:Link:00E8NBNX2R001:props:StringProp:00E8NBNX2R002",
+            "@id": "BlockNode:00E8NBNX2G002:links:Link:00E8NBNX2R001:props:StringProp:00ECPC0PF8000",
             "@type": "StringProp",
             "key": "position",
-            "value": "280"
+            "value": "377"
           }
         ]
       }
@@ -214096,7 +214117,7 @@
       }
     ],
     "title": "**The rule for a rejected document**",
-    "text": "**The rule for a rejected document**: The service refuses to start, a reload refuses to replace the graph, and an explicit start-anyway option lets the user work on the unaffected parts, with a side copy of the raw rejected documents before the first flush overwrites their file ([the rule](aperas://id/BlockNode:00D76B1ZTR001)).",
+    "text": "**The rule for a rejected document**: The service refuses to start, a reload refuses to replace the graph, and an explicit start-anyway option lets the user work on the unaffected parts, with a side copy of the raw rejected documents before the first flush overwrites their file. For an id carried twice, the option keeps the copy whose `parent` fits and side-files the other ([the rule](aperas://id/BlockNode:00D76B1ZTR001)).",
     "parent": "BlockNode:00D24N87T000W",
     "type": "listItem",
     "children": []
@@ -214705,7 +214726,9 @@
     "text": "**`default`**: The id of the graph that a path without a graph means (see [Addressing](aperas://id/BlockNode:00D5AYBPWR001)), since the engine has no default graph and the shell does.",
     "parent": "BlockNode:00E8NECRXR001",
     "type": "listItem",
-    "children": []
+    "children": [
+      "BlockNode:00ECNCEMQR001"
+    ]
   },
   {
     "@id": "BlockNode:00E8NECRXR006",
@@ -215456,7 +215479,7 @@
     "@id": "BlockNode:00E8NEKWX0007",
     "@type": "BlockNode",
     "title": "**Concept graphs**",
-    "text": "**Concept graphs**: A graph bound to a subject, an agent or a human, is of another kind: a concept graph is `concepts.<subject>` (for example `concepts.will.me`). Its home is not designed and no data exists.",
+    "text": "**Concept graphs**: A graph bound to a subject, an agent or a human, is of another kind: a concept graph is `concepts.<subject>` (for example `concepts.will.me`). The first one is `concepts.aperas.prj`, the concept map of this project, in the folder `AperasKG/concepts` (2026-12-20). The home of a graph bound to a subject is not designed.",
     "parent": "BlockNode:00DB3874N8001",
     "type": "listItem",
     "children": []
@@ -217412,7 +217435,8 @@
     "parent": "BlockNode:00D76B1ZTR001",
     "type": "listItem",
     "children": [
-      "BlockNode:00E8NH7EPR005"
+      "BlockNode:00E8NH7EPR005",
+      "BlockNode:00ECPC0PD0001"
     ]
   },
   {
@@ -217433,7 +217457,7 @@
       }
     ],
     "title": "**The side file**",
-    "text": "**The side file**: When the service accepts the load with the option, and so before any flush can overwrite a file that held a rejected document, it copies the raw documents the load skipped to a side file next to that mirror file, `<file>.rejected-<UTC stamp>.json` (next to the file of a git-ignored graph too). Nothing is lost, and the unaffected files flush as usual. A copy equal to one already there is not written again.",
+    "text": "**The side file**: When the service accepts the load with the option, and so before any flush can overwrite a file that held a rejected document, it copies the raw documents the load skipped, and the side-filed copy of a repeated id, to a side file next to that mirror file, `<file>.rejected-<UTC stamp>.json` (next to the file of a git-ignored graph too). Nothing is lost, and the unaffected files flush as usual. A copy equal to one already there is not written again.",
     "parent": "BlockNode:00E8NH7EPR004",
     "type": "listItem",
     "children": []
@@ -218738,7 +218762,7 @@
     "@id": "BlockNode:00E8NN8X4G004",
     "@type": "BlockNode",
     "title": "**The latest release**",
-    "text": "**The latest release**: `aperas@0.5.1`, two packages made by `npm run pack:release`, `aperas` and `aperas-linux-x64`, both on the registry. `0.5.2` is committed and tagged `v0.5.2` in the code repository, with its tarballs not yet published, and is the release to publish next: it carries the content of 0.5.1 (the HTTP API section of the package README, `openapi.yaml` in the package) and adds the documentation routes, the refusal of a projection path, the help line and skills 4.15.0.",
+    "text": "**The latest release**: `aperas@0.5.1`, two packages made by `npm run pack:release`, `aperas` and `aperas-linux-x64`, both on the registry. `0.5.2` is tagged `v0.5.2` in the code repository, with its tarballs not yet published, and is the release to publish next: it carries the content of 0.5.1 (the HTTP API section of the package README, `openapi.yaml` in the package) and adds the documentation routes, the refusal of a projection path, the help line, skills 4.16.0 and the documentation reference. Since the tag, the move of a block to another graph and the parent rule for a repeated id under `--start-anyway` are built and verified and wait for the user's commit, and the tarballs in `~/aperas-release-0.5.2` carry them.",
     "parent": "BlockNode:00CP9QR9PG001",
     "type": "listItem",
     "children": []
@@ -307388,7 +307412,8 @@
     "type": "listItem",
     "children": [
       "BlockNode:00EAJ5XJP800C",
-      "BlockNode:00EAJ5XJP800D"
+      "BlockNode:00EAJ5XJP800D",
+      "BlockNode:00EEN0PMVG001"
     ]
   },
   {
@@ -333225,95 +333250,12 @@
   {
     "@id": "BlockNode:00EBW0CEFR001",
     "@type": "BlockNode",
-    "links": [
-      {
-        "@id": "BlockNode:00EBW0CEFR001:links:Link:00EBW0J8NR000",
-        "@type": "Link",
-        "target": "BlockNode:00CR3XH5DG000",
-        "props": [
-          {
-            "@id": "BlockNode:00EBW0CEFR001:links:Link:00EBW0J8NR000:props:StringProp:00EBW0J8NR001",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "116"
-          }
-        ]
-      }
-    ],
+    "tombstonedAt": "2026-12-20T16:58:12.866Z",
     "title": "# Concepts",
     "text": "The vocabulary and relationships the work keeps reusing, promoted up from discussion and from the agent threads, as [the Concepts Doc](aperas://id/BlockNode:00CR3XH5DG000) describes. Recurring patterns are filed as sections of their own, and lessons go under `Lessons`.",
-    "parent": "ArtifactNode:00EBW0CE88000",
+    "formerParent": "ArtifactNode:00EBW0CE88000",
     "type": "heading",
-    "children": [
-      "BlockNode:00EBW0CEFR002"
-    ]
-  },
-  {
-    "@id": "BlockNode:00EBW0CEFR002",
-    "@type": "BlockNode",
-    "title": "## Lessons",
-    "text": "A lesson is something a task taught that a later task should not have to learn again. The tree under each heading has no fixed depth and no size limit, and a lesson is a list item with a short lead-in term and the lesson after the colon.",
-    "parent": "BlockNode:00EBW0CEFR001",
-    "type": "heading",
-    "children": [
-      "BlockNode:00EBW0CEFR003"
-    ]
-  },
-  {
-    "@id": "BlockNode:00EBW0CEFR003",
-    "@type": "BlockNode",
-    "links": [
-      {
-        "@id": "BlockNode:00EBW0CEFR003:links:Link:00EBW0J8K0000",
-        "@type": "Link",
-        "target": "BlockNode:00EBW0G8ZG001",
-        "props": [
-          {
-            "@id": "BlockNode:00EBW0CEFR003:links:Link:00EBW0J8K0000:props:StringProp:00EBW0J8K0001",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "106"
-          }
-        ]
-      }
-    ],
-    "title": "### From Aperas",
-    "text": "Lessons from working on Aperas itself, folded up from the Grapher and Coder threads when a task finishes ([Folding](aperas://id/BlockNode:00EBW0G8ZG001)).",
-    "parent": "BlockNode:00EBW0CEFR002",
-    "type": "heading",
-    "children": [
-      "BlockNode:00EBW5S2E0001",
-      "BlockNode:00EBW5S2E8000",
-      "BlockNode:00EBW5S2E8001",
-      "BlockNode:00EBX0SAAR001",
-      "BlockNode:00EBX0SAAR002",
-      "BlockNode:00EBX5AFZG001",
-      "BlockNode:00EBX5AFZG002",
-      "BlockNode:00EBX5AFZG003",
-      "BlockNode:00EBX5AFZG004",
-      "BlockNode:00EBX91R20000",
-      "BlockNode:00EBX91R20001",
-      "BlockNode:00EBX91R20002",
-      "BlockNode:00EBX91R20003",
-      "BlockNode:00EBX91R20004",
-      "BlockNode:00EBX91R20005",
-      "BlockNode:00EBZAYKN0001",
-      "BlockNode:00ECKMS9X8001",
-      "BlockNode:00ECKMS9X8002",
-      "BlockNode:00EBZD4H60001",
-      "BlockNode:00EBZD4H60002",
-      "BlockNode:00EBZD4H60003",
-      "BlockNode:00EBZD4H60004",
-      "BlockNode:00EBZD4H60005",
-      "BlockNode:00EBZD4H60006",
-      "BlockNode:00ECK0GC1R001",
-      "BlockNode:00ECK0GBY8001",
-      "BlockNode:00ECK2S8QR001",
-      "BlockNode:00ECK2S8QR002",
-      "BlockNode:00ECK2S8QR003",
-      "BlockNode:00ECKSABMR001",
-      "BlockNode:00ECMVZZPR001"
-    ]
+    "children": []
   },
   {
     "@id": "BlockNode:00EBW0G8ZG001",
@@ -333350,12 +333292,12 @@
     "@type": "BlockNode",
     "links": [
       {
-        "@id": "BlockNode:00EBW0G8ZG002:links:Link:00EBW0G90R000",
+        "@id": "BlockNode:00EBW0G8ZG002:links:Link:00EEMX1M20000",
         "@type": "Link",
-        "target": "ArtifactNode:00EBW0CE88000",
+        "target": "ArtifactNode:00EEMWSDN0000",
         "props": [
           {
-            "@id": "BlockNode:00EBW0G8ZG002:links:Link:00EBW0G90R000:props:StringProp:00EBW0G90R001",
+            "@id": "BlockNode:00EBW0G8ZG002:links:Link:00EEMX1M20000:props:StringProp:00EEMX1M20001",
             "@type": "StringProp",
             "key": "position",
             "value": "43"
@@ -333378,7 +333320,7 @@
       }
     ],
     "title": "**Destinations**",
-    "text": "**Destinations**: Recurring patterns go to [`concepts.md`](aperas://id/ArtifactNode:00EBW0CE88000), open defects and gaps to `issues/`, and settled outcomes to design and history. Lessons go to `Lessons` > `From Aperas` in `concepts.md`, an unbounded tree.",
+    "text": "**Destinations**: Recurring patterns go to [`concepts.md`](aperas://id/ArtifactNode:00EEMWSDN0000), the document of the graph `concepts.aperas.prj` (address `aperas://concepts.aperas.prj/concepts.md`), open defects and gaps to `issues/`, and settled outcomes to design and history. Lessons go to `Lessons` > `From Aperas` in `concepts.md`, an unbounded tree.",
     "parent": "BlockNode:00EBW0G8ZG001",
     "type": "listItem",
     "children": []
@@ -334071,19 +334013,6 @@
         ]
       },
       {
-        "@id": "BlockNode:00EBW27MXG001:links:Link:00EBW27MY8002",
-        "@type": "Link",
-        "target": "ArtifactNode:00EBW0CE88000",
-        "props": [
-          {
-            "@id": "BlockNode:00EBW27MXG001:links:Link:00EBW27MY8002:props:StringProp:00EBW27MY8003",
-            "@type": "StringProp",
-            "key": "position",
-            "value": "124"
-          }
-        ]
-      },
-      {
         "@id": "BlockNode:00EBW27MXG001:links:Link:00EBW27MY8004",
         "@type": "Link",
         "target": "BlockNode:00EBW1Y7WG001",
@@ -334108,10 +334037,23 @@
             "value": "247"
           }
         ]
+      },
+      {
+        "@id": "BlockNode:00EBW27MXG001:links:Link:00EEMX1M8G000",
+        "@type": "Link",
+        "target": "ArtifactNode:00EEMWSDN0000",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW27MXG001:links:Link:00EEMX1M8G000:props:StringProp:00EEMX1M8G001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "124"
+          }
+        ]
       }
     ],
     "title": "**Filed (orchestrator, 2026-12-16)**",
-    "text": "**Filed (orchestrator, 2026-12-16)**: The fold is filed in [Folding](aperas://id/BlockNode:00EBW0G8ZG001) in the design, in [`concepts.md`](aperas://id/ArtifactNode:00EBW0CE88000), and in the [v4.13 delta](aperas://id/BlockNode:00EBW1Y7WG001) and [milestone](aperas://id/BlockNode:00EBW20EKG001) of the skills' history.",
+    "text": "**Filed (orchestrator, 2026-12-16)**: The fold is filed in [Folding](aperas://id/BlockNode:00EBW0G8ZG001) in the design, in [`concepts.md`](aperas://id/ArtifactNode:00EEMWSDN0000), and in the [v4.13 delta](aperas://id/BlockNode:00EBW1Y7WG001) and [milestone](aperas://id/BlockNode:00EBW20EKG001) of the skills' history.",
     "parent": "BlockNode:00EBVMXNAR001",
     "type": "listItem",
     "children": []
@@ -334231,47 +334173,6 @@
     "title": "**Source**",
     "text": "**Source**: A friction entry of the grapher's turn of the task scale-document, 2026-12-12.",
     "parent": "BlockNode:00EBW5NBSR001",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBW5S2E0001",
-    "@type": "BlockNode",
-    "props": [
-      {
-        "@id": "BlockNode:00EBW5S2E0001:props:StringProp:00EBW5S2E8002",
-        "@type": "StringProp",
-        "key": "orderedList",
-        "value": "false"
-      },
-      {
-        "@id": "BlockNode:00EBW5S2E0001:props:StringProp:00EBW5S2E8003",
-        "@type": "StringProp",
-        "key": "startIndex",
-        "value": "1"
-      }
-    ],
-    "title": "**A scratch directory may be RAM**",
-    "text": "**A scratch directory may be RAM**: On this machine the session's scratch directory is a tmpfs, so a large generated data set written there takes memory and not disk. Check the filesystem of the directory (`df`) before the first large file, and not after the machine starts to swap.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBW5S2E8000",
-    "@type": "BlockNode",
-    "title": "**A byte shift in JavaScript truncates to 32 bits**",
-    "text": "**A byte shift in JavaScript truncates to 32 bits**: A memory probe that turned bytes into megabytes with `>> 20` overflowed past 2 GiB and reported nonsense. Divide instead.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBW5S2E8001",
-    "@type": "BlockNode",
-    "title": "**Check an instrument against a known value first**",
-    "text": "**Check an instrument against a known value first**: A probe that matched the `tsx` launcher by name read the launcher's default heap of 2096 MB as the service's own, a driver marked runs that ended normally as died because its final liveness check was wrong, and a memory sampler was blind while the event loop was blocked. A smoke run against a known figure caught the first, and the peaks came from `VmHWM` and not from the sampler.",
-    "parent": "BlockNode:00EBW0CEFR003",
     "type": "listItem",
     "children": []
   },
@@ -335246,38 +335147,6 @@
     "title": "**Scale**",
     "text": "**Scale**: No document or code states a target corpus size, only limits such as 4,000 dimensions for a `halfvec` index and an upload size of 50 MB.",
     "parent": "BlockNode:00EBX0R40R001",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBX0SAAR001",
-    "@type": "BlockNode",
-    "props": [
-      {
-        "@id": "BlockNode:00EBX0SAAR001:props:StringProp:00EBX0SAB8000",
-        "@type": "StringProp",
-        "key": "orderedList",
-        "value": "false"
-      },
-      {
-        "@id": "BlockNode:00EBX0SAAR001:props:StringProp:00EBX0SAB8001",
-        "@type": "StringProp",
-        "key": "startIndex",
-        "value": "1"
-      }
-    ],
-    "title": "**A long measurement writes its output as it goes**",
-    "text": "**A long measurement writes its output as it goes**: A benchmark that recorded its results only at the end of each cell looked silent for the 15 minutes of its slowest cell, and a wrong key in the analysis script cost one more scan of a few minutes. Write one line per step as soon as it is known, and run the analysis on a small sample before the long scan.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBX0SAAR002",
-    "@type": "BlockNode",
-    "title": "**A bare block id does not resolve as a link**",
-    "text": "**A bare block id does not resolve as a link**: A decision link written as `BlockNode:...` was stored as text. Write the full form `aperas://id/BlockNode:...` and read the result back with `aperas show --text`.",
-    "parent": "BlockNode:00EBW0CEFR003",
     "type": "listItem",
     "children": []
   },
@@ -336353,56 +336222,6 @@
     "children": []
   },
   {
-    "@id": "BlockNode:00EBX5AFZG001",
-    "@type": "BlockNode",
-    "props": [
-      {
-        "@id": "BlockNode:00EBX5AFZG001:props:StringProp:00EBX5AFZR000",
-        "@type": "StringProp",
-        "key": "orderedList",
-        "value": "false"
-      },
-      {
-        "@id": "BlockNode:00EBX5AFZG001:props:StringProp:00EBX5AFZR001",
-        "@type": "StringProp",
-        "key": "startIndex",
-        "value": "1"
-      }
-    ],
-    "title": "**A quiet machine is tested by the CPU use of other processes**",
-    "text": "**A quiet machine is tested by the CPU use of other processes**: The one-minute load average stays above 1 after your own previous run, so a rule \"load below 1\" never lets the next run start, and the first frame of `top` is an average since an earlier instant. Read `vmstat 1 2` or the second frame of `top -bn2 -d2`, start a run only when no other process uses more than 10% of a core and the machine is mostly idle, and start nothing of your own, a smoke run included, before the test has passed.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBX5AFZG002",
-    "@type": "BlockNode",
-    "title": "**Removing a block that others link to breaks their provenance**",
-    "text": "**Removing a block that others link to breaks their provenance**: Removing two Open items of a design tombstoned the targets of three \"Promoted to\" links. Read `aperas backlinks` of a block before a remove, and if links point to it, revive it, or reword it and move it, which keeps its id.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBX5AFZG003",
-    "@type": "BlockNode",
-    "title": "**An insert with a wrong anchor or flag still succeeds, in the wrong place**",
-    "text": "**An insert with a wrong anchor or flag still succeeds, in the wrong place**: `insert <node> --after <heading>` made the node a sibling of the heading and not its child, and an invalid flag made a plain insert under the wrong parent. Read the tree around the result after an insert, and move the node when it landed wrong.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBX5AFZG004",
-    "@type": "BlockNode",
-    "title": "**A count in an earlier Report is not a count of the live tree**",
-    "text": "**A count in an earlier Report is not a count of the live tree**: A Report gave 18 pointer items and 7 more where the live tree held 15 and 8. Recount from the live tree before a later turn relies on a number.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
     "@id": "BlockNode:00EBX6J8FR001",
     "@type": "BlockNode",
     "links": [
@@ -336687,74 +336506,6 @@
     "title": "**Skills delta complete (orchestrator, 2026-12-16)**",
     "text": "**Skills delta complete (orchestrator, 2026-12-16)**: The Grapher recorded the last three units ([Report](aperas://id/BlockNode:00EBX76SN0007)) and filed the two tool gaps; I ran `aperas flush` and then `skill_drift.py`, which exits 0, and `aperas check-links` is clean. The fourth fold pass starts, on the tasks of `scale` that remain before `rust-migration`.",
     "parent": "BlockNode:00EBWABK6R001",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBX91R20000",
-    "@type": "BlockNode",
-    "props": [
-      {
-        "@id": "BlockNode:00EBX91R20000:props:StringProp:00EBX91R20006",
-        "@type": "StringProp",
-        "key": "orderedList",
-        "value": "false"
-      },
-      {
-        "@id": "BlockNode:00EBX91R20000:props:StringProp:00EBX91R20007",
-        "@type": "StringProp",
-        "key": "startIndex",
-        "value": "1"
-      }
-    ],
-    "title": "**A link to an id that does not exist yet refuses the whole insert**",
-    "text": "**A link to an id that does not exist yet refuses the whole insert**: An insert that names an issue or a design block before it exists stores nothing and reports `Refusing to store 1 link(s)`. Create the target first, read its id, and write the link in the insert that follows.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBX91R20001",
-    "@type": "BlockNode",
-    "title": "**An empty body or an open standard input turns an insert into a move**",
-    "text": "**An empty body or an open standard input turns an insert into a move**: A heredoc with an empty body, or `insert <id> --parent ...` run without closing standard input, moved a node or hung. Put a body in every insert, give a move `--after <sibling> < /dev/null`, and read the tree after it.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBX91R20002",
-    "@type": "BlockNode",
-    "title": "**A text-only update replaces the whole text of the block**",
-    "text": "**A text-only update replaces the whole text of the block**: An update that left out the bold lead-in made the block's title the bare id, and an update of an artifact with piped frontmatter and no body removed its text. Pipe the complete text (the lead-in, or the frontmatter with the body) and read the block back with `aperas show --text`.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBX91R20003",
-    "@type": "BlockNode",
-    "title": "**A filtered look at test output hides the failures**",
-    "text": "**A filtered look at test output hides the failures**: A `grep` on the wrong words hid the failures of the commit suite, and a `grep | head` cut the summary lines, so a verification run was repeated. Read the whole output of a verification run, or its summary lines by their exact marker, before judging it.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBX91R20004",
-    "@type": "BlockNode",
-    "title": "**A timing of a command that fails times the failure**",
-    "text": "**A timing of a command that fails times the failure**: Five runs of an `insert` under an ambiguous parent measured the refusal and not the write. Check the output of the first timed run before the series, and time only a command that succeeds.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBX91R20005",
-    "@type": "BlockNode",
-    "title": "**One failing run proves nothing about an intermittent failure**",
-    "text": "**One failing run proves nothing about an intermittent failure**: A failure seen once under `/dev/null` was taken for a failure of that form only, and a loop showed it under every form. Repeat a run in a loop before a note says when it fails.",
-    "parent": "BlockNode:00EBW0CEFR003",
     "type": "listItem",
     "children": []
   },
@@ -337283,15 +337034,6 @@
     "children": []
   },
   {
-    "@id": "BlockNode:00EBZAYKN0001",
-    "@type": "BlockNode",
-    "title": "**A reload rule needs a trigger the agent can see**",
-    "text": "**A reload rule needs a trigger the agent can see**: After a compaction the orchestrator reloaded its skills only when the user pointed it out, although the rule stood in its memory, its skill and the summary. The skill said to reload \"before the first graph write\", the turn needed only reads, and the agent judged the rule not yet due. Write such a rule against an event visible at the top of the context, here a compaction notice, which makes the reload the first call of the turn, before any reply, read or write.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
     "@id": "BlockNode:00EBZAYKSG001",
     "@type": "BlockNode",
     "props": [
@@ -337812,74 +337554,6 @@
     "children": []
   },
   {
-    "@id": "BlockNode:00EBZD4H60001",
-    "@type": "BlockNode",
-    "props": [
-      {
-        "@id": "BlockNode:00EBZD4H60001:props:StringProp:00EBZD4H68000",
-        "@type": "StringProp",
-        "key": "orderedList",
-        "value": "false"
-      },
-      {
-        "@id": "BlockNode:00EBZD4H60001:props:StringProp:00EBZD4H68001",
-        "@type": "StringProp",
-        "key": "startIndex",
-        "value": "1"
-      }
-    ],
-    "title": "**A fake service in the test process stops answering under a synchronous child call**",
-    "text": "**A fake service in the test process stops answering under a synchronous child call**: A fake service that ran inside the test process, with the binary under test run by `spawnSync`, blocked the event loop. The fake never answered, so every case read \"busy\", and `strace` showed that the connect had succeeded. Run the fake in a process of its own, or start the child without blocking.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBZD4H60002",
-    "@type": "BlockNode",
-    "title": "**A `git add` of a directory stages the files of others**",
-    "text": "**A `git add` of a directory stages the files of others**: `git add` of a tests directory also staged files of earlier turns that were still unstaged. Stage the files you changed by name, and read `git diff --cached --stat` before the Report.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBZD4H60003",
-    "@type": "BlockNode",
-    "title": "**A golden recorded with a case filter keeps only the filtered cases**",
-    "text": "**A golden recorded with a case filter keeps only the filtered cases**: `APERAS_GOLDEN_WRITE=1` with `--case` overwrote the golden file with the cases that ran. Record with no filter, and read the diff of the file before staging it.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBZD4H60004",
-    "@type": "BlockNode",
-    "title": "**A variable of the session changes what a program prints or leaves behind**",
-    "text": "**A variable of the session changes what a program prints or leaves behind**: `APERAS_MACHINE_NUMBER=0` exported in the shell hid a warning of Node's `init`, and a `TMPDIR` set to the scratch directory made Node leave its `tsx` cache there, which 163 comparison cases then listed as a difference. List the variables a program reads before reading its first run, and set them in the test itself.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBZD4H60005",
-    "@type": "BlockNode",
-    "title": "**An `update` with the text as an argument and no input waits for input**",
-    "text": "**An `update` with the text as an argument and no input waits for input**: The call ran past 120 seconds and the block stayed unchanged. `aperas update` reads the text from standard input, so pipe it from a heredoc.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00EBZD4H60006",
-    "@type": "BlockNode",
-    "title": "**After a failed case read only the first failure**",
-    "text": "**After a failed case read only the first failure**: A case that failed in a comparison harness left the base state dirty (a file left read-only), so one failure cascaded into five. Fix the first failure, and rerun before reading the others.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
     "@id": "BlockNode:00EBZESPT0001",
     "@type": "BlockNode",
     "title": "**Fifth fold pass and its questions (orchestrator, 2026-12-16)**",
@@ -338255,7 +337929,21 @@
       "BlockNode:00ECKXQ8FG001",
       "BlockNode:00ECKZJGH8001",
       "BlockNode:00ECMTCR88001",
-      "BlockNode:00ECMV0BTR001"
+      "BlockNode:00ECMV0BTR001",
+      "BlockNode:00ECMZ5SD8001",
+      "BlockNode:00ECN0402G001",
+      "BlockNode:00ECN56PE0001",
+      "BlockNode:00ECN8FWMR001",
+      "BlockNode:00ECN9PRPR001",
+      "BlockNode:00ECN9W2V0001",
+      "BlockNode:00ECNC0AAG001",
+      "BlockNode:00ECNED288001",
+      "BlockNode:00ECPBQMWG001",
+      "BlockNode:00ECPX21RG001",
+      "BlockNode:00EEMQ0VKG001",
+      "BlockNode:00EEMSJPS0001",
+      "BlockNode:00EEMX8W28001",
+      "BlockNode:00EEN2YZA8001"
     ]
   },
   {
@@ -339059,24 +338747,6 @@
     "children": []
   },
   {
-    "@id": "BlockNode:00ECK0GBY8001",
-    "@type": "BlockNode",
-    "title": "**A record's shape is read from the graph, not from its projection**",
-    "text": "**A record's shape is read from the graph, not from its projection**: Copying the shape of an earlier delta entry from the projected markdown with `sed` shows the anchor tags and none of the links. Read it with `aperas tree <ref> --detail long` or `aperas show <ref> --text`.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECK0GC1R001",
-    "@type": "BlockNode",
-    "title": "**A note inside a recorded delta counts as a skill unit**",
-    "text": "**A note inside a recorded delta counts as a skill unit**: A prose note placed among the units of a delta was read by `skill_drift.py` as a unit and reported as dropped. Keep notes in the Freeflow and only the units in the delta.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
     "@id": "BlockNode:00ECK19S1G001",
     "@type": "BlockNode",
     "title": "**The first batch and the orchestrator's answers**",
@@ -339171,47 +338841,6 @@
     "title": "**The pause**",
     "text": "**The pause**: Folding stops after the second batch (Turn 3 of `fold-resume`); no further batch is started until the user asks.",
     "parent": "BlockNode:00ECK1D2NR001",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECK2S8QR001",
-    "@type": "BlockNode",
-    "props": [
-      {
-        "@id": "BlockNode:00ECK2S8QR001:props:StringProp:00ECK2S8R0000",
-        "@type": "StringProp",
-        "key": "orderedList",
-        "value": "false"
-      },
-      {
-        "@id": "BlockNode:00ECK2S8QR001:props:StringProp:00ECK2S8R0001",
-        "@type": "StringProp",
-        "key": "startIndex",
-        "value": "1"
-      }
-    ],
-    "title": "**A premise in an Ask is read in the source before the work is scoped**",
-    "text": "**A premise in an Ask is read in the source before the work is scoped**: An Ask, an issue and a survey all said that every node has a type quad, and the first measurement showed that the store has none. Check a named premise against the code before the change is scoped.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECK2S8QR002",
-    "@type": "BlockNode",
-    "title": "**A `pkill -f` pattern that is in your own command kills your own shell**",
-    "text": "**A `pkill -f` pattern that is in your own command kills your own shell**: `pkill -f check_copy.mts`, in a command that also held that name, ended the shell with status 144, and it happened more than once. Stop a process by its pid.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECK2S8QR003",
-    "@type": "BlockNode",
-    "title": "**A wait sent in parallel with other calls is not a wait**",
-    "text": "**A wait sent in parallel with other calls is not a wait**: Several 20-second polls went out as parallel calls and returned at the same instant. Send a wait alone, or after the call it waits for.",
-    "parent": "BlockNode:00EBW0CEFR003",
     "type": "listItem",
     "children": []
   },
@@ -340283,310 +339912,6 @@
     "children": []
   },
   {
-    "@id": "BlockNode:00ECKK85CR001",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "## v4.15.0 additions — delta on the v4 snapshot",
-    "formerParent": "BlockNode:00E80TYAE8001",
-    "type": "heading",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR002",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "### aperas — added units, v4.15.0",
-    "formerParent": "BlockNode:00ECKK85CR001",
-    "type": "heading",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR003",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR003",
-    "text": "````\nStatus: **v4.15.0** — Base skill for all Aperas roles.\n````",
-    "formerParent": "BlockNode:00ECKK85CR002",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR004",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR004",
-    "text": "````\n**An address is not a path on disk**: A command takes an address or a path inside a graph, never a file of a projection or of a mirror. Side by side:\n````",
-    "formerParent": "BlockNode:00ECKK85CR002",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR005",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR005",
-    "text": "````\n| Takes a command | Is a file on disk, which no command takes |\n|---|---|\n| `.threads/grapher.md` (the alias of the threads graph) | `.threads/artifacts/grapher.md` |\n| `aperas://threads.<projectId>/grapher.md` | `docs/graph/.threads/artifacts/grapher.md` (a threads graph that a record of `graphs` puts elsewhere) |\n| `aperas://<graphId>/design/core.md`, or `design/core.md` for the default graph | `AperasKG/artifacts/design/core.md` |\n````",
-    "formerParent": "BlockNode:00ECKK85CR002",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR006",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR006",
-    "text": "````\nThe prefix `aperas://` is part of the address and is required. Never pass an `artifacts/` path to a command, whether it came from a listing, an error message or a mirror: take the part under the graph's `artifacts` folder and name it by its address (`aperas://<graphId>/<that part>`; for the threads graph `.threads/<that part>` too). When a command is given such a path it refuses and names the address.\n````",
-    "formerParent": "BlockNode:00ECKK85CR002",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR007",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR007",
-    "text": "````\n> [!CRITICAL]\n> **NEVER START WITH** file-reading tools (`view_file`, `cat`, `head`, `grep_search`) on any path under `artifacts/` before inspecting the graph via `aperas`.\n> An `artifacts/**.md` path in your hand is a **node reference**, not a file path: name the node by its address (see *An address is not a path on disk* in Philosophy).\n````",
-    "formerParent": "BlockNode:00ECKK85CR002",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR008",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR008",
-    "text": "````\n`<apeiron>` is the `apeiron` path of the record of the graph you mean in `graphs` of `aperas.config.json` (the config's own directory is the base of the path; a project has one record for each graph, so pick the one that holds the target: the graph named by `--graph <id>`, the `graph` field of the HTTP API or the `aperas://<graphId>/` of an address, the graph the config's `default` names for a bare path, or the threads graph, whose mirror is `.threads/Apeiron` unless a record of the id `threads.<projectId>` puts it elsewhere). A graph's id is the `graphId` of the `aperas.graph.json` in its apeiron folder, else `tree`. Where there is no config entry to read, the standard layout is `AperasKG/Apeiron`. `-C3` context is essential to capture the `@id` line and surrounding fields (which vary in position).\n````",
-    "formerParent": "BlockNode:00ECKK85CR002",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR009",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR009",
-    "text": "````\n> [!IMPORTANT]\n> **`.threads/` is a graph path, not a local directory**:\n> `.threads/` is a graph node path in the project's threads graph (`threads.<projectId>`), an alias that every command takes whatever the layout. By default its mirror is `.threads/Apeiron/` and its projections are `.threads/artifacts/`, both in the project root and Git-ignored (the entries `aperas init` writes to `.gitignore`); a record of `graphs` with the id `threads.<projectId>` overrides that place (for example `docs/graph/.threads/`), and then the files are there and the alias stays the same.\n> Never run `ls .threads/` or `cat .threads/...` for a thread. Access threads strictly through graph commands (`aperas tree .threads/grapher.md`, `aperas show .threads/grapher.md`).\n````",
-    "formerParent": "BlockNode:00ECKK85CR002",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00A",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR00A",
-    "text": "````\nGraph mutations, one `git add <apeiron> <artifacts>` for the pair of each graph written (the pair of its record in `graphs` of `aperas.config.json`; the threads graph's pair too when it is tracked, since by default it is Git-ignored) when the graph is in the project's repository, and in this repository `git -C AperasKG add -u`, since `AperasKG/` is a repository of its own.\n````",
-    "formerParent": "BlockNode:00ECKK85CR002",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00B",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR00B",
-    "text": "````\n**The project**: `aperas.config.json`, found by the walk-up from the caller's directory, names the project (`projectId`) and its graphs (`graphs`, each `{ \"apeiron\": ..., \"artifacts\": ... }`, paths relative to the config; `default` names the graph a bare path means, and is required with several content graphs). The threads graph (`.threads/`) and the views graph (`.views/`) of the project are the folders beside the config unless a record of `graphs` with the id `threads.<projectId>` or `views.<projectId>` puts them elsewhere.\n````",
-    "formerParent": "BlockNode:00ECKK85CR002",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00C",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR00C",
-    "text": "````\n**Resolution Rule**: CLI paths resolve inside a graph, never against `$CWD` or the code root (`aperas project discussion/foo.md` is correct). A bare path means the default graph (or the graph `--graph <id>` names); a path of the threads graph starts at `.threads/`; a path of another graph is the address `aperas://<graphId>/<path>`. A path under an `artifacts/` folder on disk is none of these and is refused with the address that names it.\n````",
-    "formerParent": "BlockNode:00ECKK85CR002",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00D",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "Supersedes",
-    "text": "Supersedes: [v4.14 unit](aperas://id/BlockNode:00EBZAQ61R000), [v4.14 unit](aperas://id/BlockNode:00E5KGFK9800J), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPG006), [v4.14 unit](aperas://id/BlockNode:00E5KGFK9800Y), [v4.14 unit](aperas://id/BlockNode:00E5KGFK98012)",
-    "formerParent": "BlockNode:00ECKK85CR002",
-    "type": "paragraph",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00E",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "### aperas-coder — added units, v4.15.0",
-    "formerParent": "BlockNode:00ECKK85CR001",
-    "type": "heading",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00F",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR00F",
-    "text": "````\nStatus: **v4.15.0** — Coder role skill.\n````",
-    "formerParent": "BlockNode:00ECKK85CR00E",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00G",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR00G",
-    "text": "````\n# 1. Sync the mirror, then grep the raw store for the relevant filename or symbol (<apeiron> is the apeiron path of the record of the graph you mean in `graphs` of aperas.config.json, here AperasKG/Apeiron; each graph has its own pair):\naperas flush\ngrep -n -C3 '<filename.ts>' <apeiron>/BlockNode.jsonld\n\n# 2. Unfold matching nodes:\naperas unfold <id>\n\n# 3. Follow forward links up to the governing design tier:\naperas unfold <design-block-id>\n````",
-    "formerParent": "BlockNode:00ECKK85CR00E",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00H",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "Supersedes",
-    "text": "Supersedes: [v4.14 unit](aperas://id/BlockNode:00EBZAQ61R003), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPR009)",
-    "formerParent": "BlockNode:00ECKK85CR00E",
-    "type": "paragraph",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00J",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "### aperas-grapher — added units, v4.15.0",
-    "formerParent": "BlockNode:00ECKK85CR001",
-    "type": "heading",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00K",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR00K",
-    "text": "````\nStatus: **v4.15.0** — Grapher role skill.\n````",
-    "formerParent": "BlockNode:00ECKK85CR00J",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00M",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR00M",
-    "text": "````\nRun `aperas flush` once, then stage verified graph mutations, one `<apeiron>` and `<artifacts>` pair for each graph written (the pair of its record in `graphs` of `aperas.config.json`; the threads graph's pair is `.threads/Apeiron` and `.threads/artifacts` unless a record puts it elsewhere):\n````",
-    "formerParent": "BlockNode:00ECKK85CR00J",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00N",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR00N",
-    "text": "````\n5. **Project & Stage**: Project modified docs (`aperas project <path>`) run `aperas flush` once, and stage the pair of each graph written (`<apeiron>` and `<artifacts>`, or `AperasKG/` in this repository). `aperas project` takes the path inside the graph (`aperas project <path>`, `--graph <id>` for a graph that is not the default, or the address `aperas://<graphId>/<path>`), never a file of a projection.\n````",
-    "formerParent": "BlockNode:00ECKK85CR00J",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00P",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR00P",
-    "text": "````\nFlush once with `aperas flush`, then stage the pair of the graph written: `git add <apeiron> <artifacts>/<path>` (or `git -C AperasKG add <path>` in this repository)\n````",
-    "formerParent": "BlockNode:00ECKK85CR00J",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00Q",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "Supersedes",
-    "text": "Supersedes: [v4.14 unit](aperas://id/BlockNode:00EBZAQ61R006), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPR00A), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPR00C), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPR00G)",
-    "formerParent": "BlockNode:00ECKK85CR00J",
-    "type": "paragraph",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00R",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "### aperas-orchestrator — added units, v4.15.0",
-    "formerParent": "BlockNode:00ECKK85CR001",
-    "type": "heading",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00S",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR00S",
-    "text": "````\nStatus: **v4.15.0** — Orchestrator role skill.\n````",
-    "formerParent": "BlockNode:00ECKK85CR00R",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00T",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR00T",
-    "text": "````\nStage each write in the project's graph as it lands, after one `aperas flush` (a write reaches the mirror on a timer, so `git add` before a flush stages the old mirror): `git add <apeiron> <artifacts>` for the pair of each graph written (the paths of its record in `graphs` of `aperas.config.json`) when the graph is in the project's repository, and `git add AperasKG/` in this repository, where the graph is a repository of its own.\n````",
-    "formerParent": "BlockNode:00ECKK85CR00R",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00V",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "Supersedes",
-    "text": "Supersedes: [v4.14 unit](aperas://id/BlockNode:00EBZAQ61R009)",
-    "formerParent": "BlockNode:00ECKK85CR00R",
-    "type": "paragraph",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00W",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "### aperas/references/mechanics — added units, v4.15.0",
-    "formerParent": "BlockNode:00ECKK85CR001",
-    "type": "heading",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00X",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR00X",
-    "text": "````\nStatus: **v4.15.0** — On-demand reference manual for advanced graph mutations, AST parsing rules, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.\n````",
-    "formerParent": "BlockNode:00ECKK85CR00W",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00Y",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "00ECKK85CR00Y",
-    "text": "````\nGrep the JSON-LD mirror directly for fast, untruncated content search, where `<apeiron>` is the `apeiron` path of the record of the graph you mean in the `graphs` of `aperas.config.json` (here `AperasKG/Apeiron`; the threads graph's is `.threads/Apeiron` unless a record of the id `threads.<projectId>` puts it elsewhere, and each graph has its own `<apeiron>` and `<artifacts>` pair):\n````",
-    "formerParent": "BlockNode:00ECKK85CR00W",
-    "type": "code",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKK85CR00Z",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T12:53:03.140Z",
-    "title": "Supersedes",
-    "text": "Supersedes: [v4.14 unit](aperas://id/BlockNode:00EBZAQ61R00D), [v4.14 unit](aperas://id/BlockNode:00E8KPTJPR00R), [v4.14 unit](aperas://id/BlockNode:00E9EC0VPR018)",
-    "formerParent": "BlockNode:00ECKK85CR00W",
-    "type": "paragraph",
-    "children": []
-  },
-  {
     "@id": "BlockNode:00ECKKB8D0001",
     "@type": "BlockNode",
     "title": "## v4.15.0 additions — delta on the v4 snapshot",
@@ -341543,7 +340868,7 @@
     "@id": "BlockNode:00ECKMNX00001",
     "@type": "BlockNode",
     "title": "**The release 0.5.2, the documentation routes and skills 4.15.0**",
-    "text": "**The release 0.5.2, the documentation routes and skills 4.15.0**: Committed and tagged `v0.5.2` (2026-12-17), not yet published: the tarballs are made and the registry lists 0.5.1. It answers the feedback of a user who installed 0.5.0 on a project with an explicit threads graph, and carries the content of 0.5.1.",
+    "text": "**The release 0.5.2, the documentation routes and skills 4.15.0**: Tagged `v0.5.2` (2026-12-17), not yet published: the registry lists 0.5.1. It answers the feedback of a user who installed 0.5.0 on a project with an explicit threads graph, and carries the content of 0.5.1. Built and verified since the tag (2026-12-20) and waiting for the user's commit are the move of a block to another graph, the rule for a repeated id under `--start-anyway` and the concepts graph, and the tarballs in `~/aperas-release-0.5.2` carry them.",
     "parent": "BlockNode:00CDDVCKCG003",
     "type": "listItem",
     "children": [
@@ -341552,6 +340877,9 @@
       "BlockNode:00ECKMNX00004",
       "BlockNode:00ECKMNX00005",
       "BlockNode:00ECKS5NVG001",
+      "BlockNode:00EEN10YMR001",
+      "BlockNode:00EEN10YMR002",
+      "BlockNode:00EEN10YMR003",
       "BlockNode:00ECKMNX00006",
       "BlockNode:00ECKMNX00007"
     ]
@@ -341655,7 +340983,7 @@
     "@id": "BlockNode:00ECKMNX00006",
     "@type": "BlockNode",
     "title": "**Checks**",
-    "text": "**Checks**: `npm run verify` passes (commit 1447 of 1447, graphops 450, processes 28, caches 13, client 54), the `release` suite 7 of 7, and the packed `aperas-0.5.2.tgz` holds `openapi.yaml` and the README with the help line.",
+    "text": "**Checks**: `npm run verify` passes (commit 1469 of 1469, graphops 450, processes 28, caches 16, client 54), the `release` suite 7 of 7, and the packed `aperas-0.5.2.tgz` holds `openapi.yaml` and the README with the help line.",
     "parent": "BlockNode:00ECKMNX00001",
     "type": "listItem",
     "children": []
@@ -341883,38 +341211,6 @@
     "title": "**Own mistakes of the Coder**",
     "text": "**Own mistakes of the Coder**: A scripted insert matched the first `import ` of a file, which was inside a comment, and a `grep` read a projection of the graph instead of asking the graph. Both are lessons.",
     "parent": "BlockNode:00ECKMQNY0001",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKMS9X8001",
-    "@type": "BlockNode",
-    "props": [
-      {
-        "@id": "BlockNode:00ECKMS9X8001:props:StringProp:00ECKMS9XG000",
-        "@type": "StringProp",
-        "key": "orderedList",
-        "value": "false"
-      },
-      {
-        "@id": "BlockNode:00ECKMS9X8001:props:StringProp:00ECKMS9XG001",
-        "@type": "StringProp",
-        "key": "startIndex",
-        "value": "1"
-      }
-    ],
-    "title": "**Read the file before choosing where to insert into it**",
-    "text": "**Read the file before choosing where to insert into it**: A scripted insert of an `import` into `aperas.ts` matched the first `import ` of the file, which stood inside a comment, and split the comment. Reading the diff before any run caught it. Find an insertion point by reading the header of the file, never by a text search that a comment can match.",
-    "parent": "BlockNode:00EBW0CEFR003",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKMS9X8002",
-    "@type": "BlockNode",
-    "title": "**Ask the graph, never a projection**",
-    "text": "**Ask the graph, never a projection**: While reading a history entry the Coder ran `grep` on the projected `history/aperas-skill.md` and read the result through `aperas tree` only afterwards. A projection can be stale and carries injected anchors, so the first read of any graph text is a graph command, and a `grep` belongs on the mirror after a flush.",
-    "parent": "BlockNode:00EBW0CEFR003",
     "type": "listItem",
     "children": []
   },
@@ -342587,16 +341883,6 @@
     "children": []
   },
   {
-    "@id": "BlockNode:00ECKRX25G002",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T14:21:02.820Z",
-    "title": "00ECKRX25G002",
-    "text": "```\n**concepts**: One map for the whole project, `concepts.md`, with `# Concepts` and a `## Lessons` heading under it, each lesson or recurring pattern a lead-in item. Recurring patterns and lessons are filed here. A project names its own sub-sections under `## Lessons`; the Aperas repository uses one called `From Aperas`, which is its own and not a convention to copy.\n```",
-    "formerParent": "BlockNode:00ECKRX25000F",
-    "type": "code",
-    "children": []
-  },
-  {
     "@id": "BlockNode:00ECKRX25G003",
     "@type": "BlockNode",
     "title": "00ECKRX25G003",
@@ -343216,16 +342502,6 @@
     "children": []
   },
   {
-    "@id": "BlockNode:00ECKS4H6R001",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T14:21:25.897Z",
-    "title": "**Closing condition**",
-    "text": "**Closing condition**: The design and the documents state the same depth, and the documentation reference of the skills says so once.",
-    "formerParent": "BlockNode:00ECKS4H6G001",
-    "type": "listItem",
-    "children": []
-  },
-  {
     "@id": "BlockNode:00ECKS4H6R002",
     "@type": "BlockNode",
     "links": [
@@ -343492,16 +342768,6 @@
     "children": []
   },
   {
-    "@id": "BlockNode:00ECKS4H6R00H",
-    "@type": "BlockNode",
-    "tombstonedAt": "2026-12-17T14:21:43.888Z",
-    "title": "**Closing condition**",
-    "text": "**Closing condition**: The design says what the file holds beyond lessons and where a user project's lessons go, or `concepts.md` is renamed to match what it holds.",
-    "formerParent": "BlockNode:00ECKS4H6R00E",
-    "type": "listItem",
-    "children": []
-  },
-  {
     "@id": "BlockNode:00ECKS4HE8001",
     "@type": "BlockNode",
     "links": [
@@ -343559,15 +342825,6 @@
     "title": "**Documentation reference and skills 4.16.0**",
     "text": "**Documentation reference and skills 4.16.0**: The release 0.5.2 carries `references/documentation.md` and the skills at 4.16.0, and its tarballs were rebuilt after that change, so `aperas-0.5.2.tgz` ships the reference. They were rebuilt again after the corrections to the user's rulings (the reference without the concept map, `## Checkpoints` and `archive/` stated, the lesson line of the Grapher skill general), and the shipped files hold no `From Aperas` and no `ArtifactNode:` id. See [the v4.16.0 milestone](aperas://id/BlockNode:00ECKS4HE8001).",
     "parent": "BlockNode:00ECKMNX00001",
-    "type": "listItem",
-    "children": []
-  },
-  {
-    "@id": "BlockNode:00ECKSABMR001",
-    "@type": "BlockNode",
-    "title": "**A delta is built from the checker's own units**",
-    "text": "**A delta is built from the checker's own units**: The drift report cuts every unit to 100 characters, so copying a delta from the report loses text. Read the units with the checker's own functions (`file_units`, `recorded_roots`) and write each one whole, one per block, with the `Supersedes:` line of the unit it replaces. A superseded unit of 40 characters or fewer, such as the Status line of a short skill, is skipped by the added side and still needs its own `Supersedes:` block, or the dropped side reports it.",
-    "parent": "BlockNode:00EBW0CEFR003",
     "type": "listItem",
     "children": []
   },
@@ -343779,13 +343036,16 @@
       }
     ],
     "title": "**`concepts.md` moves to its own graph**",
-    "text": "**`concepts.md` moves to its own graph**: Open, filed 2026-12-17. The user ruled that the concept map moves to a dedicated graph, `concepts.aperas.prj`, independent of any sharing mechanism. `concepts.md` is now a node of the `AperasKG` tree, made there as a quick move.",
-    "parent": "BlockNode:00CDD68FE0002",
+    "text": "**`concepts.md` moves to its own graph**: Resolved (2026-12-20). The user ruled that the concept map moves to a dedicated graph, `concepts.aperas.prj`, independent of any sharing mechanism. `concepts.md` was a node of the `AperasKG` tree, made there as a quick move.",
+    "parent": "BlockNode:00CDD68FE0004",
     "type": "listItem",
     "children": [
       "BlockNode:00ECMVWFRG002",
       "BlockNode:00ECMVWFRG003",
-      "BlockNode:00ECMVWFRG004"
+      "BlockNode:00ECNCGKZ0001",
+      "BlockNode:00ECNCGM2G001",
+      "BlockNode:00ECMVWFRG004",
+      "BlockNode:00EEN0CAV0000"
     ]
   },
   {
@@ -343815,7 +343075,7 @@
     "@id": "BlockNode:00ECMVWFRG003",
     "@type": "BlockNode",
     "title": "**Decision**",
-    "text": "**Decision**: Not decided, and this entry decides none of them. A survey of the graph and the code comes first.",
+    "text": "**Decision**: The location was decided and the steps in What remains were done (see Resolution).",
     "parent": "BlockNode:00ECMVWFRG001",
     "type": "listItem",
     "children": []
@@ -343830,11 +343090,2053 @@
     "children": []
   },
   {
-    "@id": "BlockNode:00ECMVZZPR001",
+    "@id": "BlockNode:00ECMZ5SD8001",
     "@type": "BlockNode",
-    "title": "**A text that ships to every project names nothing of this repository's own**",
-    "text": "**A text that ships to every project names nothing of this repository's own**: A reference written from this repository's graph carried `From Aperas`, a concept map and the id of one `ArtifactNode`, which a user project does not have. The text of a shipped skill is general, and what only this repository has stays in its own graph; read the real documents before writing a rule from a design, since the design gave `#` where the documents use `##`.",
-    "parent": "BlockNode:00EBW0CEFR003",
+    "title": "**The user's decisions on the move of `concepts.md`**",
+    "text": "**The user's decisions on the move of `concepts.md`**: The move starts now and its result is part of v0.5.2.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECMZ5SD8002",
+      "BlockNode:00ECMZ5SD8003",
+      "BlockNode:00ECMZ5SD8004",
+      "BlockNode:00ECMZ5SD8005"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECMZ5SD8002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECMZ5SD8002:props:StringProp:00ECMZ5SDG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECMZ5SD8002:props:StringProp:00ECMZ5SDG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**`default`**",
+    "text": "**`default`**: The config's `default` names the current default graph, which is today's `tree`, under the id `kg.aperas.prj`.",
+    "parent": "BlockNode:00ECMZ5SD8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECMZ5SD8003",
+    "@type": "BlockNode",
+    "title": "**Where the new graph lives**",
+    "text": "**Where the new graph lives**: In `AperasKG/concepts` for now; it is moved and merged into the graph shared with WeKnora later.",
+    "parent": "BlockNode:00ECMZ5SD8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECMZ5SD8004",
+    "@type": "BlockNode",
+    "title": "**The citation direction**",
+    "text": "**The citation direction**: Check what the design says about the position of the concepts relative to the other concerns, and apply it to the move (who may cite the concept map and what it may cite).",
+    "parent": "BlockNode:00ECMZ5SD8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECMZ5SD8005",
+    "@type": "BlockNode",
+    "title": "**State**",
+    "text": "**State**: A survey of the graph and of the code comes first; no edit, no config change and no restart of the service before the user has read the proposal.",
+    "parent": "BlockNode:00ECMZ5SD8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN0402G001",
+    "@type": "BlockNode",
+    "title": "**The user on links across graphs**",
+    "text": "**The user on links across graphs**: A link by id already works between the threads graph and the tree graph, so a link by id across two graphs of a project is known to work; the survey of the move only has to confirm it between two content graphs.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN56PE0001",
+    "@type": "BlockNode",
+    "title": "**The user's answers on the move of the concept map**",
+    "text": "**The user's answers on the move of the concept map**: Answers to the questions that followed the two surveys.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECN56PE0002",
+      "BlockNode:00ECN56PE0003",
+      "BlockNode:00ECN56PE0004",
+      "BlockNode:00ECN56PE0005",
+      "BlockNode:00ECN56PE0006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECN56PE0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECN56PE0002:props:StringProp:00ECN56PEG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECN56PE0002:props:StringProp:00ECN56PEG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The three down-links**",
+    "text": "**The three down-links**: The Folding design item and the two history milestones count as normative-singular pointers and stay as cross-graph links.",
+    "parent": "BlockNode:00ECN56PE0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN56PE0003",
+    "@type": "BlockNode",
+    "title": "**One change**",
+    "text": "**One change**: `default`, the new graph id `kg.aperas.prj` of the default graph and the map graph land in one change with one restart, which the user approves.",
+    "parent": "BlockNode:00ECN56PE0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN56PE0004",
+    "@type": "BlockNode",
+    "title": "**The order of the graphs**",
+    "text": "**The order of the graphs**: The user holds that the map graph pointing at the main graph and the main graph's discussion pointing at the map is the correct order. The rule in `design/core.md` (The order of the graphs, BlockNode:00E8NB51FG00B) says \"A graph points only at the graphs before it\" and orders the graphs by the linking topology, mirrors then threads then views; it was written for graphs that are whole mirrors, and the gradient of concerns puts the concept map between the formal documents and discussion, so the rule is to be restated for concerns.",
+    "parent": "BlockNode:00ECN56PE0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN56PE0005",
+    "@type": "BlockNode",
+    "title": "**`tree`**",
+    "text": "**`tree`**: It stays the alias of the default graph; `aperas://tree/…` still resolves through the legacy prefix after the rename, per the Coder's experiment.",
+    "parent": "BlockNode:00ECN56PE0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN56PE0006",
+    "@type": "BlockNode",
+    "title": "**Moving across graphs**",
+    "text": "**Moving across graphs**: The user asks whether `insert --after` can move across graphs; the Coder did not try it. The Coder tries it in the scratch copy, since a move that keeps ids would make the move a short job.",
+    "parent": "BlockNode:00ECN56PE0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN8FWMR001",
+    "@type": "BlockNode",
+    "title": "**The user's rulings after the test of the cross-graph move**",
+    "text": "**The user's rulings after the test of the cross-graph move**: Three rulings.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECN8FWMR002",
+      "BlockNode:00ECN8FWMR003",
+      "BlockNode:00ECN8FWMR004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECN8FWMR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECN8FWMR002:props:StringProp:00ECN8FWN0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECN8FWMR002:props:StringProp:00ECN8FWN0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The rule of the order of the graphs**",
+    "text": "**The rule of the order of the graphs**: `design/core.md` (The order of the graphs, BlockNode:00E8NB51FG00B) predates the concept graph and names no concepts; it is the one to be updated to the order the user holds (the map graph points at the main graph, and the main graph's discussion points at the map), and the order is not to be changed to fit the rule.",
+    "parent": "BlockNode:00ECN8FWMR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN8FWMR003",
+    "@type": "BlockNode",
+    "title": "**The release**",
+    "text": "**The release**: Hold 0.5.2: the cross-graph move is fixed in code before 0.5.2 is published, and 0.5.2 carries it; the tarballs are rebuilt afterwards.",
+    "parent": "BlockNode:00ECN8FWMR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN8FWMR004",
+    "@type": "BlockNode",
+    "title": "**The record of a moved block**",
+    "text": "**The record of a moved block**: The user asked for an elaboration of what the test found (the record stays in the source graph's mirror file and the target's file only names the child ids); the explanation is in the orchestrator's answer. The fix is a code change whose shape is proposed before it is built.",
+    "parent": "BlockNode:00ECN8FWMR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN9PRPR001",
+    "@type": "BlockNode",
+    "title": "**The user's go to fix the cross-graph move**",
+    "text": "**The user's go to fix the cross-graph move**: The user judges the move across graphs that leaves the record in the source graph and only the child ids in the target to be broken (\"So, this is a broken move! Let's fix it.\"), and the fix goes into 0.5.2, which is held.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECN9PRPR002"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECN9PRPR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECN9PRPR002:props:StringProp:00ECN9PRQ0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECN9PRPR002:props:StringProp:00ECN9PRQ0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**State**",
+    "text": "**State**: The decision to fix is made; the shape of the fix (which of the Coder's options carries the record into the target graph) is proposed after the Coder's Report of Turn 3 and needs the user's go before any code is written.",
+    "parent": "BlockNode:00ECN9PRPR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN9W2V0001",
+    "@type": "BlockNode",
+    "title": "**The Coder's survey of the fix of the cross-graph move (its message, recorded by the orchestrator because the Coder could not write its Report)**",
+    "text": "**The Coder's survey of the fix of the cross-graph move (its message, recorded by the orchestrator because the Coder could not write its Report)**: The real service was running (pid 532931, up 46 minutes) when the Coder reported that it had stopped; its writes most likely went to the scratch project's service, so no Report is in `.threads/coder.md`.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECN9W2V0002",
+      "BlockNode:00ECN9W2V0003",
+      "BlockNode:00ECN9W2V0004",
+      "BlockNode:00ECN9W2V0005",
+      "BlockNode:00ECN9W2V0006",
+      "BlockNode:00ECN9W2V0007"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECN9W2V0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECN9W2V0002:props:StringProp:00ECN9W2V8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECN9W2V0002:props:StringProp:00ECN9W2V8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Why the record stays behind**",
+    "text": "**Why the record stays behind**: The engine keeps one master map from id to record, and each record carries a fixed `graph`; the mirror writer writes a file from the records of one graph and kind. A cross-graph `insert` only writes the id into the target host's `children` list (`engine.insertItem`) and marks the source graph changed, so the target file names the id and the source file keeps the record. `parent` is read inside the graph of the node asked about, so a moved top block has no `parent` and stays a root of its source graph, which is deliberate and tested (`graphReads.test.ts`).",
+    "parent": "BlockNode:00ECN9W2V0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN9W2V0003",
+    "@type": "BlockNode",
+    "title": "**Shape A (recommended)**",
+    "text": "**Shape A (recommended)**: A new engine operation `moveToGraph(id, toGraph)` that moves the node and its subtree in the registry (`Rec.graph` made mutable, a `Registry.rehome`), notifies both graphs, and is called in `placeUnder` when the host's graph differs from the child's. Ids, links by id, backlinks and history stay; about 80 to 120 lines, an oracle method and 4 or 5 tests, and a short design section.",
+    "parent": "BlockNode:00ECN9W2V0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN9W2V0004",
+    "@type": "BlockNode",
+    "title": "**Other shapes**",
+    "text": "**Other shapes**: B is a shell-only rebuild of the subtree with the same ids (about 40 lines, fragile: link pairs, tombstone history and a window of dangling links); C changes only the writer and the loader (the engine and the files would disagree); D is the old route by ingest with new ids.",
+    "parent": "BlockNode:00ECN9W2V0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN9W2V0005",
+    "@type": "BlockNode",
+    "title": "**Order of the graphs, from the code**",
+    "text": "**Order of the graphs, from the code**: The dangling check runs once after all graphs are built; a drop is attempted in reverse order and skips any graph another graph points into; the creation order is the config's `graphs` list; the Rust client reads no list. Placing the concept graph before or after the main graph does not matter for load, check or drop, only for which graph is `default` (the first, unless `default` names another).",
+    "parent": "BlockNode:00ECN9W2V0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN9W2V0006",
+    "@type": "BlockNode",
+    "title": "**Removing the emptied source document**",
+    "text": "**Removing the emptied source document**: `aperas remove <document>` tombstones it with nothing moved touched, then the old projection file is deleted by hand; no verb deletes it, and a convenience (`remove --file`) is not part of this fix.",
+    "parent": "BlockNode:00ECN9W2V0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECN9W2V0007",
+    "@type": "BlockNode",
+    "title": "**Questions to the user**",
+    "text": "**Questions to the user**: Should a cross-graph move be refused when either graph is the threads or the views graph (the Coder recommends refusal)? Does the user confirm that the design record changes (a record is no longer fixed in its graph, and a node whose container is in another graph is a root only when the reference was written outside a move)?",
+    "parent": "BlockNode:00ECN9W2V0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECNC0AAG001",
+    "@type": "BlockNode",
+    "title": "**The user's go for the fix of the cross-graph move**",
+    "text": "**The user's go for the fix of the cross-graph move**: \"Let's go.\" The user chose shape A and answered the two questions.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECNC0AAG002",
+      "BlockNode:00ECNC0AAG003",
+      "BlockNode:00ECNC0AAG004",
+      "BlockNode:00ECNC0AAG005"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECNC0AAG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECNC0AAG002:props:StringProp:00ECNC0AB8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECNC0AAG002:props:StringProp:00ECNC0AB8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Shape**",
+    "text": "**Shape**: A new engine operation `moveToGraph` that moves a node and its subtree into the target graph, called when a move crosses graphs, as the Coder described it (the `graph` of a record becomes changeable, the subtree is re-homed with its embedded nodes, both graphs are notified).",
+    "parent": "BlockNode:00ECNC0AAG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECNC0AAG003",
+    "@type": "BlockNode",
+    "title": "**Threads and views graphs**",
+    "text": "**Threads and views graphs**: A move to or from them is not refused in code: keeping content and threads apart is prevented by convention.",
+    "parent": "BlockNode:00ECNC0AAG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECNC0AAG004",
+    "@type": "BlockNode",
+    "title": "**Design**",
+    "text": "**Design**: `design/core.md` is updated first-hand: a record is no longer fixed in its graph, a node moves with its subtree, and the rule of the order of the graphs is restated by concern (the main graph and the concept graph may point at each other; no content graph points at the threads or views graph); the concept graph comes after the main graph in the config, whose `default` stays the main graph.",
+    "parent": "BlockNode:00ECNC0AAG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECNC0AAG005",
+    "@type": "BlockNode",
+    "title": "**Release**",
+    "text": "**Release**: 0.5.2 stays held for the fix; the tarballs are rebuilt after it.",
+    "parent": "BlockNode:00ECNC0AAG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECNCDFBG001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECNCDFBG001:links:Link:00EEMQP1P8002",
+        "@type": "Link",
+        "target": "BlockNode:00ECPC0PD0001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECNCDFBG001:links:Link:00EEMQP1P8002:props:StringProp:00EEMZKNQ8000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "591"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECNCDFBG001:links:Link:00EEMQP1P8004",
+        "@type": "Link",
+        "target": "BlockNode:00ECNCDFD8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECNCDFBG001:links:Link:00EEMQP1P8004:props:StringProp:00EEMZKNQ8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "666"
+          }
+        ]
+      }
+    ],
+    "title": "**Moving to another graph**",
+    "text": "**Moving to another graph**: Built and verified (2026-12-20, 0.5.2). The operation `moveToGraph` makes the `graph` of a record changeable: a node moves with its subtree and its embedded nodes into the graph of its new host, and ids and links by id stay as they are. The top block takes the `parent` of its new host. The engine refuses no move to or from the threads and views graphs; keeping content and threads apart is kept by convention. A crash between the files of the flush leaves the moved record in the source, in both graphs or in the receiver, and the load keeps one copy of it by [a repeated id](aperas://id/BlockNode:00ECPC0PD0001); the states are under [a move across graphs](aperas://id/BlockNode:00ECNCDFD8001).",
+    "parent": "BlockNode:00D24N87SR018",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EEMZKNTG001",
+      "BlockNode:00EEMZKNTG002",
+      "BlockNode:00EEMZKNTG003",
+      "BlockNode:00EEMZKNTG004",
+      "BlockNode:00EEMZKNTR000"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECNCDFD8001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECNCDFD8001:links:Link:00EEMQP1N0000",
+        "@type": "Link",
+        "target": "BlockNode:00ECPC0PD0001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECNCDFD8001:links:Link:00EEMQP1N0000:props:StringProp:00EEMZNJF0000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "564"
+          }
+        ]
+      }
+    ],
+    "title": "**A move across graphs**",
+    "text": "**A move across graphs**: Built and verified (2026-12-20, 0.5.2). A node whose container is in another graph is a root of its own graph only when the reference was written outside a move; a move re-homes the node, so it is no root. In a flush the mirror of the receiving graph is written before the mirror of the source graph, so a crash between the files leaves the record in the source only, in both graphs, or in the receiver only, and never in neither. The load of the state with two copies carries a repeated id, which `--start-anyway` settles by the rule of [a repeated id](aperas://id/BlockNode:00ECPC0PD0001) and not always in favor of the receiver (the states are below).",
+    "parent": "BlockNode:00D5AYGHJ0001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EEMQMHQ0001",
+      "BlockNode:00EEMQMHQ0002",
+      "BlockNode:00EEMQMHQ0006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECNCEMM8001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECNCEMM8001:links:Link:00ECNCEMMG000",
+        "@type": "Link",
+        "target": "BlockNode:00E8NB51FG00B",
+        "props": [
+          {
+            "@id": "BlockNode:00ECNCEMM8001:links:Link:00ECNCEMMG000:props:StringProp:00EEMZT8W0000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "281"
+          }
+        ]
+      }
+    ],
+    "title": "**A second content graph**",
+    "text": "**A second content graph**: Built (2026-12-20) for the concepts graph. No CLI verb creates a graph, and a change of `graphs` in the config needs a stop and a start of the service, because the service reads the config once. The concept graph follows the main graph in the list (see [The order of the graphs](aperas://id/BlockNode:00E8NB51FG00B)).",
+    "parent": "BlockNode:00DB6BBH28001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EEMZT8YR001",
+      "BlockNode:00EEMZT8YR002"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECNCEMQR001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECNCEMQR001:props:StringProp:00ECNCEMQR002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECNCEMQR001:props:StringProp:00ECNCEMQR003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The id of the default graph**",
+    "text": "**The id of the default graph**: Built (2026-12-20). It is the `graphId` of the `aperas.graph.json` of that graph, here `kg.aperas.prj` for the main graph, and not `tree`. A path of the form `aperas://tree/…` is still read as the default graph, and the addresses that the commands print carry the new id. No stored link holds a graph id, so no link changed.",
+    "parent": "BlockNode:00E8NECRXR005",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECNCGKVG001",
+    "@type": "BlockNode",
+    "title": "**No verb deletes the projection file of a removed document**",
+    "text": "**No verb deletes the projection file of a removed document**: Open, filed 2026-12-17. `aperas remove <document>` tombstones the document and the projection file stays on disk until it is deleted by hand.",
+    "parent": "BlockNode:00CF2AEAX0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECNCGKVG002",
+      "BlockNode:00ECNCGKVG003",
+      "BlockNode:00ECNCGKVG004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECNCGKVG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECNCGKVG002:props:StringProp:00ECNCGKWG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECNCGKVG002:props:StringProp:00ECNCGKWG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: After a document is removed, for example when its content was moved into another graph, its old file under the projection folder remains.",
+    "parent": "BlockNode:00ECNCGKVG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECNCGKVG003",
+    "@type": "BlockNode",
+    "title": "**Decision**",
+    "text": "**Decision**: Not decided. A flag such as `remove --file` is a possible convenience, and it is not part of the fix of the move across graphs.",
+    "parent": "BlockNode:00ECNCGKVG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECNCGKVG004",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: A verb removes the projection file with the document, or the design says the file is deleted by hand.",
+    "parent": "BlockNode:00ECNCGKVG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECNCGKZ0001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECNCGKZ0001:links:Link:00ECNCGKZ0002",
+        "@type": "Link",
+        "target": "BlockNode:00ECNCDFBG001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECNCGKZ0001:links:Link:00ECNCGKZ0002:props:StringProp:00EEN0CAN8000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "269"
+          }
+        ]
+      }
+    ],
+    "title": "**Decided location**",
+    "text": "**Decided location**: Decided 2026-12-17, built 2026-12-20. The graph lives in the folder `AperasKG/concepts` and its id is `concepts.aperas.prj`. The `default` of the config stays `kg.aperas.prj`, the id of the main graph. After the fix of the move across graphs (see [Moving to another graph](aperas://id/BlockNode:00ECNCDFBG001)), the `Lessons` block of `concepts.md` moved into the new graph by `insert --after`, with ids and links by id kept.",
+    "parent": "BlockNode:00ECMVWFRG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECNCGM2G001",
+    "@type": "BlockNode",
+    "title": "**What remained**",
+    "text": "**What remained**: The restart of the service that the user approved, the change of the `graphs` list of the config, the second graph, and the order of these steps. The HTTP API does not write the config and puts a graph under `graphs/<id>/`, so the second graph was made by hand at `AperasKG/concepts`.",
+    "parent": "BlockNode:00ECMVWFRG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECNED288001",
+    "@type": "BlockNode",
+    "title": "**The user's ruling on moving artifacts and folders**",
+    "text": "**The user's ruling on moving artifacts and folders**: Leave artifacts and folders alone: `moveToGraph` moves blocks and their subtrees only, and the move of `concepts.md` creates the document in the new graph (`track` and `ingest` of an empty file), moves the blocks into it, removes the emptied document and repoints the three links that name its `ArtifactNode` (the Folding design item and two others).",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECNED28R000"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECNED28R000",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECNED28R000:props:StringProp:00ECNED2A0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECNED28R000:props:StringProp:00ECNED2A0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Later**",
+    "text": "**Later**: A survey of moving an artifact or a folder (the path lookups of both graphs, the file or directory on disk, the ingest state) is for a later release if it is wanted.",
+    "parent": "BlockNode:00ECNED288001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECPBQMWG001",
+    "@type": "BlockNode",
+    "title": "**Moved record, verified, and a duplicate id after a crash (2026-12-17)**",
+    "text": "**Moved record, verified, and a duplicate id after a crash (2026-12-17)**: The orchestrator verified the Coder's Turn 4 (`moveToGraph`, receiver-first flush, `dropGraphs` in `closeDb`), and the user ruled on the recovery of a crash between the two mirror writes.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECPBQMWG002",
+      "BlockNode:00ECPBQMWG003",
+      "BlockNode:00ECPBQMWG004",
+      "BlockNode:00ECPBQMWG005",
+      "BlockNode:00ECPC4760001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECPBQMWG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECPBQMWG002:props:StringProp:00ECPBQMX0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECPBQMWG002:props:StringProp:00ECPBQMX0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Verification**",
+    "text": "**Verification**: Read the diff of `db.ts`, `node.ts` and `service.ts`; `npm run verify` passes in all five suites (commit 1457, graphops 450, processes 28, caches 13, client 54) and the `release` suite passes 7/7; the tarballs are repacked.",
+    "parent": "BlockNode:00ECPBQMWG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECPBQMWG003",
+    "@type": "BlockNode",
+    "title": "**The question**",
+    "text": "**The question**: A crash between the two writes leaves the moved record in both files; the loader rejects every document that carries a repeated id, so the load is refused and, with `--start-anyway`, both copies are skipped, so the block is missing from memory and only the side file holds it.",
+    "parent": "BlockNode:00ECPBQMWG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECPBQMWG004",
+    "@type": "BlockNode",
+    "title": "**The ruling**",
+    "text": "**The ruling**: Add the parent rule to `--start-anyway`: for an id carried twice, the load keeps the copy whose `parent` names a container that holds it and side-files the other, so the user has the source in memory and can fix it with commands. Without the option the load still refuses, as the rule for a rejected document says.",
+    "parent": "BlockNode:00ECPBQMWG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECPBQMWG005",
+    "@type": "BlockNode",
+    "title": "**Orchestrator's reading**",
+    "text": "**Orchestrator's reading**: The kept copy is the one in the graph the `parent` points into, which after a move is the target (written first); a duplicate where neither copy's `parent` fits stays rejected on both. The Grapher updates the design before the Coder builds, and the flush-order crash test is asked for with it.",
+    "parent": "BlockNode:00ECPBQMWG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECPC0PD0001",
+    "@type": "BlockNode",
+    "title": "**A repeated id**",
+    "text": "**A repeated id**: Built and verified (2026-12-20, 0.5.2). With the option, an id carried by two documents keeps one copy, and the other copy goes to the side file. The kept copy is the one whose `parent` names a container that holds it, and a duplicate where neither copy fits stays rejected on both, and so does every duplicate without the option; the four points below amend this rule for the copies of a moved block.",
+    "parent": "BlockNode:00E8NH7EPR004",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EEMQJ4WR001",
+      "BlockNode:00EEMQJ4WR002",
+      "BlockNode:00EEMQJ4WR003",
+      "BlockNode:00EEMQJ4WR004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECPC3DZ0001",
+    "@type": "BlockNode",
+    "title": "**No automated test of the flush order of a move and of the refused receiver**",
+    "text": "**No automated test of the flush order of a move and of the refused receiver**: Resolved (2026-12-20). The receiver-first flush of `moveToGraph` and the refusal of a receiver that cannot be written were built with no test. `caches/crashMove.test.ts` now runs both.",
+    "parent": "BlockNode:00CF1WZ4JG00J",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECPC3DZ0002",
+      "BlockNode:00ECPC3DZ0003",
+      "BlockNode:00ECPC3DZ0004",
+      "BlockNode:00EEN0H330001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECPC3DZ0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECPC3DZ0002:props:StringProp:00ECPC3DZ8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECPC3DZ0002:props:StringProp:00ECPC3DZG000",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: Nothing fails if a change writes the source graph before the target, or lets a move go on when the receiver is refused. The crash case the design now names (a record left in both files, kept once by `--start-anyway`) is shown by no test.",
+    "parent": "BlockNode:00ECPC3DZ0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECPC3DZ0003",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECPC3DZ0003:links:Link:00ECPC3DZG001",
+        "@type": "Link",
+        "target": "BlockNode:00EAJ58DC8004",
+        "props": [
+          {
+            "@id": "BlockNode:00ECPC3DZ0003:links:Link:00ECPC3DZG001:props:StringProp:00EEN0H308000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "140"
+          }
+        ]
+      }
+    ],
+    "title": "**What was missing**",
+    "text": "**What was missing**: A process test with `APERAS_TEST_CRASH_AT=<point>[:<n>]`, which kills the service between the two files of one flush ([The crash hook](aperas://id/BlockNode:00EAJ58DC8004)). It moves a node across graphs, kills the service at that point, loads with `--start-anyway` and expects the target's copy kept and the other side-filed; a second case moves into a graph whose file cannot be written and expects the refusal with the source unchanged.",
+    "parent": "BlockNode:00ECPC3DZ0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECPC3DZ0004",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECPC3DZ0004:links:Link:00ECPC3DZG003",
+        "@type": "Link",
+        "target": "BlockNode:00ECNCDFD8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECPC3DZ0004:links:Link:00ECPC3DZG003:props:StringProp:00ECPC3DZG004",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "22"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECPC3DZ0004:links:Link:00ECPC3DZG005",
+        "@type": "Link",
+        "target": "BlockNode:00ECNCDFBG001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECPC3DZ0004:links:Link:00ECPC3DZG005:props:StringProp:00ECPC3DZG006",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "83"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECPC3DZ0004:links:Link:00ECPC3DZG007",
+        "@type": "Link",
+        "target": "BlockNode:00E8NH7EPR004",
+        "props": [
+          {
+            "@id": "BlockNode:00ECPC3DZ0004:links:Link:00ECPC3DZG007:props:StringProp:00ECPC3DZG008",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "150"
+          }
+        ]
+      }
+    ],
+    "title": "**Governing design**",
+    "text": "**Governing design**: [A move across graphs](aperas://id/BlockNode:00ECNCDFD8001), [Moving to another graph](aperas://id/BlockNode:00ECNCDFBG001) and [a repeated id](aperas://id/BlockNode:00E8NH7EPR004).",
+    "parent": "BlockNode:00ECPC3DZ0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECPC4760001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00ECPC4760001:links:Link:00ECPC4768000",
+        "@type": "Link",
+        "target": "BlockNode:00ECPC0PD0001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECPC4760001:links:Link:00ECPC4768000:props:StringProp:00ECPC4768001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "37"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECPC4760001:links:Link:00ECPC4768002",
+        "@type": "Link",
+        "target": "BlockNode:00ECNCDFD8001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECPC4760001:links:Link:00ECPC4768002:props:StringProp:00ECPC4768003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "91"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECPC4760001:links:Link:00ECPC4768004",
+        "@type": "Link",
+        "target": "BlockNode:00ECNCDFBG001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECPC4760001:links:Link:00ECPC4768004:props:StringProp:00ECPC4768005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "155"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00ECPC4760001:links:Link:00ECPC4768006",
+        "@type": "Link",
+        "target": "BlockNode:00ECPC3DZ0001",
+        "props": [
+          {
+            "@id": "BlockNode:00ECPC4760001:links:Link:00ECPC4768006:props:StringProp:00ECPC4768007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "239"
+          }
+        ]
+      }
+    ],
+    "title": "Promoted (2026-12-17) to the design",
+    "text": "Promoted (2026-12-17) to the design: [a repeated id](aperas://id/BlockNode:00ECPC0PD0001), [a move across graphs](aperas://id/BlockNode:00ECNCDFD8001) and [moving to another graph](aperas://id/BlockNode:00ECNCDFBG001); the missing test to [the issue](aperas://id/BlockNode:00ECPC3DZ0001).",
+    "parent": "BlockNode:00ECPBQMWG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECPX21RG001",
+    "@type": "BlockNode",
+    "title": "**Asymmetries of a move at a crash (2026-12-17)**",
+    "text": "**Asymmetries of a move at a crash (2026-12-17)**: The user holds that the two copies of a moved block in a crash state must differ somewhere, since the step-by-step table of the move showed two self-consistent files; time is the first asymmetry (the Coder's tie-break by the last modified file), and others may show in the flush.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00ECPX21RG002",
+      "BlockNode:00ECPX21RR000",
+      "BlockNode:00ECPX21RR001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00ECPX21RG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECPX21RG002:props:StringProp:00ECPX21S0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECPX21RG002:props:StringProp:00ECPX21S0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Ruling**",
+    "text": "**Ruling**: Survey the flush process before deciding the tie-break, and look for asymmetries beyond time; no code change meanwhile.",
+    "parent": "BlockNode:00ECPX21RG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECPX21RR000",
+    "@type": "BlockNode",
+    "title": "**To survey**",
+    "text": "**To survey**: The order in which a flush writes the files of one graph and of several graphs, what each file holds of a moved block (its record, its container's list, its subtree, its embeds, the `parent`), and any other difference between the copy in the source's file and the copy in the target's file after a crash between the two graphs and inside one graph.",
+    "parent": "BlockNode:00ECPX21RG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECPX21RR001",
+    "@type": "BlockNode",
+    "title": "**Open edge**",
+    "text": "**Open edge**: A graph keeps records in several kind files, so a crash inside the target's own writes may leave the moved record in one file and its container's list in another; the survey says whether this can happen.",
+    "parent": "BlockNode:00ECPX21RG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMQ0VKG001",
+    "@type": "BlockNode",
+    "title": "**Crash survey settled (2026-12-20)**",
+    "text": "**Crash survey settled (2026-12-20)**: The Coder's Turn 6 survey found one content asymmetry between the copies of a moved block, the `parent` of the top block, so the file time stays the only tie-break for the top block in the state a crash leaves after the receiver is written whole and the source is untouched; the user answered \"Yes to all\" to the orchestrator's five points.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EEMQ0VKG002",
+      "BlockNode:00EEMQ0VKG003",
+      "BlockNode:00EEMQ0VKG004",
+      "BlockNode:00EEMQ0VKG005",
+      "BlockNode:00EEMQQF9R001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EEMQ0VKG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEMQ0VKG002:props:StringProp:00EEMQ0VM0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEMQ0VKG002:props:StringProp:00EEMQ0VM0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Descendants follow the top block**",
+    "text": "**Descendants follow the top block**: A descendant of a settled top block is kept from the same graph as the top block, never decided on its own `parent` or file time, so a subtree cannot split between the two graphs.",
+    "parent": "BlockNode:00EEMQ0VKG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMQ0VKG003",
+    "@type": "BlockNode",
+    "title": "**File time and its limit**",
+    "text": "**File time and its limit**: Keep the file time as the tie-break for the top block; equal times stay rejected; the design states the limit (a checkout or a stash that makes the source file newer undoes the move, a valid graph) and the load warns by name when the kept copy is the source's.",
+    "parent": "BlockNode:00EEMQ0VKG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMQ0VKG004",
+    "@type": "BlockNode",
+    "title": "**Stale entry**",
+    "text": "**Stale entry**: A load that drops a container entry for an id whose record sits in another graph marks that graph changed, so the next flush clears the stale entry.",
+    "parent": "BlockNode:00EEMQ0VKG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMQ0VKG005",
+    "@type": "BlockNode",
+    "title": "**Not now**",
+    "text": "**Not now**: No durable marker (a field on the receiver's top block, or an intent file), and no driver for a move whose old container is in a third graph; both are noted in the design as left open.",
+    "parent": "BlockNode:00EEMQ0VKG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMQJ4WR001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEMQJ4WR001:props:StringProp:00EEMQJ4WR005",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEMQJ4WR001:props:StringProp:00EEMQJ4WR006",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Both copies fit**",
+    "text": "**Both copies fit**: Decided 2026-12-20, built and verified. After a crash that left the receiver's file whole and the source's file untouched, the top block of a move has two copies that both fit, since each is a whole tree with its own container list. The load keeps the copy in the file modified last, which is the receiver's, so the move stands, and two files with equal times stay rejected on both.",
+    "parent": "BlockNode:00ECPC0PD0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMQJ4WR002",
+    "@type": "BlockNode",
+    "title": "**A descendant follows its top block**",
+    "text": "**A descendant follows its top block**: Decided 2026-12-20, built and verified. A descendant of a settled top block is kept from the same graph as the top block, and is never decided by its own `parent` or the file time. The two copies of a descendant are equal in every field, so its own `parent` says nothing, and following the top block keeps a subtree from splitting between two graphs.",
+    "parent": "BlockNode:00ECPC0PD0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMQJ4WR003",
+    "@type": "BlockNode",
+    "title": "**The limit of the file time**",
+    "text": "**The limit of the file time**: Decided 2026-12-20, built and verified. A tool that makes the source's file newer than the receiver's after the crash (a checkout, a stash, a copy that does not keep times) makes the load keep the source's copy and undo the move, and the graph stays valid. Files whose times are too coarse to tell apart give a tie, which is rejected and safe.",
+    "parent": "BlockNode:00ECPC0PD0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMQJ4WR004",
+    "@type": "BlockNode",
+    "title": "**The warning by name**",
+    "text": "**The warning by name**: Decided 2026-12-20, built and verified in a conditional form. The load cannot tell the source's copy from the receiver's, since when the file time alone chose, both copies fit and nothing in the files names the receiver. So the warning is given when the file time chose, names the id, and says that if the kept copy is in the graph the block was moved out of, the move is undone and the dropped copy in the side file holds the moved block. There is one warning for each top block, with the count of ids beneath it, while the resolved list and the line of `--start-anyway` name every id.",
+    "parent": "BlockNode:00ECPC0PD0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMQMHQ0001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEMQMHQ0001:props:StringProp:00EEMQMHQ8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEMQMHQ0001:props:StringProp:00EEMQMHQ8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The order of the flush**",
+    "text": "**The order of the flush**: The receiving graph is written first, with all its files, and then the other changed graphs in the order of the store's graphs. Inside a graph the files go in the order ArtifactNode, FolderNode, BlockNode, each file atomically and the files together not atomically. A receiver that refuses its write (a file that diverged on disk) stops the flush with nothing else written, so the source stays whole. `caches/crashMove.test.ts` kills a real service between the two graphs' files and tests the refused receiver.",
+    "parent": "BlockNode:00ECNCDFD8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMQMHQ0002",
+    "@type": "BlockNode",
+    "title": "**The states of a crash**",
+    "text": "**The states of a crash**: Decided 2026-12-20, built and verified (2026-12-20). The table is what each state of a flush holds and what the load makes of it with `--start-anyway`; the details of S1 and S2 follow it, and S1 and S3 occur only when the host (S1) or the old container (S3) is an ArtifactNode.",
+    "parent": "BlockNode:00ECNCDFD8001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EEMQMHQ0003",
+      "BlockNode:00EEMQMHQ0004",
+      "BlockNode:00EEMQMHQ0005"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EEMQMHQ0003",
+    "@type": "BlockNode",
+    "title": "00EEMQMHQ0003",
+    "text": "| State | What is written | What the load makes of it |\n  |---|---|---|\n  | S0 | Nothing of the receiver's | One copy, in the source: clean |\n  | S1 | The receiver's ArtifactNode file only | One copy, in the source; a stale entry in the receiver is dropped with a warning |\n  | S2 | The receiver whole, the source untouched | Two copies that both fit; the file time chooses |\n  | S3 | S2, and the source's ArtifactNode file | The top block fits only the receiver's copy; no time is read |\n  | S4 | The source's BlockNode file before its ArtifactNode file | Not reachable by the order of the flush; clean in any case |\n  | S5 | The flush done | One copy, in the receiver: clean |",
+    "parent": "BlockNode:00EEMQMHQ0002",
+    "type": "table",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMQMHQ0004",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEMQMHQ0004:props:StringProp:00EEMQMHQ8002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEMQMHQ0004:props:StringProp:00EEMQMHQ8003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**S1, the stale entry**",
+    "text": "**S1, the stale entry**: Decided 2026-12-20, built and verified (2026-12-20). The receiver's container lists the id and holds no record of it, so the load drops the entry, the move is rolled back, and the id stays where it was. A load that drops a container entry for an id whose record sits in another graph marks that graph as changed, so the next flush rewrites the receiver's file and clears the entry, and the second start does not warn (`crashMove.test.ts`).",
+    "parent": "BlockNode:00EEMQMHQ0002",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMQMHQ0005",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EEMQMHQ0005:links:Link:00EEMQMHQG000",
+        "@type": "Link",
+        "target": "BlockNode:00ECPC0PD0001",
+        "props": [
+          {
+            "@id": "BlockNode:00EEMQMHQ0005:links:Link:00EEMQMHQG000:props:StringProp:00EEMQQF7R000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "219"
+          }
+        ]
+      }
+    ],
+    "title": "**S2 and S3, the copies**",
+    "text": "**S2 and S3, the copies**: Only the top block's two copies differ, in the `parent` and in the container list that holds the block; every descendant has two equal copies. At S2 both copies fit, so the file time chooses ([a repeated id](aperas://id/BlockNode:00ECPC0PD0001)); at S3 the source's container no longer lists the block, so only the receiver's copy fits and the descendants follow it, which `mirror/repeatedIdParent.test.ts` tests with file times that disagree with the top block's winner. A load without the option refuses both states.",
+    "parent": "BlockNode:00EEMQMHQ0002",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMQMHQ0006",
+    "@type": "BlockNode",
+    "title": "**Left open**",
+    "text": "**Left open**: One thing is not built and not decided against. There is no durable marker (a field on the receiver's top block, or an intent file written before the first rename and removed after the last), which is the only way to tell S2 from the reverse of S2 without the file time. There is no driver yet for a link or embed that points to a moved id from a graph that is not flushed; by the code each id stays defined in at least one graph in every state, so no link dangles.",
+    "parent": "BlockNode:00ECNCDFD8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMQQF9R001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EEMQQF9R001:links:Link:00EEMQQFA0000",
+        "@type": "Link",
+        "target": "BlockNode:00ECPC0PD0001",
+        "props": [
+          {
+            "@id": "BlockNode:00EEMQQF9R001:links:Link:00EEMQQFA0000:props:StringProp:00EEMQQFA8000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "37"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EEMQQF9R001:links:Link:00EEMQQFA8001",
+        "@type": "Link",
+        "target": "BlockNode:00ECNCDFD8001",
+        "props": [
+          {
+            "@id": "BlockNode:00EEMQQF9R001:links:Link:00EEMQQFA8001:props:StringProp:00EEMQQFA8002",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "148"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EEMQQF9R001:links:Link:00EEMQQFA8003",
+        "@type": "Link",
+        "target": "BlockNode:00ECNCDFBG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EEMQQF9R001:links:Link:00EEMQQFA8003:props:StringProp:00EEMQQFA8004",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "276"
+          }
+        ]
+      }
+    ],
+    "title": "Promoted (2026-12-20) to the design",
+    "text": "Promoted (2026-12-20) to the design: [a repeated id](aperas://id/BlockNode:00ECPC0PD0001) takes the four points on the copies of a moved block, and [a move across graphs](aperas://id/BlockNode:00ECNCDFD8001) takes the states of a crash, the stale entry and what is left open; [moving to another graph](aperas://id/BlockNode:00ECNCDFBG001) points to both.",
+    "parent": "BlockNode:00EEMQ0VKG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMSJPS0001",
+    "@type": "BlockNode",
+    "title": "**Third-graph old container is moot (2026-12-20)**",
+    "text": "**Third-graph old container is moot (2026-12-20)**: The user clarified that the old cross-graph move has affected no graph, so no block exists whose record sits in one graph and whose container sits in another; a move with an old container in a third graph cannot arise, and no driver is built for it.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EEMSJPS0002"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EEMSJPS0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEMSJPS0002:props:StringProp:00EEMSJPVR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEMSJPS0002:props:StringProp:00EEMSJPVR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Consequence for the design**",
+    "text": "**Consequence for the design**: \"Left open\" of \"A move across graphs\" drops the third-graph driver (the durable marker stays open), and the Turn 4 note that records split by the old behaviour are not repaired needs no repair path; the Filing Turn rewords both.",
+    "parent": "BlockNode:00EEMSJPS0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMX8W28001",
+    "@type": "BlockNode",
+    "title": "**Move built, concepts graph made (2026-12-20)**",
+    "text": "**Move built, concepts graph made (2026-12-20)**: The cross-graph move, the parent rule for a repeated id and the three crash-rule changes are built and verified, and `concepts.md` now lives in its own graph.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EEMX8W28002",
+      "BlockNode:00EEMX8W28003",
+      "BlockNode:00EEMX8W28004",
+      "BlockNode:00EEMX8W28005",
+      "BlockNode:00EEMX8W28006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EEMX8W28002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEMX8W28002:props:StringProp:00EEMX8W2R000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEMX8W28002:props:StringProp:00EEMX8W2R001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Verification**",
+    "text": "**Verification**: The orchestrator read the diffs and ran `npm run verify` (commit 1469, graphops 450, processes 28, caches 16, client 54) and the `release` suite (7/7) after the Coder's Turn 4, 5 and 7; the tarballs in `~/aperas-release-0.5.2` were repacked by the Coder and carry the final changelog line.",
+    "parent": "BlockNode:00EEMX8W28001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMX8W28003",
+    "@type": "BlockNode",
+    "title": "**Choices**",
+    "text": "**Choices**: The warning for the source's copy is conditional (the load cannot tell the copies apart without the file time, so it says that if the kept copy is in the graph the block left, the move is undone); one warning per top block, and `resolved` and the START-ANYWAY line still name every id.",
+    "parent": "BlockNode:00EEMX8W28001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMX8W28004",
+    "@type": "BlockNode",
+    "title": "**Service**",
+    "text": "**Service**: With the user's approval (\"I approve the restart, let's go to the end\") the built copy was refreshed, the service was stopped while the config was unchanged, the config and mirrors were changed, and the service started with four graphs and was restarted once more to check the load.",
+    "parent": "BlockNode:00EEMX8W28001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMX8W28005",
+    "@type": "BlockNode",
+    "title": "**Graphs**",
+    "text": "**Graphs**: The default graph's id is `kg.aperas.prj` (`AperasKG/Apeiron/aperas.graph.json`), the config has `default: kg.aperas.prj` and a second record `AperasKG/concepts/{Apeiron,artifacts}` whose graph id is `concepts.aperas.prj`; the HTTP API creates a graph under `graphs/<id>/` of the project and does not write the config, so the second graph was made by hand to sit at `AperasKG/concepts`.",
+    "parent": "BlockNode:00EEMX8W28001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMX8W28006",
+    "@type": "BlockNode",
+    "title": "**The move**",
+    "text": "**The move**: `concepts.md` was ingested into `concepts.aperas.prj` as a heading and the `## Lessons` block (`BlockNode:00EBW0CEFR002`, its subtree and ids unchanged) was moved under it with `insert --after`; the three links were repointed to `ArtifactNode:00EEMWSDN0000`, the old artifact was removed and its projection file deleted by hand, and `aperas check-links` reports 0 discrepancies after both the move and the restart.",
+    "parent": "BlockNode:00EEMX8W28001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMZKNTG001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEMZKNTG001:props:StringProp:00EEMZKNTR001",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEMZKNTG001:props:StringProp:00EEMZKNV0000",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Where it is built**",
+    "text": "**Where it is built**: The engine has `Engine.moveToGraph` (`records.ts` `rehome`, `engine.ts`, `interface.ts` and the oracle), and the shell calls it in `placeUnder` of `node.ts` after the block leaves its old place and before it enters the new host. A move that the host refuses puts the child back first.",
+    "parent": "BlockNode:00ECNCDFBG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMZKNTG002",
+    "@type": "BlockNode",
+    "title": "**What tests it**",
+    "text": "**What tests it**: `engine/moveToGraph.test.ts` compares the engine with the oracle, and `commands/crossGraphMove.test.ts` moves a subtree between two content graphs, dumps both mirrors, reloads, and finds the record only in the target, `check-links` clean, and the links by id from both graphs and from the threads graph still resolving.",
+    "parent": "BlockNode:00ECNCDFBG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMZKNTG003",
+    "@type": "BlockNode",
+    "title": "**The ring in `closeDb`**",
+    "text": "**The ring in `closeDb`**: The same change made `closeDb` drop content graphs that point at each other together, by `Engine.dropGraphs`, where it had kept them undropped and left their records in the old store after a reload.",
+    "parent": "BlockNode:00ECNCDFBG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMZKNTG004",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EEMZKNTG004:links:Link:00EEMZKNV8000",
+        "@type": "Link",
+        "target": "BlockNode:00E8NEKWX0007",
+        "props": [
+          {
+            "@id": "BlockNode:00EEMZKNTG004:links:Link:00EEMZKNV8000:props:StringProp:00EEMZKNV8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "91"
+          }
+        ]
+      }
+    ],
+    "title": "**The first use**",
+    "text": "**The first use**: The concept map moved into the graph `concepts.aperas.prj` with it (see [Concept graphs](aperas://id/BlockNode:00E8NEKWX0007)): the `Lessons` block went under the new document with its subtree and its ids unchanged.",
+    "parent": "BlockNode:00ECNCDFBG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMZKNTR000",
+    "@type": "BlockNode",
+    "title": "**Records of the old move**",
+    "text": "**Records of the old move**: The move before this change affected no graph, so no block holds its record in one graph and its container in another, and no repair of old records is built.",
+    "parent": "BlockNode:00ECNCDFBG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMZT8YR001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEMZT8YR001:props:StringProp:00EEMZT8Z0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEMZT8YR001:props:StringProp:00EEMZT8Z0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**By the HTTP API**",
+    "text": "**By the HTTP API**: It creates a graph under `<project>/graphs/<graphId>/` with a record in the catalog file `aperas.catalog.json`, and it does not write `aperas.config.json`.",
+    "parent": "BlockNode:00ECNCEMM8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMZT8YR002",
+    "@type": "BlockNode",
+    "title": "**At a chosen place**",
+    "text": "**At a chosen place**: A graph in a folder that the project chooses is made by a record in `graphs` of the config and a mirror folder with its `aperas.graph.json`, and the service reads it after a stop and a start. The concepts graph is at `AperasKG/concepts` this way, with the id `concepts.aperas.prj`.",
+    "parent": "BlockNode:00ECNCEMM8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0CAV0000",
+    "@type": "BlockNode",
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved (2026-12-20), built and verified in 0.5.2. The concept map is a graph of its own, `concepts.aperas.prj`, and the links into it point at it.",
+    "parent": "BlockNode:00ECMVWFRG001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EEN0DN0G001",
+      "BlockNode:00EEN0DN0G002",
+      "BlockNode:00EEN0DN0G003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EEN0DN0G001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEN0DN0G001:props:StringProp:00EEN0DN0R000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEN0DN0G001:props:StringProp:00EEN0DN0R001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**The graph**",
+    "text": "**The graph**: The service was stopped with the config unchanged, the config got a second record `AperasKG/concepts/{Apeiron,artifacts}` and `default: kg.aperas.prj`, and the mirror got its `aperas.graph.json` with the graph id. The service started with four graphs and was restarted once more to check the load.",
+    "parent": "BlockNode:00EEN0CAV0000",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0DN0G002",
+    "@type": "BlockNode",
+    "title": "**The move**",
+    "text": "**The move**: `concepts.md` was ingested into `concepts.aperas.prj` as a heading, and the `Lessons` block (`BlockNode:00EBW0CEFR002`, with its subtree and its ids) was moved under it. The three links into the old document were repointed to `ArtifactNode:00EEMWSDN0000`, the old artifact was removed and its projection file deleted by hand, and `aperas check-links` reports 0 discrepancies after the move and after the restart.",
+    "parent": "BlockNode:00EEN0CAV0000",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0DN0G003",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EEN0DN0G003:links:Link:00EEN0DN0R002",
+        "@type": "Link",
+        "target": "BlockNode:00ECMVZZPR001",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN0DN0G003:links:Link:00EEN0DN0R002:props:StringProp:00EEN0DN0R003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "102"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EEN0DN0G003:links:Link:00EEN0DN0R004",
+        "@type": "Link",
+        "target": "BlockNode:00CR3XH5DG000",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN0DN0G003:links:Link:00EEN0DN0R004:props:StringProp:00EEN0DN0R005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "249"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EEN0DN0G003:links:Link:00EEN0DN0R006",
+        "@type": "Link",
+        "target": "BlockNode:00E8NEKWX0007",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN0DN0G003:links:Link:00EEN0DN0R006:props:StringProp:00EEN0DN0R007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "312"
+          }
+        ]
+      }
+    ],
+    "title": "**The skills**",
+    "text": "**The skills**: They name the document `concepts.md` and not its graph, which keeps them general (see [A text that ships to every project names nothing of this repository's own](aperas://id/BlockNode:00ECMVZZPR001)). The design says where it is, in [the Concepts Doc](aperas://id/BlockNode:00CR3XH5DG000) and in [Concept graphs](aperas://id/BlockNode:00E8NEKWX0007).",
+    "parent": "BlockNode:00EEN0CAV0000",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0H330001",
+    "@type": "BlockNode",
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved (2026-12-20), built and verified in 0.5.2. `caches/crashMove.test.ts` has three cases in the `caches` suite, and `npm run verify` passes all five suites with them.",
+    "parent": "BlockNode:00ECPC3DZ0001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EEN0H330002",
+      "BlockNode:00EEN0H330003",
+      "BlockNode:00EEN0H330004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EEN0H330002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEN0H330002:props:StringProp:00EEN0H338000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEN0H330002:props:StringProp:00EEN0H338001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**A crash between the two graphs' files**",
+    "text": "**A crash between the two graphs' files**: A real service killed by `APERAS_TEST_CRASH_AT=after-rename:<n>` after a cross-graph move leaves the id in both files. A plain start is refused and names the id, `--start-anyway` keeps the receiver's copy and side-files the other, the flush leaves the id once in the receiver's file, and a plain start after is clean.",
+    "parent": "BlockNode:00EEN0H330001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0H330003",
+    "@type": "BlockNode",
+    "title": "**A refused receiver**",
+    "text": "**A refused receiver**: The receiver's file changed on disk, the flush is refused, and the source's file is byte-identical and still holds the record.",
+    "parent": "BlockNode:00EEN0H330001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0H330004",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EEN0H330004:links:Link:00EEN0H33G000",
+        "@type": "Link",
+        "target": "BlockNode:00EEMQMHQ0002",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN0H330004:links:Link:00EEN0H33G000:props:StringProp:00EEN0H33G001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "151"
+          }
+        ]
+      }
+    ],
+    "title": "**The stale entry**",
+    "text": "**The stale entry**: A crash after the receiver's ArtifactNode file warns once, and after a flush the second start logs no line that names the id (see [The states of a crash](aperas://id/BlockNode:00EEMQMHQ0002)).",
+    "parent": "BlockNode:00EEN0H330001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0MXNG001",
+    "@type": "BlockNode",
+    "title": "**A move across graphs left the record in the source graph**",
+    "text": "**A move across graphs left the record in the source graph**: Resolved (2026-12-20). `insert <node> --after <anchor>` with an anchor in another graph wrote the id into the `children` of the target host and left the record in the source graph's `BlockNode.jsonld`.",
+    "parent": "BlockNode:00CF1WZ4JG00J",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EEN0MXNG002",
+      "BlockNode:00EEN0MXNG003",
+      "BlockNode:00EEN0MXNG004",
+      "BlockNode:00EEN0MXNG005"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EEN0MXNG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEN0MXNG002:props:StringProp:00EEN0MXPG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEN0MXNG002:props:StringProp:00EEN0MXPG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: Found 2026-12-17 by the Coder's trial in a scratch project, and judged broken by the user the same day. The moved block kept its id, its subtree and its links, and `check-links` stayed clean, but the records stayed in the source graph's file, the top block lost its `parent`, and the target's file only named ids it did not hold. Both mirrors loaded together, and neither held a complete graph alone.",
+    "parent": "BlockNode:00EEN0MXNG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0MXNG003",
+    "@type": "BlockNode",
+    "title": "**Cause**",
+    "text": "**Cause**: The engine keeps one map from id to record, each record carried a fixed `graph`, and the mirror writer writes a graph's file from the records of that graph. A cross-graph insert changed the list of the host and nothing else.",
+    "parent": "BlockNode:00EEN0MXNG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0MXNG004",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EEN0MXNG004:links:Link:00EEN0MXPG002",
+        "@type": "Link",
+        "target": "BlockNode:00ECNCDFBG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN0MXNG004:links:Link:00EEN0MXPG002:props:StringProp:00EEN0MXPG003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "71"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EEN0MXNG004:links:Link:00EEN0MXPG004",
+        "@type": "Link",
+        "target": "BlockNode:00ECNCDFD8001",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN0MXNG004:links:Link:00EEN0MXPG004:props:StringProp:00EEN0MXPG005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "138"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolution**",
+    "text": "**Resolution**: Resolved (2026-12-20), built and verified in 0.5.2, as [Moving to another graph](aperas://id/BlockNode:00ECNCDFBG001) and [A move across graphs](aperas://id/BlockNode:00ECNCDFD8001) set out. The record moves with its subtree into the target graph's file and leaves the source's, and an ArtifactNode and a folder are still not moved by `insert`.",
+    "parent": "BlockNode:00EEN0MXNG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0MXNG005",
+    "@type": "BlockNode",
+    "title": "**Filed late**",
+    "text": "**Filed late**: No entry was filed when it was found. The decision and the survey are in the Freeflow of `discussion/packaging.md`, and this entry records them at the finishing turn of the task.",
+    "parent": "BlockNode:00EEN0MXNG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0PMVG001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EEN0PMVG001:links:Link:00EEN0PMW0000",
+        "@type": "Link",
+        "target": "BlockNode:00EEMQMHQ0002",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN0PMVG001:links:Link:00EEN0PMW0000:props:StringProp:00EEN0PMW0001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "562"
+          }
+        ]
+      }
+    ],
+    "title": "**Found again (2026-12-17)**",
+    "text": "**Found again (2026-12-17)**: The Coder's survey of the crash states of a move could not cut inside the source graph's files, since the hook counts files from 1 within one graph's write and the receiver, written first, takes every `n` up to 3. It built the source states by hand from the files of a clean flush, which is exact because a flush writes each file whole. A name of the graph in the variable (for instance `after-rename:<graph>:<n>`) would let a test of the state where the source's ArtifactNode file is written and its BlockNode file is not (S3, see [The states of a crash](aperas://id/BlockNode:00EEMQMHQ0002)) be real.",
+    "parent": "BlockNode:00EAJ5XJP800B",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0TEG0001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEN0TEG0001:props:StringProp:00EEN0TEG8005",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEN0TEG0001:props:StringProp:00EEN0TEG8006",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**A config change under a running service is refused with a text that names no restart**",
+    "text": "**A config change under a running service is refused with a text that names no restart**: Open, filed 2026-12-20. Found 2026-12-17 by the Coder in a scratch project: the config of a running service got a second graph, and every command then refused.",
+    "parent": "BlockNode:00CF2AEAX0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EEN0TEG0002",
+      "BlockNode:00EEN0TEG8000",
+      "BlockNode:00EEN0TEG8001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EEN0TEG0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEN0TEG0002:props:StringProp:00EEN0TEG8007",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEN0TEG0002:props:StringProp:00EEN0TEG8008",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Symptom**",
+    "text": "**Symptom**: `reload`, `service restart`, `service stop` and `tree` all refuse with a project-mismatch text that says the service serves another project and that `runtimeDir` or `httpPort` must be set. It does not say that the config changed or that a stop and a start are needed.",
+    "parent": "BlockNode:00EEN0TEG0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0TEG8000",
+    "@type": "BlockNode",
+    "title": "**What works**",
+    "text": "**What works**: Put the old config back, run `aperas service stop`, put the new config in, run `aperas service start`. The service reads the list of graphs once, so `reload` cannot add a graph.",
+    "parent": "BlockNode:00EEN0TEG0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0TEG8001",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: The refusal says that the config changed since the service started and that a stop and a start of the service are needed.",
+    "parent": "BlockNode:00EEN0TEG0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0TEG8002",
+    "@type": "BlockNode",
+    "title": "**`tsc --noEmit` reports one unused parameter in the service**",
+    "text": "**`tsc --noEmit` reports one unused parameter in the service**: Open, filed 2026-12-20. `tsc --noEmit -p packages/cli` reports `service.ts(135,38): 'req' is declared but its value is never read`, in `wordResolveRefusals`.",
+    "parent": "BlockNode:00CF2AEAX0002",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EEN0TEG8003",
+      "BlockNode:00EEN0TEG8004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EEN0TEG8003",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEN0TEG8003:props:StringProp:00EEN0TEGG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEN0TEG8003:props:StringProp:00EEN0TEGG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Found**",
+    "text": "**Found**: By the Coder in its Turns 4 and 7 of the concepts-graph task, before and after its changes, so it is not from them. `npm run verify` passes with it.",
+    "parent": "BlockNode:00EEN0TEG8002",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN0TEG8004",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: `tsc --noEmit -p packages/cli` reports nothing, or the design says the check is not run.",
+    "parent": "BlockNode:00EEN0TEG8002",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN10YMR001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EEN10YMR001:links:Link:00EEN10YN0004",
+        "@type": "Link",
+        "target": "BlockNode:00ECNCDFBG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN10YMR001:links:Link:00EEN10YN0004:props:StringProp:00EEN10YN8000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "258"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EEN10YMR001:links:Link:00EEN10YN8001",
+        "@type": "Link",
+        "target": "BlockNode:00ECNCDFD8001",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN10YMR001:links:Link:00EEN10YN8001:props:StringProp:00EEN10YN8002",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "436"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EEN10YMR001:links:Link:00EEN10YN8003",
+        "@type": "Link",
+        "target": "BlockNode:00EEN0MXNG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN10YMR001:links:Link:00EEN10YN8003:props:StringProp:00EEN10YN8004",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "605"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00EEN10YMR001:props:StringProp:00EEN10YN0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEN10YMR001:props:StringProp:00EEN10YN0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**A move to another graph**",
+    "text": "**A move to another graph**: A block moved by `insert --after` to a host in another graph carries its record, its subtree and its embedded nodes into the `BlockNode.jsonld` of the target graph and out of the source's, with ids and links by id unchanged (see [Moving to another graph](aperas://id/BlockNode:00ECNCDFBG001)). The flush writes the receiving graph first, so a crash leaves the record in both files and never in neither (see [A move across graphs](aperas://id/BlockNode:00ECNCDFD8001)). Before it, found by a trial in a scratch project on 2026-12-17, the record stayed in the source graph (see [the issue](aperas://id/BlockNode:00EEN0MXNG001)), and the same change made `closeDb` drop content graphs that point at each other together.",
+    "parent": "BlockNode:00ECKMNX00001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN10YMR002",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EEN10YMR002:links:Link:00EEN10YN8005",
+        "@type": "Link",
+        "target": "BlockNode:00ECPC0PD0001",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN10YMR002:links:Link:00EEN10YN8005:props:StringProp:00EEN10YN8006",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "337"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EEN10YMR002:links:Link:00EEN10YN8007",
+        "@type": "Link",
+        "target": "BlockNode:00EEMQMHQ0002",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN10YMR002:links:Link:00EEN10YN8007:props:StringProp:00EEN10YN8008",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "621"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EEN10YMR002:links:Link:00EEN10YN8009",
+        "@type": "Link",
+        "target": "BlockNode:00ECPC3DZ0001",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN10YMR002:links:Link:00EEN10YN8009:props:StringProp:00EEN10YN800A",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "743"
+          }
+        ]
+      }
+    ],
+    "title": "**A repeated id under `--start-anyway`**",
+    "text": "**A repeated id under `--start-anyway`**: An id carried by two documents keeps the copy whose `parent` names a container that holds it, and the other goes to the side file. When both copies fit, as after a crash between the two graphs' files, the file modified last decides for the top block, and a descendant follows its top block (see [A repeated id](aperas://id/BlockNode:00ECPC0PD0001)). The load warns once for each top block, in a conditional form, since it cannot tell the source's copy from the receiver's, and a load that drops a container entry for an id recorded in another graph marks that graph changed (see [The states of a crash](aperas://id/BlockNode:00EEMQMHQ0002)). The test of the flush order and of the refused receiver is [resolved](aperas://id/BlockNode:00ECPC3DZ0001).",
+    "parent": "BlockNode:00ECKMNX00001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN10YMR003",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EEN10YMR003:links:Link:00EEN10YN800B",
+        "@type": "Link",
+        "target": "BlockNode:00ECMVWFRG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN10YMR003:links:Link:00EEN10YN800B:props:StringProp:00EEN10YN800C",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "215"
+          }
+        ]
+      }
+    ],
+    "title": "**The concepts graph**",
+    "text": "**The concepts graph**: The graph `concepts.aperas.prj` is in `AperasKG/concepts`, the id of the default graph is `kg.aperas.prj`, and the `Lessons` block of `concepts.md` moved into the new graph with its ids (see [the issue](aperas://id/BlockNode:00ECMVWFRG001)).",
+    "parent": "BlockNode:00ECKMNX00001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EEN10YMR004",
+      "BlockNode:00EEN10YMR005"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EEN10YMR004",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EEN10YMR004:links:Link:00EEN10YN800D",
+        "@type": "Link",
+        "target": "BlockNode:00ECNCEMM8001",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN10YMR004:links:Link:00EEN10YN800D:props:StringProp:00EEN10YNG000",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "296"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00EEN10YMR004:props:StringProp:00EEN10YN0002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEN10YMR004:props:StringProp:00EEN10YN0003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**What the surveys found**",
+    "text": "**What the surveys found**: A graph's folder needs `aperas.graph.json` with `graphId` and `storedShape`, the kind files and a sibling `artifacts/` folder. No CLI verb creates a second graph, and the HTTP API makes one under `graphs/<id>/` with a catalog record and does not write the config (see [A second content graph](aperas://id/BlockNode:00ECNCEMM8001)).",
+    "parent": "BlockNode:00EEN10YMR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN10YMR005",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EEN10YMR005:links:Link:00EEN10YNG001",
+        "@type": "Link",
+        "target": "BlockNode:00ECNCEMQR001",
+        "props": [
+          {
+            "@id": "BlockNode:00EEN10YMR005:links:Link:00EEN10YNG001:props:StringProp:00EEN10YNG002",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "285"
+          }
+        ]
+      }
+    ],
+    "title": "**Folders and ids**",
+    "text": "**Folders and ids**: A graph folder inside another graph's folder is accepted, and a change of `graphs` in the config needs a stop and a start of the service. Setting the id of the default graph changes only the addresses that commands print, and `aperas://tree/…` still resolves (see [The id of the default graph](aperas://id/BlockNode:00ECNCEMQR001)).",
+    "parent": "BlockNode:00EEN10YMR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN2YZA8001",
+    "@type": "BlockNode",
+    "title": "**Commit refused by the auto mode classifier (2026-12-21)**",
+    "text": "**Commit refused by the auto mode classifier (2026-12-21)**: The orchestrator's `git commit` of the code repository and of the graph repository was refused twice with the reason \"Destructive or Unwanted Actions\", once in a chain that also moved the tag `v0.5.2` with `git tag -f` and once for the two commits alone.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EEN2YZA8002",
+      "BlockNode:00EEN2YZAG000"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EEN2YZA8002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEN2YZA8002:props:StringProp:00EEN2YZAR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEN2YZA8002:props:StringProp:00EEN2YZAR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Handling**",
+    "text": "**Handling**: Target checked before the retry (nothing committed, the staged state intact: 20 files in each repository); retried once without the tag; refused again, so stopped and reported to the user, who commits, moves the tag and publishes.",
+    "parent": "BlockNode:00EEN2YZA8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN2YZAG000",
+    "@type": "BlockNode",
+    "title": "**State left**",
+    "text": "**State left**: Both repositories are staged with the release content, the tarballs are in `~/aperas-release-0.5.2`, and the tag `v0.5.2` still points at the first release commit.",
+    "parent": "BlockNode:00EEN2YZA8001",
     "type": "listItem",
     "children": []
   }

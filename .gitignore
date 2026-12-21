@@ -1,5 +1,5 @@
 *.bundle
 *.tar.gz
 snapshots/
-Apeiron/.state/
+**/Apeiron/.state/
 artifacts/.threads/

@@ -130,7 +130,22 @@ Seven are open: the runtime prefix of `aperas check-links`, a misplaced insert a
   - **Symptom**: <a name='id/BlockNode:00ECKNZ1Z0002' class='aperas-anchor aperas-id'></a> `aperas search` is an unknown command, and no other verb finds a block by its text. An agent that has a phrase and no id greps the mirror JSON (`<apeiron>/BlockNode.jsonld`) by script after a flush, which reads a stale file and returns raw records and not the tree position.
   - **Wanted**: <a name='id/BlockNode:00ECKNZ1Z0003' class='aperas-anchor aperas-id'></a> A verb that takes a text (or pattern) and an optional graph or subtree, and prints each matching block with its id, kind and path in the tree.
   - **Closing condition**: <a name='id/BlockNode:00ECKNZ1Z0004' class='aperas-anchor aperas-id'></a> A test searches for a phrase of a live block and gets its id and path from one call, with no flush and no mirror read.
-  - **Source**: <a name='id/BlockNode:00ECKNZ1Z0005' class='aperas-anchor aperas-id'></a> The release of 0.5.2, 2026-12-17, where the stale wording was found by grepping the mirror.
+  - **Source**: <a name='id/BlockNode:00ECKNZ1Z0005' class='aperas-anchor aperas-id'></a> The release of 0.5.2, 2026-12-17, where `aperas search` was tried and refused as an unknown command.
+- **No verb deletes the projection file of a removed document**: <a name='id/BlockNode:00ECNCGKVG001' class='aperas-anchor aperas-id'></a> Open, filed 2026-12-17. `aperas remove <document>` tombstones the document and the projection file stays on disk until it is deleted by hand.
+  
+  - **Symptom**: <a name='id/BlockNode:00ECNCGKVG002' class='aperas-anchor aperas-id'></a> After a document is removed, for example when its content was moved into another graph, its old file under the projection folder remains.
+  - **Decision**: <a name='id/BlockNode:00ECNCGKVG003' class='aperas-anchor aperas-id'></a> Not decided. A flag such as `remove --file` is a possible convenience, and it is not part of the fix of the move across graphs.
+  - **Closing condition**: <a name='id/BlockNode:00ECNCGKVG004' class='aperas-anchor aperas-id'></a> A verb removes the projection file with the document, or the design says the file is deleted by hand.
+
+- **A config change under a running service is refused with a text that names no restart**: <a name='id/BlockNode:00EEN0TEG0001' class='aperas-anchor aperas-id'></a> Open, filed 2026-12-20. Found 2026-12-17 by the Coder in a scratch project: the config of a running service got a second graph, and every command then refused.
+  
+  - **Symptom**: <a name='id/BlockNode:00EEN0TEG0002' class='aperas-anchor aperas-id'></a> `reload`, `service restart`, `service stop` and `tree` all refuse with a project-mismatch text that says the service serves another project and that `runtimeDir` or `httpPort` must be set. It does not say that the config changed or that a stop and a start are needed.
+  - **What works**: <a name='id/BlockNode:00EEN0TEG8000' class='aperas-anchor aperas-id'></a> Put the old config back, run `aperas service stop`, put the new config in, run `aperas service start`. The service reads the list of graphs once, so `reload` cannot add a graph.
+  - **Closing condition**: <a name='id/BlockNode:00EEN0TEG8001' class='aperas-anchor aperas-id'></a> The refusal says that the config changed since the service started and that a stop and a start of the service are needed.
+- **`tsc --noEmit` reports one unused parameter in the service**: <a name='id/BlockNode:00EEN0TEG8002' class='aperas-anchor aperas-id'></a> Open, filed 2026-12-20. `tsc --noEmit -p packages/cli` reports `service.ts(135,38): 'req' is declared but its value is never read`, in `wordResolveRefusals`.
+  
+  - **Found**: <a name='id/BlockNode:00EEN0TEG8003' class='aperas-anchor aperas-id'></a> By the Coder in its Turns 4 and 7 of the concepts-graph task, before and after its changes, so it is not from them. `npm run verify` passes with it.
+  - **Closing condition**: <a name='id/BlockNode:00EEN0TEG8004' class='aperas-anchor aperas-id'></a> `tsc --noEmit -p packages/cli` reports nothing, or the design says the check is not run.
 
 ## Sub-Parts <a name='id/BlockNode:00CF2AEAX0004' class='aperas-anchor aperas-id'></a>
 

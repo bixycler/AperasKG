@@ -1,10 +1,4 @@
----
-description: The concept map shared across every concern: vocabulary, patterns and lessons promoted up from discussion and from the threads.
----
-
-# Concepts <a name='id/BlockNode:00EBW0CEFR001' class='aperas-anchor aperas-id'></a>
-
-The vocabulary and relationships the work keeps reusing, promoted up from discussion and from the agent threads, as [the Concepts Doc](design/documentation.md#id/BlockNode:00CR3XH5DG000) describes. Recurring patterns are filed as sections of their own, and lessons go under `Lessons`.
+# Concepts <a name='id/BlockNode:00EEMWSDQ8001' class='aperas-anchor aperas-id'></a>
 
 ## Lessons <a name='id/BlockNode:00EBW0CEFR002' class='aperas-anchor aperas-id'></a>
 
@@ -12,7 +6,7 @@ A lesson is something a task taught that a later task should not have to learn a
 
 ### From Aperas <a name='id/BlockNode:00EBW0CEFR003' class='aperas-anchor aperas-id'></a>
 
-Lessons from working on Aperas itself, folded up from the Grapher and Coder threads when a task finishes ([Folding](design/aperas-skill.md#id/BlockNode:00EBW0G8ZG001)).
+Lessons from working on Aperas itself, folded up from the Grapher and Coder threads when a task finishes ([Folding](../kg.aperas.prj/design/aperas-skill.md#id/BlockNode:00EBW0G8ZG001)).
 
 - **A scratch directory may be RAM**: <a name='id/BlockNode:00EBW5S2E0001' class='aperas-anchor aperas-id'></a> On this machine the session's scratch directory is a tmpfs, so a large generated data set written there takes memory and not disk. Check the filesystem of the directory (`df`) before the first large file, and not after the machine starts to swap.
 - **A byte shift in JavaScript truncates to 32 bits**: <a name='id/BlockNode:00EBW5S2E8000' class='aperas-anchor aperas-id'></a> A memory probe that turned bytes into megabytes with `>> 20` overflowed past 2 GiB and reported nonsense. Divide instead.
@@ -51,3 +45,8 @@ Lessons from working on Aperas itself, folded up from the Grapher and Coder thre
 - **A wait sent in parallel with other calls is not a wait**: <a name='id/BlockNode:00ECK2S8QR003' class='aperas-anchor aperas-id'></a> Several 20-second polls went out as parallel calls and returned at the same instant. Send a wait alone, or after the call it waits for.
 - **A delta is built from the checker's own units**: <a name='id/BlockNode:00ECKSABMR001' class='aperas-anchor aperas-id'></a> The drift report cuts every unit to 100 characters, so copying a delta from the report loses text. Read the units with the checker's own functions (`file_units`, `recorded_roots`) and write each one whole, one per block, with the `Supersedes:` line of the unit it replaces. A superseded unit of 40 characters or fewer, such as the Status line of a short skill, is skipped by the added side and still needs its own `Supersedes:` block, or the dropped side reports it.
 - **A text that ships to every project names nothing of this repository's own**: <a name='id/BlockNode:00ECMVZZPR001' class='aperas-anchor aperas-id'></a> A reference written from this repository's graph carried `From Aperas`, a concept map and the id of one `ArtifactNode`, which a user project does not have. The text of a shipped skill is general, and what only this repository has stays in its own graph; read the real documents before writing a rule from a design, since the design gave `#` where the documents use `##`.
+
+- **A state made by hand for a test takes every file the operation writes, with its times**: <a name='id/BlockNode:00EEN14G3R001' class='aperas-anchor aperas-id'></a> A crash state built from one file of the receiver was not the state of the move, since a move writes the ArtifactNode file as well, and a `cpSync` without `preserveTimestamps` gave every file one time, so every state read as rejected. Copy the whole directory, keep the times, and name in the test which files the operation writes.
+- **Two mirrors made for a move test share no slug path**: <a name='id/BlockNode:00EEN14G3R002' class='aperas-anchor aperas-id'></a> A move into a graph that holds a block of the same title path is refused by the check of the slug path, and the refusal was first read as a crash state, in two turns running. Give the moved block a title of its own in the fixture, and read the refusal text before reading a state.
+- **A package is built after the last edit of what it holds**: <a name='id/BlockNode:00EEN14G3R003' class='aperas-anchor aperas-id'></a> The tarball holds `CHANGELOG.md`, so a changelog reworded after the pack made a second pack necessary. Edit the changelog first, then pack.
+- **Several inserts after one anchor come out in reverse**: <a name='id/BlockNode:00EEN14G3R004' class='aperas-anchor aperas-id'></a> Two inserts made one after the other with the same anchor landed before the closing item of the issue in reverse order, and two moves put them right. Insert the items in one call, in the order they should read, and read the tree after.

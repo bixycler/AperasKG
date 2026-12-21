@@ -1,0 +1,520 @@
+[
+  {
+    "@id": "BlockNode:00EBW0CEFR002",
+    "@type": "BlockNode",
+    "title": "## Lessons",
+    "text": "A lesson is something a task taught that a later task should not have to learn again. The tree under each heading has no fixed depth and no size limit, and a lesson is a list item with a short lead-in term and the lesson after the colon.",
+    "parent": "BlockNode:00EEMWSDQ8001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBW0CEFR003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW0CEFR003",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EBW0CEFR003:links:Link:00EBW0J8K0000",
+        "@type": "Link",
+        "target": "BlockNode:00EBW0G8ZG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EBW0CEFR003:links:Link:00EBW0J8K0000:props:StringProp:00EBW0J8K0001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "106"
+          }
+        ]
+      }
+    ],
+    "title": "### From Aperas",
+    "text": "Lessons from working on Aperas itself, folded up from the Grapher and Coder threads when a task finishes ([Folding](aperas://id/BlockNode:00EBW0G8ZG001)).",
+    "parent": "BlockNode:00EBW0CEFR002",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBW5S2E0001",
+      "BlockNode:00EBW5S2E8000",
+      "BlockNode:00EBW5S2E8001",
+      "BlockNode:00EBX0SAAR001",
+      "BlockNode:00EBX0SAAR002",
+      "BlockNode:00EBX5AFZG001",
+      "BlockNode:00EBX5AFZG002",
+      "BlockNode:00EBX5AFZG003",
+      "BlockNode:00EBX5AFZG004",
+      "BlockNode:00EBX91R20000",
+      "BlockNode:00EBX91R20001",
+      "BlockNode:00EBX91R20002",
+      "BlockNode:00EBX91R20003",
+      "BlockNode:00EBX91R20004",
+      "BlockNode:00EBX91R20005",
+      "BlockNode:00EBZAYKN0001",
+      "BlockNode:00ECKMS9X8001",
+      "BlockNode:00ECKMS9X8002",
+      "BlockNode:00EBZD4H60001",
+      "BlockNode:00EBZD4H60002",
+      "BlockNode:00EBZD4H60003",
+      "BlockNode:00EBZD4H60004",
+      "BlockNode:00EBZD4H60005",
+      "BlockNode:00EBZD4H60006",
+      "BlockNode:00ECK0GC1R001",
+      "BlockNode:00ECK0GBY8001",
+      "BlockNode:00ECK2S8QR001",
+      "BlockNode:00ECK2S8QR002",
+      "BlockNode:00ECK2S8QR003",
+      "BlockNode:00ECKSABMR001",
+      "BlockNode:00ECMVZZPR001",
+      "BlockNode:00EEN14G3R001",
+      "BlockNode:00EEN14G3R002",
+      "BlockNode:00EEN14G3R003",
+      "BlockNode:00EEN14G3R004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EBW5S2E0001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBW5S2E0001:props:StringProp:00EBW5S2E8002",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBW5S2E0001:props:StringProp:00EBW5S2E8003",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**A scratch directory may be RAM**",
+    "text": "**A scratch directory may be RAM**: On this machine the session's scratch directory is a tmpfs, so a large generated data set written there takes memory and not disk. Check the filesystem of the directory (`df`) before the first large file, and not after the machine starts to swap.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW5S2E8000",
+    "@type": "BlockNode",
+    "title": "**A byte shift in JavaScript truncates to 32 bits**",
+    "text": "**A byte shift in JavaScript truncates to 32 bits**: A memory probe that turned bytes into megabytes with `>> 20` overflowed past 2 GiB and reported nonsense. Divide instead.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBW5S2E8001",
+    "@type": "BlockNode",
+    "title": "**Check an instrument against a known value first**",
+    "text": "**Check an instrument against a known value first**: A probe that matched the `tsx` launcher by name read the launcher's default heap of 2096 MB as the service's own, a driver marked runs that ended normally as died because its final liveness check was wrong, and a memory sampler was blind while the event loop was blocked. A smoke run against a known figure caught the first, and the peaks came from `VmHWM` and not from the sampler.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBX0SAAR001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBX0SAAR001:props:StringProp:00EBX0SAB8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBX0SAAR001:props:StringProp:00EBX0SAB8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**A long measurement writes its output as it goes**",
+    "text": "**A long measurement writes its output as it goes**: A benchmark that recorded its results only at the end of each cell looked silent for the 15 minutes of its slowest cell, and a wrong key in the analysis script cost one more scan of a few minutes. Write one line per step as soon as it is known, and run the analysis on a small sample before the long scan.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBX0SAAR002",
+    "@type": "BlockNode",
+    "title": "**A bare block id does not resolve as a link**",
+    "text": "**A bare block id does not resolve as a link**: A decision link written as `BlockNode:...` was stored as text. Write the full form `aperas://id/BlockNode:...` and read the result back with `aperas show --text`.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBX5AFZG001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBX5AFZG001:props:StringProp:00EBX5AFZR000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBX5AFZG001:props:StringProp:00EBX5AFZR001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**A quiet machine is tested by the CPU use of other processes**",
+    "text": "**A quiet machine is tested by the CPU use of other processes**: The one-minute load average stays above 1 after your own previous run, so a rule \"load below 1\" never lets the next run start, and the first frame of `top` is an average since an earlier instant. Read `vmstat 1 2` or the second frame of `top -bn2 -d2`, start a run only when no other process uses more than 10% of a core and the machine is mostly idle, and start nothing of your own, a smoke run included, before the test has passed.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBX5AFZG002",
+    "@type": "BlockNode",
+    "title": "**Removing a block that others link to breaks their provenance**",
+    "text": "**Removing a block that others link to breaks their provenance**: Removing two Open items of a design tombstoned the targets of three \"Promoted to\" links. Read `aperas backlinks` of a block before a remove, and if links point to it, revive it, or reword it and move it, which keeps its id.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBX5AFZG003",
+    "@type": "BlockNode",
+    "title": "**An insert with a wrong anchor or flag still succeeds, in the wrong place**",
+    "text": "**An insert with a wrong anchor or flag still succeeds, in the wrong place**: `insert <node> --after <heading>` made the node a sibling of the heading and not its child, and an invalid flag made a plain insert under the wrong parent. Read the tree around the result after an insert, and move the node when it landed wrong.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBX5AFZG004",
+    "@type": "BlockNode",
+    "title": "**A count in an earlier Report is not a count of the live tree**",
+    "text": "**A count in an earlier Report is not a count of the live tree**: A Report gave 18 pointer items and 7 more where the live tree held 15 and 8. Recount from the live tree before a later turn relies on a number.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBX91R20000",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBX91R20000:props:StringProp:00EBX91R20006",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBX91R20000:props:StringProp:00EBX91R20007",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**A link to an id that does not exist yet refuses the whole insert**",
+    "text": "**A link to an id that does not exist yet refuses the whole insert**: An insert that names an issue or a design block before it exists stores nothing and reports `Refusing to store 1 link(s)`. Create the target first, read its id, and write the link in the insert that follows.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBX91R20001",
+    "@type": "BlockNode",
+    "title": "**An empty body or an open standard input turns an insert into a move**",
+    "text": "**An empty body or an open standard input turns an insert into a move**: A heredoc with an empty body, or `insert <id> --parent ...` run without closing standard input, moved a node or hung. Put a body in every insert, give a move `--after <sibling> < /dev/null`, and read the tree after it.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBX91R20002",
+    "@type": "BlockNode",
+    "title": "**A text-only update replaces the whole text of the block**",
+    "text": "**A text-only update replaces the whole text of the block**: An update that left out the bold lead-in made the block's title the bare id, and an update of an artifact with piped frontmatter and no body removed its text. Pipe the complete text (the lead-in, or the frontmatter with the body) and read the block back with `aperas show --text`.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBX91R20003",
+    "@type": "BlockNode",
+    "title": "**A filtered look at test output hides the failures**",
+    "text": "**A filtered look at test output hides the failures**: A `grep` on the wrong words hid the failures of the commit suite, and a `grep | head` cut the summary lines, so a verification run was repeated. Read the whole output of a verification run, or its summary lines by their exact marker, before judging it.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBX91R20004",
+    "@type": "BlockNode",
+    "title": "**A timing of a command that fails times the failure**",
+    "text": "**A timing of a command that fails times the failure**: Five runs of an `insert` under an ambiguous parent measured the refusal and not the write. Check the output of the first timed run before the series, and time only a command that succeeds.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBX91R20005",
+    "@type": "BlockNode",
+    "title": "**One failing run proves nothing about an intermittent failure**",
+    "text": "**One failing run proves nothing about an intermittent failure**: A failure seen once under `/dev/null` was taken for a failure of that form only, and a loop showed it under every form. Repeat a run in a loop before a note says when it fails.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBZAYKN0001",
+    "@type": "BlockNode",
+    "title": "**A reload rule needs a trigger the agent can see**",
+    "text": "**A reload rule needs a trigger the agent can see**: After a compaction the orchestrator reloaded its skills only when the user pointed it out, although the rule stood in its memory, its skill and the summary. The skill said to reload \"before the first graph write\", the turn needed only reads, and the agent judged the rule not yet due. Write such a rule against an event visible at the top of the context, here a compaction notice, which makes the reload the first call of the turn, before any reply, read or write.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBZD4H60001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EBZD4H60001:props:StringProp:00EBZD4H68000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EBZD4H60001:props:StringProp:00EBZD4H68001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**A fake service in the test process stops answering under a synchronous child call**",
+    "text": "**A fake service in the test process stops answering under a synchronous child call**: A fake service that ran inside the test process, with the binary under test run by `spawnSync`, blocked the event loop. The fake never answered, so every case read \"busy\", and `strace` showed that the connect had succeeded. Run the fake in a process of its own, or start the child without blocking.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBZD4H60002",
+    "@type": "BlockNode",
+    "title": "**A `git add` of a directory stages the files of others**",
+    "text": "**A `git add` of a directory stages the files of others**: `git add` of a tests directory also staged files of earlier turns that were still unstaged. Stage the files you changed by name, and read `git diff --cached --stat` before the Report.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBZD4H60003",
+    "@type": "BlockNode",
+    "title": "**A golden recorded with a case filter keeps only the filtered cases**",
+    "text": "**A golden recorded with a case filter keeps only the filtered cases**: `APERAS_GOLDEN_WRITE=1` with `--case` overwrote the golden file with the cases that ran. Record with no filter, and read the diff of the file before staging it.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBZD4H60004",
+    "@type": "BlockNode",
+    "title": "**A variable of the session changes what a program prints or leaves behind**",
+    "text": "**A variable of the session changes what a program prints or leaves behind**: `APERAS_MACHINE_NUMBER=0` exported in the shell hid a warning of Node's `init`, and a `TMPDIR` set to the scratch directory made Node leave its `tsx` cache there, which 163 comparison cases then listed as a difference. List the variables a program reads before reading its first run, and set them in the test itself.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBZD4H60005",
+    "@type": "BlockNode",
+    "title": "**An `update` with the text as an argument and no input waits for input**",
+    "text": "**An `update` with the text as an argument and no input waits for input**: The call ran past 120 seconds and the block stayed unchanged. `aperas update` reads the text from standard input, so pipe it from a heredoc.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EBZD4H60006",
+    "@type": "BlockNode",
+    "title": "**After a failed case read only the first failure**",
+    "text": "**After a failed case read only the first failure**: A case that failed in a comparison harness left the base state dirty (a file left read-only), so one failure cascaded into five. Fix the first failure, and rerun before reading the others.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK0GBY8001",
+    "@type": "BlockNode",
+    "title": "**A record's shape is read from the graph, not from its projection**",
+    "text": "**A record's shape is read from the graph, not from its projection**: Copying the shape of an earlier delta entry from the projected markdown with `sed` shows the anchor tags and none of the links. Read it with `aperas tree <ref> --detail long` or `aperas show <ref> --text`.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK0GC1R001",
+    "@type": "BlockNode",
+    "title": "**A note inside a recorded delta counts as a skill unit**",
+    "text": "**A note inside a recorded delta counts as a skill unit**: A prose note placed among the units of a delta was read by `skill_drift.py` as a unit and reported as dropped. Keep notes in the Freeflow and only the units in the delta.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK2S8QR001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECK2S8QR001:props:StringProp:00ECK2S8R0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECK2S8QR001:props:StringProp:00ECK2S8R0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**A premise in an Ask is read in the source before the work is scoped**",
+    "text": "**A premise in an Ask is read in the source before the work is scoped**: An Ask, an issue and a survey all said that every node has a type quad, and the first measurement showed that the store has none. Check a named premise against the code before the change is scoped.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK2S8QR002",
+    "@type": "BlockNode",
+    "title": "**A `pkill -f` pattern that is in your own command kills your own shell**",
+    "text": "**A `pkill -f` pattern that is in your own command kills your own shell**: `pkill -f check_copy.mts`, in a command that also held that name, ended the shell with status 144, and it happened more than once. Stop a process by its pid.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECK2S8QR003",
+    "@type": "BlockNode",
+    "title": "**A wait sent in parallel with other calls is not a wait**",
+    "text": "**A wait sent in parallel with other calls is not a wait**: Several 20-second polls went out as parallel calls and returned at the same instant. Send a wait alone, or after the call it waits for.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMS9X8001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00ECKMS9X8001:props:StringProp:00ECKMS9XG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00ECKMS9X8001:props:StringProp:00ECKMS9XG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Read the file before choosing where to insert into it**",
+    "text": "**Read the file before choosing where to insert into it**: A scripted insert of an `import` into `aperas.ts` matched the first `import ` of the file, which stood inside a comment, and split the comment. Reading the diff before any run caught it. Find an insertion point by reading the header of the file, never by a text search that a comment can match.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKMS9X8002",
+    "@type": "BlockNode",
+    "title": "**Ask the graph, never a projection**",
+    "text": "**Ask the graph, never a projection**: While reading a history entry the Coder ran `grep` on the projected `history/aperas-skill.md` and read the result through `aperas tree` only afterwards. A projection can be stale and carries injected anchors, so the first read of any graph text is a graph command, and a `grep` belongs on the mirror after a flush.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECKSABMR001",
+    "@type": "BlockNode",
+    "title": "**A delta is built from the checker's own units**",
+    "text": "**A delta is built from the checker's own units**: The drift report cuts every unit to 100 characters, so copying a delta from the report loses text. Read the units with the checker's own functions (`file_units`, `recorded_roots`) and write each one whole, one per block, with the `Supersedes:` line of the unit it replaces. A superseded unit of 40 characters or fewer, such as the Status line of a short skill, is skipped by the added side and still needs its own `Supersedes:` block, or the dropped side reports it.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00ECMVZZPR001",
+    "@type": "BlockNode",
+    "title": "**A text that ships to every project names nothing of this repository's own**",
+    "text": "**A text that ships to every project names nothing of this repository's own**: A reference written from this repository's graph carried `From Aperas`, a concept map and the id of one `ArtifactNode`, which a user project does not have. The text of a shipped skill is general, and what only this repository has stays in its own graph; read the real documents before writing a rule from a design, since the design gave `#` where the documents use `##`.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEMWSDQ8001",
+    "@type": "BlockNode",
+    "title": "# Concepts",
+    "parent": "ArtifactNode:00EEMWSDN0000",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EBW0CEFR002"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EEMWXG18001",
+    "@type": "BlockNode",
+    "tombstonedAt": "2026-12-20T16:57:55.770Z",
+    "title": "00EEMWXG18001",
+    "text": "placeholder",
+    "formerParent": "BlockNode:00EEMWSDQ8001",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN14G3R001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EEN14G3R001:props:StringProp:00EEN14G40000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EEN14G3R001:props:StringProp:00EEN14G40001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**A state made by hand for a test takes every file the operation writes, with its times**",
+    "text": "**A state made by hand for a test takes every file the operation writes, with its times**: A crash state built from one file of the receiver was not the state of the move, since a move writes the ArtifactNode file as well, and a `cpSync` without `preserveTimestamps` gave every file one time, so every state read as rejected. Copy the whole directory, keep the times, and name in the test which files the operation writes.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN14G3R002",
+    "@type": "BlockNode",
+    "title": "**Two mirrors made for a move test share no slug path**",
+    "text": "**Two mirrors made for a move test share no slug path**: A move into a graph that holds a block of the same title path is refused by the check of the slug path, and the refusal was first read as a crash state, in two turns running. Give the moved block a title of its own in the fixture, and read the refusal text before reading a state.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN14G3R003",
+    "@type": "BlockNode",
+    "title": "**A package is built after the last edit of what it holds**",
+    "text": "**A package is built after the last edit of what it holds**: The tarball holds `CHANGELOG.md`, so a changelog reworded after the pack made a second pack necessary. Edit the changelog first, then pack.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EEN14G3R004",
+    "@type": "BlockNode",
+    "title": "**Several inserts after one anchor come out in reverse**",
+    "text": "**Several inserts after one anchor come out in reverse**: Two inserts made one after the other with the same anchor landed before the closing item of the issue in reverse order, and two moves put them right. Insert the items in one call, in the order they should read, and read the tree after.",
+    "parent": "BlockNode:00EBW0CEFR003",
+    "type": "listItem",
+    "children": []
+  }
+]
