@@ -136,7 +136,7 @@ The configuration is two separate files with different lifecycles, never mixed: 
     
     - **`httpPort`**: <a name='id/BlockNode:00E8NEPJS0002' class='aperas-anchor aperas-id'></a> The port of the HTTP listener. `APERAS_HTTP_PORT` overrides it, and the built-in default is 2736.
     - **`runtimeDir`**: <a name='id/BlockNode:00E8NEPJS0003' class='aperas-anchor aperas-id'></a> The run directory, which holds the service's runtime lock. `APERAS_RUNTIME_DIR` overrides it, and the default is the run directory below.
-    - **`threadSizeCap`**: <a name='id/BlockNode:00E8NEPJS0004' class='aperas-anchor aperas-id'></a> The size cap of a thread (see [Threads](aperas-skill.md#id/BlockNode:00CR3X3N08004)). `APERAS_THREAD_SIZE_CAP` overrides it, and the default is 200.
+    - **`threadSizeCap`**: <a name='id/BlockNode:00E8NEPJS0004' class='aperas-anchor aperas-id'></a> The size cap of a thread (see [Threads](aperas-skill.md#id/BlockNode:00CR3X3N08004)). `APERAS_THREAD_SIZE_CAP` overrides it, and the default is 1000.
     - **`perfLog`**: <a name='id/BlockNode:00E8NEPJS0005' class='aperas-anchor aperas-id'></a> Whether the service writes the per-operation performance log, true or false (see [The account and the performance logs](#id/BlockNode:00E7EZJG88001)). `APERAS_PERF_LOG` (`1` or `0`) overrides it, and the default is false.
     - **`tombstoneGraceSeconds`**: <a name='id/BlockNode:00E8NEPJS0006' class='aperas-anchor aperas-id'></a> The grace window of the sweep, in seconds (see [Tombstones](core.md#id/BlockNode:00D24N87SR01V)). `APERAS_TOMBSTONE_GRACE_SECONDS` overrides it, and the default is 86,400, 24 hours.
     - **`heapMb`**: <a name='id/BlockNode:00E9CH3228001' class='aperas-anchor aperas-id'></a> The old-space heap of the service process in MB, given to it as `--max-old-space-size` at a start. `APERAS_HEAP_MB` overrides it and wins over the config, a config value is a whole number of at least 256 MB, and the default is 50% of the machine's memory, between 2,048 and 8,192 MB.
@@ -161,7 +161,7 @@ The configuration is two separate files with different lifecycles, never mixed: 
   
   - **The readers**: <a name='id/BlockNode:00E8NERSBG001' class='aperas-anchor aperas-id'></a> Four readers use the helper:
     
-    - **Thread size cap**: <a name='id/BlockNode:00E8NERSBG002' class='aperas-anchor aperas-id'></a> `APERAS_THREAD_SIZE_CAP`, then the `threadSizeCap` of that config, else 200: a project config without the key gives 200.
+    - **Thread size cap**: <a name='id/BlockNode:00E8NERSBG002' class='aperas-anchor aperas-id'></a> `APERAS_THREAD_SIZE_CAP`, then the `threadSizeCap` of that config, else 1000: a project config without the key gives 1000.
     - **Flush intervals and mirror directories**: <a name='id/BlockNode:00E8NERSBG003' class='aperas-anchor aperas-id'></a> The service reads them from the fields of the records of `graphs`.
     - **The project's id and name**: <a name='id/BlockNode:00E8NERSBG004' class='aperas-anchor aperas-id'></a> The `projectId` and the `name` of the config.
     - **Port and run directory**: <a name='id/BlockNode:00E8NERSBG005' class='aperas-anchor aperas-id'></a> `httpPort` and `runtimeDir`.
@@ -303,7 +303,7 @@ A project whose one mirror has no `aperas.graph.json`. Its graph has the id `tre
 }
 ```
 
-The graph is `tree`, and `threadSizeCap` is absent and so is 200. The project graphs, `threads.notes.prj` and `views.notes.prj`, are not in this config: they are implicit, `.threads` and `.views` beside the config (see [The project graphs](#id/BlockNode:00DB3874N8001)).
+The graph is `tree`, and `threadSizeCap` is absent and so is 1000. The project graphs, `threads.notes.prj` and `views.notes.prj`, are not in this config: they are implicit, `.threads` and `.views` beside the config (see [The project graphs](#id/BlockNode:00DB3874N8001)).
 
 ## Workflow <a name='id/BlockNode:00CDY7PGG0001' class='aperas-anchor aperas-id'></a>
 

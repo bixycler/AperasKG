@@ -12,6 +12,7 @@ Fully implemented and migrated. All three cases of the unified law (consumption,
 
 - **Normalization**: <a name='id/BlockNode:00E93M78FG002' class='aperas-anchor aperas-id'></a> `orderedList`/`startIndex` are normalized onto each run's own first item everywhere.
 - **Real corpus**: <a name='id/BlockNode:00E93M78FG003' class='aperas-anchor aperas-id'></a> Migrated, with 48 legacy anchors relocated and 59 live `list` nodes fixpoint-spliced and tombstoned.
+- Promoted to [No bare list](../design/list-consumption.md#id/BlockNode:00E896EZ98003)
 
 ## Milestones <a name='id/BlockNode:00CE32GW3G003' class='aperas-anchor aperas-id'></a>
 

@@ -74,7 +74,7 @@ Slice 1 needs no anchor *recognition/absorption* mechanism. A hand-written tree 
      - No title-side change — the anchor lives in `text`, after the colon, as literal content.
      - In `project.ts` (`serializeListItem`, project.ts:157-167, and the paragraph case): <a name='id/BlockNode:00CDBZ77F000V' class='aperas-anchor aperas-id'></a> when a block's `text` doesn't already contain its own `id/<ID>` anchor, splice `<a name='id/<ID>' class='aperas-anchor aperas-id'></a> ` in right after the first `:`.
      - Idempotency matters — re-projecting an already-anchored block must not duplicate it.
-   - **Caveat found later**: <a name='id/BlockNode:00E93GADG0001' class='aperas-anchor aperas-id'></a> The list-item/paragraph idempotency property this was built to guarantee (see the "List item / paragraph" sub-item above) currently fails `verify.ts`'s own step 13 check, "re-projecting an already-anchored list item duplicates/loses its id-anchor". It reproduces on a clean checkout with no unrelated changes applied, and the root cause is not yet investigated.
+   - **Caveat found later**: <a name='id/BlockNode:00E93GADG0001' class='aperas-anchor aperas-id'></a> Resolved. The idempotency property of the "List item / paragraph" sub-item above failed the `verify.ts` check of step 13 on a clean checkout, and it is fixed and passing as `13: anchor emission end to end` in `linking/anchors.test.ts` ([the record of the fix](../history/aperas-skill-records.md#id/BlockNode:00CHXVWW68002)).
 
 ### Slice 2 <a name='id/BlockNode:00CDBZ77F000X' class='aperas-anchor aperas-id'></a>
 

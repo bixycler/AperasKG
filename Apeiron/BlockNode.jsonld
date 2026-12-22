@@ -12362,6 +12362,7 @@
       "BlockNode:00EFQ5V4Z8002",
       "BlockNode:00EFRGRFK0001",
       "BlockNode:00EFSC8560001",
+      "BlockNode:00EFTK5HEG001",
       "BlockNode:00EFT91YD0001",
       "BlockNode:00EFQ9TH0G001"
     ]
@@ -16026,7 +16027,8 @@
     "type": "heading",
     "children": [
       "BlockNode:00CF2AEAX0003",
-      "BlockNode:00E89WA4P8001"
+      "BlockNode:00E89WA4P8001",
+      "BlockNode:00EFTP5CPR001"
     ]
   },
   {
@@ -77399,7 +77401,8 @@
       "BlockNode:00E8KFJMTR001",
       "BlockNode:00E8ME8S2G001",
       "BlockNode:00E8MZ93SR001",
-      "BlockNode:00EFMFZMY8001"
+      "BlockNode:00EFMFZMY8001",
+      "BlockNode:00EFTSRGNR001"
     ]
   },
   {
@@ -183122,6 +183125,7 @@
       "BlockNode:00EFQ4B8ZR001",
       "BlockNode:00EFRGHKJG001",
       "BlockNode:00EFSBTAWR001",
+      "BlockNode:00EFTK34Q0001",
       "BlockNode:00E89DRTC8000"
     ]
   },
@@ -337980,7 +337984,14 @@
       "BlockNode:00EFSEDFPG001",
       "BlockNode:00EFSETAK8001",
       "BlockNode:00EFT86RM0001",
-      "BlockNode:00EFT8QQRR001"
+      "BlockNode:00EFT8QQRR001",
+      "BlockNode:00EFTJDD08001",
+      "BlockNode:00EFTJS7VG001",
+      "BlockNode:00EFTKKNE8001",
+      "BlockNode:00EFTMKQ5G001",
+      "BlockNode:00EFTN44XG001",
+      "BlockNode:00EFTP0KPG001",
+      "BlockNode:00EFTSDKYG001"
     ]
   },
   {
@@ -359200,6 +359211,853 @@
     "title": "**No version**",
     "text": "**No version**: The change touches a script and no skill text, so no unit and no `Status:` line moved, and no delta or version bump is due.",
     "parent": "BlockNode:00EFT91YD0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTJDD08001",
+    "@type": "BlockNode",
+    "title": "**Two `*Note*` items in the Coder skill**",
+    "text": "**Two `*Note*` items in the Coder skill**: WeKnora reported the duplicate `*Note*` items at lines 51 and 52 of `skills/aperas-coder/SKILL.md`; they are two different notes under the same lead-in, which collides on slug generation; the user agreed to the fix as proposed (2026-12-22).",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EFTJDD08002",
+      "BlockNode:00EFTJDD08003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFTJDD08002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EFTJDD08002:props:StringProp:00EFTJDD0R000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EFTJDD08002:props:StringProp:00EFTJDD0R001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Fix**",
+    "text": "**Fix**: Line 51 becomes `*Note — one insert*` and line 52 `*Note — a body takes the pipe*`; the text of each stays.",
+    "parent": "BlockNode:00EFTJDD08001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTJDD08003",
+    "@type": "BlockNode",
+    "title": "**Route**",
+    "text": "**Route**: A Coder turn that edits the skill and bumps every skill file's Status line to v4.21.0 (the drift check wants the newest recorded version on every file), then a Grapher turn that records the delta `## v4.21.0 additions` and the history; the checks are `skill_drift.py` and `aperas check-links` as two commands.",
+    "parent": "BlockNode:00EFTJDD08001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTJS7VG001",
+    "@type": "BlockNode",
+    "title": "**Coder Note lead-ins verified**",
+    "text": "**Coder Note lead-ins verified**: I read the staged diff of the six skill files: the two `*Note*` items of `skills/aperas-coder/SKILL.md` carry the new lead-ins with the text after the colon unchanged, and the six Status lines read v4.21.0.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EFTJS7VG002",
+      "BlockNode:00EFTJS7VG003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFTJS7VG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EFTJS7VG002:props:StringProp:00EFTJS7W0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EFTJS7VG002:props:StringProp:00EFTJS7W0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Checks**",
+    "text": "**Checks**: `skill_drift.py` fails as expected at this step (19 findings, naming the edited units and the files; the Grapher has not recorded the delta); `aperas check-links` is clean.",
+    "parent": "BlockNode:00EFTJS7VG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTJS7VG003",
+    "@type": "BlockNode",
+    "title": "**Other bare Notes**",
+    "text": "**Other bare Notes**: The Coder found two (`aperas-grapher/SKILL.md` line 49 and `references/mechanics.md` line 117), each alone in its list, so unchanged.",
+    "parent": "BlockNode:00EFTJS7VG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q0001",
+    "@type": "BlockNode",
+    "title": "## v4.21.0 additions — delta on the v4 snapshot",
+    "text": "The 4.21.0 words (the Coder's change and the Grapher's record): the two `*Note*` items of the Coder skill's invocation step carry distinct lead-ins (`one insert` and `a body takes the pipe`), so that a drift record can name each by its own text, and the six `Status:` lines move to v4.21.0. Each unit below is the new text in full; the `Supersedes:` lines name the units of earlier deltas that it replaces.",
+    "parent": "BlockNode:00E80TYAE8001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EFTK34Q0002",
+      "BlockNode:00EFTK34Q0005",
+      "BlockNode:00EFTK34Q0009",
+      "BlockNode:00EFTK34Q000C",
+      "BlockNode:00EFTK34Q000F",
+      "BlockNode:00EFTK34Q000J"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q0002",
+    "@type": "BlockNode",
+    "title": "### aperas — added units, v4.21.0",
+    "parent": "BlockNode:00EFTK34Q0001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EFTK34Q0003",
+      "BlockNode:00EFTK34Q0004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q0003",
+    "@type": "BlockNode",
+    "title": "00EFTK34Q0003",
+    "text": "```\nStatus: **v4.21.0** — Base skill for all Aperas roles.\n```",
+    "parent": "BlockNode:00EFTK34Q0002",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q0004",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EFTK34Q0004:links:Link:00EFTK34QG000",
+        "@type": "Link",
+        "target": "BlockNode:00EFSBTAX0000",
+        "props": [
+          {
+            "@id": "BlockNode:00EFTK34Q0004:links:Link:00EFTK34QG000:props:StringProp:00EFTK34QG001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [earlier unit](aperas://id/BlockNode:00EFSBTAX0000)",
+    "parent": "BlockNode:00EFTK34Q0002",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q0005",
+    "@type": "BlockNode",
+    "title": "### aperas-coder — added units, v4.21.0",
+    "parent": "BlockNode:00EFTK34Q0001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EFTK34Q0006",
+      "BlockNode:00EFTK34Q0007",
+      "BlockNode:00EFTK34Q0008"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q0006",
+    "@type": "BlockNode",
+    "title": "00EFTK34Q0006",
+    "text": "```\n*Note — one insert*: Writing Work and Report in a single piped AST insertion guarantees atomic recording and avoids orphan nodes.\n```",
+    "parent": "BlockNode:00EFTK34Q0005",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q0007",
+    "@type": "BlockNode",
+    "title": "00EFTK34Q0007",
+    "text": "```\n*Note — a body takes the pipe*: This insert has a body, so it takes the pipe and no `< /dev/null`: that redirect belongs to a move only, and on an insert it replaces the pipe, leaving an empty body that the CLI takes for a move.\n```",
+    "parent": "BlockNode:00EFTK34Q0005",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q0008",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EFTK34Q0008:links:Link:00EFTK34QG002",
+        "@type": "Link",
+        "target": "BlockNode:00D6HJWKQG00F",
+        "props": [
+          {
+            "@id": "BlockNode:00EFTK34Q0008:links:Link:00EFTK34QG002:props:StringProp:00EFTK34QG003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [earlier unit](aperas://id/BlockNode:00D6HJWKQG00F)",
+    "parent": "BlockNode:00EFTK34Q0005",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q0009",
+    "@type": "BlockNode",
+    "title": "### aperas-grapher — added units, v4.21.0",
+    "parent": "BlockNode:00EFTK34Q0001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EFTK34Q000A",
+      "BlockNode:00EFTK34Q000B"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q000A",
+    "@type": "BlockNode",
+    "title": "00EFTK34Q000A",
+    "text": "```\nStatus: **v4.21.0** — Grapher role skill.\n```",
+    "parent": "BlockNode:00EFTK34Q0009",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q000B",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EFTK34Q000B:links:Link:00EFTK34QG004",
+        "@type": "Link",
+        "target": "BlockNode:00EFSBTAX0005",
+        "props": [
+          {
+            "@id": "BlockNode:00EFTK34Q000B:links:Link:00EFTK34QG004:props:StringProp:00EFTK34QG005",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [earlier unit](aperas://id/BlockNode:00EFSBTAX0005)",
+    "parent": "BlockNode:00EFTK34Q0009",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q000C",
+    "@type": "BlockNode",
+    "title": "### aperas-orchestrator — added units, v4.21.0",
+    "parent": "BlockNode:00EFTK34Q0001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EFTK34Q000D",
+      "BlockNode:00EFTK34Q000E"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q000D",
+    "@type": "BlockNode",
+    "title": "00EFTK34Q000D",
+    "text": "```\nStatus: **v4.21.0** — Orchestrator role skill.\n```",
+    "parent": "BlockNode:00EFTK34Q000C",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q000E",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EFTK34Q000E:links:Link:00EFTK34QG006",
+        "@type": "Link",
+        "target": "BlockNode:00EFSBTAX000C",
+        "props": [
+          {
+            "@id": "BlockNode:00EFTK34Q000E:links:Link:00EFTK34QG006:props:StringProp:00EFTK34QG007",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [earlier unit](aperas://id/BlockNode:00EFSBTAX000C)",
+    "parent": "BlockNode:00EFTK34Q000C",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q000F",
+    "@type": "BlockNode",
+    "title": "### aperas/references/documentation — added units, v4.21.0",
+    "parent": "BlockNode:00EFTK34Q0001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EFTK34Q000G",
+      "BlockNode:00EFTK34Q000H"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q000G",
+    "@type": "BlockNode",
+    "title": "00EFTK34Q000G",
+    "text": "```\nStatus: **v4.21.0** — Reference for how a project's documents are laid out: the concerns, the gradient between them, the Freeflow, the thread of a task, and a suggested start for a new project. Read it when you write a first document, file something, or are unsure where a statement belongs.\n```",
+    "parent": "BlockNode:00EFTK34Q000F",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q000H",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EFTK34Q000H:links:Link:00EFTK34QR000",
+        "@type": "Link",
+        "target": "BlockNode:00EFSEKXCR000",
+        "props": [
+          {
+            "@id": "BlockNode:00EFTK34Q000H:links:Link:00EFTK34QR000:props:StringProp:00EFTK34QR001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [earlier unit](aperas://id/BlockNode:00EFSEKXCR000)",
+    "parent": "BlockNode:00EFTK34Q000F",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q000J",
+    "@type": "BlockNode",
+    "title": "### aperas/references/mechanics — added units, v4.21.0",
+    "parent": "BlockNode:00EFTK34Q0001",
+    "type": "heading",
+    "children": [
+      "BlockNode:00EFTK34Q000K",
+      "BlockNode:00EFTK34Q000M"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q000K",
+    "@type": "BlockNode",
+    "title": "00EFTK34Q000K",
+    "text": "```\nStatus: **v4.21.0** — On-demand reference manual for advanced graph mutations, AST parsing details, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.\n```",
+    "parent": "BlockNode:00EFTK34Q000J",
+    "type": "code",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTK34Q000M",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EFTK34Q000M:links:Link:00EFTK34QR002",
+        "@type": "Link",
+        "target": "BlockNode:00EFSEKXCR003",
+        "props": [
+          {
+            "@id": "BlockNode:00EFTK34Q000M:links:Link:00EFTK34QR002:props:StringProp:00EFTK34QR003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "12"
+          }
+        ]
+      }
+    ],
+    "title": "Supersedes",
+    "text": "Supersedes: [earlier unit](aperas://id/BlockNode:00EFSEKXCR003)",
+    "parent": "BlockNode:00EFTK34Q000J",
+    "type": "paragraph",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTK5HEG001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EFTK5HEG001:links:Link:00EFTK5HER000",
+        "@type": "Link",
+        "target": "BlockNode:00EFTK34Q0001",
+        "props": [
+          {
+            "@id": "BlockNode:00EFTK5HEG001:links:Link:00EFTK5HER000:props:StringProp:00EFTK5HER001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "273"
+          }
+        ]
+      }
+    ],
+    "title": "**v4.21.0**",
+    "text": "**v4.21.0**: The two `*Note*` items of the Coder skill's invocation step carry distinct lead-ins, `*Note — one insert*` and `*Note — a body takes the pipe*`, so that a drift record can name each of them by its own text. The six `Status:` lines moved to 4.21.0. Recorded as [the v4.21.0 delta](aperas://id/BlockNode:00EFTK34Q0001). Commit: to be filled in by the user.",
+    "parent": "BlockNode:00CEA5MHD8004",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTKKNE8001",
+    "@type": "BlockNode",
+    "title": "**Skills 4.21.0 recorded, verified**",
+    "text": "**Skills 4.21.0 recorded, verified**: After the Grapher's turn `skill_drift.py` exits 0 and `aperas check-links` is clean; the Grapher recorded `## v4.21.0 additions` (six units), the history milestone, and folded `drift-check-default-graph` and `coder-note-lead-ins` with 0 links in and 0 wrong ends; nothing is left unstaged in `AperasKG`, and six skill files are staged in the code repo.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTMKQ5G001",
+    "@type": "BlockNode",
+    "title": "**The KG is not projected**",
+    "text": "**The KG is not projected**: The user found that `AperasKG/artifacts/` does not hold the writes of this stretch; the commit `a08b55c` carries only `Apeiron/BlockNode.jsonld` (2026-12-22).",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EFTMKQ5G002",
+      "BlockNode:00EFTMKQ5G003",
+      "BlockNode:00EFTMKQ5G004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFTMKQ5G002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EFTMKQ5G002:props:StringProp:00EFTMKQ5R000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EFTMKQ5G002:props:StringProp:00EFTMKQ78000",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**What I found**",
+    "text": "**What I found**: `artifacts/discussion/packaging.md` was last written at 15:56 and holds none of today's later Freeflow entries; `artifacts/history/aperas-skill.md` and `aperas-skill-records.md` hold no `v4.21.0`. A flush writes the Apeiron mirror only; the Markdown comes from `aperas project <path>`, a step of the Grapher's Project & Stage, and none of my Asks of this stretch said it.",
+    "parent": "BlockNode:00EFTMKQ5G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTMKQ5G003",
+    "@type": "BlockNode",
+    "title": "**My mistake**",
+    "text": "**My mistake**: My Asks ended with \"flush and stage\" and not with the projection, so the Grapher turns did not project. I record it as a Friction of mine.",
+    "parent": "BlockNode:00EFTMKQ5G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTMKQ5G004",
+    "@type": "BlockNode",
+    "title": "**Route**",
+    "text": "**Route**: One Grapher turn projects every document written since its last projection, by `aperas project <path>` without `--force`, then flushes and stages the pair; the Asks of later turns carry the projection.",
+    "parent": "BlockNode:00EFTMKQ5G001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTN44XG001",
+    "@type": "BlockNode",
+    "title": "**KG projection verified**",
+    "text": "**KG projection verified**: The Grapher projected 19 documents of `kg.aperas.prj` (none refused, no `--force`); `concepts.md` already matched. `packaging.md` now holds this stretch's Freeflow entries and `aperas-skill-records.md` holds v4.21.0; 21 files are staged in `AperasKG` and none is unstaged; `skill_drift.py` exits 0 and `aperas check-links` is clean.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EFTN44XG002",
+      "BlockNode:00EFTN44XR000"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFTN44XG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EFTN44XG002:props:StringProp:00EFTN4500000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EFTN44XG002:props:StringProp:00EFTN4500001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Open for the user**",
+    "text": "**Open for the user**: The 25 files under `artifacts/archive/` are in no graph, so they cannot be projected; whether that is intended is the user's to say.",
+    "parent": "BlockNode:00EFTN44XG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTN44XR000",
+    "@type": "BlockNode",
+    "title": "**Tool gap**",
+    "text": "**Tool gap**: `aperas project --dry-run` prints one trailing newline more than the file it writes, so a byte comparison flags every document.",
+    "parent": "BlockNode:00EFTN44XG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTP0KPG001",
+    "@type": "BlockNode",
+    "title": "**Archive files, and the dry-run newline**",
+    "text": "**Archive files, and the dry-run newline**: The user decided (2026-12-22) that the 25 files under `AperasKG/artifacts/archive/` stay as they are (in no graph, not projected), and asked to file the dry-run newline as an issue and to fix it.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EFTP0KPG002",
+      "BlockNode:00EFTP0KPG003",
+      "BlockNode:00EFTST7VR001"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFTP0KPG002",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EFTP0KPG002:links:Link:00EFTP0KQ8002",
+        "@type": "Link",
+        "target": "BlockNode:00EFTN44XG001",
+        "props": [
+          {
+            "@id": "BlockNode:00EFTP0KPG002:links:Link:00EFTP0KQ8002:props:StringProp:00EFTP0KQ8003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "165"
+          }
+        ]
+      }
+    ],
+    "props": [
+      {
+        "@id": "BlockNode:00EFTP0KPG002:props:StringProp:00EFTP0KQ8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EFTP0KPG002:props:StringProp:00EFTP0KQ8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Gap**",
+    "text": "**Gap**: `aperas project <path> --dry-run` prints one trailing newline more than the file a real `aperas project` writes, so comparing the two flags every document ([KG projection verified](aperas://id/BlockNode:00EFTN44XG001)).",
+    "parent": "BlockNode:00EFTP0KPG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTP0KPG003",
+    "@type": "BlockNode",
+    "title": "**Route**",
+    "text": "**Route**: The Grapher files the issue in `issues/cli.md`; the Coder finds the cause, makes the dry run print exactly the bytes the write would, and adds a test; then the Grapher records the result and resolves the issue, and projects the documents it wrote.",
+    "parent": "BlockNode:00EFTP0KPG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTP5CPR001",
+    "@type": "BlockNode",
+    "title": "**`project --dry-run` prints one newline more than the file it writes**",
+    "text": "**`project --dry-run` prints one newline more than the file it writes**: Resolved 2026-12-22 by a fix of the print, staged and not committed. `aperas project <path> --dry-run` printed one trailing newline more than the file a real projection of the same path writes.",
+    "parent": "BlockNode:00CF2AEAX0007",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EFTP5CPR002",
+      "BlockNode:00EFTP5CPR003",
+      "BlockNode:00EFTP5CPR004",
+      "BlockNode:00EFTSQCTG001",
+      "BlockNode:00EFTSQCTG002",
+      "BlockNode:00EFTSQCTG003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFTP5CPR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EFTP5CPR002:props:StringProp:00EFTP5CQ0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EFTP5CPR002:props:StringProp:00EFTP5CQ0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Found**",
+    "text": "**Found**: By the Grapher of the task `project-the-kg`, while comparing 19 documents: a byte comparison of the dry-run output with the file always differed, and only a comparison that ignores trailing newlines matched. The cause is not known; the Coder finds it.",
+    "parent": "BlockNode:00EFTP5CPR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTP5CPR003",
+    "@type": "BlockNode",
+    "title": "**Check**",
+    "text": "**Check**: Project a document with `aperas project <path>`, run `aperas project <path> --dry-run`, and compare the dry-run output with the file byte for byte; the dry-run output has one more `\\n` at the end.",
+    "parent": "BlockNode:00EFTP5CPR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTP5CPR004",
+    "@type": "BlockNode",
+    "title": "**Closing condition**",
+    "text": "**Closing condition**: A test projects a document and compares the dry-run output with the written file, and the two are equal byte for byte.",
+    "parent": "BlockNode:00EFTP5CPR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTSDKYG001",
+    "@type": "BlockNode",
+    "title": "**Dry-run newline fix verified**",
+    "text": "**Dry-run newline fix verified**: I read the staged diff and the new test: the extra newline came from the print (`projectOutput` in `cliLines.ts` returned `markdown.split('\\n')` and `printLines` adds a newline to each element), the write was already exact; the dry run now drops the last empty element when the markdown ends in a newline, with a test (`projectDryRunBytes.test.ts`, named in `commit.suite.mjs`), the golden line of the dry run re-recorded and a line under `## Unreleased` of `CHANGELOG.md`.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EFTSDKYG002",
+      "BlockNode:00EFTSDKYG003",
+      "BlockNode:00EFTSDKYG004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFTSDKYG002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EFTSDKYG002:props:StringProp:00EFTSDKZG000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EFTSDKYG002:props:StringProp:00EFTSDKZG001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Checks**",
+    "text": "**Checks**: `npm run verify` passes in all five suites (commit 1471/1471, graphops 450/450, processes 28/28, caches 16/16, client 54/54); I ran the commit suite again alone to read its line.",
+    "parent": "BlockNode:00EFTSDKYG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTSDKYG003",
+    "@type": "BlockNode",
+    "title": "**Coder's Question (markdown with no final newline)**",
+    "text": "**Coder's Question (markdown with no final newline)**: Answered here: leave it; `toMarkdown` and `toReadme` always end in a newline, so no raw-write output field is made (a decision of the orchestrator, renegotiable by the user).",
+    "parent": "BlockNode:00EFTSDKYG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTSDKYG004",
+    "@type": "BlockNode",
+    "title": "**The real service**",
+    "text": "**The real service**: Unchanged; the fix reaches it by `npm run refresh:built` and a restart that the user approves.",
+    "parent": "BlockNode:00EFTSDKYG001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTSQCTG001",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EFTSQCTG001:props:StringProp:00EFTSQCTG004",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EFTSQCTG001:props:StringProp:00EFTSQCTG005",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Cause and fix**",
+    "text": "**Cause and fix**: The write was exact and the print was off: `projectOutput` in `service/cliLines.ts` returned `markdown.split('\\n')` as lines, and `printLines` adds a newline to each line, so a markdown that ends in `\\n` printed an empty last line and one newline too many. A dry run now drops that last empty element when the markdown ends in a newline, and the real write is unchanged, so no file on disk moves.",
+    "parent": "BlockNode:00EFTP5CPR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTSQCTG002",
+    "@type": "BlockNode",
+    "title": "**Closing test**",
+    "text": "**Closing test**: `tests/service/projectDryRunBytes.test.ts`, named in the `commit` suite, checks that the printed lines, each followed by a newline, equal the markdown for one and for two trailing newlines; the golden line of the dry run in `cliText.golden.json` was re-recorded. The fix is staged in the code repository and not yet on the real service, which gets it by `npm run refresh:built` and a restart that the user approves.",
+    "parent": "BlockNode:00EFTP5CPR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTSQCTG003",
+    "@type": "BlockNode",
+    "title": "**Not built**",
+    "text": "**Not built**: A markdown without a final newline cannot be printed exactly by the line model; `toMarkdown` and `toReadme` end in a newline in every case seen, so it stays unless a raw-write output field is wanted.",
+    "parent": "BlockNode:00EFTP5CPR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTSRGNR001",
+    "@type": "BlockNode",
+    "title": "**The print of a dry run projection**",
+    "text": "**The print of a dry run projection**: 2026-12-22, staged and not committed. `aperas project <path> --dry-run` now prints exactly the bytes a real projection writes, where it printed one trailing newline more.",
+    "parent": "BlockNode:00D21FP4Z8005",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EFTSRGNR002",
+      "BlockNode:00EFTSRGNR003",
+      "BlockNode:00EFTSRGNR004",
+      "BlockNode:00EFTSRGNR005",
+      "BlockNode:00EFTSRGNR006"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFTSRGNR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EFTSRGNR002:props:StringProp:00EFTSRGP0000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EFTSRGNR002:props:StringProp:00EFTSRGP0001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Found**",
+    "text": "**Found**: The write was exact and the print was off: `projectOutput` returned the markdown split at every `\\n`, and `printLines` adds a newline to each line, so a markdown that ends in a newline gained an empty last line.",
+    "parent": "BlockNode:00EFTSRGNR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTSRGNR003",
+    "@type": "BlockNode",
+    "title": "**Built**",
+    "text": "**Built**: In `projectOutput` (`monorepo/packages/cli/src/service/cliLines.ts`) a dry run drops the last empty element when the markdown ends in a newline. The test `projectDryRunBytes.test.ts` is named in the `commit` suite, the golden line of the dry run was re-recorded, and `CHANGELOG.md` has a line under `## Unreleased`.",
+    "parent": "BlockNode:00EFTSRGNR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTSRGNR004",
+    "@type": "BlockNode",
+    "title": "**Checks**",
+    "text": "**Checks**: `npm run verify` passed all five suites (commit 1471, graphops 450, processes 28, caches 16, client 54), none over budget; the orchestrator read the staged diff and the test.",
+    "parent": "BlockNode:00EFTSRGNR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTSRGNR005",
+    "@type": "BlockNode",
+    "title": "**Not on the real service**",
+    "text": "**Not on the real service**: The fix reaches it by `npm run refresh:built` and a restart that the user approves. Commit: to be filled in by the user.",
+    "parent": "BlockNode:00EFTSRGNR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTSRGNR006",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EFTSRGNR006:links:Link:00EFTSRGP8000",
+        "@type": "Link",
+        "target": "BlockNode:00EFTP5CPR001",
+        "props": [
+          {
+            "@id": "BlockNode:00EFTSRGNR006:links:Link:00EFTSRGP8000:props:StringProp:00EFTSRGP8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "14"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolves**",
+    "text": "**Resolves**: [The dry run prints one newline more than the file it writes](aperas://id/BlockNode:00EFTP5CPR001).",
+    "parent": "BlockNode:00EFTSRGNR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFTST7VR001",
+    "@type": "BlockNode",
+    "links": [
+      {
+        "@id": "BlockNode:00EFTST7VR001:links:Link:00EFTST7W8000",
+        "@type": "Link",
+        "target": "BlockNode:00EFTP5CPR001",
+        "props": [
+          {
+            "@id": "BlockNode:00EFTST7VR001:links:Link:00EFTST7W8000:props:StringProp:00EFTST7W8001",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "14"
+          }
+        ]
+      },
+      {
+        "@id": "BlockNode:00EFTST7VR001:links:Link:00EFTST7W8002",
+        "@type": "Link",
+        "target": "BlockNode:00EFTSRGNR001",
+        "props": [
+          {
+            "@id": "BlockNode:00EFTST7VR001:links:Link:00EFTST7W8002:props:StringProp:00EFTST7W8003",
+            "@type": "StringProp",
+            "key": "position",
+            "value": "141"
+          }
+        ]
+      }
+    ],
+    "title": "**Resolved**",
+    "text": "**Resolved**: [The dry run prints one newline more than the file it writes](aperas://id/BlockNode:00EFTP5CPR001) is resolved and recorded in [the milestone](aperas://id/BlockNode:00EFTSRGNR001).",
+    "parent": "BlockNode:00EFTP0KPG001",
     "type": "listItem",
     "children": []
   }

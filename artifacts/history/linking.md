@@ -76,3 +76,4 @@ Internal references are stored as `[title](aperas://id/<ID>)` since [Batch 18](.
   - **Ids**: <a name='id/BlockNode:00E93NQQ50003' class='aperas-anchor aperas-id'></a> A file's id anchors give its blocks their ids, and a placeholder keeps its id when content takes it over.
   - **Migration**: <a name='id/BlockNode:00E93NQQ50004' class='aperas-anchor aperas-id'></a> `aperas migrate` converted the text already stored in both graphs of this project, and the `aperas-tree` anchors are no longer a stored form.
   - **Rules**: <a name='id/BlockNode:00E93NQQ50005' class='aperas-anchor aperas-id'></a> They are in [The stored form and the conversion](../design/linking.md#id/BlockNode:00E599ZN98001) and [Ids that ingest keeps](../design/linking.md#id/BlockNode:00E5A93WKG001).
+- Promoted to [A wrongly detected term](../design/linking.md#id/BlockNode:00E89MACA0002)

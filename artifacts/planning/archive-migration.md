@@ -31,6 +31,7 @@ Every sub-task follows the same steps, and what it teaches is folded back into t
   - **New docs**: <a name='id/BlockNode:00E93DAG28001' class='aperas-anchor aperas-id'></a> For whatever knowledge in them is still live in the current system, write *new* concern docs reflecting today's understanding.
   - **Naming**: <a name='id/BlockNode:00E93DAG28002' class='aperas-anchor aperas-id'></a> Follow Document Topology from the start, with concern names chosen up front to avoid collision.
   - **Superseded content**: <a name='id/BlockNode:00E93DAG28003' class='aperas-anchor aperas-id'></a> It goes to that concern's `history` doc only.
+- Promoted to [Topology](../design/archive-migration.md#id/BlockNode:00CE01XZPR000)
 
 ## Verification Plan <a name='id/BlockNode:00CE01Y1Z800D' class='aperas-anchor aperas-id'></a>
 

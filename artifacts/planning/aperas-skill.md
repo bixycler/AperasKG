@@ -113,7 +113,7 @@ Realizes [Multi-agent working](../design/aperas-skill.md#id/BlockNode:00CR3X3N00
 5. **Bootstrap**: <a name='id/BlockNode:00CR3XQKNR003' class='aperas-anchor aperas-id'></a> The three profiles per platform and their standing views, `artifacts/concepts.md`, and the two thread files (see [profiles and view naming](../design/aperas-skill.md#id/BlockNode:00CR3X3N08006)).
 6. **Install and record**: <a name='id/BlockNode:00CR3XQKNR004' class='aperas-anchor aperas-id'></a> `aperas skill install` ships the base, role skills and agent definitions. The v3 snapshot is recorded in `discussion/aperas-skill.md`, and `scripts/skill_drift.py` is extended to cover more than one skill file.
 
-### Batch 4 — done in skills 4.18.0, except the subtree shape of a complicated issue <a name='id/BlockNode:00EFBZR660001' class='aperas-anchor aperas-id'></a>
+### Batch 4 — done in skills 4.18.0 and 4.19.0 <a name='id/BlockNode:00EFBZR660001' class='aperas-anchor aperas-id'></a>
 
 - **Form of the steps**: <a name='id/BlockNode:00EFBZR660002' class='aperas-anchor aperas-id'></a> Each step names the skill file and the line it changes, found again by its quoted text, then the new wording, the reason and the source. All the steps go into the next minor version, which the Coder edits and the Grapher then records as a delta, as for 4.17.0. The version follows the design in [Architecture](../design/aperas-skill.md#id/BlockNode:00CEA5Y5JG003).
 - **The `/tmp` reason**: <a name='id/BlockNode:00EFBZR668000' class='aperas-anchor aperas-id'></a> Say in the orchestrator skill that `/tmp` is cleared, so a file kept there is lost.
@@ -164,7 +164,7 @@ Realizes [Multi-agent working](../design/aperas-skill.md#id/BlockNode:00CR3X3N00
   - **Where**: <a name='id/BlockNode:00EFQ5RAQ000H' class='aperas-anchor aperas-id'></a> `skills/aperas/references/documentation.md`, the item on issue docs.
   - **New wording**: <a name='id/BlockNode:00EFQ5RAQ000J' class='aperas-anchor aperas-id'></a> Not drafted. It states that an issue whose content would run past a screen of text is broken down into a subtree under the one block that is the issue, as [the design of the documents](../design/documentation.md#id/BlockNode:00EFCK9CKR001) says.
   - **Reason**: <a name='id/BlockNode:00EFQ5RAQ000K' class='aperas-anchor aperas-id'></a> The design holds the shape and the reference that agents read does not.
-  - **Status**: <a name='id/BlockNode:00EFQ5RAQ000M' class='aperas-anchor aperas-id'></a> Queued. It is not part of skills 4.18.0 and waits for the next minor version.
+  - **Status**: <a name='id/BlockNode:00EFQ5RAQ000M' class='aperas-anchor aperas-id'></a> Done in skills 4.19.0 (2026-12-22), recorded in the 4.19.0 delta.
 
 ## Verification Plan <a name='id/BlockNode:00CEA5M6S800D' class='aperas-anchor aperas-id'></a>
 

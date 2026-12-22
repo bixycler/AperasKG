@@ -53,8 +53,12 @@ description: Scope, transport, rendering and auth decisions for the webapp, each
   | 3 | `▶` 45° | title + text | as bare titles | yes |
   | 4 | `▶` 90° | title + text | with their own text | yes |
   | cut-off | `…` | title + text | render stopped at `maxDepth` | n/a — a property of the render, not the node |
+  
+  - Promoted to [Fold state](../design/webapp.md#id/BlockNode:00CMX5F2H8001)
 
 - **A solid stem means "fold me"; a sparse dotted guide means "this is path, not content"**: <a name='id/BlockNode:00CMWMMRGG001' class='aperas-anchor aperas-id'></a> the stem appears only in states 3 and 4 — pinned, children rendered as content — so its click action is always `fold`, never a lie. That restores the original sketch's own rule (`#stemLine { display: none }`, shown only when unfolded), which the Solid port lost by keying the stem on "has children" instead, leaving inert full-height stems on rows with no toggle at all — the [arrow and stem are one control](../design/webapp.md#id/BlockNode:00CJDHYES8001), so a stem with nothing behind it is a broken promise. A breadcrumb still showing a child below it gets a *passive* guide instead: no hover, no pointer, depth legibility only. That distinction is the point rather than a consolation — a non-recursive fold renders the path to pinned descendants as a stairway instead of `a/b/c`, and the passive guide is what says the child below is the next path segment, not this node's own content. UI: a `repeating-linear-gradient`, roughly 2px on / 5px off, since `dotted`/`dashed` at 1px read as a merely-lighter solid line. Console: `╎` — which needs more than a character swap, because `'│ '.repeat(depth)` cannot express per-column variation (the mark at column *k* belongs to the ancestor at depth *k*), so the prefix has to be built from a per-level stack in both `toText` and `renderTreeLines`.
+  
+  - Promoted to [Stem and guide](../design/webapp.md#id/BlockNode:00CMX5FXA0001)
 
 - **`fold` stops cascading, and the gestures follow the state rather than a fixed verb**: <a name='id/BlockNode:00CMWMP6X8001' class='aperas-anchor aperas-id'></a> plain `fold` now removes only this node's own entry, leaving descendants pinned so it reduces to a breadcrumb; `fold --stash` keeps the entry and hides the children, remembering their pins — the outliner-standard collapse, and the everyday "put it away"; `fold --recursive` keeps today's cascade, demoted to deliberate cleanup. `unfold` gains the reciprocal `--recursive`, plus `--no-preview` for the titles level and `--unstash` to reopen. Recursive unfold is not reopening a settled call: the archive's own §5 records it as "corrected from an earlier draft" purely to match the then-current `setUnfolded` implementation, never rejected on merit — and its neighbouring principle, that `unfolds` records intent one entry per explicit act while visibility is derived, is exactly why `--recursive` stores a flag rather than materialising every descendant id. On the UI the bare click always does the obvious thing to whatever is in front of it, and ctrl applies on the arrow and stem as well as the row — which [this section already specified](#id/BlockNode:00CJ2V1YAR009) and the implementation never honoured.
   
@@ -82,6 +86,8 @@ description: Scope, transport, rendering and auth decisions for the webapp, each
    2′ (leaf)     click unpins; it has no level axis, so nothing else applies
    cut-off (…)   click zooms; the cut belongs to the render, not to the node
   ```
+  
+  - Promoted to [Gesture by state](../design/webapp.md#id/BlockNode:00CMX5FF3G001)
 
 - **The level is two orthogonal subset fields on `TreeView`, not a reified entry and not one ordered scalar**: <a name='id/BlockNode:00CMWMRX88001' class='aperas-anchor aperas-id'></a> `unfolds` is a bare `reference`-kind field — one triple per entry, with nowhere to hang a prop — so a per-node level means either reifying each entry the way `Link` already is (the right shape, but a schema change plus migrating every existing view) or adding hard-coded sibling fields. Two of them: `unfoldsCollapsed` and `unfoldsNoPreview`, both subsets of `unfolds`, with the default level costing no storage at all. Orthogonal rather than one ordered scalar, deliberately — the same two fields either way, but a scalar makes "collapsed" and "titles-only" mutually exclusive, an invariant that has to be enforced in code and can be violated by any writer, while independent flags make all four combinations legal and the fourth is precisely the memory that lets unstash return to the level it came from instead of guessing. `unfolds` itself keeps membership alone, so `removeDanglingUnfolds` and `pruneStaleUnfolds` keep working as they are — though each new field has to join both sweeps, and the former's doc comment stops being true where it claims `unfolds` is the only `reference` field whose target can be a `Link`.
   
@@ -91,8 +97,12 @@ description: Scope, transport, rendering and auth decisions for the webapp, each
   | 0 | 1 | 3 — titles | — |
   | 1 | 0 | 1′ — stashed | 4, previews |
   | 1 | 1 | 1′ — stashed | 3, titles |
+  
+  - Promoted to [Child-display level](../design/webapp.md#id/BlockNode:00CMX5GNB0001)
 
 - **The webapp's depth limit is computed from available width, and stays a server-side render option**: <a name='id/BlockNode:00CMWMVMV0001' class='aperas-anchor aperas-id'></a> indentation is a fixed `1.2rem` gutter per level, so the point at which a render stops being legible is arithmetic — `floor((width − buffer) / gutter)` — rather than a guessed constant. It is a legibility backstop, not a performance cap: at a typical viewport that lands around thirty levels, far past anything this corpus nests to, so the `…` control is rare by construction. Kept as `maxDepth` on the server render, recomputed and refetched (debounced) on resize, rather than truncated client-side — that way `truncated` keeps a single meaning and the UI grows no parallel notion of depth, driving the same field the [link preview popover](#id/BlockNode:00CJ2V1YAR007) already uses with `depth: 0`.
+  
+  - Promoted to [Depth limit](../design/webapp.md#id/BlockNode:00CMX5G968001)
 
 ## Freeflow <a name='id/BlockNode:00CJ2TESY0003' class='aperas-anchor aperas-id'></a>
 

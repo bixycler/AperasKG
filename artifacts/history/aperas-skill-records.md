@@ -7063,6 +7063,78 @@ Stage each write in the project's graph as it lands, after one `aperas flush` (a
 
 Supersedes: <a name='id/BlockNode:00EFSBTAX000F' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00EFRGHKJR001), [earlier unit](#id/BlockNode:00ECKKB8D000T)
 
+### aperas/references/documentation — added units, v4.20.0 <a name='id/BlockNode:00EFSEKXCG001' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.20.0** — Reference for how a project's documents are laid out: the concerns, the gradient between them, the Freeflow, the thread of a task, and a suggested start for a new project. Read it when you write a first document, file something, or are unsure where a statement belongs.
+```
+
+Supersedes: <a name='id/BlockNode:00EFSEKXCR001' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00EFRGHKJR005)
+
+### aperas/references/mechanics — added units, v4.20.0 <a name='id/BlockNode:00EFSEKXCR002' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.20.0** — On-demand reference manual for advanced graph mutations, AST parsing details, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.
+```
+
+Supersedes: <a name='id/BlockNode:00EFSEKXCR004' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00EFRGHKJR00B)
+
+## v4.21.0 additions — delta on the v4 snapshot <a name='id/BlockNode:00EFTK34Q0001' class='aperas-anchor aperas-id'></a>
+
+The 4.21.0 words (the Coder's change and the Grapher's record): the two `*Note*` items of the Coder skill's invocation step carry distinct lead-ins (`one insert` and `a body takes the pipe`), so that a drift record can name each by its own text, and the six `Status:` lines move to v4.21.0. Each unit below is the new text in full; the `Supersedes:` lines name the units of earlier deltas that it replaces.
+
+### aperas — added units, v4.21.0 <a name='id/BlockNode:00EFTK34Q0002' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.21.0** — Base skill for all Aperas roles.
+```
+
+Supersedes: <a name='id/BlockNode:00EFTK34Q0004' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00EFSBTAX0000)
+
+### aperas-coder — added units, v4.21.0 <a name='id/BlockNode:00EFTK34Q0005' class='aperas-anchor aperas-id'></a>
+
+```
+*Note — one insert*: Writing Work and Report in a single piped AST insertion guarantees atomic recording and avoids orphan nodes.
+```
+
+```
+*Note — a body takes the pipe*: This insert has a body, so it takes the pipe and no `< /dev/null`: that redirect belongs to a move only, and on an insert it replaces the pipe, leaving an empty body that the CLI takes for a move.
+```
+
+Supersedes: <a name='id/BlockNode:00EFTK34Q0008' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00D6HJWKQG00F)
+
+### aperas-grapher — added units, v4.21.0 <a name='id/BlockNode:00EFTK34Q0009' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.21.0** — Grapher role skill.
+```
+
+Supersedes: <a name='id/BlockNode:00EFTK34Q000B' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00EFSBTAX0005)
+
+### aperas-orchestrator — added units, v4.21.0 <a name='id/BlockNode:00EFTK34Q000C' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.21.0** — Orchestrator role skill.
+```
+
+Supersedes: <a name='id/BlockNode:00EFTK34Q000E' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00EFSBTAX000C)
+
+### aperas/references/documentation — added units, v4.21.0 <a name='id/BlockNode:00EFTK34Q000F' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.21.0** — Reference for how a project's documents are laid out: the concerns, the gradient between them, the Freeflow, the thread of a task, and a suggested start for a new project. Read it when you write a first document, file something, or are unsure where a statement belongs.
+```
+
+Supersedes: <a name='id/BlockNode:00EFTK34Q000H' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00EFSEKXCR000)
+
+### aperas/references/mechanics — added units, v4.21.0 <a name='id/BlockNode:00EFTK34Q000J' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.21.0** — On-demand reference manual for advanced graph mutations, AST parsing details, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.
+```
+
+Supersedes: <a name='id/BlockNode:00EFTK34Q000M' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00EFSEKXCR003)
+
 ## references/mechanics.md — units recorded by hand <a name='id/BlockNode:00E89DRTC8000' class='aperas-anchor aperas-id'></a>
 
 `skill_drift.py` reads the references of the base skill together with the four `SKILL.md` files, so the units of `aperas/references/mechanics.md` are recorded in the skill deltas like those of a `SKILL.md`, from the v4.10 delta on. This section holds no record any more.

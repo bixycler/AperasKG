@@ -13,6 +13,7 @@ description: Two open snags in the archive split: `Aperas-design.md` doesn't map
 - **Collision in `archive/`**: <a name='id/BlockNode:00CE01Y0T0005' class='aperas-anchor aperas-id'></a> A full-corpus rename sweep, a path-less `aperas track` or `ingest`, once aborted on a slug-path collision inside `archive/Aperas-dev-status.md`. Scoped ingestion with a path, as this whole migration uses, is not affected. No path-less sweep should run while `archive/` still holds untracked legacy content.
   
   - **Discussion**: <a name='id/BlockNode:00E80GSMXG002' class='aperas-anchor aperas-id'></a> [Packaging — Discussion](../discussion/packaging.md#id/BlockNode:00CDEB141G001).
+- Promoted to [Topology](../design/archive-migration.md#id/BlockNode:00CE01XZPR000)
 
 ## Pending Tasks <a name='id/BlockNode:00CE01Y0T0006' class='aperas-anchor aperas-id'></a>
 
