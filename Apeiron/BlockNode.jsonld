@@ -12362,6 +12362,7 @@
       "BlockNode:00EFQ5V4Z8002",
       "BlockNode:00EFRGRFK0001",
       "BlockNode:00EFSC8560001",
+      "BlockNode:00EFT91YD0001",
       "BlockNode:00EFQ9TH0G001"
     ]
   },
@@ -337977,7 +337978,9 @@
       "BlockNode:00EFSB4FQ0001",
       "BlockNode:00EFSE1J3G001",
       "BlockNode:00EFSEDFPG001",
-      "BlockNode:00EFSETAK8001"
+      "BlockNode:00EFSETAK8001",
+      "BlockNode:00EFT86RM0001",
+      "BlockNode:00EFT8QQRR001"
     ]
   },
   {
@@ -359055,6 +359058,148 @@
     "title": "**For the user**",
     "text": "**For the user**: The commits of both repositories and, from the earlier entries, the truly open Questions of dropped Reports in decision `00ECK4MJ38007` (`00EFQ9B6N8001` among them) and the design Questions that no turn answered.",
     "parent": "BlockNode:00EFSETAK8001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFT86RM0001",
+    "@type": "BlockNode",
+    "title": "**Drift check reads the default graph**",
+    "text": "**Drift check reads the default graph**: WeKnora reported that `skill_drift.py` reads the first record of `graphs` in `aperas.config.json` and not the graph the config's `default` names; the user agreed to the fix as proposed (2026-12-22).",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EFT86RM0002",
+      "BlockNode:00EFT86RM0003"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFT86RM0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EFT86RM0002:props:StringProp:00EFT86RM8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EFT86RM0002:props:StringProp:00EFT86RM8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Fix**",
+    "text": "**Fix**: The lookup uses the graph `default` names; with one graph and no `default` it uses that one; with several graphs and no `default` it stops with an error naming the missing field and does not take the first; a test with a two-graph config.",
+    "parent": "BlockNode:00EFT86RM0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFT86RM0003",
+    "@type": "BlockNode",
+    "title": "**Route**",
+    "text": "**Route**: A Coder turn (the script is under `skills/`), then a Grapher turn that records the delta and the Status lines; the checks are `skill_drift.py` and `aperas check-links` as two commands.",
+    "parent": "BlockNode:00EFT86RM0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFT8QQRR001",
+    "@type": "BlockNode",
+    "title": "**Drift check fix verified**",
+    "text": "**Drift check fix verified**: I read the staged diff of `skills/aperas/scripts/skill_drift.py` and `test_skill_drift.py` (87 lines added, 4 removed) and it matches the agreed shape; no skill text changed.",
+    "parent": "BlockNode:00ECJ144YR001",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EFT8QQRR002",
+      "BlockNode:00EFT8QQS0000"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFT8QQRR002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EFT8QQRR002:props:StringProp:00EFT8QQS0001",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EFT8QQRR002:props:StringProp:00EFT8QQS0002",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Checks**",
+    "text": "**Checks**: `skill_drift.py` exits 0 (its list of superseded units is information, not a finding); `aperas check-links` is clean at 20,465 live blocks; the 12 tests of `test_skill_drift.py` pass.",
+    "parent": "BlockNode:00EFT8QQRR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFT8QQS0000",
+    "@type": "BlockNode",
+    "title": "**Coder's Question about the drift findings**",
+    "text": "**Coder's Question about the drift findings**: Answered here: exit 0 means no finding; the listed superseded units are older records the check names for reference.",
+    "parent": "BlockNode:00EFT8QQRR001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFT91YD0001",
+    "@type": "BlockNode",
+    "title": "**The drift check reads the default graph (2026-12-22)**",
+    "text": "**The drift check reads the default graph (2026-12-22)**: `skills/aperas/scripts/skill_drift.py` now checks the graph that the `default` of `aperas.config.json` names. It read the first record of `graphs` before, as WeKnora reported, and the user agreed to the fix on 2026-12-22.",
+    "parent": "BlockNode:00CEA5MHD8004",
+    "type": "listItem",
+    "children": [
+      "BlockNode:00EFT91YD0002",
+      "BlockNode:00EFT91YD0003",
+      "BlockNode:00EFT91YD0004"
+    ]
+  },
+  {
+    "@id": "BlockNode:00EFT91YD0002",
+    "@type": "BlockNode",
+    "props": [
+      {
+        "@id": "BlockNode:00EFT91YD0002:props:StringProp:00EFT91YD8000",
+        "@type": "StringProp",
+        "key": "orderedList",
+        "value": "false"
+      },
+      {
+        "@id": "BlockNode:00EFT91YD0002:props:StringProp:00EFT91YD8001",
+        "@type": "StringProp",
+        "key": "startIndex",
+        "value": "1"
+      }
+    ],
+    "title": "**Behaviour**",
+    "text": "**Behaviour**: With one graph and no `default` the script checks that graph. With several graphs and no `default`, or a `default` that names none of them, it stops with an error naming the graph ids. The id of a graph is the `graphId` of its `aperas.graph.json`, else `tree`.",
+    "parent": "BlockNode:00EFT91YD0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFT91YD0003",
+    "@type": "BlockNode",
+    "title": "**Checks**",
+    "text": "**Checks**: `test_skill_drift.py` has the new cases, and all 12 tests pass. The Coder's Question about the findings that the script still prints (the `Status:` lines at v4.18 and v4.19 and the superseded units) is answered: the exit status is 0, and those findings are information on the record's chain of superseded units.",
+    "parent": "BlockNode:00EFT91YD0001",
+    "type": "listItem",
+    "children": []
+  },
+  {
+    "@id": "BlockNode:00EFT91YD0004",
+    "@type": "BlockNode",
+    "title": "**No version**",
+    "text": "**No version**: The change touches a script and no skill text, so no unit and no `Status:` line moved, and no delta or version bump is due.",
+    "parent": "BlockNode:00EFT91YD0001",
     "type": "listItem",
     "children": []
   }
