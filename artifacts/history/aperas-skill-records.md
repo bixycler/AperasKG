@@ -6363,6 +6363,706 @@ Supersedes: <a name='id/BlockNode:00ECKRX25G01Q' class='aperas-anchor aperas-id'
 
 Supersedes: [v4.15 unit](#id/BlockNode:00ECKKB8D000F)
 
+## v4.17.0 additions — delta on the v4 snapshot <a name='id/BlockNode:00EFB17590001' class='aperas-anchor aperas-id'></a>
+
+The words of the skills move from command to agreement (the Coder's 4.17.0 change): agreements, practice, check, the user; no rule, gate as a decision, upline, flat commands. Each unit below is the new text in full; the `Supersedes:` lines name the recorded units it replaces.
+
+### aperas — added units, v4.17.0 <a name='id/BlockNode:00EFB17590002' class='aperas-anchor aperas-id'></a>
+
+```
+name: aperas description: >- Before anything else in this project — first turn, every session, whatever the task looks like, including when it looks unrelated, trivial, read-only, or like one quick lookup — check memory/rules for a standing decision on whether Aperas manages this session (`.agents/rules/aperas.md` or harness memory). Do this without loading this skill and without asking permission or offering it as an option, because it only reads a decision the user has already recorded. If a decision is recorded, follow it. If none is, ask with AskUserQuestion using exactly these choices — Never / Not now / Yes, this session only / Yes, all sessions — and record only 'all sessions' or 'never' durably (into `.agents/rules/aperas.md` or harness memory), so a session-scoped answer is asked again next session. Load this skill only once the answer is yes, and with it `aperas-orchestrator` if you are the main agent, or the appropriate subagent skill (e.g. `aperas-grapher` or `aperas-coder`) if not. Aperas is this project's external memory: a knowledge graph, worked through the `aperas` CLI, holding what has been decided, tried, found and planned, and the medium the three roles communicate through.
+```
+
+```
+Status: **v4.17.0** — Base skill for all Aperas roles.
+```
+
+```
+[2. Orientation](#2-orientation) — Where to begin, view triage, entering the corpus, traversal directions
+```
+
+```
+[4. Mechanics](#4-mechanics) — Command cheatsheet, where the graph is found, the service agreement, the checks for each kind of change (see references/mechanics.md for full guide)
+```
+
+```
+The prefix `aperas://` is part of the address and is required. A command refuses an `artifacts/` path, whether it came from a listing, an error message or a mirror, and names the address instead: take the part under the graph's `artifacts` folder and name it by its address (`aperas://<graphId>/<that part>`; for the threads graph `.threads/<that part>` too).
+```
+
+```
+Readers can drill down into the supporting evidence subgraph via forward links or backlinks. We leave a claim in place only when one of the two exists, because a claim whose source cannot be reached cannot be checked.
+```
+
+```
+**What this text is**: Everything in the skills is an agreement between the user and the roles about how we work together, written down so that it holds across sessions and context windows. It is not a command from above: a line holds as far as the agreement behind it does, and each carries its reason so that anyone can judge whether the reason still holds.
+```
+
+```
+**What stays fixed**: The harness enforces some limits whatever we agree (its permission prompts and its refusals), and the user holds the commits, the pushes and the publishing. A line that rests on one of these says so.
+```
+
+```
+**A line that is in the way**: A role that finds an agreement in its way records a `**Friction — <topic>**` in its Report, and the orchestrator brings it to the user. The user changes the agreement in the graph, and the next version of the skills carries the change.
+```
+
+```
+**An Ask that rests on something wrong**: An Ask is a proposal the roles carry out together, not an order. A role that sees that an Ask rests on something wrong says so in a `**Question — <topic>**` before it does the work (see *Ask back instead of guessing* in Core Thread Disciplines).
+```
+
+```
+**What the practice teaches**: The lessons that working this way yields are kept in the concept map (`Lessons` in `concepts.md`, under `From <project>`), where the next change of an agreement can read them.
+```
+
+```
+**When you cannot** (as in the Antigravity IDE): Stop and ask the user for a decision. Do not carry the whole loop alone in one context, because the separate contexts are what keep the survey, the change and the check independent of each other.
+```
+
+```
+> [!IMPORTANT] > **Inspect the graph through `aperas` before any file-reading tool** (`view_file`, `cat`, `head`, `grep_search`) touches a path under `artifacts/`. We agreed on this because those files are projections: they can be stale and they carry no links, backlinks or graph position, so an answer read there can be wrong without showing it. > An `artifacts/**.md` path in your hand is a **node reference**, not a file path: name the node by its address (see *An address is not a path on disk* in Philosophy).
+```
+
+```
+> [!IMPORTANT] > **Begin with View Triage.** Before any inspection or file access, render the structured lens of active views (see [View Triage & Management](#view-triage--management)), because the views hold the Ask or the Report that the work starts from.
+```
+
+```
+> [!IMPORTANT] > **Why the orchestrator starts from the roles**: > The orchestrator hands the first survey of a task, of the graph and of the code, to the Grapher and the Coder, and the changes to the Coder, so that its context stays free for the conversation with the user and every survey and change leaves a record in the threads. If a hand-off would cost more than it saves, the orchestrator says so and the user decides. > The Orchestrator may read source code, git diffs, and test outputs to check, assess or review a result or claim (a report, a diff, a change's scope), as in Step 7 of the task loop. Mapping code behaviour stays with the Coder.
+```
+
+```
+**Open Task**: Orchestrator creates `## <topic>` and `### <task>` in `.threads/grapher.md` and `.threads/coder.md` via graph CLI recipes (see [Step 1 Thread Initialization CLI Recipes](#step-1-thread-initialization-cli-recipes)). Inspect and change `.threads/` through graph commands, because a file there is a projection (see the box below).
+```
+
+```
+**Orchestrator Verification**: Orchestrator checks the diff and test output directly, reading source, diffs and tests as needed to assess the result (`npm run verify` for code/engine changes, which runs the `commit` suite; for skill-only tasks, run `python3 <skills-dir>/aperas/scripts/skill_drift.py` and `aperas check-links` (no finding reported is the pass) as two separate commands, expecting drift to fail here naming the edited units until the Grapher records the delta at Step 8; `npm run verify` is not part of a skill task, because it tests code and would cost a full run without checking the edit).
+```
+
+```
+> [!IMPORTANT] > **`.threads/` is a graph path, not a local directory**: > `.threads/` is a graph node path in the project's threads graph (`threads.<projectId>`), an alias that every command takes whatever the layout. By default its mirror is `.threads/Apeiron/` and its projections are `.threads/artifacts/`, both in the project root and Git-ignored (the entries `aperas init` writes to `.gitignore`); a record of `graphs` with the id `threads.<projectId>` overrides that place (for example `docs/graph/.threads/`), and then the files are there and the alias stays the same. > We read a thread through graph commands (`aperas tree .threads/grapher.md`, `aperas show .threads/grapher.md`) and not with `ls .threads/` or `cat .threads/...`, because the files there are projections that can be stale and show no links or position.
+```
+
+```
+**A follow-up is a new turn, not an edit to an old one**: A turn records one exchange as it happened, and a later reader relies on that, so follow-up work goes in a new turn and a prior turn stays as it was.
+```
+
+```
+**Record your transcript first**: The first subturn of every Work is `**Transcript**: <harness>: <path>`, the path of your own transcript file, so a later agent can look up a detail your Report left out. If you cannot find the path, record `**Transcript**: <harness>: not found` with what you tried, once, so nobody searches again. A later agent that needs a detail searches that file with `grep` or `jq` for the detail and does not read the whole file, because a transcript is large and can overflow the context.
+```
+
+```
+**Ask back instead of guessing**: Not only against the Ask, but for **anything unsure during execution** — unexpected code behaviors, conflicting requirements or evidence, missing schemas/dependencies, architectural trade-offs, or unexpected tool failures — the subagent stops and asks back via a `**Question — <topic>**` in its Report rather than making speculative assumptions, because guessing wastes full round trips and creates technical debt. An Ask is a proposal the roles carry out together, not an order: a role that sees that an Ask rests on something wrong (a claim the graph or the code contradicts, a step that cannot give what is wanted) says so in a `**Question — <topic>**` before it does the work, and need not carry out an Ask it cannot stand behind.
+```
+
+```
+**One minute is the limit on anything that does not answer, for every role**: We agreed that no agent waits, polls or retries more than one minute in total on a command, service or process that is not answering, because waiting longer has cost more than asking. After that minute it stops trying harder and asks the user through the roles: a subagent records the trouble as a `**Friction — <topic>**` entry and ends its turn with a `**Question — <topic>**` to the orchestrator; the orchestrator tells the user, and may keep waiting once the user knows. The aim is to not try hard on something that seems stuck and to bubble it up. If a minute is the wrong limit for a case, record a Friction that says so, and the user changes the agreement. A subagent that finds the service down ends its turn and does not start or restart it, because the orchestrator owns the service (*The Service Agreement* in Mechanics says who may do what).
+```
+
+```
+**At the limit**: Stop waiting and report to the orchestrator, which tells the user, as the one-minute limit says.
+```
+
+```
+**Zooming Practice**: On every hand-off, we zoom the view onto the current turn's root (`**Ask**` or `**Report**`), so that the receiver opens on the turn and the chat needs no pointer to it: aperas zoom <turn-node-id> --view <view-name> The receiver reads `aperas tree --view <sender-view>` before doing any work.
+```
+
+```
+Citations do not point **DOWN**, because a lower tier is shorter-lived than the tier above it (a thread is folded away, a discussion is promoted) and a link into it would break when it goes (the exception is normative singular references, such as a doc's `# Context` section).
+```
+
+```
+**What `aperas flush` syncs**: Every graph written since its last flush: the content graphs (every mirror of `graphs` in `aperas.config.json`), the threads graph (`.threads/Apeiron`) and the views graph (`.views`). One call syncs them all; a graph nobody wrote is skipped. A mirror file that changed on disk since the service last read it (a `git pull`, a hand-edit) makes the flush refuse and write nothing; the agent reports a refused flush and does not retry it or reach for `--clobber`, because the refusal protects a change made outside the service that a retry or a clobber would overwrite: it stops and reports to the orchestrator, which tells the user.
+```
+
+```
+**`--clobber` has no place in a recipe**: `aperas flush --clobber` writes every graph over the disk unconditionally, discarding the external change that made a plain flush refuse, and only the user can decide that the service's state is the one to keep. Use it only when the user has decided that. The counterpart `aperas reload --discard` keeps the disk's.
+```
+
+```
+**We stage, and the user commits**: The user commits, pushes and publishes, so that they review what we did before it becomes history, and we stage each verified step so that they have it to review. The harness may also refuse a commit or a push to an agent; we record each refusal as a Friction.
+```
+
+```
+| Operation | Command Pattern | Note | |---|---|---| | **Peek / View** | `aperas unfold <ref> [--view <n>]` / `tree` | Peek node or render structured view lens | | **Read a Subtree** | `aperas tree <ref> --detail long [--depth <n>]` | Full text of every node of the subtree in one call, against `unfold` (one level) and `show --text` (one node); `--detail short` is the default; a link prints as title and id and is not followed | | **Inspect State** | `aperas show <ref> [--text]` / `backlinks` | Exact stored text, full record, or dependents | | **Insert Turn** | `cat turn.md \| aperas insert <id> --after <a>`| Pipes markdown AST subtree after anchor child | | **Zoom View** | `aperas zoom <id> --view <name>` | Re-roots view onto current Ask or Report | | **Update Node** | `echo "text" \| aperas update <id> [--text-only]`| `--text-only` preserves kids; bare tombstones | | **Insert / Reposition**| `aperas insert <par> [--after <sib>]` | Bullet `- ` inserts; no body and `< /dev/null` moves node; never `< /dev/null` on an insert with a body or pipe (it replaces the pipe, so the CLI takes it for a move) | | **Sweep / Service** | `aperas check-links` / `service status` | Sweeps internal links (about 2.4 s; every write already reports link breakage itself, so the sweep is the net, run by the Grapher at its finishing turn; it reports nothing on a clean graph, so a finding is new); reads the service without touching it (a restart is the user's to approve) | | **Flush** | `aperas flush` | Syncs every written graph to its mirror; once before `git add`, before a `grep` of the mirror, and at the end of a turn, after the last write (the Report and its zoom) | | **Link** | `[title](aperas://id/<ID>)` | The stored form of an internal reference, with `<ID>` the full `Kind:snowflake` id (`BlockNode:00E5…`); write it through `insert` and `update` and read it with `show --text` | | **Version** | `aperas --version` | Prints the version of the CLI and does not touch the service |
+```
+
+```
+**Path resolution**: CLI paths resolve inside a graph, never against `$CWD` or the code root (`aperas project discussion/foo.md` is correct). A bare path means the default graph (or the graph `--graph <id>` names); a path of the threads graph starts at `.threads/`; a path of another graph is the address `aperas://<graphId>/<path>`. A path under an `artifacts/` folder on disk is none of these and is refused with the address that names it.
+```
+
+```
+The service is the orchestrator's, and what a role may do with it depends on what it finds. We agreed on this because a busy service may hold a write in flight for another agent, which a kill loses, and the user knows what else runs on it.
+```
+
+```
+**Stopped by its idle timer** (state `stopped`, no process): Start it at once with `aperas service start`, without asking. A subagent does not: it ends its turn, because the service is the orchestrator's.
+```
+
+```
+**A service that answers**: Do not kill it. A restart or kill of one is for the user to approve, because only the user knows what the restart interrupts.
+```
+
+```
+**`pkill -f`**: Never. It matches any process whose command line holds the pattern, so it can kill processes that are not the service.
+```
+
+```
+**Skill-only changes**: `npm run verify` is not part of the checks: it tests code, so on a skill edit it costs the compute of a full run, has hung and timed out, and checks nothing of the edit. Verify by running the two checks as separate commands: python3 <skills-dir>/aperas/scripts/skill_drift.py # <skills-dir> is .agents/skills, .claude/skills or skills; expected to fail at Step 7, naming the edited units; passes after the Grapher's Step 8 records the delta aperas check-links # no finding reported is the pass
+```
+
+Supersedes: <a name='id/BlockNode:00EFB17598003' class='aperas-anchor aperas-id'></a> [v4 unit](#id/BlockNode:00CS1593MR000), [v4 unit](#id/BlockNode:00CS1593MR01J), [v4 unit](#id/BlockNode:00CS1593MR01R), [v4 unit](#id/BlockNode:00CTW7XHXR002), [v4 unit](#id/BlockNode:00CV2CFX70000), [v4 unit](#id/BlockNode:00CVPXK90G002), [v4 unit](#id/BlockNode:00D6HJWKQG00B), [v4 unit](#id/BlockNode:00E5KGFK98004), [v4 unit](#id/BlockNode:00E5KGFK98009), [v4 unit](#id/BlockNode:00E5KGFK9800S), [v4 unit](#id/BlockNode:00E5KGFK9800X), [v4 unit](#id/BlockNode:00E5KGFK9800Z), [v4 unit](#id/BlockNode:00E5KGFK98018), [v4 unit](#id/BlockNode:00E5KGFK98019), [v4 unit](#id/BlockNode:00E7GJF4X0002), [v4 unit](#id/BlockNode:00E9EC0VPG007), [v4 unit](#id/BlockNode:00EBX2ASQ0004), [v4 unit](#id/BlockNode:00ECKKB8D0006), [v4 unit](#id/BlockNode:00ECKKB8D0007), [v4 unit](#id/BlockNode:00ECKKB8D000C), [v4 unit](#id/BlockNode:00ECKRX250003)
+
+### aperas-coder — added units, v4.17.0 <a name='id/BlockNode:00EFB17598004' class='aperas-anchor aperas-id'></a>
+
+```
+Recover context from earlier turns in `.threads/coder.md` if continuing an active task; read a turn or a task whole with `aperas tree <id> --detail long [--depth <n>]` (full text of every node of the subtree in one call), and not a whole thread, which can overflow the context.
+```
+
+```
+Run tests or verification commands: after an edit, `npm run verify -- --group <area>` and `npm run verify -- --suite essential` (from `monorepo/`, a budget of 5 seconds); before handing a code change back, `npm run verify`, which runs the `commit` suite (see *Operating Agreements*).
+```
+
+```
+Stage verified code changes immediately: `git add <files>` (we stage and the user commits, so that they review the change before it becomes history; the harness may also refuse a commit to an agent).
+```
+
+```
+> **Practice**: A turn is complete only once Step 6 (verified view and reply) is done, because the Orchestrator starts from the view you leave and an unverified one may show nothing.
+```
+
+```
+**We do not modify source code in this turn**, because the Grapher files your survey before code changes begin, so that the implementation starts from a recorded baseline.
+```
+
+```
+The Ask rests on something you can see is wrong (a claim the graph or the code contradicts, a step that cannot give what is wanted): say so before you do the work. An Ask is a proposal the roles carry out together, not an order, and you need not carry out one you cannot stand behind.
+```
+
+```
+**Question — <topic>**: <What you found, why it blocks, and the options considered>
+```
+
+End the turn with completed subturns recorded and staged. Do not proceed with a speculative choice "to save a turn", because a wrong guess costs a full round trip.
+
+```
+**Write only in your thread**: Do not write directly to discussion, issues, design, or another agent's thread, because the Grapher files those with their backlinks and provenance. Report findings in `.threads/coder.md` for the Grapher to file.
+```
+
+```
+**Leave the `artifacts/**.md` files alone**: Do not use `view_file` or edit markdown projections on disk, because a projection is regenerated from the graph, so an edit there is lost and mistakes the shadow for the source.
+```
+
+```
+**Record every subturn**: Results and friction (your own mistakes, tool-use problems, tool gaps) not captured in subturns are permanently lost to subsequent turns.
+```
+
+```
+**Wait no more than one minute on a silent command**: We agreed on this because waiting longer has cost more than asking. If a command, the service or a test run does not answer, wait, poll or retry no more than one minute in total, then record a `**Friction — <topic>**` entry and end the turn with a `**Question — <topic>**`. If the service is down, end the turn and do not start or restart it; the orchestrator owns the service (the base skill's *The Service Agreement*).
+```
+
+```
+**Every wait has a limit**: End a wait you start with `timeout` or a counter, and test a process by its pid (`kill -0`), and not with a `pgrep -f` whose pattern also appears in the waiting command, because that matches its own shell and never ends.
+```
+
+```
+For everyday CLI commands, consult the **Section 4 (Mechanics)** cheatsheet in the base skill (`<skills-dir>/aperas/SKILL.md`). For comprehensive syntax details, anchor constraints, AST tree piping, list mutation subtleties, recovery, and troubleshooting, refer to [`<skills-dir>/aperas/references/mechanics.md`](../aperas/references/mechanics.md).
+```
+
+Supersedes: <a name='id/BlockNode:00EFB1759G000' class='aperas-anchor aperas-id'></a> [v4 unit](#id/BlockNode:00CS1593NG00A), [v4 unit](#id/BlockNode:00CS1593NG00W), [v4 unit](#id/BlockNode:00CV2CFX7801V), [v4 unit](#id/BlockNode:00CV2CFX7801X), [v4 unit](#id/BlockNode:00CV2CFX7802S), [v4 unit](#id/BlockNode:00CVM2Q9Z8006)
+
+### aperas-grapher — added units, v4.17.0 <a name='id/BlockNode:00EFB1759G001' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.17.0** — Grapher role skill.
+```
+
+```
+> **Practice**: A turn is complete only once Step 6 (verified view and reply) is done, because the Orchestrator starts from the view you leave and an unverified one may show nothing.
+```
+
+```
+> **Agreement**: We wait no more than one minute on a silent command, because waiting longer has cost more than asking (see *One minute is the limit* in the base skill). If a graph command, the service or a projection does not answer, wait, poll or retry no more than one minute in total, then record a `**Friction — <topic>**` entry and end the turn with a `**Question — <topic>**`. If the service is down, end the turn and do not restart it; the orchestrator owns the service.
+```
+
+```
+**Copy content up**: Do not link down into a thread from the graph above it, because the thread is folded away and the link would break.
+```
+
+```
+**Fold**: After Promote and before Check Links, fold the task's threads into the graph. Only the Grapher folds, and it folds both `.threads/grapher.md` and `.threads/coder.md`. The fold replaces the prune as the way a thread shrinks. Read each turn and write little: the work is mostly reading. Read a task whole with `aperas tree <task-id> --detail long` (one call prints the full text of every node of the subtree; add `--depth <n>` to limit it) before extracting, and do not print a whole thread, because it can overflow the context. The design is `design/aperas-skill.md`, *Folding*.
+```
+
+```
+**Scope**: Fold the finished task only, not the current one, whose thread is still in use. The other tasks of its topic do not block the fold: only the task being folded must be finished.
+```
+
+```
+**Current task**: Do not prune it, because its turns are still the working memory.
+```
+
+```
+Do not copy content from projected `.md` files, because they contain injected anchor tags.
+```
+
+```
+Citation direction allows links to point **UP** or **SIDEWAYS**, and not **DOWN**, for the reason the base skill gives:
+```
+
+```
+For everyday CLI commands, consult the **Section 4 (Mechanics)** cheatsheet in the base skill (`<skills-dir>/aperas/SKILL.md`). For comprehensive syntax details, anchor constraints, AST tree piping, list mutation subtleties, recovery, and troubleshooting, refer to [`<skills-dir>/aperas/references/mechanics.md`](../aperas/references/mechanics.md).
+```
+
+Supersedes: <a name='id/BlockNode:00EFB1759G00C' class='aperas-anchor aperas-id'></a> [v4 unit](#id/BlockNode:00CS1593NG026), [v4 unit](#id/BlockNode:00CS1593NR00D), [v4 unit](#id/BlockNode:00CS1593NR015), [v4 unit](#id/BlockNode:00EBWBM2C000C), [v4 unit](#id/BlockNode:00ECKRX250008)
+
+### aperas-orchestrator — added units, v4.17.0 <a name='id/BlockNode:00EFB1759G00D' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.17.0** — Orchestrator role skill.
+```
+
+```
+The base `aperas` skill applies in full. This skill defines the specific discipline, triage practice, and operating agreements of the orchestrator role.
+```
+
+```
+**Native harness artifacts**: You talk to the human through the artifacts your harness offers, and you choose the tool by looking at what the harness offers, not by its name. The human reads high-level Aperas concern docs (`design/`, `planning/`), whereas `discussion/<topic>.md` (`## Freeflow`) and `.threads/{grapher,coder}.md` are dense agent-to-agent working memory, so you summarize survey findings, Freeflow state and thread reports into an artifact for proposals, discussion summaries and approvals.
+```
+
+```
+**Where they are kept**: Anything the human reads that is not graph state (summaries, proposals, approvals) lives in the harness's own folder. For Claude Code that is `~/.claude/projects/<project>/artifacts/`, where `<project>` is the harness's slug of the working directory (for example `-home-will-source-Aperas`); the folder has no session hash, and you create it if it is not there. For Antigravity it is its own conversation artifacts folder, `<appDataDir>/brain/<conversation-id>/`, where `other` and `implementation_plan.md` live.
+```
+
+```
+**Not there**: Not in `/tmp` or a scratch directory, which are not where the user looks, and not inside the graph's `artifacts/`, because those are the graph's documents, written through the CLI.
+```
+
+```
+**Not a replacement for `planning/<topic>.md`**: `planning/<topic>.md` is the durable, cross-session roadmap in Apeiron, and `implementation_plan.md` is the conversation-scoped review in which the user approves, and its inline comments and approval are recorded back into `## Freeflow` and promoted upward by the Grapher.
+```
+
+```
+**Not for tracking**: Native harness artifacts do not carry implementation tracking, execution task lists or subagent dispatch, because all task state lives in `.threads/` and Apeiron.
+```
+
+```
+> [!IMPORTANT] > **Why the orchestrator starts from the roles**: > When a task begins, you hand the first survey, of the graph and of the code, to the Grapher and the Coder, and the changes to the Coder, so that your context stays free for the conversation with the user and every survey and change leaves a record in the threads. > When the user asks to fix a bug, explore an issue, or write code, route the survey and the changes to the **Grapher** and **Coder** subagents at once, and do not inspect files or run tests yourself first. If a hand-off would cost more than it saves, say so and the user decides. > You may read source code, git diffs, and test outputs to check, assess or review a result or claim (a report, a diff, a change's scope), as in Step 7 of the task loop. Mapping code behaviour stays with the Coder.
+```
+
+```
+> [!IMPORTANT] > **Codebase-Tracked Skill Check (Meta-Tasks)**: > When a task involves modifying skills, agent definitions, or `.agents/` customizations, check if they are tracked by git or symlinked to codebase paths (`skills/`). If tracked or symlinked, they are code work owned by the Coder role, so that the change is recorded with its checks and its thread. You do not edit them yourself; for a trivial one the user may agree that you make it, and it is recorded.
+```
+
+```
+> [!IMPORTANT] > **Stuck Things Go to the User**: > The user is who we ask when something does not answer. We agreed that when a subagent hand-off, command, service or test run has not answered after one minute, you stop trying harder and tell the user, because waiting longer has cost more than asking; you may keep waiting once the user knows. If a minute is wrong for a case, record a Friction. > The service is yours, and the base skill's *The Service Agreement* says what you may do and why: start an idle-stopped one at once, report a busy or hung one with `aperas service status` and wait for the user, stop or kill by pid (after checking its command line) only after 15 continuous minutes without an answer, do not kill one that answers (a kill can lose a write in flight), and never `pkill -f` (it can kill processes that are not the service).
+```
+
+```
+**Do not assume work hasn't started** just because a markdown file under `artifacts/` appears empty or unprojected, because the graph in Apeiron is the source of truth.
+```
+
+```
+**Lead-in term**: Write the bold lead-in term, then a colon, and not a bold sentence then a period.
+```
+
+```
+**Sub-items**: Put every enumeration and every part with a lead-in term in a sub-item of its entry. The entry's own paragraph is the summary that connects its sub-items; sub-items split from a long paragraph with nothing joining them do not follow this form.
+```
+
+```
+**Long paragraphs**: A long paragraph is allowed, but not as a wall that concatenates an enumeration or lead-in parts, because a human reads this and cannot scan a wall.
+```
+
+```
+> **Practice**: Every `**Ask**` cites the Freeflow nodes for the decisions it relies on, so that the receiver and any later reader can see where the scope came from. A decision that exists only in chat cannot be cited, so it is recorded first.
+```
+
+```
+Ensure `## <topic>` and `### <task>` exist in both `.threads/grapher.md` and `.threads/coder.md` using graph CLI insert commands (see base skill *Step 1 Thread Initialization CLI Recipes*). Access `.threads/` through graph commands only, because a file there is a projection.
+```
+
+```
+> [!IMPORTANT] > **Universal Dispatch Practice**: > Subagents in Aperas are **stateless workers**. We dispatch a fresh subagent instance for every turn and do not carry conversation history across turns, for the reasons below.
+```
+
+```
+**Antigravity**: Call `invoke_subagent` for every turn, and do not use `send_message` across distinct turns, because it carries the whole conversation over.
+```
+
+```
+**Claude Code**: Call `Agent` (the tool formerly named `Task`) for every turn. Do not use `SendMessage` across distinct turns: it resumes a finished subagent with its whole conversation, which is what Antigravity's `send_message` does. A note to a running subagent within the same turn is fine and reaches it between its tool calls.
+```
+
+```
+**For Skill-only changes**: `npm run verify` is not part of the checks: it tests code, so on a skill edit it costs the compute of a full run, has timed out, and checks nothing of the edit. Run instead: python3 <skills-dir>/aperas/scripts/skill_drift.py # <skills-dir> is .agents/skills, .claude/skills or skills aperas check-links Run them as two commands. For `check-links`, no finding reported is the pass: the sweep reports nothing on a clean graph, so a finding means a new one. `skill_drift.py` is expected to fail at Step 7, naming the edited units, because the Grapher has not yet recorded the delta; it is expected to pass after the Grapher's Step 8. Do not treat that failure as a Coder defect. **After the checks pass**: Tell the user that the skills changed and that a new session reads them fresh, because this session holds the old copy until it reloads.
+```
+
+```
+If a test fails or the diff is incomplete, formulate a follow-up `**Ask**` in `.threads/coder.md` and hand it back to the Coder, so that the fix is recorded with its tests and its thread. You do not edit the source files yourself; for a trivial correction the user may agree that you make it, and it is recorded.
+```
+
+```
+We route even "trivial" fixes (e.g. a one-line code patch or a minor doc edit) through the multi-agent loop, and do not bypass it.
+```
+
+```
+Doing it yourself skips the backlink checks, provenance recording, and thread checkpoints that maintain graph integrity, and they exist only if every step passes through the loop. When a step looks too small to route, say so and the user decides.
+```
+
+```
+Skill and agent configuration changes in tracked directories (`skills/`, `.agents/`) are code changes and are routed to the Coder.
+```
+
+Supersedes: <a name='id/BlockNode:00EFB1759G016' class='aperas-anchor aperas-id'></a> [v4 unit](#id/BlockNode:00CS1593N001V), [v4 unit](#id/BlockNode:00CS1593N002G), [v4 unit](#id/BlockNode:00CS1593N8011), [v4 unit](#id/BlockNode:00CS1593N8012), [v4 unit](#id/BlockNode:00CTTFFW0G00C), [v4 unit](#id/BlockNode:00CTTGC79R002), [v4 unit](#id/BlockNode:00CV2CFX7800Q), [v4 unit](#id/BlockNode:00CV2CFX7800T), [v4 unit](#id/BlockNode:00CVQ4MKH0002), [v4 unit](#id/BlockNode:00CVRWHQ8R001), [v4 unit](#id/BlockNode:00E5KGFK9803G), [v4 unit](#id/BlockNode:00E5KGFK9803J), [v4 unit](#id/BlockNode:00E5KGFK9803K), [v4 unit](#id/BlockNode:00E5KGFK9803Y), [v4 unit](#id/BlockNode:00E5KGFK98040), [v4 unit](#id/BlockNode:00E8TFRMC8004), [v4 unit](#id/BlockNode:00ECKRX25000C)
+
+### aperas/references/documentation — added units, v4.17.0 <a name='id/BlockNode:00EFB1759G017' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.17.0** — Reference for how a project's documents are laid out: the concerns, the gradient between them, the Freeflow, the thread of a task, and a suggested start for a new project. Read it when you write a first document, file something, or are unsure where a statement belongs.
+```
+
+```
+A citation goes up or sideways and not down; the reason follows.
+```
+
+```
+This is a suggestion; the design sets no order for a project's first documents.
+```
+
+Supersedes: <a name='id/BlockNode:00EFB1759G01B' class='aperas-anchor aperas-id'></a> [v4 unit](#id/BlockNode:00ECKRX25000G), [v4 unit](#id/BlockNode:00ECKRX25G007), [v4 unit](#id/BlockNode:00ECKRX25G019)
+
+### aperas/references/mechanics — added units, v4.17.0 <a name='id/BlockNode:00EFB1759G01C' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.17.0** — On-demand reference manual for advanced graph mutations, AST parsing details, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.
+```
+
+```
+[Anchor Placement — The Colon Outside the Bold](#anchor-placement--the-colon-outside-the-bold)
+```
+
+```
+The stored form of every internal reference is `[title](aperas://id/<ID>)`, with `<ID>` the full `Kind:snowflake` id of the target, for example `[the entry](aperas://id/BlockNode:00E5KCY8T8002)` or `[the document](aperas://id/ArtifactNode:00E5KCY580000)`.
+```
+
+```
+**What an update wipes**: Whichever piece you do not restate without `--text-only` is wiped. If you pipe only text with no children and no `--text-only`, existing children are tombstoned. Restate whichever side you are not modifying, or use `--text-only`.
+```
+
+```
+Read the service before touching it; who may start, stop or kill it is agreed in *The Service Agreement* in the base skill. aperas --version # the version of the CLI; does not touch the service aperas service status # one state word and its details; starts, stops and clears nothing aperas service status --json # the same as one JSON object on one line
+```
+
+Supersedes: <a name='id/BlockNode:00EFB1759G01J' class='aperas-anchor aperas-id'></a> [v4 unit](#id/BlockNode:00E8KPTJPG003), [v4 unit](#id/BlockNode:00E8KPTJPR007), [v4 unit](#id/BlockNode:00ECKRX25G01P)
+
+### Units removed in v4.17.0 with no replacement <a name='id/BlockNode:00EFB1759G01K' class='aperas-anchor aperas-id'></a>
+
+Supersedes: [removed unit](#id/BlockNode:00CS1593MG00G), [removed unit](#id/BlockNode:00CS1593MR01T), [removed unit](#id/BlockNode:00CS1593MR021), [removed unit](#id/BlockNode:00CS1593MR028), [removed unit](#id/BlockNode:00CS1593N002Q), [removed unit](#id/BlockNode:00CS1593N800X), [removed unit](#id/BlockNode:00CS1593N800Y), [removed unit](#id/BlockNode:00CS1593N800Z), [removed unit](#id/BlockNode:00CS1593NG009), [removed unit](#id/BlockNode:00CS1593NG00M), [removed unit](#id/BlockNode:00CS1593NG00V), [removed unit](#id/BlockNode:00CTTFFW0G003), [removed unit](#id/BlockNode:00CV2CFX78010), [removed unit](#id/BlockNode:00CVJXQWNR006), [removed unit](#id/BlockNode:00CVJXQWNR00W), [removed unit](#id/BlockNode:00CVM2MEX800C), [removed unit](#id/BlockNode:00CVM2MEX800K), [removed unit](#id/BlockNode:00CVM2Q9Z8004), [removed unit](#id/BlockNode:00CVPXK90G004), [removed unit](#id/BlockNode:00CVPXK90R001), [removed unit](#id/BlockNode:00E5KGFK98014), [removed unit](#id/BlockNode:00E5KGFK9801D), [removed unit](#id/BlockNode:00E7GJF4X0003), [removed unit](#id/BlockNode:00E5KGFK9801N), [removed unit](#id/BlockNode:00E5KGFK9804B), [removed unit](#id/BlockNode:00E7GJF9X0002), [removed unit](#id/BlockNode:00E9ADK9E0002), [removed unit](#id/BlockNode:00E9EC0VPR000)
+
+## v4.18.0 additions — delta on the v4 snapshot <a name='id/BlockNode:00EFQ4B8ZR001' class='aperas-anchor aperas-id'></a>
+
+The 4.18.0 words (the Coder's change): the line An insert that fails is new practice of the agreements, and the survey reads the topic's planning; the other edits correct wording and the breadcrumb of the tree. Each unit below is the new text in full; the `Supersedes:` lines name the recorded units it replaces.
+
+### aperas — added units, v4.18.0 <a name='id/BlockNode:00EFQ4B8ZR002' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.18.0** — Base skill for all Aperas roles.
+```
+
+```
+**Orchestrator Verification**: Orchestrator checks the diff and test output directly, reading source, diffs and tests as needed to assess the result (`npm run verify` for code/engine changes, which runs the `commit` suite; for skill-only tasks, run `python3 <skills-dir>/aperas/scripts/skill_drift.py` and `aperas check-links` (no finding reported is the pass) as two separate commands, expecting drift to fail here naming the edited units until the Grapher records the delta at Step 8; `npm run verify` is not part of a skill task, because it tests code and would cost a full run without checking the edit). The orchestrator does not run `aperas check-links` as routine in code work: every write reports link breakage itself and the Grapher runs the sweep at its finishing turn, so it runs it once only when a report's claim is doubtful or to confirm a fix on the real service (the practice is in the orchestrator skill, section 7).
+```
+
+```
+**An insert that fails**: When a role cannot write its Work and Report (the service stopped on its idle timer or is busy, or the insert is refused), the role keeps the whole text, the Work with its subturns and the Report, as a ready-made file in the scratchpad, records a `**Friction — <topic>**` in it, and ends its turn with that text in its final reply, naming the file. We agreed on this because the text is then not lost and the orchestrator, which owns the service, inserts it and zooms the view once the service answers; a role does not start or restart the service, change a limit in the code or write to a scratch project's graph to get its text in, because a Report written elsewhere does not reach the orchestrator's view. The turn is complete only when the Report is in the thread. This is a practice of the agreements, not a gap in them.
+```
+
+```
+The service is the orchestrator's, and what a role may do with it depends on what it finds. We agreed on this because a busy service may hold a write not yet flushed, which a kill loses, and the user knows what else runs on it.
+```
+
+Supersedes: <a name='id/BlockNode:00EFQ4B8ZR007' class='aperas-anchor aperas-id'></a> [v4.17.0 unit](#id/BlockNode:00EFB17590004), [v4.17.0 unit](#id/BlockNode:00EFB1759000K), [v4.17.0 unit](#id/BlockNode:00EFB17590011)
+
+### aperas-grapher — added units, v4.18.0 <a name='id/BlockNode:00EFQ4B900001' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.18.0** — Grapher role skill.
+```
+
+```
+**Planning**: Read the topic's `planning/<topic>.md`, where a todo that is not sure to be done in a few turns is queued, and cite the steps that touch the task. We read it at the survey because nothing else points to a queue there, and a step that touches the task would go unseen.
+```
+
+Supersedes: <a name='id/BlockNode:00EFQ4B900004' class='aperas-anchor aperas-id'></a> [v4.17.0 unit](#id/BlockNode:00EFB1759G002)
+
+### aperas-orchestrator — added units, v4.18.0 <a name='id/BlockNode:00EFQ4B900005' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.18.0** — Orchestrator role skill.
+```
+
+```
+**Not there**: Not in `/tmp` or a scratch directory, which are not where the user looks and are cleared from time to time, so a file kept there is lost, and not inside the graph's `artifacts/`, because those are the graph's documents, written through the CLI.
+```
+
+```
+> [!IMPORTANT] > **Stuck Things Go to the User**: > The user is who we ask when something does not answer. We agreed that when a subagent hand-off, command, service or test run has not answered after one minute, you stop trying harder and tell the user, because waiting longer has cost more than asking; you may keep waiting once the user knows. If a minute is wrong for a case, record a Friction. > The service is yours, and the base skill's *The Service Agreement* says what you may do and why: start an idle-stopped one at once, report a busy or hung one with `aperas service status` and wait for the user, stop or kill by pid (after checking its command line) only after 15 continuous minutes without an answer, do not kill one that answers (a kill can lose a write not yet flushed), and never `pkill -f` (it can kill processes that are not the service).
+```
+
+Supersedes: <a name='id/BlockNode:00EFQ4B900009' class='aperas-anchor aperas-id'></a> [v4.17.0 unit](#id/BlockNode:00EFB1759G00E), [v4.17.0 unit](#id/BlockNode:00EFB1759G00J), [v4.17.0 unit](#id/BlockNode:00EFB1759G00Q)
+
+### aperas/references/documentation — added units, v4.18.0 <a name='id/BlockNode:00EFQ4B90000A' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.18.0** — Reference for how a project's documents are laid out: the concerns, the gradient between them, the Freeflow, the thread of a task, and a suggested start for a new project. Read it when you write a first document, file something, or are unsure where a statement belongs.
+```
+
+```
+**Two places for a todo**: A short-term todo of the topic, to be done in the next few steps, goes in the Freeflow; a long-term todo, or one not sure to be done in a few turns, goes in `planning/<topic>.md`. We choose by how soon it is done, so that a todo does not sit in the Freeflow until it is lost.
+```
+
+Supersedes: <a name='id/BlockNode:00EFQ4B90000D' class='aperas-anchor aperas-id'></a> [v4.17.0 unit](#id/BlockNode:00EFB1759G018)
+
+### aperas/references/mechanics — added units, v4.18.0 <a name='id/BlockNode:00EFQ4B90000E' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.18.0** — On-demand reference manual for advanced graph mutations, AST parsing details, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.
+```
+
+```
+The first line of an `aperas tree` render is a breadcrumb: `aperas://<graphId>/<path>` (here `aperas://kg.aperas.prj/<path>`; the threads graph is `aperas://threads.<projectId>/<path>`).
+```
+
+Supersedes: <a name='id/BlockNode:00EFQ4B90000H' class='aperas-anchor aperas-id'></a> [v4.17.0 unit](#id/BlockNode:00EFB1759G01D), [v4 unit](#id/BlockNode:00CS1593N0017)
+
+## v4.19.0 additions — delta on the v4 snapshot <a name='id/BlockNode:00EFRGHKJG001' class='aperas-anchor aperas-id'></a>
+
+The 4.19.0 words (the Coder's change and the Grapher's record): the default thread size cap is 1000 blocks in the documentation reference, every other line names the concept map and the base skill says where it lives, the stub of the fold keeps a path that no longer exists with the status "not found", and the mechanics reference gains the recipe for the first children of a block that has none. Each unit below is the new text in full; the `Supersedes:` lines name the units of earlier deltas that it replaces.
+
+### aperas — added units, v4.19.0 <a name='id/BlockNode:00EFRGHKJG002' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.19.0** — Base skill for all Aperas roles.
+```
+
+```
+**What the practice teaches**: The lessons that working this way yields are kept in the concept map (`Lessons` in `concepts.md`, under `From <project>`), where the next change of an agreement can read them. The concept map is the document `concepts.md`. A project may keep it in a graph of its own, named by a record of `graphs` in `aperas.config.json` (in this repository the graph `concepts.aperas.prj`, address `aperas://concepts.aperas.prj/concepts.md`); a project with no such record keeps it in its content graph. Every other line of the skills names the concept map and not a path.
+```
+
+```
+**Finishing Turn**: Repeat steps 6–8 as needed, then Grapher executes the finishing turn (recurring patterns to the concept map, settled outcomes to design and history, then the fold of the task's two threads into the graph, which replaces the prune as the way a thread shrinks).
+```
+
+Supersedes: <a name='id/BlockNode:00EFRGHKJG006' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00CVMNK1CR004), [earlier unit](#id/BlockNode:00EBW1Y7WG005), [earlier unit](#id/BlockNode:00EFQ4B8ZR003)
+
+### aperas-coder — added units, v4.19.0 <a name='id/BlockNode:00EFRGHKJG007' class='aperas-anchor aperas-id'></a>
+
+```
+**Your thread is folded, not kept**: At the task's finishing turn the Grapher folds your thread into the graph. An own-mistake `**Friction — <topic>**` is read as a lesson and goes to the concept map, so state it plainly with its cause.
+```
+
+### aperas-grapher — added units, v4.19.0 <a name='id/BlockNode:00EFRGHKJG009' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.19.0** — Grapher role skill.
+```
+
+```
+**Recurring patterns**: They go to the concept map.
+```
+
+```
+**Lessons**: A lesson from the task goes to `Lessons` in the concept map, under the heading of the project it came from (`From <project>`, created when missing). A role's own-mistake Friction is a lesson and not an issue, because it names no defect in the tool.
+```
+
+```
+**Extract first**: Extract each turn's lasting content into its destination (design, history, issues, the concept map) when it is missing, then repoint every link into the task's blocks from the content graph (`aperas backlinks <id> --text` lists them) to the destination before the blocks go. The cited blocks are not kept in place, and the origin gets an up link instead, which also keeps the citation direction.
+```
+
+```
+**The stub is not uniform**: The stub keeps the task heading with one list item under it: what was extracted, links to the destinations, and the `Transcript` paths (a path that no longer exists stays in the stub with the status "not found" beside it, so that a reader sees where the transcript was and that it is gone). A turn that yielded a lesson keeps its Turn heading as a sub-stub, linked to the lesson; a task with a lesson turn and other turns gets both its task item and the sub-stub of the lesson turn. A chain of topics that yields nothing leaves no stub at all. Topics that yield something together fold into one stub. The stub unfolds into what was extracted.
+```
+
+Supersedes: <a name='id/BlockNode:00EFRGHKJG00F' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00E5KGFK98024), [earlier unit](#id/BlockNode:00EBW1Y7WG00E), [earlier unit](#id/BlockNode:00ECMVP650001), [earlier unit](#id/BlockNode:00EFQ4B900002)
+
+### aperas-orchestrator — added units, v4.19.0 <a name='id/BlockNode:00EFRGHKJR000' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.19.0** — Orchestrator role skill.
+```
+
+```
+Dispatch `aperas-grapher` for the finishing turn (promoting recurring patterns to the concept map and settled outcomes to design and history, folding the task's Grapher and Coder threads into the graph (the other tasks of the topic do not block it; only the task being folded must be finished), dashboard update, link checks, staging).
+```
+
+Supersedes: <a name='id/BlockNode:00EFRGHKJR003' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00CVMNK1CR00N), [earlier unit](#id/BlockNode:00EBWBM2C000H), [earlier unit](#id/BlockNode:00EFQ4B900006)
+
+### aperas/references/documentation — added units, v4.19.0 <a name='id/BlockNode:00EFRGHKJR004' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.19.0** — Reference for how a project's documents are laid out: the concerns, the gradient between them, the Freeflow, the thread of a task, and a suggested start for a new project. Read it when you write a first document, file something, or are unsure where a statement belongs.
+```
+
+```
+**Recurring patterns and lessons** go to the concept map (`concepts.md`) at the finishing turn.
+```
+
+```
+Promote what lasts: recurring patterns and lessons to the concept map, settled outcomes to design and history.
+```
+
+```
+A thread has a size cap (1000 blocks by default, set by `threadSizeCap` in `aperas.config.json`) and warns on a write past it; the fold is how a thread shrinks.
+```
+
+```
+**A complicated issue is a subtree**: An issue whose content would run past a screen of text is broken down into a subtree under the one block that is the issue, and an issue that is simple stays one item. The block's own text is a bold title, one sentence of claim and any `Filed` date; its children, in this order and leaving out any with no content, are `Symptom`, `Root cause`, `Measurements`, `Not proven`, `Fix directions`, `Workaround` and `Related`. We choose it because the block keeps its id, so every backlink holds, and a reader finds each part in the same place from one issue to the next.
+```
+
+```
+**Root cause**: The established cause comes first, with its rationale as sub-items; a single cause sits directly under it, and several suspected causes sit under a heading that says they are suspected and that no run has attributed the symptom to them.
+```
+
+```
+**Measurements**: One bullet for each figure, tagged measured, read or derived, with its date, its conditions and its caveat.
+```
+
+```
+**Fix directions**: What was proposed or decided, and the measurements still to take; "none decided" only where that is so.
+```
+
+```
+**Bullets**: A bullet is a sentence or two, about 400 characters at most, and a point with several parts becomes sub-items; two sibling bullets that open with the same words are refused by the check of the slug path, so their lead-ins differ.
+```
+
+```
+**Claim strength**: Each claim keeps the strength it was written with ("measured", "read", "derived", "untested", "consistent with"), and nothing is worded as "explains", "shows" or "proves" where the old text said less.
+```
+
+```
+**A restructuring loses nothing**: Every number, date, code span and link target of the old text is found in the new subtree, which is checked by comparing the saved old text with the subtree.
+```
+
+Supersedes: <a name='id/BlockNode:00EFRGHKJR009' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00ECKRX25G00S), [earlier unit](#id/BlockNode:00ECKRX25G014), [earlier unit](#id/BlockNode:00ECKRX25G018), [earlier unit](#id/BlockNode:00EFQ4B90000B)
+
+### aperas/references/mechanics — added units, v4.19.0 <a name='id/BlockNode:00EFRGHKJR00A' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.19.0** — On-demand reference manual for advanced graph mutations, AST parsing details, CLI syntax subtleties, and troubleshooting. Consulted by subagents when executing non-trivial graph operations.
+```
+
+```
+[Making the First Children of a Block That Has None](#making-the-first-children-of-a-block-that-has-none)
+```
+
+```
+`aperas update <id> --text-only` is the one call that gives a block with no children its first ones, because `insert` needs a sibling to anchor on and an empty block has none. It is the overflow that the warning under *Updating an Existing List Item* names, used on purpose.
+```
+
+```
+**The call**: The first line is the block's own text, written as it should stand (for a heading, its `## ` line, whose title this call also changes if the line differs from the old one; for a list item, its text with its lead-in), and every line after it is the subtree to create, piped in the same call: cat << 'EOF' | aperas update <block-id> --text-only ## Empty
+```
+
+```
+- item under it
+EOF
+```
+
+The block keeps its id, and the new blocks come in the nesting written, with new ids that stay the same across a flush and a restart of the service.
+
+```
+**The whole subtree goes in one call**: A list with sub-items and a heading of a deeper level both arrive as written.
+```
+
+```
+**Once, for a block with no children** (a body paragraph under a heading counts as a child, so a heading that has one is not such a block): The call does not look at the children the block has, so a repeat on a block that now has them makes a second copy of the subtree in front of the old children, and nothing is reconciled. To add to a block that has children, use `insert` with `--after` or `--before` a child, and a new child serves as an anchor for a move as well: echo "- another" | aperas insert <block-id> --after <existing-child-id> aperas insert <other-block-id> --after <existing-child-id> < /dev/null # a move
+```
+
+```
+**The call**: The first line is the block's own text, written as it should stand (for a heading, its `## ` line, whose title this call also changes if the line differs from the old one; for a list item, its text with its lead-in), and every line after it is the subtree to create, piped in the same call. The call replaces the block's text with what the first line gives, so a block that has a body (see *A heading with a body*) must be given the body in the piped text, or the body is lost: cat << 'EOF' | aperas update <block-id> --text-only ## Empty
+```
+
+```
+**A heading with a body**: The paragraph that stands directly under a heading is the heading's own text and not a child block (`show --text` of the heading prints it, and `tree` shows it after the title). The call replaces that text, so a heading line alone as the first line removes the body, with or without children after it. To keep the body, pipe the heading line, then the body paragraph, then the children (a blank line between the heading line and the paragraph is optional, and so is one before the children); the paragraph becomes the text again and the lines after it become the children: cat << 'EOF' | aperas update <heading-id> --text-only ## Heading
+```
+
+```
+child two
+EOF
+```
+
+Put the body on the heading line itself (`## Heading body`) and the title becomes `Heading body` and the body is lost. A second body paragraph becomes a child block, and a list after it nests under that paragraph. A list item whose text has two lines behaves the same way: with its first line alone the second line is lost, and with both lines (the second indented) as the first lines of the piped text it is kept.
+
+```
+**Once, for a block with no child blocks**: The call does not look at the children the block has, so a repeat on a block that now has them makes a second copy of the subtree in front of the old children, and nothing is reconciled. To add to a block that has children, use `insert` with `--after` or `--before` a child, and a new child serves as an anchor for a move as well: echo "- another" | aperas insert <block-id> --after <existing-child-id> aperas insert <other-block-id> --after <existing-child-id> < /dev/null    # a move
+```
+
+```
+**How it differs from the warning**: The warning is about piping a list as the text of a block that should keep its text: the first line is then the list's first item, the block loses its text and the rest become children. Here the first line is the block's own text, so the block keeps it and the rest become the children it did not have.
+```
+
+Supersedes: <a name='id/BlockNode:00EFRGHKJR00K' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00EFQ4B90000F), [earlier unit](#id/BlockNode:00EFRGHKJR00H)
+
+## v4.20.0 additions — delta on the v4 snapshot <a name='id/BlockNode:00EFSBTAWR001' class='aperas-anchor aperas-id'></a>
+
+The 4.20.0 words (the Coder's change and the Grapher's record): the staging recipe names the pair of each graph written (`git -C AperasKG add Apeiron artifacts concepts`) in place of `add -u` and `add AperasKG/`, the orchestrator catches an unstaged change before it dispatches a turn, and the fold item of the Grapher skill says that the turn that folds a task stays behind as the last Turn under the stub. Each unit below is the new text in full; the `Supersedes:` lines name the units of earlier deltas that it replaces.
+
+### aperas — added units, v4.20.0 <a name='id/BlockNode:00EFSBTAWR002' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.20.0** — Base skill for all Aperas roles.
+```
+
+```
+Graph mutations, one `git add <apeiron> <artifacts>` for the pair of each graph written (the pair of its record in `graphs` of `aperas.config.json`; the threads graph's pair too when it is tracked, since by default it is Git-ignored) when the graph is in the project's repository, and in this repository `git -C AperasKG add Apeiron artifacts concepts`, the pair of each graph the turn wrote (from `graphs` of `aperas.config.json`), since `AperasKG/` is a repository of its own. We stage the pairs and not the whole repository (`add -u` or `add AperasKG/`) so that only the graphs are staged and not its README files or `.gitignore`; a hand-edit of a mirror inside it is refused by the next `aperas flush`, and `artifacts/archive` is inside the pair, because the roles are the only writers of those files.
+```
+
+```
+**Unstaged changes at the start of a turn**: Before it dispatches a turn, the orchestrator runs `git -C AperasKG status --short`. Every change should be staged; one that is not is a leftover of a turn that did not finish or an edit made outside the roles. The orchestrator records the leftover in the Freeflow with what the failed turn's Work says it wrote, verifies it, and stages it; it asks the user only to drop it (restoring the mirror and `aperas reload --discard`), which is the user's.
+```
+
+Supersedes: <a name='id/BlockNode:00EFSBTAX0003' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00EFRGHKJG003), [earlier unit](#id/BlockNode:00ECKKB8D000A)
+
+### aperas-grapher — added units, v4.20.0 <a name='id/BlockNode:00EFSBTAX0004' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.20.0** — Grapher role skill.
+```
+
+```
+Run `aperas flush` once, then stage verified graph mutations, one `<apeiron>` and `<artifacts>` pair for each graph written (the pair of its record in `graphs` of `aperas.config.json`; the threads graph's pair is `.threads/Apeiron` and `.threads/artifacts` unless a record puts it elsewhere):
+```
+
+```
+aperas flush
+git add <apeiron> <artifacts>   # the graph is in the project's repository
+git -C AperasKG add Apeiron artifacts concepts   # this repository: AperasKG/ is a repository of its own; the pair of each graph the turn wrote
+```
+
+```
+**The turn that folds stays behind**: The turn that folds a task is itself a turn of that task, so it cannot fold its own Ask, Work and Report while it writes them. They stay as the last Turn under the stub, and this is no defect: the next fold of the topic takes them, and a task that only folds keeps its last Turn as the record that the fold happened. We keep it so that no turn has to fold itself.
+```
+
+```
+Flush once with `aperas flush`, then stage the pair of the graph written: `git add <apeiron> <artifacts>/<path>` (or `git -C AperasKG add Apeiron artifacts concepts` in this repository, the pair of each graph the turn wrote)
+```
+
+Supersedes: <a name='id/BlockNode:00EFSBTAX000A' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00EFRGHKJG00A), [earlier unit](#id/BlockNode:00ECKKJFR8001), [earlier unit](#id/BlockNode:00E9EC0VPR00B), [earlier unit](#id/BlockNode:00E5KGFK9801X), [earlier unit](#id/BlockNode:00CS1593NG01S), [earlier unit](#id/BlockNode:00CV2CFX7802Q)
+
+### aperas-orchestrator — added units, v4.20.0 <a name='id/BlockNode:00EFSBTAX000B' class='aperas-anchor aperas-id'></a>
+
+```
+Status: **v4.20.0** — Orchestrator role skill.
+```
+
+```
+Stage each write in the project's graph as it lands, after one `aperas flush` (a write reaches the mirror on a timer, so `git add` before a flush stages the old mirror): `git add <apeiron> <artifacts>` for the pair of each graph written (the paths of its record in `graphs` of `aperas.config.json`) when the graph is in the project's repository, and `git -C AperasKG add Apeiron artifacts concepts` in this repository, where the graph is a repository of its own (the pair of each graph the turn wrote).
+```
+
+```
+> **Before every dispatch**: Before it dispatches a turn, the orchestrator runs `git -C AperasKG status --short`. Every change should be staged; one that is not is a leftover of a turn that did not finish or an edit made outside the roles. The orchestrator records the leftover in the Freeflow with what the failed turn's Work says it wrote, verifies it, and stages it; it asks the user only to drop it (restoring the mirror and `aperas reload --discard`), which is the user's.
+```
+
+Supersedes: <a name='id/BlockNode:00EFSBTAX000F' class='aperas-anchor aperas-id'></a> [earlier unit](#id/BlockNode:00EFRGHKJR001), [earlier unit](#id/BlockNode:00ECKKB8D000T)
+
 ## references/mechanics.md — units recorded by hand <a name='id/BlockNode:00E89DRTC8000' class='aperas-anchor aperas-id'></a>
 
 `skill_drift.py` reads the references of the base skill together with the four `SKILL.md` files, so the units of `aperas/references/mechanics.md` are recorded in the skill deltas like those of a `SKILL.md`, from the v4.10 delta on. This section holds no record any more.

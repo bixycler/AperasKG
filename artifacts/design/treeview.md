@@ -78,6 +78,8 @@ How a view renders: the tiers of a node, the rules of a link, folding, canonical
 
 **Full text**: <a name='id/BlockNode:00CRA8JPFR001' class='aperas-anchor aperas-id'></a> `abstract` in the tiers above is the node's complete stored text, and `aperas tree` and `aperas unfold` never truncate it, at any tier. Only `aperas backlinks --text` still returns a preview line capped in length.
 
+**The capped field stays**: <a name='id/BlockNode:00EFAY5TK8001' class='aperas-anchor aperas-id'></a> The render item keeps a capped `abstract` beside the full `text`, and the CLI prints the full text. The webapp's link-hover popover reads the capped `abstract` alone, so a change that removes the cap where the item is built would uncap the popover as well, and the print choice is the place to change.
+
 **Text of a subtree**: <a name='id/BlockNode:00EBWMHB60001' class='aperas-anchor aperas-id'></a> `aperas tree <ref> --detail long` prints the full stored text of every node the render shows, after its title (`title  ║  text`), where the plain render prints the title alone.
 
 - **Values**: <a name='id/BlockNode:00EBWMHB60002' class='aperas-anchor aperas-id'></a> `short` is the default and `long` is the only other value. Any other value, or the flag with no value, is refused with a message naming the two.

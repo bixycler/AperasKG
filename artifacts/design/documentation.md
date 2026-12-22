@@ -20,6 +20,16 @@ To achieve pure Perata, clean projections for the reader, the storage layer must
 
 1. **Design Docs**: <a name='id/BlockNode:00CDD68E80008' class='aperas-anchor aperas-id'></a> Pure architectural specifications, data models and rules.
 2. **Issue Docs**: <a name='id/BlockNode:00CDD68E80009' class='aperas-anchor aperas-id'></a> Bug reports, architectural gaps and pending fixes.
+   
+   - **A complicated issue is a subtree**: <a name='id/BlockNode:00EFCK9CKR001' class='aperas-anchor aperas-id'></a> An issue whose content would run past a screen of text is broken down into a subtree under the one block that is the issue, and an issue that is simple stays one item. The block keeps its id, so every backlink holds, and its own text is a bold title, one sentence of claim and any `Filed` date.
+     
+     - **Children**: <a name='id/BlockNode:00EFCK9CKR002' class='aperas-anchor aperas-id'></a> In this order, leaving out any that has no content: **Symptom**, **Root cause**, **Measurements**, **Not proven**, **Fix directions**, **Workaround**, **Related**.
+     - **Root cause**: <a name='id/BlockNode:00EFCK9CKR003' class='aperas-anchor aperas-id'></a> The established cause comes first, with its rationale as sub-items. A single cause sits directly under **Root cause** with no cause level, and several suspected causes sit under a heading that says they are suspected and that no run has attributed the symptom to them.
+     - **Measurements**: <a name='id/BlockNode:00EFCK9CKR004' class='aperas-anchor aperas-id'></a> One bullet for each figure, tagged with its status (measured, read or derived) and its date, with its conditions and its caveat.
+     - **Fix directions**: <a name='id/BlockNode:00EFCK9CKR005' class='aperas-anchor aperas-id'></a> What was proposed or decided, and the measurements still to take. It says "none decided" only where that is so, so that a candidate does not read as an unproven claim.
+     - **Bullets**: <a name='id/BlockNode:00EFCK9CKR006' class='aperas-anchor aperas-id'></a> A bullet is a sentence or two, about 400 characters at most, and a point with several parts becomes sub-items. Two sibling bullets that open with the same words are refused by the check of the slug path, so their lead-ins differ.
+     - **Claim strength**: <a name='id/BlockNode:00EFCK9CKR007' class='aperas-anchor aperas-id'></a> Each claim keeps the strength it was written with ("measured", "read", "derived", "untested", "consistent with"), and nothing is worded as "explains", "shows" or "proves" where the old text said less.
+     - **A restructuring loses nothing**: <a name='id/BlockNode:00EFCK9CKR008' class='aperas-anchor aperas-id'></a> Every number, date, code span and link target of the old text is found in the new subtree, which is checked by comparing the saved old text with the subtree.
 3. **Planning Docs**: <a name='id/BlockNode:00CDD68E8000A' class='aperas-anchor aperas-id'></a> Implementation plans, task breakdowns and step-by-step execution guides.
 4. **History/Status Docs**: <a name='id/BlockNode:00CDD68E8000B' class='aperas-anchor aperas-id'></a> What was implemented, when it was verified, and milestones.
 5. **Discussion Docs**: <a name='id/BlockNode:00CDD68E8000C' class='aperas-anchor aperas-id'></a> Rejected ideas, motivation and theoretical context.
@@ -67,6 +77,7 @@ To ensure uniformity across the corpus, each concern document follows one struct
 - **Planning Docs**: <a name='id/BlockNode:00CDD68E8000Q' class='aperas-anchor aperas-id'></a> `planning/*.md` holds actionable steps and plans for implementation.
   
   - **Sections**: <a name='id/BlockNode:00CDD68E8000R' class='aperas-anchor aperas-id'></a> `## Implementation Plan`, `## Task Breakdown`, `## Verification Plan`.
+  - **Two places for a todo**: <a name='id/BlockNode:00EFQ5XYM8001' class='aperas-anchor aperas-id'></a> A short-term todo of the topic, to be done in the next few steps, goes in the Freeflow, and a long-term todo, or one not sure to be done in a few turns, goes in `planning/<topic>.md`. It is chosen by how soon it is done, so that a todo does not sit in the Freeflow until it is lost.
 - **History Docs**: <a name='id/BlockNode:00CDD68E88000' class='aperas-anchor aperas-id'></a> `history/*.md` holds chronological or state-based facts.
   
   - **Sections**: <a name='id/BlockNode:00CDD68E88001' class='aperas-anchor aperas-id'></a> `## Current Status`, `## Milestones`.

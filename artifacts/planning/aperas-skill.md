@@ -107,11 +107,64 @@ Realizes [Multi-agent working](../design/aperas-skill.md#id/BlockNode:00CR3X3N00
    - **Zoom**: <a name='id/BlockNode:00E93HY5H0004' class='aperas-anchor aperas-id'></a> The webapp's zoom writes it.
 3. **Persist thread subtrees to `.state/`**: <a name='id/BlockNode:00CR3XQKNR001' class='aperas-anchor aperas-id'></a> See [thread persistence](../design/treeview.md#id/BlockNode:00CR3WYRG8001).
    
-   - **The partition**: <a name='id/BlockNode:00E93J0420001' class='aperas-anchor aperas-id'></a> Dehydrate and rehydrate partition every node under an `artifacts/.threads/` artifact into `.state/`.
-   - **Gitignore**: <a name='id/BlockNode:00E93J0420002' class='aperas-anchor aperas-id'></a> `artifacts/.threads/` is gitignored.
+   - **The partition**: <a name='id/BlockNode:00E93J0420001' class='aperas-anchor aperas-id'></a> Dehydrate and rehydrate partitioned every node under an `artifacts/.threads/` artifact into `.state/`. The threads now live in a graph of their own, as [Thread persistence](../design/treeview.md#id/BlockNode:00CR3WYRG8001) says.
+   - **Gitignore**: <a name='id/BlockNode:00E93J0420002' class='aperas-anchor aperas-id'></a> `artifacts/.threads/` was gitignored.
 4. **Warn on thread size**: <a name='id/BlockNode:00CR3XQKNR002' class='aperas-anchor aperas-id'></a> Every write to a thread checks it against a cap and reports once the cap is reached (see [threads](../design/aperas-skill.md#id/BlockNode:00CR3X3N08004)).
 5. **Bootstrap**: <a name='id/BlockNode:00CR3XQKNR003' class='aperas-anchor aperas-id'></a> The three profiles per platform and their standing views, `artifacts/concepts.md`, and the two thread files (see [profiles and view naming](../design/aperas-skill.md#id/BlockNode:00CR3X3N08006)).
 6. **Install and record**: <a name='id/BlockNode:00CR3XQKNR004' class='aperas-anchor aperas-id'></a> `aperas skill install` ships the base, role skills and agent definitions. The v3 snapshot is recorded in `discussion/aperas-skill.md`, and `scripts/skill_drift.py` is extended to cover more than one skill file.
+
+### Batch 4 — done in skills 4.18.0, except the subtree shape of a complicated issue <a name='id/BlockNode:00EFBZR660001' class='aperas-anchor aperas-id'></a>
+
+- **Form of the steps**: <a name='id/BlockNode:00EFBZR660002' class='aperas-anchor aperas-id'></a> Each step names the skill file and the line it changes, found again by its quoted text, then the new wording, the reason and the source. All the steps go into the next minor version, which the Coder edits and the Grapher then records as a delta, as for 4.17.0. The version follows the design in [Architecture](../design/aperas-skill.md#id/BlockNode:00CEA5Y5JG003).
+- **The `/tmp` reason**: <a name='id/BlockNode:00EFBZR668000' class='aperas-anchor aperas-id'></a> Say in the orchestrator skill that `/tmp` is cleared, so a file kept there is lost.
+  
+  - **Where**: <a name='id/BlockNode:00EFBZR668001' class='aperas-anchor aperas-id'></a> `skills/aperas-orchestrator/SKILL.md`, the item "**Not there**: Not in `/tmp` or a scratch directory, which are not where the user looks, and not inside the graph's `artifacts/`...".
+  - **New wording**: <a name='id/BlockNode:00EFBZR668002' class='aperas-anchor aperas-id'></a> After "which are not where the user looks", add "and are cleared from time to time" (the exact words are the Coder's to fit to the sentence).
+  - **Reason**: <a name='id/BlockNode:00EFBZR668003' class='aperas-anchor aperas-id'></a> The only reason the user gave for avoiding `/tmp` is that it is cleared, and the line does not say so yet.
+  - **Status**: <a name='id/BlockNode:00EFQ5NSWG001' class='aperas-anchor aperas-id'></a> Done in skills 4.18.0 (2026-12-22), recorded in the 4.18.0 delta.
+- **"A write not yet flushed" in the two service lines**: <a name='id/BlockNode:00EFBZR668004' class='aperas-anchor aperas-id'></a> Replace the phrase about a write in flight with one about a write not yet flushed.
+  
+  - **Where, base skill**: <a name='id/BlockNode:00EFBZR668005' class='aperas-anchor aperas-id'></a> `skills/aperas/SKILL.md`, *The Service Agreement*: "because a busy service may hold a write in flight for another agent, which a kill loses". New wording: "because a busy service may hold a write not yet flushed, which a kill loses".
+  - **Where, orchestrator skill**: <a name='id/BlockNode:00EFBZR668006' class='aperas-anchor aperas-id'></a> `skills/aperas-orchestrator/SKILL.md`, the service note: "(a kill can lose a write in flight)". New wording: "(a kill can lose a write not yet flushed)".
+  - **Reason**: <a name='id/BlockNode:00EFBZR668007' class='aperas-anchor aperas-id'></a> What a kill loses is what the service holds in memory and has not yet written to the mirror, whoever made the write.
+  - **Status**: <a name='id/BlockNode:00EFQ5NSY8001' class='aperas-anchor aperas-id'></a> Done in skills 4.18.0 (2026-12-22), recorded in the 4.18.0 delta.
+- **The Grapher reads the topic's planning at its survey**: <a name='id/BlockNode:00EFBZR668008' class='aperas-anchor aperas-id'></a> Add the planning document to what a Survey Turn reads.
+  
+  - **Where**: <a name='id/BlockNode:00EFBZR668009' class='aperas-anchor aperas-id'></a> `skills/aperas-grapher/SKILL.md`, *A. Survey Turn*, after the item "Cite governing design blocks, open issues, planned items, and prior history in your Report."
+  - **New wording**: <a name='id/BlockNode:00EFBZR66800A' class='aperas-anchor aperas-id'></a> A new item "**Planning**: Read the topic's `planning/<topic>.md`, where a todo that is not sure to be done in a few turns is queued, and cite the steps that touch the task."
+  - **Reason**: <a name='id/BlockNode:00EFBZR66800B' class='aperas-anchor aperas-id'></a> Nothing in the skills says to read planning, so a queue there is not seen at the survey. The user decided that a todo not sure to be done in a few turns is queued in planning.
+  - **Status**: <a name='id/BlockNode:00EFQ5NSZG001' class='aperas-anchor aperas-id'></a> Done in skills 4.18.0 (2026-12-22), recorded in the 4.18.0 delta.
+- **The two places for a todo**: <a name='id/BlockNode:00EFBZR66800C' class='aperas-anchor aperas-id'></a> Say in the documentation reference where a todo goes.
+  
+  - **Where**: <a name='id/BlockNode:00EFBZR66800D' class='aperas-anchor aperas-id'></a> `skills/aperas/references/documentation.md`, the item "**planning**: Steps to implement." and its sub-item.
+  - **New wording**: <a name='id/BlockNode:00EFBZR66800E' class='aperas-anchor aperas-id'></a> A sub-item "**Two places for a todo**: A short-term todo of the topic, to be done in the next few steps, goes in the Freeflow; a long-term todo, or one not sure to be done in a few turns, goes in `planning/<topic>.md`."
+  - **Reason**: <a name='id/BlockNode:00EFBZR66G000' class='aperas-anchor aperas-id'></a> The user decided that a todo has two places, chosen by how soon it is done: the Freeflow for the next few steps, planning for the rest.
+  - **Status**: <a name='id/BlockNode:00EFQ5NT0G001' class='aperas-anchor aperas-id'></a> Done in skills 4.18.0 (2026-12-22), recorded in the 4.18.0 delta.
+
+- **An insert that fails**: <a name='id/BlockNode:00EFQ5RAQ0001' class='aperas-anchor aperas-id'></a> Say in the base skill what a role does when it cannot write its Work and Report.
+  
+  - **Where**: <a name='id/BlockNode:00EFQ5RAQ0002' class='aperas-anchor aperas-id'></a> `skills/aperas/SKILL.md`, *Core Thread Disciplines*, after the item "**One minute is the limit on anything that does not answer, for every role**".
+  - **New wording**: <a name='id/BlockNode:00EFQ5RAQ0003' class='aperas-anchor aperas-id'></a> A new item "**An insert that fails**": the role keeps the whole text as a ready-made file in the scratchpad, records a Friction in it, ends its turn with that text in its final reply naming the file, and does not start or restart the service or write to another graph; the turn is complete only when the Report is in the thread.
+  - **Reason**: <a name='id/BlockNode:00EFQ5RAQ0004' class='aperas-anchor aperas-id'></a> Several turns could not write their Work and Report because the service was stopped, busy or refusing, and the agreements had no line for it. The user agreed to a line as a practice of the agreements and not as a gap, since the agreements are not wrong without it.
+  - **Status**: <a name='id/BlockNode:00EFQ5RAQ0005' class='aperas-anchor aperas-id'></a> Done in skills 4.18.0 (2026-12-22), recorded in the 4.18.0 delta.
+- **The breadcrumb of `aperas tree`**: <a name='id/BlockNode:00EFQ5RAQ0006' class='aperas-anchor aperas-id'></a> Correct the form of the first line of a tree render in the mechanics reference.
+  
+  - **Where**: <a name='id/BlockNode:00EFQ5RAQ0007' class='aperas-anchor aperas-id'></a> `skills/aperas/references/mechanics.md`, the item "The first line of an `aperas tree` render is a breadcrumb: `aperas://tree/<path>`."
+  - **New wording**: <a name='id/BlockNode:00EFQ5RAQ0008' class='aperas-anchor aperas-id'></a> The breadcrumb is `aperas://<graphId>/<path>`, with this repository's `aperas://kg.aperas.prj/<path>` and the threads graph `aperas://threads.<projectId>/<path>` as the examples.
+  - **Reason**: <a name='id/BlockNode:00EFQ5RAQ0009' class='aperas-anchor aperas-id'></a> The render names the graph by its id, so the old form no longer matched what the command prints.
+  - **Status**: <a name='id/BlockNode:00EFQ5RAQ000A' class='aperas-anchor aperas-id'></a> Done in skills 4.18.0 (2026-12-22), recorded in the 4.18.0 delta.
+- **The orchestrator and `aperas check-links` in code work**: <a name='id/BlockNode:00EFQ5RAQ000B' class='aperas-anchor aperas-id'></a> Say in step 7 of the base skill when the orchestrator runs the sweep.
+  
+  - **Where**: <a name='id/BlockNode:00EFQ5RAQ000C' class='aperas-anchor aperas-id'></a> `skills/aperas/SKILL.md`, *The Task Loop*, item 7 "**Orchestrator Verification**".
+  - **New wording**: <a name='id/BlockNode:00EFQ5RAQ000D' class='aperas-anchor aperas-id'></a> A closing sentence that the orchestrator does not run the sweep as routine in code work, because every write reports link breakage itself and the Grapher runs the sweep at its finishing turn, and runs it once only when a report's claim is doubtful or to confirm a fix on the real service.
+  - **Reason**: <a name='id/BlockNode:00EFQ5RAQ000E' class='aperas-anchor aperas-id'></a> The sweep was run at every check although the writes and the finishing turn already cover it.
+  - **Status**: <a name='id/BlockNode:00EFQ5RAQ000F' class='aperas-anchor aperas-id'></a> Done in skills 4.18.0 (2026-12-22), recorded in the 4.18.0 delta.
+- **The subtree shape of a complicated issue**: <a name='id/BlockNode:00EFQ5RAQ000G' class='aperas-anchor aperas-id'></a> Name it in the documentation reference.
+  
+  - **Where**: <a name='id/BlockNode:00EFQ5RAQ000H' class='aperas-anchor aperas-id'></a> `skills/aperas/references/documentation.md`, the item on issue docs.
+  - **New wording**: <a name='id/BlockNode:00EFQ5RAQ000J' class='aperas-anchor aperas-id'></a> Not drafted. It states that an issue whose content would run past a screen of text is broken down into a subtree under the one block that is the issue, as [the design of the documents](../design/documentation.md#id/BlockNode:00EFCK9CKR001) says.
+  - **Reason**: <a name='id/BlockNode:00EFQ5RAQ000K' class='aperas-anchor aperas-id'></a> The design holds the shape and the reference that agents read does not.
+  - **Status**: <a name='id/BlockNode:00EFQ5RAQ000M' class='aperas-anchor aperas-id'></a> Queued. It is not part of skills 4.18.0 and waits for the next minor version.
 
 ## Verification Plan <a name='id/BlockNode:00CEA5M6S800D' class='aperas-anchor aperas-id'></a>
 
@@ -147,3 +200,7 @@ The method above applies to every batch; what differs is how far each has actual
   
   - **The criterion**: <a name='id/BlockNode:00E93J8Q3R001' class='aperas-anchor aperas-id'></a> It is behavioural and objectively checkable from a transcript, in the form the assertions paragraph above requires. Given a code-shaped task in this repo, with the skill loaded and no reminder given, the first access to anything under `artifacts/` is an `aperas` call rather than `Read`/`grep`/`find`, and the session records what it found before finishing.
   - **The state**: <a name='id/BlockNode:00E93J8Q3R002' class='aperas-anchor aperas-id'></a> Until that runs against a held-out prompt, Batch 2 is written-but-untested, the state Batch 1 was in before its own eval was tried.
+- **Batch 4 — the skills version 4.18.0**: <a name='id/BlockNode:00EFQ5SQF0001' class='aperas-anchor aperas-id'></a> Run, with the behaviour of the new lines not yet measured.
+  
+  - **What ran**: <a name='id/BlockNode:00EFQ5SQF0002' class='aperas-anchor aperas-id'></a> The Coder edited the six files, the orchestrator read the diff, and `skill_drift.py` passes after the 4.18.0 delta with 0 Status, 0 added and 0 dropped findings.
+  - **The state**: <a name='id/BlockNode:00EFQ5SQF0003' class='aperas-anchor aperas-id'></a> The new line **An insert that fails** is new practice and not wording, and whether roles follow it is known only from the next turn that cannot write its Report.
